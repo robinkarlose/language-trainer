@@ -109,7 +109,7 @@ describe('question types', () => {
     const q = listening.make(byId('chat-n'), context())
     expect(q.prompt.audioOnly).toBe(true)
     expect(q.prompt.text).toBeUndefined()
-    expect(q.prompt.speak).toBe('chat')
+    expect(q.prompt.speak).toBe('le chat')
     expect(q.options).toHaveLength(4)
     expect(q.check(q.answer).kind).toBe('correct')
   })

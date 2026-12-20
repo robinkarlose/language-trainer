@@ -1,0 +1,333 @@
+/*
+  Drives the running app in headless Chrome through the DevTools protocol (no extra packages):
+  every screen must render without console errors, and a study round must work end to end
+  (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these",
+  a review and the settings page.
+
+    npm run dev                      (in another terminal)
+    npm run check:pages              [base URL, default http://localhost:5173/]
+
+  Screenshots go to CHECK_SHOTS (default: <temp>/language-trainer-shots). A throwaway Chrome
+  profile is used, so your own browser and progress are never touched.
+  The quiz exposes the current answer as window.__quizAnswer in development builds only,
+  so this script can answer correctly.
+*/
+import { spawn } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+
+const BASE = (process.argv[2] ?? 'http://localhost:5173/').replace(/\/?$/, '/')
+const SHOTS = process.env.CHECK_SHOTS ?? join(tmpdir(), 'language-trainer-shots')
+const PORT = 9300 + Math.floor(Math.random() * 600)
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+function findChrome() {
+  const candidates = [
+    process.env.CHROME,
+    'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+  ]
+  const found = candidates.find((path) => path && existsSync(path))
+  if (!found) throw new Error('Chrome not found: set CHROME to its path.')
+  return found
+}
+
+/** A minimal DevTools protocol client over the built-in WebSocket. */
+class Cdp {
+  constructor(socket) {
+    this.socket = socket
+    this.nextId = 1
+    this.pending = new Map()
+    this.listeners = new Set()
+    socket.addEventListener('message', (event) => {
+      const message = JSON.parse(event.data)
+      if (message.id && this.pending.has(message.id)) {
+        const { resolve, reject } = this.pending.get(message.id)
+        this.pending.delete(message.id)
+        if (message.error) reject(new Error(`${message.error.message} (${message.error.code})`))
+        else resolve(message.result)
+      } else if (message.method) {
+        for (const listener of this.listeners) listener(message)
+      }
+    })
+  }
+  send(method, params = {}, sessionId) {
+    const id = this.nextId++
+    this.socket.send(JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) }))
+    return new Promise((resolve, reject) => this.pending.set(id, { resolve, reject }))
+  }
+}
+
+class Page {
+  constructor(cdp, sessionId) {
+    this.cdp = cdp
+    this.sessionId = sessionId
+    this.errors = []
+    cdp.listeners.add((message) => {
+      if (message.sessionId !== sessionId) return
+      if (message.method === 'Runtime.exceptionThrown') {
+        this.errors.push(message.params.exceptionDetails.exception?.description ?? message.params.exceptionDetails.text)
+      } else if (message.method === 'Runtime.consoleAPICalled' && ['error', 'warning'].includes(message.params.type)) {
+        this.errors.push(`console.${message.params.type}: ${message.params.args.map((arg) => arg.value ?? arg.description).join(' ')}`)
+      } else if (message.method === 'Log.entryAdded' && message.params.entry.level === 'error') {
+        this.errors.push(`${message.params.entry.source}: ${message.params.entry.text} ${message.params.entry.url ?? ''}`)
+      }
+    })
+  }
+  send(method, params) {
+    return this.cdp.send(method, params, this.sessionId)
+  }
+  async init() {
+    await this.send('Runtime.enable')
+    await this.send('Page.enable')
+    await this.send('Log.enable')
+  }
+  async eval(expression) {
+    const result = await this.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true })
+    if (result.exceptionDetails) throw new Error(`eval failed: ${result.exceptionDetails.exception?.description ?? expression}`)
+    return result.result.value
+  }
+  async waitFor(expression, what, timeout = 8000) {
+    const end = Date.now() + timeout
+    while (Date.now() < end) {
+      if (await this.eval(expression).catch(() => false)) return
+      await sleep(80)
+    }
+    throw new Error(`timed out waiting for ${what}`)
+  }
+  async goto(path) {
+    await this.send('Page.navigate', { url: `${BASE}#/${path}` })
+    await this.waitFor(`document.readyState === 'complete' && !!document.querySelector('h1')`, `a heading on #/${path}`)
+    await sleep(150)
+  }
+  text() {
+    return this.eval('document.body.innerText')
+  }
+  /** Clicks the first button or link whose text includes `label`. */
+  async click(label, selector = 'button, a') {
+    const clicked = await this.eval(`(() => {
+      const element = [...document.querySelectorAll(${JSON.stringify(selector)})]
+        .find((el) => el.innerText.replace(/\\s+/g, ' ').includes(${JSON.stringify(label)}) && !el.disabled)
+      if (!element) return false
+      element.click()
+      return true
+    })()`)
+    if (!clicked) throw new Error(`nothing to click with "${label}"`)
+    await sleep(120)
+  }
+  /** A key press seen by the app's window listeners (they don't check event.isTrusted). */
+  async key(key) {
+    await this.eval(`window.dispatchEvent(new KeyboardEvent('keydown', { key: ${JSON.stringify(key)}, bubbles: true }))`)
+    await sleep(100)
+  }
+  /** Types into the focused (or first) text input like a user would. */
+  async type(text) {
+    await this.eval(`(document.activeElement?.tagName === 'INPUT' ? document.activeElement : document.querySelector('input:not([type=checkbox])'))?.focus()`)
+    await this.send('Input.insertText', { text })
+    await sleep(80)
+  }
+  async viewport(width, height, mobile = false) {
+    await this.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: mobile ? 2 : 1, mobile })
+  }
+  async shot(name) {
+    const { data } = await this.send('Page.captureScreenshot', { format: 'png' })
+    writeFileSync(join(SHOTS, `${name}.png`), Buffer.from(data, 'base64'))
+  }
+}
+
+async function waitForDebugger() {
+  const end = Date.now() + 15000
+  while (Date.now() < end) {
+    try {
+      const response = await fetch(`http://127.0.0.1:${PORT}/json/version`)
+      return (await response.json()).webSocketDebuggerUrl
+    } catch {
+      await sleep(150)
+    }
+  }
+  throw new Error('Chrome did not start')
+}
+
+// ---------- the checks ----------
+
+const results = []
+async function check(name, run) {
+  try {
+    await run()
+    results.push({ name, ok: true })
+    console.log(`  ok    ${name}`)
+  } catch (error) {
+    results.push({ name, ok: false })
+    console.log(`  FAIL  ${name}: ${error.message}`)
+  }
+}
+
+function expect(condition, message) {
+  if (!condition) throw new Error(message)
+}
+
+/** Answers quiz questions until the results show. Gets the first one wrong on purpose. */
+async function finishQuiz(page, { wrongFirst = true } = {}) {
+  let answered = 0
+  for (let guard = 0; guard < 80; guard++) {
+    const text = await page.text()
+    if (text.includes('Right on the first try')) return answered
+    const state = await page.eval(`({
+      answer: window.__quizAnswer,
+      hasInput: !!document.querySelector('form input:not([readonly])'),
+      canContinue: [...document.querySelectorAll('button')].some((b) => b.innerText.trim() === 'Continue'),
+      almost: document.body.innerText.includes('Was it just a typo?'),
+    })`)
+    if (state.almost) await page.click('Count it wrong')
+    else if (state.canContinue) await page.click('Continue')
+    else if (state.hasInput) {
+      const wrong = wrongFirst && answered === 0
+      await page.type(wrong ? 'zzzz' : String(state.answer).replace(/\s*\([^)]*\)\s*$/, ''))
+      await page.click('Check')
+      answered++
+    } else {
+      const wrong = wrongFirst && answered === 0
+      const options = await page.eval(`[...document.querySelectorAll('ul button')].map((b) => b.innerText.replace(/^\\d\\s*/, '').trim())`)
+      const pick = wrong ? options.find((option) => option !== state.answer) : state.answer
+      await page.click(pick, 'ul button')
+      answered++
+    }
+    await sleep(60)
+  }
+  throw new Error('the quiz never finished')
+}
+
+async function main() {
+  mkdirSync(SHOTS, { recursive: true })
+  const profile = mkdtempSync(join(tmpdir(), 'lt-chrome-'))
+  const chrome = spawn(findChrome(), [
+    '--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`,
+    '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--mute-audio', 'about:blank',
+  ], { stdio: 'ignore' })
+
+  try {
+    const socket = new WebSocket(await waitForDebugger())
+    await new Promise((resolve, reject) => {
+      socket.addEventListener('open', resolve)
+      socket.addEventListener('error', reject)
+    })
+    const cdp = new Cdp(socket)
+    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' })
+    const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true })
+    const page = new Page(cdp, sessionId)
+    await page.init()
+    await page.viewport(1280, 900)
+
+    console.log(`Checking ${BASE}`)
+    const routes = ['', 'general', 'general/2', 'levels', 'levels/a1', 'study', 'quiz', 'review', 'review?tricky=1', 'settings', 'credits', 'general/99', 'nope']
+    await check('every route renders a heading', async () => {
+      for (const route of routes) {
+        await page.goto(route)
+        const heading = await page.eval(`document.querySelector('h1')?.innerText`)
+        expect(heading, `no heading on #/${route}`)
+      }
+      await page.goto('')
+      await page.shot('home-desktop')
+    })
+
+    // A section that has words (while the word list is being written, not all do).
+    const section = await page.eval(`fetch('data/fr/words.json').then((r) => r.json()).then((words) => Math.ceil(words[0].rank / 500))`)
+
+    await check(`a study round in section ${section}: list, flashcards, quiz, results`, async () => {
+      await page.goto(`general/${section}`)
+      await page.shot('section-desktop')
+      await page.click('Learn next 10')
+      await page.waitFor(`document.body.innerText.includes('Start flashcards')`, 'the study list')
+      await page.shot('study-list')
+      await page.click('Start flashcards')
+      for (let card = 0; card < 30; card++) {
+        const text = await page.text()
+        if (!text.includes('Show the answer') && !text.includes('Again')) break
+        if (text.includes('Show the answer')) await page.key(' ')
+        if (card === 0) await page.shot('flashcard-back')
+        await page.key(card === 0 ? '1' : '3') // Again on the first card, then Good
+      }
+      await page.waitFor(`document.body.innerText.includes('Question 1 of')`, 'the quiz')
+      await page.shot('quiz-question')
+      const answered = await finishQuiz(page)
+      expect(answered >= 10, `only ${answered} answers`)
+      await page.shot('quiz-results')
+    })
+
+    await check('home shows the 10 learned words', async () => {
+      await page.goto('')
+      const text = await page.text()
+      expect(/Words learned\s*10/.test(text), 'expected "Words learned 10"')
+      expect(text.includes('10 of 10 new words'), 'expected the daily goal to be met')
+    })
+
+    await check('quick sort and "I already know these"', async () => {
+      await page.goto(`general/${section}`)
+      await page.click('Quick sort')
+      await page.key('ArrowRight')
+      await page.key('ArrowLeft')
+      await page.key('ArrowRight')
+      await page.key('Backspace')
+      await page.click('Finish')
+      let text = await page.text()
+      expect(/Already known\s*1\b/.test(text), 'expected 1 known word after quick sort')
+      await page.click('I already know these')
+      await page.eval(`document.querySelectorAll('input[type=checkbox]')[12].click()`)
+      await page.click('as known')
+      await page.click('Done')
+      text = await page.text()
+      expect(/Already known\s*2\b/.test(text), 'expected 2 known words')
+      await page.click('Phrases')
+      expect((await page.text()).includes('Search phrases'), 'the Phrases tab')
+    })
+
+    await check('section quiz (practice)', async () => {
+      await page.goto(`quiz?section=general-${section}`)
+      await page.waitFor(`document.body.innerText.includes('Question 1 of')`, 'the quiz')
+      await finishQuiz(page, { wrongFirst: false })
+    })
+
+    await check('review and settings pages', async () => {
+      await page.goto('review')
+      expect((await page.text()).includes('Daily review'), 'review heading')
+      await page.goto('settings')
+      await page.shot('settings')
+    })
+
+    await check('phone layout', async () => {
+      await page.viewport(390, 844, true)
+      await page.goto('')
+      await page.shot('home-phone')
+      await page.goto(`general/${section}`)
+      await page.shot('section-phone')
+      await page.goto(`study?section=general-${section}`)
+      await page.click('Start flashcards')
+      await page.key(' ')
+      await page.shot('flashcard-phone')
+      await page.viewport(1280, 900)
+    })
+
+    await check('no errors in the console', async () => {
+      expect(page.errors.length === 0, `\n    ${page.errors.slice(0, 8).join('\n    ')}`)
+    })
+
+    socket.close()
+  } finally {
+    chrome.kill()
+    await sleep(300)
+    rmSync(profile, { recursive: true, force: true, maxRetries: 3 })
+  }
+
+  const failed = results.filter((result) => !result.ok).length
+  console.log(`\n${results.length - failed} of ${results.length} checks passed. Screenshots: ${SHOTS}`)
+  process.exit(failed ? 1 : 0)
+}
+
+main().catch((error) => {
+  console.error(error)
+  process.exit(1)
+})

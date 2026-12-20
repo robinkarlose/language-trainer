@@ -3,6 +3,7 @@ export {
   store,
   createStore,
   gradeItem,
+  gradeQuizAnswer,
   markKnown,
   unmarkKnown,
   updateSettings,

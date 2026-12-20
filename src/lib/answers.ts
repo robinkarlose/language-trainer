@@ -128,3 +128,22 @@ export function checkAnswer(
   }
   return { kind: wordResult, expected: shownAnswer }
 }
+
+/** Best result first. */
+const RESULT_ORDER: AnswerResult['kind'][] = ['correct', 'accent', 'almost', 'gender', 'wrong']
+
+/**
+ * Like checkAnswer, when more than one spelling is accepted ("vacance" and "vacances",
+ * "souvenir" and "se souvenir"): the best result wins. `shown` is the answer to show the learner.
+ */
+export function checkAnswerForms(
+  typed: string,
+  forms: readonly string[],
+  shown: string,
+  language: LanguagePack,
+  options: CheckOptions = {},
+): AnswerResult {
+  const results = forms.map((form) => checkAnswer(typed, form, language, options))
+  const best = results.sort((x, y) => RESULT_ORDER.indexOf(x.kind) - RESULT_ORDER.indexOf(y.kind))[0]
+  return best ? { ...best, expected: shown } : { kind: 'wrong', expected: shown }
+}

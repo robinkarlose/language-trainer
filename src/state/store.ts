@@ -6,7 +6,7 @@
 */
 import { todayString } from '../lib/date.ts'
 import type { DateString } from '../lib/date.ts'
-import { gradeProgress, knownProgress, newProgress, unmarkedProgress } from '../lib/srs.ts'
+import { gradeForQuizAnswer, gradeProgress, isDue, knownProgress, newProgress, unmarkedProgress } from '../lib/srs.ts'
 import type { GradeResult } from '../lib/srs.ts'
 import { createStorage, emptyAppData, exportAppData, getDefaultBackend, importAppData, sanitizeSettings } from '../lib/storage.ts'
 import type { AppData, DayActivity, ProgressStorage, Settings } from '../lib/storage.ts'
@@ -35,6 +35,20 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
     }
   }
 
+  /** Grades one item (see gradeItem below). */
+  function grade(id: string, value: Grade): GradeResult {
+    const today = getToday()
+    const current = data.progress[id] ?? newProgress()
+    const result = gradeProgress(current, value, today)
+    if (result.progress === current) return result // nothing changed (known, or graded already today)
+    commit({
+      ...data,
+      progress: { ...data.progress, [id]: result.progress },
+      activity: addActivity(data.activity, today, { reviews: 1 }),
+    })
+    return result
+  }
+
   return {
     /** For useSyncExternalStore: the current data (same object until something changes). */
     getSnapshot: (): AppData => data,
@@ -49,17 +63,18 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
      * the UI should show the card again later in this session. Known items are ignored.
      * Quiz answers: wrong = 'again', right = 'good' (see gradeForQuizAnswer in srs.ts).
      */
-    gradeItem(id: string, grade: Grade): GradeResult {
-      const today = getToday()
+    gradeItem: grade,
+
+    /**
+     * A quiz answer updates the schedule: wrong = Again, right = Good (spec section 7).
+     * In a practice quiz (a section quiz, the tricky-words drill) a right answer on a word
+     * that is not due yet changes nothing: answering early should not push the word far away.
+     * A wrong answer always counts.
+     */
+    gradeQuizAnswer(id: string, correct: boolean, practice = false): GradeResult {
       const current = data.progress[id] ?? newProgress()
-      const result = gradeProgress(current, grade, today)
-      if (result.progress === current) return result // nothing changed (known, or graded already today)
-      commit({
-        ...data,
-        progress: { ...data.progress, [id]: result.progress },
-        activity: addActivity(data.activity, today, { reviews: 1 }),
-      })
-      return result
+      if (correct && practice && !isDue(current, getToday())) return { progress: current, requeue: false }
+      return grade(id, gradeForQuizAnswer(correct))
     },
 
     /** "I already know these": they skip learning and are never due. */
@@ -118,6 +133,7 @@ export const store: Store = createStore(createStorage(getDefaultBackend()))
 
 /* Actions bound to the app's store, so screens can simply import and call them. */
 export const gradeItem = store.gradeItem
+export const gradeQuizAnswer = store.gradeQuizAnswer
 export const markKnown = store.markKnown
 export const unmarkKnown = store.unmarkKnown
 export const updateSettings = store.updateSettings

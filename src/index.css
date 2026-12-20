@@ -15,9 +15,19 @@
   --color-accent-hover: #e2c57f;
   --color-accent-fg: #0f1115;
 
-  /* Subtle gender cues for nouns (used from step 5 on). */
+  /* Subtle gender cues for nouns. */
   --color-masc: #7fa7e0;
   --color-fem: #e08fa3;
+
+  /* Progress: learning, mastered and "already known" words (new words are the empty track). */
+  --color-learning: #6fb5a9;
+  --color-mastered: #d4b46a;
+  --color-known: #6b7891;
+
+  /* Quiz feedback */
+  --color-good: #7ccf9a;
+  --color-bad: #ef8a80;
+  --color-warn: #f0b45a;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -44,6 +54,31 @@
   ::selection {
     background-color: color-mix(in oklab, var(--color-accent) 35%, transparent);
     color: var(--color-fg);
+  }
+}
+
+/*
+  Flashcard flip. Both faces sit in the same grid cell, so the card is as tall as its taller face.
+*/
+@layer components {
+  .flip-card {
+    perspective: 1400px;
+  }
+  .flip-card-inner {
+    display: grid;
+    transform-style: preserve-3d;
+    transition: transform 0.45s ease;
+  }
+  .flip-card-inner.is-flipped {
+    transform: rotateY(180deg);
+  }
+  .flip-face {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flip-back {
+    transform: rotateY(180deg);
   }
 }
 

@@ -1,6 +1,9 @@
+import { Suspense, useState } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { APP_NAME } from '../lib/app.ts'
-import { useLanguage } from '../state/index.ts'
+import { photoOfTheDay, photoUrl, useBackgroundPhotos, type BackgroundPhoto } from '../lib/backgrounds.ts'
+import { store, useLanguage, useSettings } from '../state/index.ts'
+import Loading from './Loading.tsx'
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
@@ -10,10 +13,13 @@ const NAV_ITEMS = [
 
 export default function Layout() {
   const language = useLanguage()
+  const { backgroundsEnabled, backgroundOpacity } = useSettings()
+  const photo = photoOfTheDay(useBackgroundPhotos(), store.getToday())
 
   return (
     <div className="relative isolate flex min-h-dvh flex-col">
-      {/* Atmospheric background layer. Each language's photos (Paris and Versailles for French, spec 8.1) go here later. */}
+      {/* Atmospheric background: today's photo, very faint (spec 8.1), under a soft glow. */}
+      {backgroundsEnabled && photo && <Backdrop key={photo.file} photo={photo} opacity={backgroundOpacity / 100} />}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(120%_60%_at_50%_-10%,rgba(212,180,106,0.10),transparent_70%)]"
@@ -47,7 +53,10 @@ export default function Layout() {
       </header>
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:py-12">
-        <Outlet />
+        {/* Pages that need the word list wait for it here (useWordList suspends). */}
+        <Suspense fallback={<Loading />}>
+          <Outlet />
+        </Suspense>
       </main>
 
       <footer className="border-t border-line/70">
@@ -61,5 +70,20 @@ export default function Layout() {
 
       <ScrollRestoration />
     </div>
+  )
+}
+
+/** The background photo. It fades in once loaded and stays put while scrolling. */
+function Backdrop({ photo, opacity }: { photo: BackgroundPhoto; opacity: number }) {
+  const [loaded, setLoaded] = useState(false)
+  return (
+    <img
+      src={photoUrl(photo)}
+      alt=""
+      aria-hidden="true"
+      onLoad={() => setLoaded(true)}
+      className="pointer-events-none fixed inset-0 -z-20 h-full w-full object-cover transition-opacity duration-1000"
+      style={{ opacity: loaded ? opacity : 0 }}
+    />
   )
 }

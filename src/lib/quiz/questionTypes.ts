@@ -4,9 +4,9 @@
   and builds the Question (make). Grammar can add more later.
   Language-specific parts (the language's name, articles, spelling rules) come from context.language.
 */
-import type { LanguagePack } from '../../languages/types.ts'
-import type { Gender, Word } from '../types.ts'
-import { checkAnswer, type AnswerResult } from '../answers.ts'
+import type { Word } from '../types.ts'
+import { checkAnswer, checkAnswerForms, type AnswerResult } from '../answers.ts'
+import { answerForms, bareLemma, GENDER_NAMES, spokenText } from '../words.ts'
 import { blankOut } from './blank.ts'
 import { pickDistractors } from './distractors.ts'
 import { pickOne, shuffle } from './random.ts'
@@ -16,18 +16,11 @@ const OPTION_COUNT = 4
 
 // ---------- small helpers ----------
 
-/** The noun without a leading article, in case the data has "la maison" as a lemma. */
-function bareLemma(word: Word, language: LanguagePack): string {
-  return word.pos === 'noun' ? language.splitArticle(word.lemma.trim()).rest : word.lemma
-}
-
 /** The first English meaning. */
 const meaningOf = (word: Word) => word.meanings[0]
 
 /** What to show for a word as an option or answer, e.g. "la maison". */
 const shownWord = (word: Word) => word.display
-
-const GENDER_NAMES: Record<Gender, string> = { m: 'masculine', f: 'feminine', 'm/f': 'masculine or feminine' }
 
 /** "noun, masculine" for the gender hint of nouns. */
 function genderHint(word: Word): string | undefined {
@@ -92,7 +85,7 @@ export const pickTheMeaning: QuestionType = {
     const prompt: QuestionPrompt = {
       instruction: 'Pick the meaning',
       text: shownWord(word),
-      speak: bareLemma(word, context.language),
+      speak: spokenText(word),
     }
     // Never offer another meaning of this same word as a wrong option.
     return makeChoiceQuestion('mc-meaning', word, context, prompt, meaningOf(word), meaningOf, word.meanings)
@@ -116,18 +109,19 @@ export const pickTheWord: QuestionType = {
 /** Type the word: English meaning (plus a gender hint for nouns) -> type the word. */
 export const typeTheWord: QuestionType = {
   type: 'type-word',
-  canMake: (word, context) => word.meanings.length > 0 && bareLemma(word, context.language) !== '',
+  canMake: (word, context) => word.meanings.length > 0 && answerForms(word, context.language).length > 0,
   make(word, context) {
     const { language } = context
-    const lemma = bareLemma(word, language)
+    const forms = answerForms(word, language)
     const gender = word.pos === 'noun' ? word.gender : undefined
     const prompt: QuestionPrompt = {
       instruction: `Type the ${language.name} word`,
       text: word.meanings.join(', '),
       hint: genderHint(word),
     }
-    const answer = gender ? shownWord(word) : lemma
-    return makeTypedQuestion('type-word', word, prompt, answer, (typed) => checkAnswer(typed, lemma, language, { gender }))
+    // Accept the dictionary form and the form the app shows ("vacance" or "vacances", "souvenir" or "se souvenir").
+    const answer = shownWord(word)
+    return makeTypedQuestion('type-word', word, prompt, answer, (typed) => checkAnswerForms(typed, forms, answer, language, { gender }))
   },
 }
 
@@ -178,7 +172,7 @@ export const listening: QuestionType = {
     const pickWord = context.rng() < 0.5
     const prompt: QuestionPrompt = {
       instruction: pickWord ? `Listen and pick the ${context.language.name} word` : 'Listen and pick the meaning',
-      speak: bareLemma(word, context.language),
+      speak: spokenText(word),
       audioOnly: true,
     }
     if (pickWord) {

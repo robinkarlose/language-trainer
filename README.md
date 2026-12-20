@@ -17,6 +17,15 @@ npm run dev   # then open http://localhost:5173
 - `npm run preview`: serve the built site locally
 - `npm run lint`: check the code with oxlint
 - `npm test`: run the unit tests
+- `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, a review and the phone layout, with no console errors allowed. Screenshots go to your temp folder.
+- `npm run validate:words`: checks the finished word files (spec section 3.3)
+- `npm run fetch:backgrounds`: downloads the background photos from Wikimedia Commons and writes their credits
+
+## The word data
+
+1. `npm run build:wordlist:fr` ranks the words from Lexique and adds CEFR levels from FLELex: `data/fr/wordlist.raw.json`, with a report to check it in `data/fr/wordlist-check.md`.
+2. Meanings, an example sentence and common phrases are written in batches of 100 words, following the guide in `scripts/fr/ENRICH.md`, into `data/fr/enriched/batch-NNN.json`. `node scripts/fr/enrich.ts status` shows which batches are done, `input N` lists a batch's words and `check N` checks a batch.
+3. `node scripts/fr/enrich.ts merge` joins them into `public/data/fr/words.json`, the file the app loads (`merge --partial` while some batches are missing).
 
 ## Where things are
 
@@ -26,9 +35,10 @@ npm run dev   # then open http://localhost:5173
 - `src/lib/`: app logic: sections and levels, spaced repetition, saved progress, answer checking and the quiz engine
 - `src/state/`: the progress store and the React hooks that read it
 - `src/index.css`: the dark theme's colours and fonts
-- `scripts/fr/`: the French word-list builder (`npm run build:wordlist:fr`)
-- `data/fr/`: the French word list, where it came from, and a report for checking it
-- `public/`: files served as they are (the word data and background photos go here later)
+- `scripts/fr/`: the French word-list builder and the batch tools for meanings and examples
+- `scripts/lib/`: the checks shared by the word scripts
+- `data/fr/`: the French word list, its sources, the report for checking it, and the written batches
+- `public/data/`: the word lists the app loads; `public/images/backgrounds/`: the background photos and their credits
 
 Page addresses use `#` (for example `/#/levels/b1`), so the built site works on any static host without extra setup.
 

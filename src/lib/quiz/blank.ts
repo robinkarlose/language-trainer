@@ -7,10 +7,10 @@ export const BLANK = '_____'
 const LETTER = /\p{L}/u
 
 /**
- * Replaces the first whole-word match of `form` in `sentence` with a blank.
- * Ignores case and treats ’ like '. Returns null when the form is not in the sentence.
+ * Finds the first whole-word match of `form` in `sentence`, ignoring case and treating ’ like '.
+ * Returns where it starts and ends, or null when the form is not in the sentence.
  */
-export function blankOut(sentence: string, form: string): string | null {
+export function findForm(sentence: string, form: string): { start: number; end: number } | null {
   if (form.trim() === '') return null
   const straight = (text: string) => text.replace(/[’ʼ]/g, "'").toLowerCase()
   const haystack = straight(sentence)
@@ -24,10 +24,20 @@ export function blankOut(sentence: string, form: string): string | null {
     const after = haystack[index + needle.length]
     const startsCleanly = before === undefined || !LETTER.test(before)
     const endsCleanly = after === undefined || !LETTER.test(after)
-    if (startsCleanly && endsCleanly) {
-      return sentence.slice(0, index) + BLANK + sentence.slice(index + needle.length)
-    }
+    if (startsCleanly && endsCleanly) return { start: index, end: index + needle.length }
     from = index + 1
   }
   return null
+}
+
+/** Replaces the first whole-word match of `form` in `sentence` with a blank. Null when the form is not there. */
+export function blankOut(sentence: string, form: string): string | null {
+  const found = findForm(sentence, form)
+  return found ? sentence.slice(0, found.start) + BLANK + sentence.slice(found.end) : null
+}
+
+/** Splits a sentence around the word form, to show it highlighted: [before, form, after], or null. */
+export function splitAroundForm(sentence: string, form: string): [string, string, string] | null {
+  const found = findForm(sentence, form)
+  return found ? [sentence.slice(0, found.start), sentence.slice(found.start, found.end), sentence.slice(found.end)] : null
 }

@@ -21,6 +21,21 @@ describe('store', () => {
     expect(createStorage(backend, 'k').load().progress.a?.interval).toBe(1)
   })
 
+  it('grades quiz answers: wrong is Again, right is Good, practice leaves words that are not due alone', () => {
+    const { store, today } = makeStore()
+    store.gradeQuizAnswer('a', true) // a new word answered right: Good
+    expect(store.getSnapshot().progress.a?.interval).toBe(1)
+    today.value = '2025-03-11' // due today now
+    store.gradeQuizAnswer('a', true, true) // due, so practice counts
+    expect(store.getSnapshot().progress.a?.interval).toBe(3)
+    today.value = '2025-03-12' // not due until the 14th
+    const before = store.getSnapshot()
+    store.gradeQuizAnswer('a', true, true)
+    expect(store.getSnapshot()).toBe(before)
+    store.gradeQuizAnswer('a', false, true) // a wrong answer always counts
+    expect(store.getSnapshot().progress.a?.interval).toBe(0)
+  })
+
   it('keeps the same snapshot object when nothing changed', () => {
     const { store } = makeStore()
     store.markKnown(['k'])
