@@ -4,7 +4,7 @@
 import { itemId } from '../../src/languages/codes.ts'
 import { french } from '../../src/languages/fr.ts'
 import type { Gender, Level, PartOfSpeech } from '../../src/lib/types.ts'
-import { ABBREVIATIONS, INTERJECTIONS, KEPT_INTERJECTIONS, KEPT_BUT_DEBATABLE, LEMMA_RENAMES, NUMERALS, PROPER_NOUNS, TAGGING_NOISE } from './rules.ts'
+import { ABBREVIATIONS, INTERJECTIONS, KEPT_INTERJECTIONS, KEPT_BUT_DEBATABLE, LEMMA_RENAMES, NUMERALS, PROPER_NOUNS, SPELLING_FIXES, TAGGING_NOISE } from './rules.ts'
 import { lexiquePos, type FlelexEntry, type LexiqueEntry, type LexiqueResult } from './sources.ts'
 
 /** How many words to keep: the French language pack's word count, so the app and the data agree. */
@@ -195,6 +195,8 @@ export function buildWordList(lexique: LexiqueResult, flelex: FlelexEntry[]): Bu
   top.forEach((c, i) => {
     const rank = i + 1
     const score = scoreOf(c)
+    // the word's real spelling (œil, not Lexique's oeil)
+    const lemma = SPELLING_FIXES.get(c.lemma) ?? c.lemma
 
     let gender: Gender | undefined
     if (c.pos === 'noun') {
@@ -209,10 +211,10 @@ export function buildWordList(lexique: LexiqueResult, flelex: FlelexEntry[]): Bu
     }
 
     // FLELex match
-    let match = flelexByLemmaPos.get(`${c.lemma}\t${c.pos}`)
+    let match = flelexByLemmaPos.get(`${c.lemma}\t${c.pos}`) ?? flelexByLemmaPos.get(`${lemma}\t${c.pos}`)
     if (match) byLP++
     else {
-      match = flelexByLemma.get(c.lemma)
+      match = flelexByLemma.get(c.lemma) ?? flelexByLemma.get(lemma)
       if (match) {
         byL++
         decisions.push({
@@ -236,7 +238,7 @@ export function buildWordList(lexique: LexiqueResult, flelex: FlelexEntry[]): Bu
     }
 
     const posCode = { noun: 'n', verb: 'v', adj: 'adj', adv: 'adv', pron: 'pron', prep: 'prep', conj: 'conj', det: 'det', other: 'other' }[c.pos]
-    const id = itemId('fr', `${c.lemma.replaceAll(' ', '_')}-${posCode}`)
+    const id = itemId('fr', `${lemma.replaceAll(' ', '_')}-${posCode}`)
     if (usedIds.has(id)) throw new Error(`Duplicate id ${id}`)
     usedIds.add(id)
 
@@ -245,7 +247,7 @@ export function buildWordList(lexique: LexiqueResult, flelex: FlelexEntry[]): Bu
     if (levelIsEstimated) perLevel[level].estimated++
 
     const word: RawWord = {
-      id, rank, lemma: c.lemma, pos: c.pos, ...(gender ? { gender } : {}), level,
+      id, rank, lemma, pos: c.pos, ...(gender ? { gender } : {}), level,
       levelEstimated: levelIsEstimated, score: round(score), freqFilms: round(c.freqFilms), freqBooks: round(c.freqBooks),
     }
     words.push(word)

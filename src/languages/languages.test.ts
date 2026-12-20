@@ -43,6 +43,23 @@ describe('French', () => {
     expect(french.articleFor('collègue', 'm/f')).toBe('le/la')
   })
 
+  it('keeps le/la before an aspirated h, y + vowel and onze', () => {
+    expect(french.withArticle('héros', 'm')).toBe('le héros')
+    expect(french.withArticle('honte', 'f')).toBe('la honte')
+    expect(french.withArticle('haut-parleur', 'm')).toBe('le haut-parleur')
+    expect(french.withArticle('hiver', 'm')).toBe("l'hiver")
+    expect(french.withArticle('yaourt', 'm')).toBe('le yaourt')
+    expect(french.withArticle('onze', 'm')).toBe('le onze')
+  })
+
+  it('shows nouns with their article, and the gender when l\' hides it', () => {
+    expect(french.nounDisplay('maison', 'f')).toBe('la maison')
+    expect(french.nounDisplay('arbre', 'm')).toBe("l'arbre (m)")
+    expect(french.nounDisplay('collègue', 'm/f')).toBe('le/la collègue')
+    expect(french.nounDisplay('artiste', 'm/f')).toBe("l'artiste (m/f)")
+    expect(french.nounDisplay('héros', 'm')).toBe('le héros')
+  })
+
   it('splits a leading article off, keeping the rest as written', () => {
     expect(french.splitArticle('La Maison')).toEqual({ article: 'la', rest: 'Maison' })
     expect(french.splitArticle('l’arbre')).toEqual({ article: "l'", rest: 'arbre' })
@@ -56,6 +73,9 @@ describe('French', () => {
     expect(french.checkArticle("l'", 'maison', 'f')).toBe('invalid')
     expect(french.checkArticle('les', 'maison', 'f')).toBe('ok')
     expect(french.checkArticle('la', 'collègue', 'm/f')).toBe('ok')
+    expect(french.checkArticle("l'", 'héros', 'm')).toBe('invalid')
+    expect(french.checkArticle('le', 'héros', 'm')).toBe('ok')
+    expect(french.checkArticle("l'", 'hiver', 'm')).toBe('ok')
   })
 
   it('folds œ and æ into oe and ae', () => {

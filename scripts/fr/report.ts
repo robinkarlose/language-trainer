@@ -30,6 +30,9 @@ function pickDebatable(result: BuildResult, count: number) {
   return picked.sort((a, b) => b.score - a.score)
 }
 
+/** More stretches of the list to show in full. Add a range here to review it (601–700 was asked for). */
+const EXTRA_RANGES: [number, number][] = [[601, 700]]
+
 export function renderReport(result: BuildResult): string {
   const { words } = result
   const sum = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0)
@@ -59,6 +62,10 @@ export function renderReport(result: BuildResult): string {
   out.push('', 'Words per part of speech: ' + Object.entries(pos).map(([p, n]) => `${p} ${n}`).join(', '))
 
   out.push('', '## Ranks 1 to 50', '', wordTable(words.slice(0, 50)))
+
+  for (const [first, last] of EXTRA_RANGES) {
+    out.push('', `## Ranks ${first} to ${last}`, '', wordTable(words.filter((w) => w.rank >= first && w.rank <= last)))
+  }
 
   // every 99th rank from 99 on: 99, 198, ... (50 words up to rank 4950)
   const spread = words.filter((w) => w.rank % 99 === 0 && w.rank > 50).slice(0, 50)

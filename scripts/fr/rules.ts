@@ -29,6 +29,16 @@ export const PROPER_NOUNS = new Set<string>(['thomas', 'virginie', 'ève', 'füh
 export const TAGGING_NOISE = new Set<string>([
   'pour|noun', 'par|noun', 'ne|noun', 'ça|noun', 'plus|noun', 'moins|noun', 'moi|noun', 'quant|noun', 'tard|noun',
   'fur et à mesure|noun', 'y|noun', 'to|noun', 'for|noun', 'drifter|noun', 'galer|noun', 'in|adj', 'quoi|adj', 'qu|pron', 'qu|conj',
+  // "Oublie ça !": the verb form tagged as a noun
+  'oublie|noun',
+])
+
+/*
+  Lexique writes œ as "oe" (oeil, coeur). These words get their real spelling in the word list.
+*/
+export const SPELLING_FIXES = new Map<string, string>([
+  ['oeil', 'œil'], ['coeur', 'cœur'], ['soeur', 'sœur'], ['oeuvre', 'œuvre'], ['oeuf', 'œuf'], ['voeu', 'vœu'],
+  ['manoeuvre', 'manœuvre'], ['noeud', 'nœud'], ['choeur', 'chœur'], ['boeuf', 'bœuf'], ['moeurs', 'mœurs'],
 ])
 
 /*

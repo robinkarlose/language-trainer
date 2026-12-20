@@ -49,6 +49,11 @@ export type LanguagePack = {
   /** The noun with its article: "la maison", "l'arbre" */
   withArticle(noun: string, gender: Gender): string
   /**
+   * How a noun is shown in lists and on cards: "la maison", "le/la collègue", and when the
+   * article hides the gender, the gender after it: "l'arbre (m)".
+   */
+  nounDisplay(noun: string, gender: Gender): string
+  /**
    * Splits a leading article off: "La maison" gives { article: "la", rest: "maison" }.
    * The article comes back in lower case and the rest as written. No article gives article: null.
    */
