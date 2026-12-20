@@ -102,6 +102,9 @@ sentences in each batch** should be on that theme, spread across the periods:
   batch 17 use line 7). Draw most themed sentences from your spotlight line, and use other subjects
   freely too, but avoid the most famous ones that every batch would pick: Versailles and Louis XIV,
   the Impressionists, the Louvre and Notre-Dame should each appear at most twice per batch.
+- Some facts are already used many times in earlier batches, so don't use them again: the height of
+  the Beauvais choir (48 m), its collapse in 1284, and Chambord's 426 rooms and double staircase. Pick
+  another detail about the place, or another place.
 - Natural French comes first. Basic or abstract words (pronouns, conjunctions, feelings) can still have
   a themed sentence ("Le guide nous explique pourquoi la tour penche."), but if it would sound forced,
   write an everyday sentence and use `everyday`.
