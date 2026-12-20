@@ -6,6 +6,8 @@
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
+    npm run check:pages -- http://localhost:4173/ --smoke
+                                     routes and console only, e.g. for the built site (npm run preview)
 
   Screenshots go to CHECK_SHOTS (default: <temp>/language-trainer-shots). A throwaway Chrome
   profile is used, so your own browser and progress are never touched.
@@ -17,7 +19,9 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
-const BASE = (process.argv[2] ?? 'http://localhost:5173/').replace(/\/?$/, '/')
+const args = process.argv.slice(2)
+const SMOKE = args.includes('--smoke')
+const BASE = (args.find((arg) => !arg.startsWith('--')) ?? 'http://localhost:5173/').replace(/\/?$/, '/')
 const SHOTS = process.env.CHECK_SHOTS ?? join(tmpdir(), 'language-trainer-shots')
 const PORT = 9300 + Math.floor(Math.random() * 600)
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
@@ -234,6 +238,14 @@ async function main() {
       await page.shot('home-desktop')
     })
 
+    if (SMOKE) {
+      await check('no errors in the console', async () => {
+        expect(page.errors.length === 0, `\n    ${page.errors.slice(0, 8).join('\n    ')}`)
+      })
+      socket.close()
+      return
+    }
+
     // A section that has words (while the word list is being written, not all do).
     const section = await page.eval(`fetch('data/fr/words.json').then((r) => r.json()).then((words) => Math.ceil(words[0].rank / 500))`)
 
@@ -321,13 +333,15 @@ async function main() {
     await sleep(300)
     rmSync(profile, { recursive: true, force: true, maxRetries: 3 })
   }
-
-  const failed = results.filter((result) => !result.ok).length
-  console.log(`\n${results.length - failed} of ${results.length} checks passed. Screenshots: ${SHOTS}`)
-  process.exit(failed ? 1 : 0)
 }
 
-main().catch((error) => {
-  console.error(error)
-  process.exit(1)
-})
+main()
+  .then(() => {
+    const failed = results.filter((result) => !result.ok).length
+    console.log(`\n${results.length - failed} of ${results.length} checks passed.${SMOKE ? '' : ` Screenshots: ${SHOTS}`}`)
+    process.exit(failed ? 1 : 0)
+  })
+  .catch((error) => {
+    console.error(error)
+    process.exit(1)
+  })
