@@ -105,6 +105,13 @@ describe('question types', () => {
     expect(choice.options).toHaveLength(4)
     expect(choice.options).toContain('décision')
   })
+  it('complete the phrase: a conjugated blank is always typed, so it cannot stand out among the options', () => {
+    const souvenir = { ...byId('prendre-v'), id: 'fr:souvenir-v', lemma: 'souvenir', display: 'se souvenir',
+      collocations: [{ phrase: 'si je me souviens bien', en: 'if I remember rightly', blank: 'souviens' }] }
+    const q = completeThePhrase.make(souvenir, context(1, 'choice'))
+    expect(q.input).toBe('text')
+    expect(q.check('souviens').kind).toBe('correct')
+  })
   it('listening is audio only', () => {
     const q = listening.make(byId('chat-n'), context())
     expect(q.prompt.audioOnly).toBe(true)

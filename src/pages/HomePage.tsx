@@ -1,9 +1,11 @@
+import { Suspense, useMemo } from 'react'
 import { Link } from 'react-router'
-import { FlameIcon } from '../components/icons.tsx'
+import { ChevronIcon, FlameIcon } from '../components/icons.tsx'
 import { buttonPrimary, buttonSecondary, interactiveSurface, surface } from '../components/ui.ts'
-import { RANK_SECTION_SIZE, rankSections } from '../lib/sections.ts'
+import { RANK_SECTION_SIZE, rankSectionKey, rankSections } from '../lib/sections.ts'
 import { useDocumentTitle } from '../lib/useDocumentTitle.ts'
-import { useDueCount, useLanguage, useStats, useTrickyItems } from '../state/index.ts'
+import { spokenText, statusOf } from '../lib/words.ts'
+import { useDueCount, useLanguage, useProgress, useStats, useTrickyItems, useWordList } from '../state/index.ts'
 
 export default function HomePage() {
   useDocumentTitle()
@@ -54,6 +56,10 @@ export default function HomePage() {
         <h2 id="browse-heading" className="sr-only">
           Browse the words
         </h2>
+        {/* Waits for the word list on its own, so the rest of the page shows at once. */}
+        <Suspense fallback={null}>
+          <ContinueCard />
+        </Suspense>
         <div className="grid gap-4 sm:grid-cols-2">
           <Link to="/general" className={`${interactiveSurface} p-6`}>
             <p className="text-xs font-semibold tracking-widest text-accent uppercase">General</p>
@@ -99,6 +105,43 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+    </div>
+  )
+}
+
+/** The next 10 new words, in frequency order: one tap to start a round. */
+function ContinueCard() {
+  const language = useLanguage()
+  const list = useWordList()
+  const progress = useProgress()
+  const next = useMemo(() => {
+    for (const section of rankSections(language.wordCount)) {
+      const fresh = list.wordsOf({ kind: 'rank', section }).filter((word) => statusOf(progress[word.id]) === 'new')
+      if (fresh.length > 0) return { section, preview: fresh.slice(0, 4) }
+    }
+    return undefined
+  }, [list, progress, language])
+  if (!next) return null
+
+  return (
+    <div className="mb-4">
+      <Link to={`/study?section=${rankSectionKey(next.section)}`} className={`${interactiveSurface} flex items-center gap-4 p-5 sm:p-6`}>
+        <div className="min-w-0 flex-1">
+          <p className="text-xs font-semibold tracking-widest text-accent uppercase">Continue learning</p>
+          <p className="mt-2 font-display text-2xl text-fg">The next 10 words of <span className="whitespace-nowrap">{next.section.label}</span></p>
+          <p lang={language.code} className="mt-1 truncate text-fg-muted">
+            {next.preview.map(spokenText).join(', ')}…
+          </p>
+        </div>
+        <ChevronIcon className="h-6 w-6 shrink-0 text-fg-muted" />
+      </Link>
+      <p className="mt-2 px-1 text-sm text-fg-muted">
+        Know a lot of these already?{' '}
+        <Link to={`/general/${next.section.number}`} className="text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent">
+          Sort them quickly first
+        </Link>
+        .
+      </p>
     </div>
   )
 }

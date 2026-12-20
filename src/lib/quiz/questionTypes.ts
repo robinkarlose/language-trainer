@@ -5,7 +5,7 @@
   Language-specific parts (the language's name, articles, spelling rules) come from context.language.
 */
 import type { Word } from '../types.ts'
-import { checkAnswer, checkAnswerForms, type AnswerResult } from '../answers.ts'
+import { checkAnswer, checkAnswerForms, normalise, type AnswerResult } from '../answers.ts'
 import { answerForms, bareLemma, GENDER_NAMES, spokenText } from '../words.ts'
 import { blankOut } from './blank.ts'
 import { pickDistractors } from './distractors.ts'
@@ -157,7 +157,10 @@ export const completeThePhrase: QuestionType = {
       text: blankOut(collocation.phrase, collocation.blank) ?? collocation.phrase,
       translation: collocation.en,
     }
-    if (context.phraseMode === 'choice') {
+    // Options are other words' dictionary forms, so offer them only when the answer is one too
+    // (otherwise a conjugated answer like "souviens" would stand out): type the rest.
+    const answerIsLemma = normalise(answer) === normalise(bareLemma(word, context.language))
+    if (context.phraseMode === 'choice' && answerIsLemma) {
       return makeChoiceQuestion('phrase', word, context, prompt, answer, (candidate) => bareLemma(candidate, context.language))
     }
     return makeTypedQuestion('phrase', word, prompt, answer, (typed) => checkAnswer(typed, answer, context.language))

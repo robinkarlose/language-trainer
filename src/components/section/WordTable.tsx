@@ -23,12 +23,15 @@ type WordTableProps = {
 }
 
 const smallButton = 'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium transition-colors'
+/** Rows drawn at first; long lists (a level can have 1,500 words) show more on request, so phones stay quick. */
+const PAGE_SIZE = 300
 
 export default function WordTable({ words, selecting, onSelectingChange, onQuickSort }: WordTableProps) {
   const progress = useProgress()
   const [query, setQuery] = useState('')
   const [openId, setOpenId] = useState<string | null>(null)
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set())
+  const [limit, setLimit] = useState(PAGE_SIZE)
 
   const shown = useMemo(() => words.filter((word) => wordMatches(word, query)), [words, query])
   const statusOfId = (id: string) => statusOf(progress[id])
@@ -113,7 +116,7 @@ export default function WordTable({ words, selecting, onSelectingChange, onQuick
         <p className="mt-6 text-fg-muted">No words match “{query}”.</p>
       ) : (
         <ul className="mt-4 divide-y divide-line/70 overflow-hidden rounded-2xl border border-line bg-panel/70">
-          {shown.map((word) => {
+          {shown.slice(0, limit).map((word) => {
             const isOpen = openId === word.id && !selecting
             const isTicked = selected.has(word.id)
             return (
@@ -156,6 +159,11 @@ export default function WordTable({ words, selecting, onSelectingChange, onQuick
             )
           })}
         </ul>
+      )}
+      {shown.length > limit && (
+        <button type="button" onClick={() => setLimit((value) => value + PAGE_SIZE)} className={`${buttonSecondary} mt-4 w-full`}>
+          Show more ({shown.length - limit} left)
+        </button>
       )}
     </div>
   )
