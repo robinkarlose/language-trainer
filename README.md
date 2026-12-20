@@ -27,6 +27,8 @@ npm run dev   # then open http://localhost:5173
 2. Meanings, an example sentence and common phrases are written in batches of 100 words, following the guide in `scripts/fr/ENRICH.md`, into `data/fr/enriched/batch-NNN.json`. `node scripts/fr/enrich.ts status` shows which batches are done, `input N` lists a batch's words and `check N` checks a batch.
 3. `node scripts/fr/enrich.ts merge` joins them into `public/data/fr/words.json`, the file the app loads (`merge --partial` while some batches are missing).
 
+If you change the cleaning rules in `scripts/fr/rules.ts` (for example to drop a word or bring one back), rebuild the list with step 1, then `node scripts/fr/enrich.ts prune` deletes the entries of words that left the list and `node scripts/fr/enrich.ts todo` lists the words that still need an entry.
+
 ## Where things are
 
 - `src/pages/`: one file per screen

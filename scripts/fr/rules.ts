@@ -31,7 +31,23 @@ export const TAGGING_NOISE = new Set<string>([
   'fur et à mesure|noun', 'y|noun', 'to|noun', 'for|noun', 'drifter|noun', 'galer|noun', 'in|adj', 'quoi|adj', 'qu|pron', 'qu|conj',
   // "Oublie ça !": the verb form tagged as a noun
   'oublie|noun',
+  // "sur" as an adjective (sour) is rare: these are the preposition, or sûr without its accent (sûr is in the list)
+  'sur|adj',
+  // "mon cher": the adjective used as a noun (cher is in the list as an adjective and an adverb)
+  'cher|noun',
+  // "je pars": the verb form of partir tagged as a noun
+  'pars|noun',
 ])
+
+// The only real one-letter words. Other one-letter lemmas are letters or cut-off elisions (t', d', s', c', l').
+export const ONE_LETTER_WORDS = new Set<string>(['à|prep', 'y|pron'])
+
+/*
+  Slurs against a group of people. They are frequent in film subtitles, but a word list for
+  drills should not ask the learner to produce them. General vulgar words (connard, putain...)
+  stay, with a note saying so.
+*/
+export const SLURS = new Set<string>(['nègre', 'pédé', 'boche'])
 
 /*
   Lexique writes œ as "oe" (oeil, coeur). These words get their real spelling in the word list.

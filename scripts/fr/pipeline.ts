@@ -4,7 +4,7 @@
 import { itemId } from '../../src/languages/codes.ts'
 import { french } from '../../src/languages/fr.ts'
 import type { Gender, Level, PartOfSpeech } from '../../src/lib/types.ts'
-import { ABBREVIATIONS, INTERJECTIONS, KEPT_INTERJECTIONS, KEPT_BUT_DEBATABLE, LEMMA_RENAMES, NUMERALS, PROPER_NOUNS, SPELLING_FIXES, TAGGING_NOISE } from './rules.ts'
+import { ABBREVIATIONS, INTERJECTIONS, KEPT_INTERJECTIONS, KEPT_BUT_DEBATABLE, LEMMA_RENAMES, NUMERALS, ONE_LETTER_WORDS, PROPER_NOUNS, SLURS, SPELLING_FIXES, TAGGING_NOISE } from './rules.ts'
 import { lexiquePos, type FlelexEntry, type LexiqueEntry, type LexiqueResult } from './sources.ts'
 
 /** How many words to keep: the French language pack's word count, so the app and the data agree. */
@@ -26,9 +26,9 @@ export type RawWord = {
 }
 
 export type RemovalReason =
-  | 'interjection' | 'not a word' | 'numeral' | 'single letter' | 'abbreviation' | 'proper noun' | 'wrong tag'
+  | 'interjection' | 'not a word' | 'numeral' | 'single letter' | 'abbreviation' | 'proper noun' | 'wrong tag' | 'slur'
 export const REMOVAL_REASONS: RemovalReason[] = [
-  'interjection', 'not a word', 'numeral', 'single letter', 'abbreviation', 'proper noun', 'wrong tag',
+  'interjection', 'not a word', 'numeral', 'single letter', 'abbreviation', 'proper noun', 'wrong tag', 'slur',
 ]
 
 /** Something the learner may want to veto. `score` decides how much it matters (higher = more visible). */
@@ -66,12 +66,12 @@ function removalReason(entry: LexiqueEntry): RemovalReason | undefined {
   // untagged entries and elisions such as "l'" and "d'". Words like "aujourd'hui" and "parce que" stay.
   if (cgram === '' || cgram === 'LIA' || lemma.endsWith("'")) return 'not a word'
   if (cgram === 'ADJ:num' || NUMERALS.has(lemma) || /\d/.test(lemma)) return 'numeral'
-  // one-letter words are letters of the alphabet, except real words like "à" (prep) and "y" (pron)
-  const realOneLetterWord = lexiquePos(cgram) === 'prep' || lexiquePos(cgram) === 'pron'
-  if ([...lemma].length === 1 && !realOneLetterWord) return 'single letter'
+  // one-letter words are letters of the alphabet or cut-off elisions, except "à" and "y"
+  if ([...lemma].length === 1 && !ONE_LETTER_WORDS.has(`${lemma}|${lexiquePos(cgram)}`)) return 'single letter'
   if (ABBREVIATIONS.has(lemma) || lemma.endsWith('.')) return 'abbreviation'
   if (PROPER_NOUNS.has(lemma)) return 'proper noun'
   if (TAGGING_NOISE.has(`${lemma}|${lexiquePos(cgram)}`)) return 'wrong tag'
+  if (SLURS.has(lemma)) return 'slur'
   return undefined
 }
 

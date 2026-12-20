@@ -11,6 +11,8 @@
     node scripts/fr/enrich.ts check 7           checks batch-007.json ("check all" checks every batch)
     node scripts/fr/enrich.ts merge             writes public/data/fr/words.json from all batches
     node scripts/fr/enrich.ts merge --partial   the same, leaving out words with no batch yet (for development)
+    node scripts/fr/enrich.ts todo              words with no entry in any batch (after the word list was rebuilt)
+    node scripts/fr/enrich.ts prune             deletes entries for words no longer in the word list
 */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -207,6 +209,36 @@ function showInput(batch: number): void {
   }
 }
 
+function showTodo(): void {
+  const written = idsInOtherBatches(0) // every batch file: there is no batch 0
+  const words = rawWords.filter((word) => !written.has(word.id))
+  if (words.length === 0) {
+    console.log('Every word in the list has an entry.')
+    return
+  }
+  console.log(`# ${words.length} words have no entry in any batch yet (rules: scripts/fr/ENRICH.md)`)
+  console.log('# rank | id | lemma | part of speech | gender in the word list | CEFR level')
+  for (const word of words) {
+    console.log([word.rank, word.id, word.lemma, word.pos, word.gender ?? '', word.level].join(' | '))
+  }
+}
+
+/** After the word list is rebuilt, removes the entries of words that left it. */
+function prune(): void {
+  let removed = 0
+  for (let batch = 1; batch <= batchCount; batch++) {
+    const path = batchPath(batch)
+    if (!existsSync(path)) continue
+    const entries: Entry[] = JSON.parse(readFileSync(path, 'utf8'))
+    const kept = entries.filter((entry) => rawById.has(entry.id))
+    if (kept.length === entries.length) continue
+    for (const entry of entries) if (!rawById.has(entry.id)) console.log(`${batchName(batch)}: removed ${entry.id}`)
+    removed += entries.length - kept.length
+    writeFileSync(path, `[\n${kept.map((entry) => JSON.stringify(entry)).join(',\n')}\n]\n`)
+  }
+  console.log(removed ? `\nRemoved ${removed} entries.` : 'Every entry is still in the word list.')
+}
+
 function check(batchText: string | undefined): void {
   const batches = batchText === 'all' ? readAllBatches().filter((result) => result.exists) : [readBatch(parseBatchNumber(batchText))]
   let errors = 0
@@ -282,7 +314,13 @@ switch (command) {
   case 'merge':
     merge(argument === '--partial')
     break
+  case 'todo':
+    showTodo()
+    break
+  case 'prune':
+    prune()
+    break
   default:
-    console.log('Usage: node scripts/fr/enrich.ts status | input <batch> | check <batch|all> | merge [--partial]')
+    console.log('Usage: node scripts/fr/enrich.ts status | input <batch> | check <batch|all> | merge [--partial] | todo | prune')
     process.exit(2)
 }
