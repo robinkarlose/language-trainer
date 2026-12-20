@@ -47,3 +47,48 @@ export function findLevel(param: string | undefined): Level | undefined {
   const upper = param?.toUpperCase()
   return LEVELS.find((level) => level === upper)
 }
+
+/*
+  Section keys name a section in URLs and between screens,
+  for example /study?section=general-3 or /quiz?section=level-b1.
+*/
+export type SectionRef = { kind: 'rank'; section: RankSection } | { kind: 'level'; level: Level }
+
+export function rankSectionKey(section: RankSection | number): string {
+  const number = typeof section === 'number' ? section : section.number
+  return `general-${number}`
+}
+
+export function levelSectionKey(level: Level): string {
+  return `level-${level.toLowerCase()}`
+}
+
+export function sectionKey(ref: SectionRef): string {
+  return ref.kind === 'rank' ? rankSectionKey(ref.section) : levelSectionKey(ref.level)
+}
+
+/** Reads a key such as "general-3" or "level-b1". Undefined if it is not valid. */
+export function parseSectionKey(key: string | null | undefined): SectionRef | undefined {
+  if (!key) return undefined
+  const rankMatch = /^general-(\d+)$/.exec(key)
+  if (rankMatch) {
+    const section = findRankSection(rankMatch[1])
+    return section ? { kind: 'rank', section } : undefined
+  }
+  const levelMatch = /^level-([a-c][12])$/i.exec(key)
+  if (levelMatch) {
+    const level = findLevel(levelMatch[1])
+    return level ? { kind: 'level', level } : undefined
+  }
+  return undefined
+}
+
+/** A short label, for example "Words 1001–1500" or "Level B1". */
+export function sectionTitle(ref: SectionRef): string {
+  return ref.kind === 'rank' ? `Words ${ref.section.label}` : `Level ${ref.level}`
+}
+
+/** The section's own page, for example "/general/3" or "/levels/b1". */
+export function sectionPath(ref: SectionRef): string {
+  return ref.kind === 'rank' ? `/general/${ref.section.number}` : `/levels/${ref.level.toLowerCase()}`
+}

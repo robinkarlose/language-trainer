@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Downloaded raw datasets (npm run build:wordlist downloads them again)
+data/raw/
+
+# Page-check screenshots
+.screenshots/
