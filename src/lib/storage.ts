@@ -1,0 +1,342 @@
+/*
+  Saving and loading the learner's data (spec sections 2 and 7).
+  Everything lives in ONE object (AppData) saved as JSON under one localStorage key.
+  localStorage is hidden behind the small KeyValueBackend interface, so it can be swapped
+  later (another browser store, a server...) and replaced by an in-memory backend in tests.
+
+  Also here: the selectors that read AppData (due list, tricky items, stats, status counts)
+  and export / import of the data as a JSON file.
+*/
+import { addDays, isDateString } from './date.ts'
+import type { DateString } from './date.ts'
+import { isDue, newProgress } from './srs.ts'
+import type { ItemProgress } from './srs.ts'
+import type { ItemStatus } from './types.ts'
+
+/* ---------- Types and defaults ---------- */
+
+export const SCHEMA_VERSION = 1
+const STORAGE_KEY = 'french-vocab-trainer'
+const EXPORT_APP_ID = 'french-vocab-trainer'
+
+export type FlashcardDirection = 'fr-en' | 'en-fr'
+
+export type Settings = {
+  audioAutoplay: boolean
+  /** New words to learn per day (the daily goal). */
+  dailyNewGoal: number
+  /** Most items in one Daily Review. */
+  reviewCap: number
+  /** Background photo opacity in percent, 0 to 30. */
+  backgroundOpacity: number
+  backgroundsEnabled: boolean
+  flashcardDirection: FlashcardDirection
+}
+
+export const DEFAULT_SETTINGS: Settings = {
+  audioAutoplay: true,
+  dailyNewGoal: 10,
+  reviewCap: 50,
+  backgroundOpacity: 10,
+  backgroundsEnabled: true,
+  flashcardDirection: 'fr-en',
+}
+
+/** What happened on one day; used for streaks and "today" numbers. */
+export type DayActivity = {
+  /** New words learned that day. */
+  newWords: number
+  /** Gradings (flashcard grades and quiz answers) that day. */
+  reviews: number
+}
+
+export type AppData = {
+  version: number
+  /** Progress per item id (word id now, grammar item id later). Items never studied are absent. */
+  progress: Record<string, ItemProgress>
+  settings: Settings
+  /** Activity per local date "YYYY-MM-DD". */
+  activity: Record<DateString, DayActivity>
+}
+
+export function emptyAppData(): AppData {
+  return { version: SCHEMA_VERSION, progress: {}, settings: { ...DEFAULT_SETTINGS }, activity: {} }
+}
+
+/* ---------- Storage backend ---------- */
+
+/** The only three things we need from a storage. window.localStorage fits this. */
+export interface KeyValueBackend {
+  getItem(key: string): string | null
+  setItem(key: string, value: string): void
+  removeItem(key: string): void
+}
+
+/** A backend that lives in memory only. Used in tests and when localStorage is unavailable. */
+export function createMemoryBackend(): KeyValueBackend {
+  const map = new Map<string, string>()
+  return {
+    getItem: (key) => map.get(key) ?? null,
+    setItem: (key, value) => void map.set(key, value),
+    removeItem: (key) => void map.delete(key),
+  }
+}
+
+/** The browser's localStorage if it works (it can be missing or blocked), otherwise memory. */
+export function getDefaultBackend(): KeyValueBackend {
+  try {
+    const storage = globalThis.localStorage
+    const probe = '__french-vocab-probe__'
+    storage.setItem(probe, '1')
+    storage.removeItem(probe)
+    return storage
+  } catch {
+    return createMemoryBackend()
+  }
+}
+
+export interface ProgressStorage {
+  /** Never throws: unreadable or invalid saved data gives empty data. */
+  load(): AppData
+  /** Returns false if saving failed (for example the storage is full). */
+  save(data: AppData): boolean
+}
+
+export function createStorage(backend: KeyValueBackend, key: string = STORAGE_KEY): ProgressStorage {
+  return {
+    load() {
+      try {
+        const text = backend.getItem(key)
+        if (text === null) return emptyAppData()
+        const result = parseAppData(text)
+        return result.ok ? result.data : emptyAppData()
+      } catch {
+        return emptyAppData()
+      }
+    },
+    save(data) {
+      try {
+        backend.setItem(key, JSON.stringify(data))
+        return true
+      } catch {
+        return false
+      }
+    },
+  }
+}
+
+/* ---------- Validation (used for loading and importing) ---------- */
+
+const STATUSES: readonly ItemStatus[] = ['new', 'learning', 'review', 'mastered', 'known']
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
+}
+
+function isCount(value: unknown): value is number {
+  return typeof value === 'number' && Number.isInteger(value) && value >= 0
+}
+
+/** Returns a problem description, or null if the value is a valid ItemProgress. */
+function describeProgressProblem(value: unknown): string | null {
+  if (!isRecord(value)) return 'is not an object'
+  if (!STATUSES.includes(value.status as ItemStatus)) return 'has an unknown status'
+  if (typeof value.ease !== 'number' || !Number.isFinite(value.ease) || value.ease < 1 || value.ease > 10) {
+    return 'has an invalid ease'
+  }
+  if (!isCount(value.interval) || value.interval > 100000) return 'has an invalid interval'
+  if (value.due !== null && !isDateString(value.due)) return 'has an invalid due date'
+  if (!isCount(value.lapses)) return 'has an invalid lapses count'
+  if (!isCount(value.reps)) return 'has an invalid reps count'
+  if (value.lastReviewed !== null && !isDateString(value.lastReviewed)) return 'has an invalid last-reviewed date'
+  return null
+}
+
+function clampInt(value: unknown, min: number, max: number, fallback: number): number {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return fallback
+  return Math.min(max, Math.max(min, Math.round(value)))
+}
+
+/** Builds valid Settings from anything: unknown or bad fields fall back to the defaults. */
+export function sanitizeSettings(value: unknown): Settings {
+  const input = isRecord(value) ? value : {}
+  const d = DEFAULT_SETTINGS
+  return {
+    audioAutoplay: typeof input.audioAutoplay === 'boolean' ? input.audioAutoplay : d.audioAutoplay,
+    dailyNewGoal: clampInt(input.dailyNewGoal, 0, 200, d.dailyNewGoal),
+    reviewCap: clampInt(input.reviewCap, 1, 500, d.reviewCap),
+    backgroundOpacity: clampInt(input.backgroundOpacity, 0, 30, d.backgroundOpacity),
+    backgroundsEnabled:
+      typeof input.backgroundsEnabled === 'boolean' ? input.backgroundsEnabled : d.backgroundsEnabled,
+    flashcardDirection:
+      input.flashcardDirection === 'fr-en' || input.flashcardDirection === 'en-fr'
+        ? input.flashcardDirection
+        : d.flashcardDirection,
+  }
+}
+
+export type ParseResult = { ok: true; data: AppData } | { ok: false; error: string }
+
+/** Parses and validates JSON text (a saved copy or an exported file). Never throws. */
+export function parseAppData(text: string): ParseResult {
+  let raw: unknown
+  try {
+    raw = JSON.parse(text)
+  } catch {
+    return { ok: false, error: 'This is not a valid JSON file.' }
+  }
+  if (!isRecord(raw)) return { ok: false, error: 'The file does not contain progress data.' }
+  if (typeof raw.version !== 'number' || !Number.isInteger(raw.version)) {
+    return { ok: false, error: 'The file has no version number, so it does not look like a progress export.' }
+  }
+  if (raw.version > SCHEMA_VERSION) {
+    return { ok: false, error: `The file is from a newer version of the app (version ${raw.version}).` }
+  }
+  if (!isRecord(raw.progress)) return { ok: false, error: 'The file has no progress section.' }
+
+  const progress: Record<string, ItemProgress> = {}
+  for (const [id, entry] of Object.entries(raw.progress)) {
+    const problem = describeProgressProblem(entry)
+    if (problem) return { ok: false, error: `The progress entry for "${id}" ${problem}.` }
+    progress[id] = entry as ItemProgress
+  }
+
+  const activity: Record<DateString, DayActivity> = {}
+  if (raw.activity !== undefined) {
+    if (!isRecord(raw.activity)) return { ok: false, error: 'The activity log is not valid.' }
+    for (const [date, day] of Object.entries(raw.activity)) {
+      if (!isDateString(date) || !isRecord(day) || !isCount(day.newWords) || !isCount(day.reviews)) {
+        return { ok: false, error: `The activity entry for "${date}" is not valid.` }
+      }
+      activity[date] = { newWords: day.newWords, reviews: day.reviews }
+    }
+  }
+
+  return { ok: true, data: { version: SCHEMA_VERSION, progress, settings: sanitizeSettings(raw.settings), activity } }
+}
+
+/* ---------- Export and import ---------- */
+
+/** The JSON text for the backup file. */
+export function exportAppData(data: AppData): string {
+  return JSON.stringify({ app: EXPORT_APP_ID, ...data }, null, 2)
+}
+
+/** Reads a backup file's text. Same as parseAppData, and an `app` field, if present, must match. */
+export function importAppData(text: string): ParseResult {
+  const result = parseAppData(text)
+  if (!result.ok) return result
+  try {
+    const raw: unknown = JSON.parse(text)
+    if (isRecord(raw) && raw.app !== undefined && raw.app !== EXPORT_APP_ID) {
+      return { ok: false, error: 'This file was not exported by this app.' }
+    }
+  } catch {
+    // parseAppData already parsed it, so this cannot happen.
+  }
+  return result
+}
+
+/* ---------- Selectors (pure: pass the data and "today") ---------- */
+
+/** Progress for one item; items never studied count as new. */
+export function getProgress(data: AppData, id: string): ItemProgress {
+  return data.progress[id] ?? newProgress()
+}
+
+/**
+ * Items due on `today`, oldest due date first (ties by id). Capped at `cap`
+ * (default settings.reviewCap). Pass `ids` to look only at one section's items.
+ */
+export function selectDueItems(data: AppData, today: DateString, options: { ids?: readonly string[]; cap?: number } = {}): string[] {
+  const cap = options.cap ?? data.settings.reviewCap
+  const candidates = options.ids ?? Object.keys(data.progress)
+  const due: { id: string; due: DateString }[] = []
+  for (const id of candidates) {
+    const progress = data.progress[id]
+    if (progress && progress.due !== null && isDue(progress, today)) due.push({ id, due: progress.due })
+  }
+  due.sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
+  return due.slice(0, cap).map((entry) => entry.id)
+}
+
+/** How many items are due (not capped). Use for badges. */
+export function countDueItems(data: AppData, today: DateString, ids?: readonly string[]): number {
+  return selectDueItems(data, today, { ids, cap: Infinity }).length
+}
+
+/** Items the learner forgot most often (lapses of 1 or more), most lapses first. */
+export function selectTrickyItems(data: AppData, limit = 20): string[] {
+  return Object.entries(data.progress)
+    .filter(([, p]) => p.lapses > 0 && p.status !== 'known')
+    .sort(([idA, a], [idB, b]) => b.lapses - a.lapses || (idA < idB ? -1 : idA > idB ? 1 : 0))
+    .slice(0, limit)
+    .map(([id]) => id)
+}
+
+/**
+ * Counts for a progress bar. "review" is folded into "learning": both mean
+ * "started but not mastered yet". Items with no saved progress count as new.
+ */
+export type StatusCounts = { new: number; learning: number; mastered: number; known: number }
+
+export function countStatuses(data: AppData, ids: readonly string[]): StatusCounts {
+  const counts: StatusCounts = { new: 0, learning: 0, mastered: 0, known: 0 }
+  for (const id of ids) {
+    const status = data.progress[id]?.status ?? 'new'
+    if (status === 'review' || status === 'learning') counts.learning++
+    else counts[status]++
+  }
+  return counts
+}
+
+/**
+ * Current streak in days: consecutive days with any activity, counted back from today.
+ * If there is nothing yet today the streak is still alive (counted back from yesterday);
+ * a missed whole day resets it to 0.
+ */
+export function currentStreak(activity: Record<DateString, DayActivity>, today: DateString): number {
+  const active = (date: DateString) => {
+    const day = activity[date]
+    return day !== undefined && (day.newWords > 0 || day.reviews > 0)
+  }
+  let day = active(today) ? today : addDays(today, -1)
+  let streak = 0
+  while (active(day)) {
+    streak++
+    day = addDays(day, -1)
+  }
+  return streak
+}
+
+export type Stats = {
+  /** Items started: learning, review or mastered (not "known", not "new"). */
+  wordsLearned: number
+  mastered: number
+  known: number
+  streak: number
+  reviewsToday: number
+  newWordsToday: number
+  dailyNewGoal: number
+}
+
+export function selectStats(data: AppData, today: DateString): Stats {
+  let wordsLearned = 0
+  let mastered = 0
+  let known = 0
+  for (const progress of Object.values(data.progress)) {
+    if (progress.status === 'known') known++
+    else if (progress.status !== 'new') wordsLearned++
+    if (progress.status === 'mastered') mastered++
+  }
+  const todayActivity = data.activity[today]
+  return {
+    wordsLearned,
+    mastered,
+    known,
+    streak: currentStreak(data.activity, today),
+    reviewsToday: todayActivity?.reviews ?? 0,
+    newWordsToday: todayActivity?.newWords ?? 0,
+    dailyNewGoal: data.settings.dailyNewGoal,
+  }
+}
