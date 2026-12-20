@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/*
+  Design tokens. Dark mode is the primary (and for now the only) theme.
+  Text and accent colours pass WCAG AA contrast on the canvas colour.
+*/
+@theme {
+  --color-canvas: #0f1115;
+  --color-panel: #161920;
+  --color-panel-raised: #1d212a;
+  --color-line: #2a2f3a;
+  --color-fg: #e8e6e1;
+  --color-fg-muted: #9aa1ad;
+  --color-accent: #d4b46a;
+  --color-accent-hover: #e2c57f;
+  --color-accent-fg: #0f1115;
+
+  /* Subtle gender cues for nouns (used from step 5 on). */
+  --color-masc: #7fa7e0;
+  --color-fem: #e08fa3;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--color-canvas);
+    color: var(--color-fg);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    text-rendering: optimizeLegibility;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    color: var(--color-fg);
+  }
+}
+
+/* Respect the system "reduce motion" setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

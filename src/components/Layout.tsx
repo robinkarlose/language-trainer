@@ -1,0 +1,62 @@
+import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
+import { APP_NAME } from '../lib/app.ts'
+
+const NAV_ITEMS = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/review', label: 'Review', end: false },
+  { to: '/settings', label: 'Settings', end: false },
+]
+
+export default function Layout() {
+  return (
+    <div className="relative isolate flex min-h-dvh flex-col">
+      {/* Atmospheric background layer. The Paris and Versailles photos (spec 8.1) go here later. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(120%_60%_at_50%_-10%,rgba(212,180,106,0.10),transparent_70%)]"
+      />
+
+      <header className="sticky top-0 z-10 border-b border-line/70 bg-canvas/85 backdrop-blur">
+        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-3 px-4">
+          <Link to="/" className="font-display text-lg tracking-wide text-fg sm:text-xl">
+            {APP_NAME}
+          </Link>
+          <nav aria-label="Main">
+            <ul className="flex items-center">
+              {NAV_ITEMS.map((item) => (
+                <li key={item.to}>
+                  <NavLink
+                    to={item.to}
+                    end={item.end}
+                    className={({ isActive }) =>
+                      `inline-flex min-h-11 items-center rounded-lg px-2.5 text-sm font-medium transition-colors sm:px-3 ${
+                        isActive ? 'text-accent' : 'text-fg-muted hover:text-fg'
+                      }`
+                    }
+                  >
+                    {item.label}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:py-12">
+        <Outlet />
+      </main>
+
+      <footer className="border-t border-line/70">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 px-4 py-2 text-sm text-fg-muted">
+          <span>Your personal French vocabulary trainer</span>
+          <Link to="/credits" className="inline-flex min-h-11 items-center transition-colors hover:text-fg">
+            Credits
+          </Link>
+        </div>
+      </footer>
+
+      <ScrollRestoration />
+    </div>
+  )
+}
