@@ -16,8 +16,8 @@ import type { ItemStatus } from './types.ts'
 /* ---------- Types and defaults ---------- */
 
 export const SCHEMA_VERSION = 1
-const STORAGE_KEY = 'french-vocab-trainer'
-const EXPORT_APP_ID = 'french-vocab-trainer'
+const STORAGE_KEY = 'language-trainer'
+const EXPORT_APP_ID = 'language-trainer'
 
 export type FlashcardDirection = 'fr-en' | 'en-fr'
 
