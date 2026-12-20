@@ -1,14 +1,14 @@
 # Data sources
 
-Both files are downloaded into `data/raw/` (not committed) by `npm run build:wordlist` when they are missing.
+Both files are downloaded into `data/fr/raw/` (not committed) by `npm run build:wordlist:fr` when they are missing.
 Download date: 2026-12-20.
 
 ## Lexique 3.83
 
 - Page: https://lexique.org
 - URL used: http://www.lexique.org/databases/Lexique383/Lexique383.zip
-- File: `Lexique383.zip` (27,275,332 bytes), unzipped to `data/raw/Lexique383/Lexique383.tsv` (25,850,780 bytes, 142,694 data rows, one row per word form)
-- Licence: CC BY-SA 4.0 (see `data/raw/Lexique383/CC.BY.SA.txt`)
+- File: `Lexique383.zip` (27,275,332 bytes), unzipped to `data/fr/raw/Lexique383/Lexique383.tsv` (25,850,780 bytes, 142,694 data rows, one row per word form)
+- Licence: CC BY-SA 4.0 (see `data/fr/raw/Lexique383/CC.BY.SA.txt`)
 - Citation: New, Pallier, Brysbaert and Ferrand (2004), Lexique 2.
 - Columns used (found by name in the header row): `ortho`, `lemme`, `cgram`, `genre`, `freqlemfilms2`, `freqlemlivres`.
   - `lemme` + `cgram` identify one entry. The two lemma frequencies are the same on every form of a lemma.

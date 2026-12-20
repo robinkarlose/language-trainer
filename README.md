@@ -22,11 +22,21 @@ npm run dev   # then open http://localhost:5173
 
 - `src/pages/`: one file per screen
 - `src/components/`: the page layout and shared pieces
+- `src/languages/`: one file per language (`fr.ts`): its articles, special letters, voice and word sources. Everything else is language-neutral.
 - `src/lib/`: app logic: sections and levels, spaced repetition, saved progress, answer checking and the quiz engine
 - `src/state/`: the progress store and the React hooks that read it
 - `src/index.css`: the dark theme's colours and fonts
-- `scripts/`: the word-list builder (`npm run build:wordlist`)
-- `data/`: the generated word list, where it came from, and a report for checking it
+- `scripts/fr/`: the French word-list builder (`npm run build:wordlist:fr`)
+- `data/fr/`: the French word list, where it came from, and a report for checking it
 - `public/`: files served as they are (the word data and background photos go here later)
 
 Page addresses use `#` (for example `/#/levels/b1`), so the built site works on any static host without extra setup.
+
+## Adding a language
+
+The app shows one language at a time (the `language` setting). Every word id starts with its language code (`fr:prendre-v`), so progress in different languages is kept apart automatically. To add one, German for example:
+
+1. Write `src/languages/de.ts`, a language pack like `fr.ts`: name, voice, greeting, articles (der/die/das), special letters (ä, ö, ü, ß) and sources.
+2. Add `'de'` to `LANGUAGE_CODES` in `src/languages/codes.ts` and register the pack in `src/languages/index.ts`.
+3. Write a word-list builder in `scripts/de/` that writes `data/de/`, with ids starting with `de:`.
+4. German also needs a neuter gender: add `'n'` to `Gender` in `src/lib/types.ts` and update the places that use `Gender`.

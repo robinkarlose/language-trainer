@@ -1,19 +1,19 @@
 /*
-  Downloads the two raw datasets into data/raw/ (only when they are missing).
+  Downloads the two raw French datasets into data/fr/raw/ (only when they are missing).
   We call the "curl" program that comes with Windows 10/11, macOS and Linux.
 */
 import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, rmSync } from 'node:fs'
 import path from 'node:path'
 
-export const RAW_DIR = path.resolve(import.meta.dirname, '../../data/raw')
+export const RAW_DIR = path.resolve(import.meta.dirname, '../../data/fr/raw')
 export const LEXIQUE_TSV = path.join(RAW_DIR, 'Lexique383', 'Lexique383.tsv')
 export const FLELEX_TSV = path.join(RAW_DIR, 'FleLex_TT_Beacco.tsv')
 
-// URLs are also written down in data/SOURCES.md
+// URLs are also written down in data/fr/SOURCES.md
 const LEXIQUE_URL = 'http://www.lexique.org/databases/Lexique383/Lexique383.zip'
 const FLELEX_URL = 'https://cental.uclouvain.be/cefrlex/static/resources/fr/FleLex_TT_Beacco.tsv'
-const USER_AGENT = 'FrenchVocabTrainer/0.1 (personal study app)'
+const USER_AGENT = 'LanguageTrainer/0.1 (personal study app)'
 
 function curl(url: string, outputFile: string): void {
   console.log(`Downloading ${url}`)

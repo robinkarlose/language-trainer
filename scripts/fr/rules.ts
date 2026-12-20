@@ -1,7 +1,7 @@
 /*
   Hand-made cleaning lists. Lexique has no "proper noun" or "abbreviation" tag,
   so the words below were found by reading the ranked list and are written down here.
-  To veto a removal or merge, delete the line and run "npm run build:wordlist".
+  To veto a removal or merge, delete the line and run "npm run build:wordlist:fr".
 */
 
 // Interjections and onomatopoeia that Lexique does not already tag as ONO.

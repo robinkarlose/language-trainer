@@ -3,6 +3,7 @@
     generateRoundQuiz:  the quiz at the end of a 10-word round (spec section 5)
     generateReviewQuiz: a review session, mixing in phrase questions (spec section 7)
 */
+import type { LanguagePack } from '../../languages/types.ts'
 import type { Word } from '../types.ts'
 import { defaultQuestionTypes } from './questionTypes.ts'
 import { randomInt, shuffle, type Rng } from './random.ts'
@@ -59,11 +60,12 @@ function spreadOutWords(questions: Question[]): Question[] {
 export function generateRoundQuiz(
   roundWords: readonly Word[],
   allWords: readonly Word[],
+  language: LanguagePack,
   options: RoundQuizOptions = {},
 ): Question[] {
   const { rng = Math.random, types = defaultQuestionTypes, phraseMode = 'choice' } = options
   const { minQuestions = 10, maxQuestions = 15 } = options
-  const context: MakeContext = { allWords, rng, phraseMode }
+  const context: MakeContext = { language, allWords, rng, phraseMode }
 
   const usage = new Map<string, number>()
   const usedForWord = new Map<string, Set<string>>()
@@ -108,10 +110,11 @@ export function generateRoundQuiz(
 export function generateReviewQuiz(
   words: readonly Word[],
   allWords: readonly Word[],
+  language: LanguagePack,
   options: ReviewQuizOptions = {},
 ): Question[] {
   const { rng = Math.random, types = defaultQuestionTypes, phraseMode = 'typed', phraseShare = 0.4 } = options
-  const context: MakeContext = { allWords, rng, phraseMode }
+  const context: MakeContext = { language, allWords, rng, phraseMode }
 
   const usage = new Map<string, number>()
   const questions: Question[] = []

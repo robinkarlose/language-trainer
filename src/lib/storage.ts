@@ -6,7 +6,12 @@
 
   Also here: the selectors that read AppData (due list, tricky items, stats, status counts)
   and export / import of the data as a JSON file.
+
+  Every language's progress lives in the same object: item ids start with the language
+  code ("fr:prendre-v"), and the selectors take a `language` to look at one language only.
 */
+import { DEFAULT_LANGUAGE, isLanguageCode, languageOfItem } from '../languages/codes.ts'
+import type { LanguageCode } from '../languages/codes.ts'
 import { addDays, isDateString } from './date.ts'
 import type { DateString } from './date.ts'
 import { isDue, newProgress } from './srs.ts'
@@ -19,9 +24,12 @@ export const SCHEMA_VERSION = 1
 const STORAGE_KEY = 'language-trainer'
 const EXPORT_APP_ID = 'language-trainer'
 
-export type FlashcardDirection = 'fr-en' | 'en-fr'
+/** Which side of a flashcard shows first: the word being learned, or its English meaning. */
+export type FlashcardDirection = 'word-first' | 'meaning-first'
 
 export type Settings = {
+  /** The language being studied. Screens show this language's words. */
+  language: LanguageCode
   audioAutoplay: boolean
   /** New words to learn per day (the daily goal). */
   dailyNewGoal: number
@@ -34,12 +42,13 @@ export type Settings = {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  language: DEFAULT_LANGUAGE,
   audioAutoplay: true,
   dailyNewGoal: 10,
   reviewCap: 50,
   backgroundOpacity: 10,
   backgroundsEnabled: true,
-  flashcardDirection: 'fr-en',
+  flashcardDirection: 'word-first',
 }
 
 /** What happened on one day; used for streaks and "today" numbers. */
@@ -52,7 +61,10 @@ export type DayActivity = {
 
 export type AppData = {
   version: number
-  /** Progress per item id (word id now, grammar item id later). Items never studied are absent. */
+  /**
+   * Progress per item id (word ids now, grammar items later), for every language:
+   * ids start with the language code ("fr:prendre-v"). Items never studied are absent.
+   */
   progress: Record<string, ItemProgress>
   settings: Settings
   /** Activity per local date "YYYY-MM-DD". */
@@ -86,7 +98,7 @@ export function createMemoryBackend(): KeyValueBackend {
 export function getDefaultBackend(): KeyValueBackend {
   try {
     const storage = globalThis.localStorage
-    const probe = '__french-vocab-probe__'
+    const probe = '__language-trainer-probe__'
     storage.setItem(probe, '1')
     storage.removeItem(probe)
     return storage
@@ -162,6 +174,7 @@ export function sanitizeSettings(value: unknown): Settings {
   const input = isRecord(value) ? value : {}
   const d = DEFAULT_SETTINGS
   return {
+    language: isLanguageCode(input.language) ? input.language : d.language,
     audioAutoplay: typeof input.audioAutoplay === 'boolean' ? input.audioAutoplay : d.audioAutoplay,
     dailyNewGoal: clampInt(input.dailyNewGoal, 0, 200, d.dailyNewGoal),
     reviewCap: clampInt(input.reviewCap, 1, 500, d.reviewCap),
@@ -169,7 +182,7 @@ export function sanitizeSettings(value: unknown): Settings {
     backgroundsEnabled:
       typeof input.backgroundsEnabled === 'boolean' ? input.backgroundsEnabled : d.backgroundsEnabled,
     flashcardDirection:
-      input.flashcardDirection === 'fr-en' || input.flashcardDirection === 'en-fr'
+      input.flashcardDirection === 'word-first' || input.flashcardDirection === 'meaning-first'
         ? input.flashcardDirection
         : d.flashcardDirection,
   }
@@ -244,13 +257,26 @@ export function getProgress(data: AppData, id: string): ItemProgress {
   return data.progress[id] ?? newProgress()
 }
 
+/** All saved progress entries, or only one language's when `language` is given. */
+function savedEntries(data: AppData, language?: LanguageCode): [string, ItemProgress][] {
+  const entries = Object.entries(data.progress)
+  return language === undefined ? entries : entries.filter(([id]) => languageOfItem(id) === language)
+}
+
+export type DueOptions = {
+  /** Look only at these items (one section, say). Takes precedence over `language`. */
+  ids?: readonly string[]
+  /** Look only at this language's items. */
+  language?: LanguageCode
+}
+
 /**
  * Items due on `today`, oldest due date first (ties by id). Capped at `cap`
- * (default settings.reviewCap). Pass `ids` to look only at one section's items.
+ * (default settings.reviewCap).
  */
-export function selectDueItems(data: AppData, today: DateString, options: { ids?: readonly string[]; cap?: number } = {}): string[] {
+export function selectDueItems(data: AppData, today: DateString, options: DueOptions & { cap?: number } = {}): string[] {
   const cap = options.cap ?? data.settings.reviewCap
-  const candidates = options.ids ?? Object.keys(data.progress)
+  const candidates = options.ids ?? savedEntries(data, options.language).map(([id]) => id)
   const due: { id: string; due: DateString }[] = []
   for (const id of candidates) {
     const progress = data.progress[id]
@@ -261,13 +287,14 @@ export function selectDueItems(data: AppData, today: DateString, options: { ids?
 }
 
 /** How many items are due (not capped). Use for badges. */
-export function countDueItems(data: AppData, today: DateString, ids?: readonly string[]): number {
-  return selectDueItems(data, today, { ids, cap: Infinity }).length
+export function countDueItems(data: AppData, today: DateString, options: DueOptions = {}): number {
+  return selectDueItems(data, today, { ...options, cap: Infinity }).length
 }
 
 /** Items the learner forgot most often (lapses of 1 or more), most lapses first. */
-export function selectTrickyItems(data: AppData, limit = 20): string[] {
-  return Object.entries(data.progress)
+export function selectTrickyItems(data: AppData, options: { limit?: number; language?: LanguageCode } = {}): string[] {
+  const { limit = 20, language } = options
+  return savedEntries(data, language)
     .filter(([, p]) => p.lapses > 0 && p.status !== 'known')
     .sort(([idA, a], [idB, b]) => b.lapses - a.lapses || (idA < idB ? -1 : idA > idB ? 1 : 0))
     .slice(0, limit)
@@ -320,11 +347,15 @@ export type Stats = {
   dailyNewGoal: number
 }
 
-export function selectStats(data: AppData, today: DateString): Stats {
+/**
+ * Numbers for the home page. Word counts cover one language when `language` is given;
+ * the streak and today's numbers count study in any language.
+ */
+export function selectStats(data: AppData, today: DateString, language?: LanguageCode): Stats {
   let wordsLearned = 0
   let mastered = 0
   let known = 0
-  for (const progress of Object.values(data.progress)) {
+  for (const [, progress] of savedEntries(data, language)) {
     if (progress.status === 'known') known++
     else if (progress.status !== 'new') wordsLearned++
     if (progress.status === 'mastered') mastered++

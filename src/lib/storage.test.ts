@@ -53,20 +53,22 @@ describe('storage backend', () => {
 describe('settings', () => {
   it('has the documented defaults', () => {
     expect(DEFAULT_SETTINGS).toEqual({
+      language: 'fr',
       audioAutoplay: true,
       dailyNewGoal: 10,
       reviewCap: 50,
       backgroundOpacity: 10,
       backgroundsEnabled: true,
-      flashcardDirection: 'fr-en',
+      flashcardDirection: 'word-first',
     })
   })
 
   it('clamps and repairs bad values', () => {
-    const s = sanitizeSettings({ backgroundOpacity: 99, reviewCap: -4, flashcardDirection: 'x', audioAutoplay: 'yes' })
+    const s = sanitizeSettings({ language: 'xx', backgroundOpacity: 99, reviewCap: -4, flashcardDirection: 'x', audioAutoplay: 'yes' })
+    expect(s.language).toBe('fr')
     expect(s.backgroundOpacity).toBe(30)
     expect(s.reviewCap).toBe(1)
-    expect(s.flashcardDirection).toBe('fr-en')
+    expect(s.flashcardDirection).toBe('word-first')
     expect(s.audioAutoplay).toBe(true)
     expect(sanitizeSettings(null)).toEqual(DEFAULT_SETTINGS)
   })
@@ -98,7 +100,7 @@ describe('due items', () => {
     expect(selectDueItems(data, TODAY, { ids: ['today', 'future', 'oldest', 'missing'] })).toEqual(['oldest', 'today'])
     const capped = { ...data, settings: { ...data.settings, reviewCap: 1 } }
     expect(countDueItems(capped, TODAY)).toBe(5)
-    expect(countDueItems(capped, TODAY, ['today', 'newer'])).toBe(2)
+    expect(countDueItems(capped, TODAY, { ids: ['today', 'newer'] })).toBe(2)
   })
 })
 
@@ -106,7 +108,29 @@ describe('tricky items', () => {
   it('lists most lapses first, ignoring items with none', () => {
     const data = dataWith({ a: item({ lapses: 1 }), b: item({ lapses: 4 }), c: item({ lapses: 0 }), d: item({ lapses: 2 }) })
     expect(selectTrickyItems(data)).toEqual(['b', 'd', 'a'])
-    expect(selectTrickyItems(data, 2)).toEqual(['b', 'd'])
+    expect(selectTrickyItems(data, { limit: 2 })).toEqual(['b', 'd'])
+  })
+})
+
+describe('one language at a time', () => {
+  const data = dataWith({
+    'fr:a': item({ due: '2025-03-01', lapses: 2 }),
+    'fr:b': item({ status: 'mastered', interval: 30, due: '2025-04-01' }),
+    // German, which the app does not teach yet: its progress must never show up as French.
+    'de:c': item({ due: '2025-03-02', lapses: 5 }),
+  })
+
+  it('limits due items, tricky items and word stats to one language', () => {
+    expect(selectDueItems(data, TODAY)).toEqual(['fr:a', 'de:c'])
+    expect(selectDueItems(data, TODAY, { language: 'fr' })).toEqual(['fr:a'])
+    expect(countDueItems(data, TODAY, { language: 'fr' })).toBe(1)
+    expect(selectTrickyItems(data, { language: 'fr' })).toEqual(['fr:a'])
+    expect(selectStats(data, TODAY, 'fr')).toMatchObject({ wordsLearned: 2, mastered: 1 })
+    expect(selectStats(data, TODAY)).toMatchObject({ wordsLearned: 3, mastered: 1 })
+  })
+
+  it('lets a list of ids win over the language', () => {
+    expect(selectDueItems(data, TODAY, { ids: ['de:c'], language: 'fr' })).toEqual(['de:c'])
   })
 })
 

@@ -1,14 +1,18 @@
 /*
   The cleaning / merging / ranking logic (spec section 3.2). Pure functions: no file access here.
 */
+import { itemId } from '../../src/languages/codes.ts'
+import { french } from '../../src/languages/fr.ts'
 import type { Gender, Level, PartOfSpeech } from '../../src/lib/types.ts'
 import { ABBREVIATIONS, INTERJECTIONS, KEPT_INTERJECTIONS, KEPT_BUT_DEBATABLE, LEMMA_RENAMES, NUMERALS, PROPER_NOUNS, TAGGING_NOISE } from './rules.ts'
 import { lexiquePos, type FlelexEntry, type LexiqueEntry, type LexiqueResult } from './sources.ts'
 
-export const WORD_COUNT = 5000
+/** How many words to keep: the French language pack's word count, so the app and the data agree. */
+export const WORD_COUNT = french.wordCount
 
-/** One row of data/wordlist.raw.json */
+/** One row of data/fr/wordlist.raw.json */
 export type RawWord = {
+  /** "fr:être-v": the language code, the lemma (spaces become _) and a part-of-speech code */
   id: string
   rank: number
   lemma: string
@@ -232,7 +236,7 @@ export function buildWordList(lexique: LexiqueResult, flelex: FlelexEntry[]): Bu
     }
 
     const posCode = { noun: 'n', verb: 'v', adj: 'adj', adv: 'adv', pron: 'pron', prep: 'prep', conj: 'conj', det: 'det', other: 'other' }[c.pos]
-    const id = `${c.lemma.replaceAll(' ', '_')}-${posCode}`
+    const id = itemId('fr', `${c.lemma.replaceAll(' ', '_')}-${posCode}`)
     if (usedIds.has(id)) throw new Error(`Duplicate id ${id}`)
     usedIds.add(id)
 

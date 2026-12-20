@@ -1,5 +1,6 @@
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { APP_NAME } from '../lib/app.ts'
+import { useLanguage } from '../state/index.ts'
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
@@ -8,9 +9,11 @@ const NAV_ITEMS = [
 ]
 
 export default function Layout() {
+  const language = useLanguage()
+
   return (
     <div className="relative isolate flex min-h-dvh flex-col">
-      {/* Atmospheric background layer. The Paris and Versailles photos (spec 8.1) go here later. */}
+      {/* Atmospheric background layer. Each language's photos (Paris and Versailles for French, spec 8.1) go here later. */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(120%_60%_at_50%_-10%,rgba(212,180,106,0.10),transparent_70%)]"
@@ -49,7 +52,7 @@ export default function Layout() {
 
       <footer className="border-t border-line/70">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 px-4 py-2 text-sm text-fg-muted">
-          <span>Your personal French vocabulary trainer</span>
+          <span>Your personal {language.name} vocabulary trainer</span>
           <Link to="/credits" className="inline-flex min-h-11 items-center transition-colors hover:text-fg">
             Credits
           </Link>

@@ -9,7 +9,11 @@
     almost   one letter off: show the right answer and let the learner pick "I was right" or "Count it wrong"
     gender   the word is right but the article has the wrong gender ("le maison")
     wrong    anything else
+
+  The checking itself is the same for every language. Articles and spelling
+  variants (French "œ" = "oe") come from the language pack.
 */
+import type { LanguagePack } from '../languages/types.ts'
 import type { Gender } from './types.ts'
 
 export type AnswerResult =
@@ -34,16 +38,14 @@ export function isCorrect(result: AnswerResult): boolean {
 }
 
 /**
- * Makes two spellings comparable: lower case, one kind of apostrophe,
- * "oe" instead of "œ", single spaces and no spaces around the edges.
+ * Makes two spellings comparable in any language: lower case, one kind of
+ * apostrophe, single spaces and no spaces around the edges.
  */
 export function normalise(text: string): string {
   return text
     .normalize('NFC')
     .toLowerCase()
     .replace(/[’‘ʼ`´]/g, "'")
-    .replace(/œ/g, 'oe')
-    .replace(/æ/g, 'ae')
     .replace(/\s+/g, ' ')
     .replace(/' /g, "'")
     .trim()
@@ -89,45 +91,20 @@ function compareWords(typed: string, expected: string): 'correct' | 'accent' | '
   return 'wrong'
 }
 
-const VOWEL_START = /^[aeiouyàâäéèêëîïôöùûü]|^h/
-
-/** The article that goes with a noun: "le", "la", "l'" (before a vowel or h), or "le/la" for m/f nouns. */
-export function articleFor(noun: string, gender: Gender): string {
-  const word = normalise(noun)
-  if (gender === 'm/f') return VOWEL_START.test(word) ? "l'" : 'le/la'
-  if (VOWEL_START.test(word)) return "l'"
-  return gender === 'm' ? 'le' : 'la'
-}
-
-/** "la" + "maison" becomes "la maison"; "l'" + "arbre" becomes "l'arbre". */
-export function withArticle(noun: string, gender: Gender): string {
-  const article = articleFor(noun, gender)
-  return article.endsWith("'") ? `${article}${noun}` : `${article} ${noun}`
-}
-
-/** Splits "la maison" into { article: "la", rest: "maison" }. No article gives article: null. */
-function splitArticle(text: string): { article: string | null; rest: string } {
-  const elided = /^l'(.+)$/.exec(text)
-  if (elided) return { article: "l'", rest: elided[1] }
-  const spaced = /^(le|la|les|un|une) (.+)$/.exec(text)
-  if (spaced) return { article: spaced[1], rest: spaced[2] }
-  return { article: null, rest: text }
-}
-
-/** Which gender an article belongs to. null means it fits any noun (l', les). */
-function articleGender(article: string): 'm' | 'f' | null {
-  if (article === 'le' || article === 'un') return 'm'
-  if (article === 'la' || article === 'une') return 'f'
-  return null
-}
-
-export function checkAnswer(typed: string, expected: string, options: CheckOptions = {}): AnswerResult {
+/** Checks a typed answer against the right one, using `language` for articles and spelling variants. */
+export function checkAnswer(
+  typed: string,
+  expected: string,
+  language: LanguagePack,
+  options: CheckOptions = {},
+): AnswerResult {
   const { gender } = options
-  const shownAnswer = gender ? withArticle(expected, gender) : expected
+  const shownAnswer = gender ? language.withArticle(expected, gender) : expected
   const wrong: AnswerResult = { kind: 'wrong', expected: shownAnswer }
 
-  const typedNorm = normalise(typed)
-  const expectedNorm = normalise(expected)
+  const comparable = (text: string) => language.foldSpelling(normalise(text))
+  const typedNorm = comparable(typed)
+  const expectedNorm = comparable(expected)
   if (typedNorm === '') return wrong
 
   // Plain answers (verbs, cloze words, phrase words): just compare the text.
@@ -137,19 +114,17 @@ export function checkAnswer(typed: string, expected: string, options: CheckOptio
   }
 
   // Nouns: the article is optional, but must match the gender when typed.
-  const { article, rest } = splitArticle(typedNorm)
+  const { article, rest } = language.splitArticle(typedNorm)
   const wordResult = compareWords(rest, expectedNorm)
   if (wordResult === 'wrong' || wordResult === 'almost') {
     return { kind: wordResult, expected: shownAnswer }
   }
   if (article === null) return { kind: wordResult, expected: shownAnswer }
 
-  // "l'" only goes before a vowel or h
-  if (article === "l'" && !VOWEL_START.test(expectedNorm)) return wrong
-
-  const typedGender = articleGender(article)
-  if (typedGender !== null && gender !== 'm/f' && typedGender !== gender) {
-    return { kind: 'gender', expected: shownAnswer, typedArticle: article, correctArticle: articleFor(expected, gender) }
+  const fit = language.checkArticle(article, expected, gender)
+  if (fit === 'invalid') return wrong
+  if (fit === 'wrong-gender') {
+    return { kind: 'gender', expected: shownAnswer, typedArticle: article, correctArticle: language.articleFor(expected, gender) }
   }
   return { kind: wordResult, expected: shownAnswer }
 }

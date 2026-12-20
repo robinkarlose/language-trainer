@@ -5,6 +5,7 @@
   multiple choice. The UI only looks at these fields, so a new kind of question
   (grammar later) just needs to produce a Question and, to be generated, a QuestionType.
 */
+import type { LanguagePack } from '../../languages/types.ts'
 import type { Word } from '../types.ts'
 import type { AnswerResult } from '../answers.ts'
 import type { Rng } from './random.ts'
@@ -13,13 +14,13 @@ import type { Rng } from './random.ts'
 export type QuestionPrompt = {
   /** The instruction, e.g. "Pick the meaning". */
   instruction: string
-  /** Main text, e.g. the French word or the sentence with a blank. Missing for audio-only questions. */
+  /** Main text, e.g. the word being learned or the sentence with a blank. Missing for audio-only questions. */
   text?: string
   /** Smaller text under the main one, e.g. the English translation. */
   translation?: string
   /** A hint, e.g. "noun, masculine". */
   hint?: string
-  /** French text for the speaker button (speechSynthesis). Missing when there is no audio. */
+  /** Text to read aloud with the language's voice (speechSynthesis). Missing when there is no audio. */
   speak?: string
   /** True when the audio is the question: hide the text and auto-play. */
   audioOnly?: boolean
@@ -45,6 +46,8 @@ export type Question = {
 
 /** Everything a question type needs to build a question. */
 export type MakeContext = {
+  /** The language being learned: its name, articles and spelling rules. */
+  language: LanguagePack
   /** The whole word list, used for wrong options. */
   allWords: readonly Word[]
   rng: Rng
@@ -54,7 +57,7 @@ export type MakeContext = {
 
 /** A kind of question. Add a new one to the list passed to the generators to get a new question type. */
 export type QuestionType = {
-  /** Name, e.g. "mc-fr-en". */
+  /** Name, e.g. "mc-meaning". */
   type: string
   /** False when the word cannot support this type (e.g. no collocations). */
   canMake(word: Word, context: MakeContext): boolean

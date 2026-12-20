@@ -1,19 +1,21 @@
 /*
-  A row of buttons for French letters, shown under a text input (spec section 6).
-  Useful on phones and keyboards without French accents.
+  A row of buttons for the language's special letters (é, ç, œ... for French), shown under
+  a text input (spec section 6). Useful on phones and keyboards without those letters.
 
   Usage (the input stays a normal React controlled input):
 
+    const language = useLanguage()
     const inputRef = useRef<HTMLInputElement>(null)
     const [text, setText] = useState('')
     <input ref={inputRef} value={text} onChange={(e) => setText(e.target.value)} />
-    <AccentBar value={text} onChange={setText} inputRef={inputRef} />
+    <AccentBar language={language} value={text} onChange={setText} inputRef={inputRef} />
 */
 import type { RefObject } from 'react'
-
-const ACCENT_CHARACTERS = ['é', 'è', 'ê', 'à', 'â', 'ç', 'ô', 'û', 'î', 'ï', 'ë', 'ù', 'œ']
+import type { LanguagePack } from '../languages/index.ts'
 
 type AccentBarProps = {
+  /** The language being typed: its special letters become the buttons. */
+  language: LanguagePack
   /** The current text of the input. */
   value: string
   /** Called with the new text after a character is inserted. */
@@ -22,7 +24,7 @@ type AccentBarProps = {
   inputRef: RefObject<HTMLInputElement | HTMLTextAreaElement | null>
 }
 
-export default function AccentBar({ value, onChange, inputRef }: AccentBarProps) {
+export default function AccentBar({ language, value, onChange, inputRef }: AccentBarProps) {
   function insert(character: string) {
     const input = inputRef.current
     // If the cursor position is unknown, add the character at the end.
@@ -40,8 +42,8 @@ export default function AccentBar({ value, onChange, inputRef }: AccentBarProps)
   }
 
   return (
-    <div className="flex flex-wrap gap-2" role="group" aria-label="French letters">
-      {ACCENT_CHARACTERS.map((character) => (
+    <div className="flex flex-wrap gap-2" role="group" aria-label={`${language.name} letters`} lang={language.code}>
+      {language.specialLetters.map((character) => (
         <button
           key={character}
           type="button"

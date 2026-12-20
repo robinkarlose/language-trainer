@@ -2,7 +2,8 @@ import { Link, useParams } from 'react-router'
 import ComingSoon from '../components/ComingSoon.tsx'
 import PageHeader from '../components/PageHeader.tsx'
 import { buttonPrimary, buttonSecondary } from '../components/ui.ts'
-import { LEVEL_NAMES, findLevel, findRankSection } from '../lib/sections.ts'
+import { LEVEL_NAMES, findLevel, findRankSection, rankSections } from '../lib/sections.ts'
+import { useLanguage } from '../state/index.ts'
 import NotFoundPage from './NotFoundPage.tsx'
 
 type SectionPageProps = {
@@ -18,7 +19,8 @@ type Heading = {
 
 export default function SectionPage({ kind }: SectionPageProps) {
   const { sectionNumber, level } = useParams()
-  const heading = kind === 'rank' ? rankHeading(sectionNumber) : levelHeading(level)
+  const { wordCount } = useLanguage()
+  const heading = kind === 'rank' ? rankHeading(sectionNumber, wordCount) : levelHeading(level)
 
   if (!heading) return <NotFoundPage />
 
@@ -50,12 +52,12 @@ export default function SectionPage({ kind }: SectionPageProps) {
   )
 }
 
-function rankHeading(param: string | undefined): Heading | undefined {
-  const section = findRankSection(param)
+function rankHeading(param: string | undefined, wordCount: number): Heading | undefined {
+  const section = findRankSection(param, wordCount)
   if (!section) return undefined
   return {
     title: `Words ${section.label}`,
-    subtitle: `Section ${section.number} of 10, in frequency order.`,
+    subtitle: `Section ${section.number} of ${rankSections(wordCount).length}, in frequency order.`,
     back: { to: '/general', label: 'General' },
   }
 }

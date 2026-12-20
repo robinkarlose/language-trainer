@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "build:wordlist": "node scripts/build-wordlist.ts",
+    "build:wordlist:fr": "node scripts/fr/build-wordlist.ts",
     "validate:words": "node scripts/validate-words.ts",
     "fetch:backgrounds": "node scripts/fetch-backgrounds.ts",
     "check:pages": "node scripts/dev/check-pages.mjs",

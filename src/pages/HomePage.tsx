@@ -1,6 +1,8 @@
 import { Link } from 'react-router'
 import { buttonPrimary, interactiveSurface, surface } from '../components/ui.ts'
+import { RANK_SECTION_SIZE, rankSections } from '../lib/sections.ts'
 import { useDocumentTitle } from '../lib/useDocumentTitle.ts'
+import { useLanguage } from '../state/index.ts'
 
 // Real numbers arrive with progress tracking (step 9). Nothing is learned yet, so all are 0.
 const STATS = [
@@ -12,13 +14,18 @@ const STATS = [
 
 export default function HomePage() {
   useDocumentTitle()
+  const language = useLanguage()
+  const wordCount = language.wordCount.toLocaleString('en')
+  const sectionCount = rankSections(language.wordCount).length
 
   return (
     <div className="space-y-12">
       <section>
-        <p className="font-display text-lg text-accent italic">Bonjour&nbsp;!</p>
+        <p lang={language.code} className="font-display text-lg text-accent italic">
+          {language.greeting}
+        </p>
         <h1 className="mt-1 max-w-3xl font-display text-4xl leading-tight text-fg sm:text-5xl">
-          The 5,000 most useful French words
+          The {wordCount} most useful {language.name} words
         </h1>
         <p className="mt-4 max-w-2xl text-fg-muted">
           Study ten words at a time, practise them with flashcards and quizzes, and let spaced
@@ -38,7 +45,9 @@ export default function HomePage() {
           <Link to="/general" className={`${interactiveSurface} p-6`}>
             <p className="text-xs font-semibold tracking-widest text-accent uppercase">General</p>
             <h3 className="mt-2 font-display text-2xl text-fg">By frequency</h3>
-            <p className="mt-2 text-fg-muted">Words 1 to 5,000, most common first, in 10 sections of 500.</p>
+            <p className="mt-2 text-fg-muted">
+              Words 1 to {wordCount}, most common first, in {sectionCount} sections of {RANK_SECTION_SIZE}.
+            </p>
           </Link>
           <Link to="/levels" className={`${interactiveSurface} p-6`}>
             <p className="text-xs font-semibold tracking-widest text-accent uppercase">Official levels</p>

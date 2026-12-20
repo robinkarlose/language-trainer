@@ -3,8 +3,13 @@
   anywhere (grading a card, changing a setting) re-renders every screen that uses the data.
   Derived values (stats, due counts) are calculated with useMemo from the stored data,
   so they are recalculated only when the data changes.
+
+  The app shows one language at a time (settings.language). The due, tricky and stats
+  hooks look only at that language's items.
 */
 import { useMemo, useSyncExternalStore } from 'react'
+import { getLanguage } from '../languages/index.ts'
+import type { LanguagePack } from '../languages/index.ts'
 import type { ItemProgress } from '../lib/srs.ts'
 import {
   countDueItems,
@@ -37,30 +42,36 @@ export function useSettings(): Settings {
   return useAppData().settings
 }
 
+/** The language being studied: its name, articles, special letters, voice and sources. */
+export function useLanguage(): LanguagePack {
+  return getLanguage(useSettings().language)
+}
+
+/** Word counts for the current language; streak and today's numbers for all languages. */
 export function useStats(): Stats {
   const data = useAppData()
   const today = store.getToday()
-  return useMemo(() => selectStats(data, today), [data, today])
+  return useMemo(() => selectStats(data, today, data.settings.language), [data, today])
 }
 
-/** How many items are due today. Pass the ids of one section to count only that section. */
+/** How many items of the current language are due today. Pass the ids of one section to count only that section. */
 export function useDueCount(ids?: readonly string[]): number {
   const data = useAppData()
   const today = store.getToday()
-  return useMemo(() => countDueItems(data, today, ids), [data, today, ids])
+  return useMemo(() => countDueItems(data, today, { ids, language: data.settings.language }), [data, today, ids])
 }
 
-/** Ids due today, oldest first, capped by the review cap. Pass ids to limit to one section. */
+/** Ids due today in the current language, oldest first, capped by the review cap. Pass ids to limit to one section. */
 export function useDueItems(ids?: readonly string[]): string[] {
   const data = useAppData()
   const today = store.getToday()
-  return useMemo(() => selectDueItems(data, today, { ids }), [data, today, ids])
+  return useMemo(() => selectDueItems(data, today, { ids, language: data.settings.language }), [data, today, ids])
 }
 
-/** Ids of the items forgotten most often, most lapses first. */
+/** Ids of the current language's items forgotten most often, most lapses first. */
 export function useTrickyItems(limit?: number): string[] {
   const data = useAppData()
-  return useMemo(() => selectTrickyItems(data, limit), [data, limit])
+  return useMemo(() => selectTrickyItems(data, { limit, language: data.settings.language }), [data, limit])
 }
 
 /** new / learning (includes review) / mastered / known counts for a list of ids. */

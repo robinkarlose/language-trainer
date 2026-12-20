@@ -23,8 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Downloaded raw datasets (npm run build:wordlist downloads them again)
-data/raw/
+# Downloaded raw datasets, one folder per language (npm run build:wordlist:fr downloads the French ones again)
+data/*/raw/
 
 # Page-check screenshots
 .screenshots/

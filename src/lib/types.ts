@@ -1,6 +1,8 @@
 /*
   Shared data types. Every module codes against these.
-  `Word` is exactly the shape in the spec (section 3.3), produced by the data pipeline.
+  `Word` is the shape in the spec (section 3.3), produced by the data pipeline, with two
+  changes so the same shape works for every language: ids start with the language code
+  ("fr:prendre-v"), and a collocation's phrase is in `phrase` (the spec calls it `fr`).
 */
 import type { Level } from './sections.ts'
 
@@ -8,23 +10,25 @@ export type { Level }
 
 export type PartOfSpeech = 'noun' | 'verb' | 'adj' | 'adv' | 'pron' | 'prep' | 'conj' | 'det' | 'other'
 
+/** Noun gender. 'm/f' means either (le/la collègue). German will add 'n' (neuter). */
 export type Gender = 'm' | 'f' | 'm/f'
 
 /** Theme of a word's example sentence (spec section 3.3). */
 export type Topic = 'medieval' | 'renaissance' | 'baroque' | '19th-century' | 'modern' | 'art' | 'everyday'
 
-/** A common phrase with the word, e.g. { fr: "prendre une décision", en: "to make a decision", blank: "décision" }. */
+/** A common phrase with the word, e.g. { phrase: "prendre une décision", en: "to make a decision", blank: "décision" }. */
 export type Collocation = {
-  fr: string
+  /** The phrase in the language being learned */
+  phrase: string
   en: string
   /** The word's form inside the phrase, so it can be blanked out in quizzes. */
   blank: string
 }
 
 export type Word = {
-  /** For example "prendre-v" */
+  /** The language code, a colon, then the word's own id: "fr:prendre-v" */
   id: string
-  /** 1 to 5000, by frequency */
+  /** 1 is the most frequent word; the last is the language's word count (5,000 for French) */
   rank: number
   lemma: string
   pos: PartOfSpeech
