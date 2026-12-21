@@ -186,6 +186,9 @@ async function finishQuiz(page, { wrongFirst = true } = {}) {
       canContinue: [...document.querySelectorAll('button')].some((b) => b.innerText.trim() === 'Continue'),
       almost: document.body.innerText.includes('Was it just a typo?'),
     })`)
+    if (state.answer === undefined && !state.almost && !state.canContinue) {
+      throw new Error('no quiz answer to read: window.__quizAnswer is set only by the dev server, so quiz checks cannot run against a built site')
+    }
     if (state.almost) await page.click('Count it wrong')
     else if (state.canContinue) await page.click('Continue')
     else if (state.hasInput) {
