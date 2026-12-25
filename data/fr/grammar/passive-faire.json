@@ -15,18 +15,47 @@
         "French uses the passive less than English does, especially in conversation."
       ],
       "table": {
-        "head": ["Tense", "Active", "Passive"],
+        "head": [
+          "Tense",
+          "Active",
+          "Passive"
+        ],
         "rows": [
-          ["présent", "le jury choisit", "il est choisi"],
-          ["passé composé", "le jury a choisi", "il a été choisi"],
-          ["imparfait", "le jury choisissait", "il était choisi"],
-          ["futur simple", "le jury choisira", "il sera choisi"]
+          [
+            "présent",
+            "le jury choisit",
+            "il est choisi"
+          ],
+          [
+            "passé composé",
+            "le jury a choisi",
+            "il a été choisi"
+          ],
+          [
+            "imparfait",
+            "le jury choisissait",
+            "il était choisi"
+          ],
+          [
+            "futur simple",
+            "le jury choisira",
+            "il sera choisi"
+          ]
         ]
       },
       "examples": [
-        { "fr": "La tour Eiffel **a été construite** pour l'Exposition universelle de 1889.", "en": "The Eiffel Tower was built for the 1889 World's Fair." },
-        { "fr": "Les repas **sont servis** à midi.", "en": "Meals are served at noon." },
-        { "fr": "Le nom du gagnant **sera annoncé** demain.", "en": "The winner's name will be announced tomorrow." }
+        {
+          "fr": "La tour Eiffel **a été construite** pour l'Exposition universelle de 1889.",
+          "en": "The Eiffel Tower was built for the 1889 World's Fair."
+        },
+        {
+          "fr": "Les repas **sont servis** à midi.",
+          "en": "Meals are served at noon."
+        },
+        {
+          "fr": "Le nom du gagnant **sera annoncé** demain.",
+          "en": "The winner's name will be announced tomorrow."
+        }
       ],
       "mistake": {
         "wrong": "J'ai été donné un cadeau.",
@@ -34,14 +63,81 @@
         "why": "French says *donner quelque chose à quelqu'un*: the person is not a direct object, so cannot become the subject of a passive."
       },
       "questions": [
-        { "type": "blank", "prompt": "La réunion a été _____ (annuler).", "en": "The meeting was cancelled.", "answer": "annulée", "explanation": "The participle agrees with la réunion." },
-        { "type": "blank", "prompt": "Toutes les places ont été _____ (vendre).", "en": "All the seats have been sold.", "answer": "vendues", "explanation": "Feminine plural, agreeing with toutes les places." },
-        { "type": "choice", "prompt": "La réponse vous _____ envoyée demain.", "en": "The reply will be sent to you tomorrow.", "options": ["sera", "aura", "va"], "answer": "sera", "explanation": "A passive in the futur: sera + participle." },
-        { "type": "choice", "prompt": "Ce poème a été écrit _____ une élève de ma classe.", "en": "This poem was written by a pupil in my class.", "options": ["par", "de", "avec"], "answer": "par", "explanation": "Par introduces whoever did the action." },
-        { "type": "blank", "prompt": "La maison est entourée _____ grands arbres.", "en": "The house is surrounded by tall trees.", "answer": "de", "explanation": "Entouré takes de." },
-        { "type": "choice", "prompt": "Hier, deux suspects _____ arrêtés par la police.", "en": "Yesterday two suspects were arrested by the police.", "options": ["ont été", "ont", "sont étés"], "answer": "ont été", "explanation": "Passé composé of être + participle; été never changes." },
-        { "type": "choice", "prompt": "Which sentence is correct French?", "options": ["Elle a été invitée hier.", "Elle a été téléphonée hier.", "Elle a été demandée de venir."], "answer": "Elle a été invitée hier.", "explanation": "Inviter takes a direct object; téléphoner à and demander à do not take the person as one." },
-        { "type": "blank", "prompt": "Les nouveaux locaux seront _____ (inaugurer) en mai.", "en": "The new premises will be opened in May.", "answer": "inaugurés", "explanation": "Masculine plural, agreeing with les nouveaux locaux." }
+        {
+          "type": "blank",
+          "prompt": "La réunion a été _____ (annuler).",
+          "en": "The meeting was cancelled.",
+          "answer": "annulée",
+          "explanation": "The participle agrees with la réunion."
+        },
+        {
+          "type": "blank",
+          "prompt": "Toutes les places ont été _____ (vendre).",
+          "en": "All the seats have been sold.",
+          "answer": "vendues",
+          "explanation": "Feminine plural, agreeing with toutes les places."
+        },
+        {
+          "type": "choice",
+          "prompt": "La réponse vous _____ envoyée demain.",
+          "en": "The reply will be sent to you tomorrow.",
+          "options": [
+            "sera",
+            "aura",
+            "va"
+          ],
+          "answer": "sera",
+          "explanation": "A passive in the futur: sera + participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce poème a été écrit _____ une élève de ma classe.",
+          "en": "This poem was written by a pupil in my class.",
+          "options": [
+            "par",
+            "de",
+            "avec"
+          ],
+          "answer": "par",
+          "explanation": "Par introduces whoever did the action."
+        },
+        {
+          "type": "blank",
+          "prompt": "La maison est entourée _____ grands arbres.",
+          "en": "The house is surrounded by tall trees.",
+          "answer": "de",
+          "explanation": "Entouré takes de."
+        },
+        {
+          "type": "choice",
+          "prompt": "Hier, deux suspects _____ arrêtés par la police.",
+          "en": "Yesterday two suspects were arrested by the police.",
+          "options": [
+            "ont été",
+            "ont",
+            "sont étés"
+          ],
+          "answer": "ont été",
+          "explanation": "Passé composé of être + participle; été never changes."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence is correct French?",
+          "options": [
+            "Elle a été invitée hier.",
+            "Elle a été téléphonée hier.",
+            "Elle a été demandée de venir."
+          ],
+          "answer": "Elle a été invitée hier.",
+          "explanation": "Inviter takes a direct object; téléphoner à and demander à do not take the person as one."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les nouveaux locaux seront _____ (inaugurer) en mai.",
+          "en": "The new premises will be opened in May.",
+          "answer": "inaugurés",
+          "explanation": "Masculine plural, agreeing with les nouveaux locaux."
+        }
       ]
     },
     {
@@ -55,18 +151,42 @@
         "If you want to say who did it, use the passive with *par*, or an active sentence: *mon voisin m'a aidé*."
       ],
       "table": {
-        "head": ["English", "French"],
+        "head": [
+          "English",
+          "French"
+        ],
         "rows": [
-          ["My bike was stolen.", "On m'a volé mon vélo."],
-          ["I was told to wait.", "On m'a dit d'attendre."],
-          ["This wine is served chilled.", "Ce vin se sert frais."],
-          ["That isn't done.", "Ça ne se fait pas."]
+          [
+            "My bike was stolen.",
+            "On m'a volé mon vélo."
+          ],
+          [
+            "I was told to wait.",
+            "On m'a dit d'attendre."
+          ],
+          [
+            "This wine is served chilled.",
+            "Ce vin se sert frais."
+          ],
+          [
+            "That isn't done.",
+            "Ça ne se fait pas."
+          ]
         ]
       },
       "examples": [
-        { "fr": "**On** m'a volé mon vélo.", "en": "My bike was stolen." },
-        { "fr": "Ce vin **se boit** très frais.", "en": "This wine is drunk very cold." },
-        { "fr": "**On** vous rappellera demain.", "en": "You will be called back tomorrow." }
+        {
+          "fr": "**On** m'a volé mon vélo.",
+          "en": "My bike was stolen."
+        },
+        {
+          "fr": "Ce vin **se boit** très frais.",
+          "en": "This wine is drunk very cold."
+        },
+        {
+          "fr": "**On** vous rappellera demain.",
+          "en": "You will be called back tomorrow."
+        }
       ],
       "mistake": {
         "wrong": "J'ai été dit d'attendre.",
@@ -74,14 +194,87 @@
         "why": "French says *dire à quelqu'un*, so the person cannot be the subject of a passive."
       },
       "questions": [
-        { "type": "choice", "prompt": "À l'entrée, _____ m'a demandé mes papiers.", "en": "At the entrance, I was asked for my ID.", "options": ["on", "se", "soi"], "answer": "on", "explanation": "An unnamed person: on." },
-        { "type": "blank", "prompt": "Au Brésil, _____ parle portugais.", "en": "In Brazil, people speak Portuguese.", "answer": "on", "explanation": "On stands for people in general." },
-        { "type": "choice", "prompt": "Le portugais _____ au Brésil.", "en": "Portuguese is spoken in Brazil.", "options": ["se parle", "parle", "est se parlé"], "answer": "se parle", "explanation": "Se + verb replaces the passive." },
-        { "type": "choice", "prompt": "Ces fruits _____ avec la peau.", "en": "These fruits are eaten with the skin on.", "options": ["se mangent", "se mange", "mangent"], "answer": "se mangent", "explanation": "The verb agrees with ces fruits." },
-        { "type": "blank", "prompt": "Arrête, ça ne se _____ pas ! (faire)", "en": "Stop it, that isn't done!", "answer": "fait", "explanation": "Ça ne se fait pas." },
-        { "type": "choice", "prompt": "À la réception, _____ la mauvaise clé.", "en": "At reception, I was given the wrong key.", "options": ["on m'a donné", "j'ai été donné", "je suis donné"], "answer": "on m'a donné", "explanation": "The person receiving cannot be the subject of a passive: use on." },
-        { "type": "blank", "prompt": "Ici, on _____ (vendre) aussi des timbres.", "en": "Stamps are sold here too.", "answer": "vend", "explanation": "On takes the il form." },
-        { "type": "choice", "prompt": "Ce modèle _____ très bien en ce moment.", "en": "This model is selling very well at the moment.", "options": ["se vend", "se vendent", "vend"], "answer": "se vend", "explanation": "Se vendre, agreeing with a singular subject." }
+        {
+          "type": "choice",
+          "prompt": "À l'entrée, _____ m'a demandé mes papiers.",
+          "en": "At the entrance, I was asked for my ID.",
+          "options": [
+            "on",
+            "se",
+            "soi"
+          ],
+          "answer": "on",
+          "explanation": "An unnamed person: on."
+        },
+        {
+          "type": "blank",
+          "prompt": "Au Brésil, _____ parle portugais.",
+          "en": "In Brazil, people speak Portuguese.",
+          "answer": "on",
+          "explanation": "On stands for people in general."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le portugais _____ au Brésil.",
+          "en": "Portuguese is spoken in Brazil.",
+          "options": [
+            "se parle",
+            "parle",
+            "est se parlé"
+          ],
+          "answer": "se parle",
+          "explanation": "Se + verb replaces the passive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ces fruits _____ avec la peau.",
+          "en": "These fruits are eaten with the skin on.",
+          "options": [
+            "se mangent",
+            "se mange",
+            "mangent"
+          ],
+          "answer": "se mangent",
+          "explanation": "The verb agrees with ces fruits."
+        },
+        {
+          "type": "blank",
+          "prompt": "Arrête, ça ne se _____ pas ! (faire)",
+          "en": "Stop it, that isn't done!",
+          "answer": "fait",
+          "explanation": "Ça ne se fait pas."
+        },
+        {
+          "type": "choice",
+          "prompt": "À la réception, _____ la mauvaise clé.",
+          "en": "At reception, I was given the wrong key.",
+          "options": [
+            "on m'a donné",
+            "j'ai été donné",
+            "je suis donné"
+          ],
+          "answer": "on m'a donné",
+          "explanation": "The person receiving cannot be the subject of a passive: use on."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ici, on _____ (vendre) aussi des timbres.",
+          "en": "Stamps are sold here too.",
+          "answer": "vend",
+          "explanation": "On takes the il form."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce modèle _____ très bien en ce moment.",
+          "en": "This model is selling very well at the moment.",
+          "options": [
+            "se vend",
+            "se vendent",
+            "vend"
+          ],
+          "answer": "se vend",
+          "explanation": "Se vendre, agreeing with a singular subject."
+        }
       ]
     },
     {
@@ -90,24 +283,48 @@
       "answer": "*Faire* followed by an infinitive means having something done, or making someone do something.",
       "points": [
         "*Je répare mon vélo* means you do it yourself; *je fais réparer mon vélo* means someone else does it.",
-        "The infinitive normally comes straight after *faire*, and the noun after that: *faire réparer la voiture*. Pronouns go before *faire*: *je la fais réparer*.",
+        "The infinitive normally comes straight after *faire*, and the noun after that: *faire réparer la voiture*. Pronouns go before *faire*: *je la fais réparer* (but in a positive command they follow it: *fais-la réparer*).",
         "Before an infinitive, *fait* does not agree: *la voiture que j'ai fait réparer*.",
         "If there is both a thing and a person, the person takes *à* or *par*: *je fais goûter la sauce à Marie*.",
         "*Se faire* + infinitive is used for things done to you: *je me fais couper les cheveux*."
       ],
       "table": {
-        "head": ["Meaning", "French"],
+        "head": [
+          "Meaning",
+          "French"
+        ],
         "rows": [
-          ["have the car repaired", "faire réparer la voiture"],
-          ["make someone laugh", "faire rire quelqu'un"],
-          ["get your hair cut", "se faire couper les cheveux"],
-          ["show (let someone see)", "faire voir"]
+          [
+            "have the car repaired",
+            "faire réparer la voiture"
+          ],
+          [
+            "make someone laugh",
+            "faire rire quelqu'un"
+          ],
+          [
+            "get your hair cut",
+            "se faire couper les cheveux"
+          ],
+          [
+            "show (let someone see)",
+            "faire voir"
+          ]
         ]
       },
       "examples": [
-        { "fr": "Je vais **faire réparer** mon ordinateur.", "en": "I am going to have my computer repaired." },
-        { "fr": "Ce film m'a **fait pleurer**.", "en": "That film made me cry." },
-        { "fr": "Elle s'est **fait couper** les cheveux.", "en": "She had her hair cut." }
+        {
+          "fr": "Je vais **faire réparer** mon ordinateur.",
+          "en": "I am going to have my computer repaired."
+        },
+        {
+          "fr": "Ce film m'a **fait pleurer**.",
+          "en": "That film made me cry."
+        },
+        {
+          "fr": "Elle s'est **fait couper** les cheveux.",
+          "en": "She had her hair cut."
+        }
       ],
       "mistake": {
         "wrong": "J'ai eu ma voiture réparée.",
@@ -115,14 +332,87 @@
         "why": "English \"have something done\" is *faire* + infinitive in French."
       },
       "questions": [
-        { "type": "choice", "prompt": "Ma montre est cassée, je vais la _____ réparer.", "en": "My watch is broken; I'm going to have it repaired.", "options": ["faire", "fait", "avoir"], "answer": "faire", "explanation": "Faire + infinitive: have it done." },
-        { "type": "blank", "prompt": "Ce comédien me _____ toujours rire. (faire)", "en": "This comedian always makes me laugh.", "answer": "fait", "explanation": "Faire rire quelqu'un, in the présent." },
-        { "type": "choice", "prompt": "Nous _____ l'année prochaine.", "en": "We'll have the kitchen repainted next year.", "options": ["ferons repeindre la cuisine", "ferons la cuisine repeindre", "aurons repeindre la cuisine"], "answer": "ferons repeindre la cuisine", "explanation": "Faire + infinitive stay together, then the noun." },
-        { "type": "choice", "prompt": "La robe qu'elle a _____ faire lui va très bien.", "en": "The dress she had made suits her very well.", "options": ["fait", "faite", "faits"], "answer": "fait", "explanation": "Fait does not agree before an infinitive." },
-        { "type": "choice", "prompt": "Tes chaussures ? Je _____ hier.", "en": "Your shoes? I had them repaired yesterday.", "options": ["les ai fait réparer", "ai fait les réparer", "les ai faites réparer"], "answer": "les ai fait réparer", "explanation": "The pronoun goes before the auxiliary, and fait does not agree." },
-        { "type": "blank", "prompt": "Elle s'est _____ voler son sac dans le métro. (faire)", "en": "She had her bag stolen on the metro.", "answer": "fait", "explanation": "Se faire + infinitive; fait does not agree." },
-        { "type": "choice", "prompt": "J'ai fait goûter le gâteau _____ mes parents.", "en": "I got my parents to taste the cake.", "options": ["à", "de", "en"], "answer": "à", "explanation": "With a thing and a person, the person takes à." },
-        { "type": "blank", "prompt": "Samedi, je vais me _____ couper les cheveux.", "en": "On Saturday I'm going to get my hair cut.", "answer": "faire", "explanation": "Se faire couper les cheveux." }
+        {
+          "type": "choice",
+          "prompt": "Ma montre est cassée, je vais la _____ réparer.",
+          "en": "My watch is broken; I'm going to have it repaired.",
+          "options": [
+            "faire",
+            "fait",
+            "avoir"
+          ],
+          "answer": "faire",
+          "explanation": "Faire + infinitive: have it done."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce comédien me _____ toujours rire. (faire)",
+          "en": "This comedian always makes me laugh.",
+          "answer": "fait",
+          "explanation": "Faire rire quelqu'un, in the présent."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nous _____ l'année prochaine.",
+          "en": "We'll have the kitchen repainted next year.",
+          "options": [
+            "ferons repeindre la cuisine",
+            "ferons la cuisine repeindre",
+            "aurons repeindre la cuisine"
+          ],
+          "answer": "ferons repeindre la cuisine",
+          "explanation": "Faire + infinitive stay together, then the noun."
+        },
+        {
+          "type": "choice",
+          "prompt": "La robe qu'elle a _____ faire lui va très bien.",
+          "en": "The dress she had made suits her very well.",
+          "options": [
+            "fait",
+            "faite",
+            "faits"
+          ],
+          "answer": "fait",
+          "explanation": "Fait does not agree before an infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tes chaussures ? Je _____ hier.",
+          "en": "Your shoes? I had them repaired yesterday.",
+          "options": [
+            "les ai fait réparer",
+            "ai fait les réparer",
+            "les ai faites réparer"
+          ],
+          "answer": "les ai fait réparer",
+          "explanation": "The pronoun goes before the auxiliary, and fait does not agree."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle s'est _____ voler son sac dans le métro. (faire)",
+          "en": "She had her bag stolen on the metro.",
+          "answer": "fait",
+          "explanation": "Se faire + infinitive; fait does not agree."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai fait goûter le gâteau _____ mes parents.",
+          "en": "I got my parents to taste the cake.",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "answer": "à",
+          "explanation": "With a thing and a person, the person takes à."
+        },
+        {
+          "type": "blank",
+          "prompt": "Samedi, je vais me _____ couper les cheveux.",
+          "en": "On Saturday I'm going to get my hair cut.",
+          "answer": "faire",
+          "explanation": "Se faire couper les cheveux."
+        }
       ]
     }
   ]

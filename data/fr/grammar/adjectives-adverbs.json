@@ -164,7 +164,7 @@
         "Colours, shapes, nationalities and most longer adjectives go after the noun: *une table ronde*, *un film italien*.",
         "Short, very common ones usually go before: *beau, joli, jeune, vieux, nouveau, bon, mauvais, grand, petit, gros*.",
         "Some change meaning with position: *un ancien ami* is a former friend, but *un meuble ancien* is an old or antique piece of furniture.",
-        "*Dernier* goes after a date word to mean \"last\" (*l'année dernière*) and before it to mean \"final\" (*la dernière année du lycée*)."
+        "*Dernier* goes after a date word to mean \"last\" (*l'année dernière*) and before it to mean \"final\" (*la dernière année du lycée*). But *la dernière fois* is \"last time\"."
       ],
       "table": {
         "head": [
@@ -189,7 +189,7 @@
             "clean"
           ],
           [
-            "grand (of a person)",
+            "grand (with homme, femme)",
             "great",
             "tall"
           ],
@@ -426,9 +426,14 @@
           "explanation": "Before a quantity: plus de."
         },
         {
-          "type": "blank",
+          "type": "choice",
           "prompt": "C'est la plus jolie plage _____ la région.",
           "en": "It's the prettiest beach in the region.",
+          "options": [
+            "de",
+            "en",
+            "que"
+          ],
           "answer": "de",
           "explanation": "After a superlative, \"in\" is de."
         },
@@ -597,7 +602,7 @@
       "answer": "Many adverbs are formed by adding *-ment* to the feminine form of the adjective.",
       "points": [
         "Take the feminine and add *-ment*: *lent, lente, lentement*; *heureux, heureuse, heureusement*.",
-        "If the masculine ends in a vowel, start from the masculine: *vrai, vraiment*; *poli, poliment*.",
+        "If the masculine ends in a vowel, start from the masculine: *vrai, vraiment*; *poli, poliment*. Exceptions include *fou, follement* and *nouveau, nouvellement*.",
         "Adjectives in *-ant* and *-ent* usually give *-amment* and *-emment*, both pronounced the same way. *Lent* is an exception: *lentement*.",
         "Some are irregular: *gentil, gentiment*; *précis, précisément*; and *bon, bien*; *mauvais, mal*."
       ],
