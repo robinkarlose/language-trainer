@@ -19,6 +19,15 @@ export default function GroupPage() {
   if (!group) return <NotFoundPage />
   const model = pack.verbs.find((verb) => verb.id === group.model)
   const verbs = verbsById(pack, group.verbs)
+  const notes = group.notes && (
+    <ul className="space-y-2 text-sm text-fg-muted">
+      {group.notes.map((note) => (
+        <li key={note}>
+          <RichText text={note} />
+        </li>
+      ))}
+    </ul>
+  )
 
   return (
     <article className="space-y-10">
@@ -31,6 +40,13 @@ export default function GroupPage() {
             </p>
           ))}
         </div>
+        {/* The intro ends by announcing the table ("…the spelling shifts:"), so it follows at once. */}
+        {group.table && (
+          <div className="mt-4 space-y-3">
+            <GrammarTableView table={group.table} />
+            {notes}
+          </div>
+        )}
       </div>
 
       {model && (
@@ -57,21 +73,7 @@ export default function GroupPage() {
         </Section>
       )}
 
-      {group.table && (
-        <Section title={group.number === 1 ? 'Spelling changes' : 'Patterns'}>
-          <GrammarTableView table={group.table} />
-        </Section>
-      )}
-
-      {group.notes && (
-        <ul className="space-y-2 text-sm text-fg-muted">
-          {group.notes.map((note) => (
-            <li key={note}>
-              <RichText text={note} />
-            </li>
-          ))}
-        </ul>
-      )}
+      {!group.table && notes}
 
       <Link to={`/grammar/practice?group=${group.number}`} className={buttonPrimary}>
         Practise this group

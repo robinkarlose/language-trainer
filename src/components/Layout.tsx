@@ -65,7 +65,7 @@ export default function Layout() {
 
       <footer className="border-t border-line/70">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 px-4 py-2 text-sm text-fg-muted">
-          <span>Your personal {language.name} vocabulary trainer</span>
+          <span>{hasGrammar ? `Your personal ${language.name} trainer: words and grammar` : `Your personal ${language.name} vocabulary trainer`}</span>
           <Link to="/credits" className="inline-flex min-h-11 items-center transition-colors hover:text-fg">
             Credits
           </Link>
