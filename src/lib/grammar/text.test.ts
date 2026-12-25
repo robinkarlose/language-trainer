@@ -30,4 +30,11 @@ describe('search and typed answers', () => {
     expect(sameAnswer('  J’AI   reçu ', ["j'ai reçu"])).toBe(true)
     expect(sameAnswer('recu', ['reçu'])).toBe(false)
   })
+
+  it('ignores a space after an apostrophe, on either side', () => {
+    expect(sameAnswer("qu' elle", ["qu'elle"])).toBe(true)
+    expect(sameAnswer('L’ homme', ["l'homme"])).toBe(true)
+    expect(sameAnswer("l'homme", ["l' homme"])).toBe(true)
+    expect(sameAnswer("qu' il", ["qu'elle"])).toBe(false)
+  })
 })

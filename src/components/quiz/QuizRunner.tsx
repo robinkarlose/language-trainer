@@ -167,7 +167,11 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
               {promptText}
             </p>
           )}
-          {prompt.translation && <p className="mt-2 text-fg-muted">{prompt.translation}</p>}
+          {prompt.translation && (
+            <p className="mt-2 text-fg-muted">
+              <RichText text={prompt.translation} />
+            </p>
+          )}
           {prompt.hint && <p className="mt-2 text-sm text-fg-muted">{prompt.hint}</p>}
           {prompt.reveal && !result && (
             <details className="mt-1 text-fg-muted">
@@ -190,7 +194,9 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
                   <button
                     type="button"
                     disabled={result !== null}
-                    onClick={() => {
+                    onClick={(event) => {
+                      // The second click of a double click on the button that was here before (Continue) is no answer.
+                      if (event.detail > 1) return
                       setChosen(option)
                       answer(option)
                     }}
@@ -321,7 +327,11 @@ function Feedback({ result, question, word, verdict, onDecide, onContinue, conti
         </div>
       )}
       {feedback?.translation && <p className="mt-1 text-fg-muted">{feedback.translation}</p>}
-      {feedback?.note && <p className="mt-2 text-fg-muted">{feedback.note}</p>}
+      {feedback?.note && (
+        <p className="mt-2 text-fg-muted">
+          <RichText text={feedback.note} />
+        </p>
+      )}
       {word && (
         <p className="mt-2 flex flex-wrap items-center gap-x-2 text-fg-muted">
           <WordName word={word} className="text-fg" />

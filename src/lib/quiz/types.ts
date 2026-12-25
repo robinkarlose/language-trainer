@@ -16,7 +16,7 @@ export type QuestionPrompt = {
   instruction: string
   /** Main text, e.g. the word being learned or the sentence with a blank. Missing for audio-only questions. */
   text?: string
-  /** Smaller text under the main one, e.g. the English translation. */
+  /** Smaller text under the main one, e.g. the English translation (may hold *italic* marks). */
   translation?: string
   /** A hint, e.g. "noun, masculine". */
   hint?: string
@@ -52,7 +52,7 @@ export type Question = {
     /** The full sentence, the answer in **bold** */
     sentence?: string
     translation?: string
-    /** Why this is the answer */
+    /** Why this is the answer (may hold *italic* marks) */
     note?: string
   }
   /** Checks what the learner chose or typed. For choices, pass the option text. */

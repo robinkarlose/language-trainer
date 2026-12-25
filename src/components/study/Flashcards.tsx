@@ -141,7 +141,10 @@ export default function Flashcards({ words, onDone }: { words: readonly Word[]; 
               <button
                 key={item.grade}
                 type="button"
-                onClick={() => grade(item.grade)}
+                onClick={(event) => {
+                  // The second click of a double click on "Show the answer", which was here before, is no grade.
+                  if (event.detail <= 1) grade(item.grade)
+                }}
                 className={`flex min-h-14 cursor-pointer flex-col items-center justify-center rounded-xl border bg-panel px-3 py-2 transition-colors ${item.style}`}
               >
                 <span className="font-medium text-fg">

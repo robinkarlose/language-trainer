@@ -21,7 +21,10 @@ const topic: GrammarTopic = {
       points: [],
       examples: [],
       mistake: { wrong: '', right: '', why: '' },
-      questions: [{ type: 'blank', prompt: 'Je vais _____ Japon.', answer: '**au**', explanation: 'Masculine country.' }],
+      questions: [
+        { type: 'blank', prompt: 'Je vais _____ Japon.', answer: '**au**', explanation: 'Masculine country.' },
+        { type: 'blank', prompt: 'Il est parti parce _____ elle était fatiguée.', answer: "qu'", explanation: '*Que* elides before a vowel.' },
+      ],
     },
   ],
 }
@@ -119,6 +122,16 @@ describe('grammar review content', () => {
     expect(question.check('en').kind).toBe('wrong')
     expect(question.feedback).toEqual({ sentence: 'Je vais **au** Japon.', note: 'Masculine country.' })
     expect(missed.to).toBe('/grammar/topics/prepositions/places')
+  })
+
+  it('joins an elided answer to the next word in the filled sentence', () => {
+    const elided = lessonItemId('fr', 'prepositions', 'places', 'Il est parti parce _____ elle était fatiguée.')
+    const entry = index.get(elided)!
+    if (entry.kind !== 'lesson') throw new Error('expected a lesson question')
+    const { question, missed } = lessonReviewQuestion(elided, entry, () => 0)
+    expect(question.feedback?.sentence).toBe("Il est parti parce **qu'**elle était fatiguée.")
+    expect(missed.text).toBe("Il est parti parce qu'elle était fatiguée.")
+    expect(question.check('qu’').kind).toBe('correct')
   })
 
   it('finds ids whose question is gone, but only in content that loaded', () => {

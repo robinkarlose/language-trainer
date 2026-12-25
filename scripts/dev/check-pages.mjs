@@ -3,12 +3,17 @@
   every screen must render without console errors, and a study round must work end to end
   (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these", the
   "Learnt / Not known" toggle, a review and the settings page, a conjugation practice quiz, a
-  "tense in context" session, and lesson questions coming back in the review.
+  "tense in context" session, lesson questions coming back in the review, *italic* marks in
+  grammar text, review caps of 0, and double clicks that must not delete, answer or grade.
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
     npm run check:pages -- http://localhost:4173/ --smoke
                                      routes and console only, e.g. for the built site (npm run preview)
+    npm run check:pages -- --all     also follows every link in the app from Home (all tenses, verbs,
+                                     topics, lessons and drills), on a phone and a desktop: each page
+                                     needs a heading and no stray * mark, and must not scroll sideways
+                                     (several minutes; combines with --smoke)
 
   Screenshots go to CHECK_SHOTS (default: <temp>/language-trainer-shots). A throwaway Chrome
   profile is used, so your own browser and progress are never touched.
@@ -22,6 +27,7 @@ import { join } from 'node:path'
 
 const args = process.argv.slice(2)
 const SMOKE = args.includes('--smoke')
+const ALL = args.includes('--all')
 const BASE = (args.find((arg) => !arg.startsWith('--')) ?? 'http://localhost:5173/').replace(/\/?$/, '/')
 const SHOTS = process.env.CHECK_SHOTS ?? join(tmpdir(), 'language-trainer-shots')
 const PORT = 9300 + Math.floor(Math.random() * 600)
@@ -193,6 +199,68 @@ async function expectNoSideScroll(page, width, where) {
   expect(scrollWidth <= width, `${where} is ${scrollWidth}px wide on a ${width}px screen`)
 }
 
+/** In-app navigation: waits until the page has changed and stopped changing, and nothing is loading. */
+async function visit(page, route) {
+  await page.eval(`(() => {
+    window.__changed = 0
+    window.__observer?.disconnect()
+    window.__observer = new MutationObserver(() => { window.__changed = Date.now() })
+    window.__observer.observe(document.body, { subtree: true, childList: true, characterData: true })
+    location.hash = ${JSON.stringify(`#/${route}`)}
+  })()`)
+  // A link to the page already shown changes nothing, so a timeout here is not an error.
+  await page.waitFor(`window.__changed > 0 && Date.now() - window.__changed > 150 && !document.querySelector('[role=status]')`, `#/${route}`, 4000).catch(() => {})
+}
+
+/** --all: every page the app links to, found by following its links from Home. Returns the problems. */
+async function crawlLinks(page) {
+  const problems = []
+  for (const [width, height, mobile] of [[390, 844, true], [1280, 900, false]]) {
+    await page.viewport(width, height, mobile)
+    await page.goto('')
+    const seen = new Set([''])
+    const queue = ['']
+    while (queue.length > 0) {
+      const route = queue.shift()
+      await visit(page, route)
+      const found = await page.eval(`({
+        heading: document.querySelector('main h1')?.innerText ?? '',
+        wide: document.documentElement.scrollWidth > ${width},
+        star: /\\*/.test(document.querySelector('main')?.innerText ?? ''),
+        links: [...document.querySelectorAll('a[href^="#/"]')].map((a) => a.getAttribute('href').slice(2)),
+      })`)
+      const where = `#/${route} (${width}px)`
+      if (!found.heading || /^(Page not found|Something went wrong)$/.test(found.heading)) problems.push(`${where}: "${found.heading}"`)
+      if (found.wide) problems.push(`${where}: wider than the screen`)
+      if (found.star) problems.push(`${where}: a stray * mark`)
+      for (const link of found.links) {
+        if (!seen.has(link)) {
+          seen.add(link)
+          queue.push(link)
+        }
+      }
+    }
+    console.log(`        ${seen.size} pages at ${width}px`)
+  }
+  await page.viewport(1280, 900)
+  return problems
+}
+
+/** Real mouse clicks in the middle of an element: [1, 2] is a double click, [2] its second click alone. */
+async function clickAt(page, element, counts = [1]) {
+  const { x, y } = await page.eval(`(() => {
+    const element = ${element}
+    element.scrollIntoView({ block: 'center' })
+    const box = element.getBoundingClientRect()
+    return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+  })()`)
+  for (const clickCount of counts) {
+    await page.send('Input.dispatchMouseEvent', { type: 'mousePressed', x, y, button: 'left', clickCount })
+    await page.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x, y, button: 'left', clickCount })
+  }
+  await sleep(200)
+}
+
 /** Answers quiz questions until the results show. Gets the first one wrong on purpose. */
 async function finishQuiz(page, { wrongFirst = true } = {}) {
   let answered = 0
@@ -265,6 +333,13 @@ async function main() {
       await page.goto('')
       await page.shot('home-desktop')
     })
+
+    if (ALL) {
+      await check('--all: every page the app links to, on a phone and a desktop', async () => {
+        const problems = await crawlLinks(page)
+        expect(problems.length === 0, `\n    ${problems.slice(0, 12).join('\n    ')}${problems.length > 12 ? `\n    and ${problems.length - 12} more` : ''}`)
+      })
+    }
 
     if (SMOKE) {
       await check('no errors in the console', async () => {
@@ -514,6 +589,96 @@ async function main() {
       expect(fits, 'the menu is wider than 85% of the screen, or scrolls sideways')
       await page.shot('phone-grammar-menu')
       await page.viewport(1280, 900)
+    })
+
+    await check('*italic* marks in topic intros, lesson explanations and the review show as italics', async () => {
+      // Chosen from the content, so the check follows the written topics.
+      const { intro, lesson } = await page.eval(`fetch('data/fr/grammar.json').then((r) => r.json()).then((topics) => ({
+        intro: topics.find((topic) => topic.intro.includes('*'))?.slug,
+        lesson: topics.flatMap((topic) => topic.lessons.map((lesson) => ({ topic: topic.slug, lesson: lesson.slug, first: lesson.questions[0] })))
+          .find(({ first }) => first.type === 'choice' && first.explanation.includes('*')),
+      }))`)
+      const stray = (selector) => page.eval(`/\\*/.test(document.querySelector(${JSON.stringify(selector)})?.innerText ?? '')`)
+      if (intro) {
+        await page.goto(`grammar/topics/${intro}`)
+        await page.waitFor(`!!document.querySelector('main header em')`, `the italics in the intro of ${intro}`)
+        expect(!(await stray('main header')), `a stray * in the intro of ${intro}`)
+      }
+      if (lesson) {
+        await page.goto(`grammar/topics/${lesson.topic}/${lesson.lesson}`)
+        await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
+        await page.eval(`document.querySelector('[data-lesson-quiz] ul button').click()`)
+        await page.waitFor(`!!document.querySelector('[data-lesson-quiz] [aria-live] em')`, 'the italics in the explanation')
+        expect(!(await stray('[data-lesson-quiz]')), 'a stray * in the explanation')
+        // The same question in the Daily Review, alone.
+        await page.eval(`(() => {
+          const data = JSON.parse(localStorage.getItem('language-trainer'))
+          const mine = ${JSON.stringify(`fr:lesson:${lesson.topic}:${lesson.lesson}:`)}
+          for (const [id, item] of Object.entries(data.progress)) if (item.due) item.due = id.startsWith(mine) ? '2020-01-01' : '2099-01-01'
+          localStorage.setItem('language-trainer', JSON.stringify(data))
+        })()`)
+        await page.send('Page.reload')
+        await sleep(500)
+        await page.goto('review')
+        await page.waitFor(`document.body.innerText.includes('1 grammar question is due')`, 'the question in the review')
+        await page.click('Start the review')
+        await page.waitFor(`document.body.innerText.includes('Question 1 of 1')`, 'the review')
+        await page.eval(`[...document.querySelectorAll('main ul button')].find((b) => b.innerText.includes(window.__quizAnswer)).click()`)
+        await page.waitFor(`!!document.querySelector('main [aria-live] em')`, 'the italics in the review feedback')
+        expect(!(await stray('main [aria-live]')), 'a stray * in the review feedback')
+      }
+    })
+
+    await check('a review cap of 0 leaves that kind out of the due counts', async () => {
+      await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        const ids = Object.keys(data.progress).filter((id) => data.progress[id].due)
+        const kinds = [ids.find((id) => !/^fr:(conj|lesson|drill):/.test(id)), ids.find((id) => id.startsWith('fr:conj:')), ids.find((id) => id.startsWith('fr:lesson:'))]
+        for (const id of ids) data.progress[id].due = kinds.includes(id) ? '2020-01-01' : '2099-01-01'
+        Object.assign(data.settings, { conjugationReviewCap: 0, grammarReviewCap: 0 })
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+      })()`)
+      await page.send('Page.reload')
+      await sleep(500)
+      await page.goto('')
+      const home = await page.text()
+      expect(/Review\s*1 due/.test(home), `Home counts conjugations and grammar questions that the review leaves out: ${home.slice(0, 300)}`)
+      await page.goto('review')
+      await page.waitFor(`document.body.innerText.includes('1 word is due')`, 'one due word in the review')
+      expect(!(await page.text()).includes('cap is 0'), 'the review says turned-off items "wait for tomorrow"')
+      await page.goto('grammar')
+      await waitForHeading(page, 'Grammar')
+      expect(!(await page.text()).includes('Review grammar'), 'the grammar home offers a review with no grammar questions')
+    })
+
+    await check('settings: a double click on "Delete all progress" deletes nothing', async () => {
+      await page.goto('settings')
+      const count = () => page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).length`)
+      const before = await count()
+      await clickAt(page, `[...document.querySelectorAll('main button')].find((b) => b.innerText.includes('Delete all progress'))`, [1, 2])
+      expect(before > 0 && (await count()) === before, 'the double click deleted the progress')
+      expect((await page.text()).includes('Click again to delete everything'), 'the button still asks for a second click')
+    })
+
+    await check('the second click of a double click never answers or grades', async () => {
+      // As when the button double-clicked (Next question, Continue, Show the answer) gives way to answers.
+      const lesson = await page.eval(`fetch('data/fr/grammar.json').then((r) => r.json()).then((topics) => topics
+        .flatMap((topic) => topic.lessons.map((lesson) => ({ path: topic.slug + '/' + lesson.slug, first: lesson.questions[0] })))
+        .find(({ first }) => first.type === 'choice').path)`)
+      await page.goto(`grammar/topics/${lesson}`)
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
+      await clickAt(page, `document.querySelector('[data-lesson-quiz] ul button')`, [2])
+      expect(!(await page.eval(`!!document.querySelector('[data-lesson-quiz] [aria-live]')`)), 'it answered a lesson question')
+      await page.goto('grammar/drills/passe-compose-imparfait')
+      await page.click('Start', 'main button')
+      await page.waitFor(`/which form fits/i.test(document.body.innerText)`, 'a new sentence')
+      await clickAt(page, `document.querySelector('main ul button')`, [2])
+      expect(!(await page.eval(`!!document.querySelector('main [aria-live]')`)), 'it answered a quiz question')
+      await page.goto(`study?section=general-${section}`)
+      await page.click('Start flashcards')
+      await page.key(' ')
+      await clickAt(page, `[...document.querySelectorAll('main button')].find((b) => b.innerText.includes('Good'))`, [2])
+      expect((await page.text()).includes('Card 1 of'), 'it graded a flashcard')
     })
 
     await check('no errors in the console', async () => {

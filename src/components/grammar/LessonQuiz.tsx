@@ -117,7 +117,11 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
       <p ref={promptRef} tabIndex={-1} lang={language.code} className="text-xl leading-relaxed text-fg">
         <RichText text={question.prompt} />
       </p>
-      {question.en && <p className="mt-1 text-fg-muted">{question.en}</p>}
+      {question.en && (
+        <p className="mt-1 text-fg-muted">
+          <RichText text={question.en} />
+        </p>
+      )}
 
       {question.type === 'choice' ? (
         <ul className="mt-5 grid gap-2 sm:grid-cols-2">
@@ -129,7 +133,9 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
                   type="button"
                   disabled={answered}
                   lang={language.code}
-                  onClick={() => {
+                  onClick={(event) => {
+                    // The second click of a double click on "Next question", which was here before, is no answer.
+                    if (event.detail > 1) return
                     setChosen(option)
                     answer(option)
                   }}
@@ -193,7 +199,9 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
           <p className={`text-lg font-medium ${correct ? 'text-good' : 'text-bad'}`}>
             {correct ? 'Correct' : `Not quite. The answer is ${plainText(question.answer)}`}
           </p>
-          <p className="mt-2 text-fg-muted">{question.explanation}</p>
+          <p className="mt-2 text-fg-muted">
+            <RichText text={question.explanation} />
+          </p>
           <button ref={continueRef} type="button" onClick={onContinue} className={`${buttonPrimary} mt-4 w-full sm:w-auto`}>
             {last ? 'See your score' : 'Next question'}
           </button>

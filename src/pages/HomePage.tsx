@@ -5,7 +5,7 @@ import { buttonPrimary, buttonSecondary, interactiveSurface, surface } from '../
 import { RANK_SECTION_SIZE, rankSectionKey, rankSections } from '../lib/sections.ts'
 import { useDocumentTitle } from '../lib/useDocumentTitle.ts'
 import { spokenText, statusOf } from '../lib/words.ts'
-import { useDueCount, useLanguage, useProgress, useStats, useTrickyItems, useWordList } from '../state/index.ts'
+import { useDueCount, useLanguage, useProgress, useSettings, useStats, useTrickyItems, useWordList } from '../state/index.ts'
 
 export default function HomePage() {
   useDocumentTitle()
@@ -14,8 +14,10 @@ export default function HomePage() {
   const dueWords = useDueCount()
   const dueConjugations = useDueCount(undefined, 'conjugation')
   const dueGrammar = useDueCount(undefined, 'grammar')
-  // A language without grammar has no conjugations or grammar questions to review.
-  const due = dueWords + (language.loadGrammar ? dueConjugations + dueGrammar : 0)
+  const { conjugationReviewCap, grammarReviewCap } = useSettings()
+  // A language without grammar has no conjugations or grammar questions to review, and a cap of 0 leaves a kind out.
+  const dueInGrammar = (conjugationReviewCap > 0 ? dueConjugations : 0) + (grammarReviewCap > 0 ? dueGrammar : 0)
+  const due = dueWords + (language.loadGrammar ? dueInGrammar : 0)
   const trickyCount = useTrickyItems().length
   const wordCount = language.wordCount.toLocaleString('en')
   const sectionCount = rankSections(language.wordCount).length

@@ -5,7 +5,7 @@ import PageHeader from '../../components/PageHeader.tsx'
 import { buttonPrimary, buttonSecondary, interactiveSurface } from '../../components/ui.ts'
 import type { Recipe, TenseInfo } from '../../lib/grammar/types.ts'
 import { useGrammar } from '../../lib/grammar/useGrammar.ts'
-import { useDueCount, useLanguage } from '../../state/index.ts'
+import { useDueCount, useLanguage, useSettings } from '../../state/index.ts'
 
 const recipeLine = (recipe: Recipe) => `${recipe.parts.join(' + ')} ${recipe.sign ?? '='} ${recipe.result}`
 
@@ -14,6 +14,8 @@ export default function GrammarHomePage() {
   const language = useLanguage()
   const due = useDueCount(undefined, 'conjugation')
   const grammarDue = useDueCount(undefined, 'grammar')
+  // A grammar cap of 0 leaves grammar questions out of the Daily Review.
+  const reviewsGrammar = useSettings().grammarReviewCap > 0
   const others = pack.moods
     .map((mood) => ({ mood, tenses: pack.tenses.filter((tense) => tense.mood === mood.id && !tense.top4) }))
     .filter((entry) => entry.tenses.length > 0)
@@ -63,7 +65,7 @@ export default function GrammarHomePage() {
             Practise
             {due > 0 && <span className="rounded-full bg-accent-fg/15 px-2 py-0.5 text-xs font-semibold tabular-nums">{due} due</span>}
           </Link>
-          {grammarDue > 0 && (
+          {reviewsGrammar && grammarDue > 0 && (
             <Link to="/review" className={buttonSecondary}>
               Review grammar
               <span className="text-sm text-fg-muted tabular-nums">{grammarDue} due</span>

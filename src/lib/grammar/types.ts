@@ -190,23 +190,23 @@ export type LessonQuestion =
       /** The question, often a sentence with _____ for the gap */
       prompt: RichText
       /** Its English, if it helps */
-      en?: string
+      en?: RichText
       options: string[]
       /** Exactly one of the options */
       answer: string
       /** One line, shown after answering */
-      explanation: string
+      explanation: RichText
     }
   | {
       type: 'blank'
       /** A sentence with _____ for the gap */
       prompt: RichText
-      en?: string
+      en?: RichText
       /** The right answer, shown first */
       answer: string
       /** Other spellings that also count */
       accept?: string[]
-      explanation: string
+      explanation: RichText
     }
 
 export type GrammarLesson = {
@@ -230,7 +230,7 @@ export type GrammarTopic = {
   slug: string
   title: string
   /** One or two sentences for the topic page */
-  intro: string
+  intro: RichText
   lessons: GrammarLesson[]
 }
 

@@ -1,9 +1,10 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useDocumentTitle } from '../lib/useDocumentTitle.ts'
 
 type PageHeaderProps = {
   title: string
-  subtitle?: string
+  subtitle?: ReactNode
   /** Optional "back" link shown above the title. */
   back?: { to: string; label: string }
   /** Smaller, for study and quiz screens, so the card fits on a phone screen. */

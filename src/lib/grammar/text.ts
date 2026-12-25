@@ -51,8 +51,9 @@ export function matchesVerb(verb: { infinitive: string; meaning: string }, query
   return searchKey(verb.infinitive).includes(wanted) || searchKey(verb.meaning).includes(wanted)
 }
 
-/** A typed answer, compared ignoring case, extra spaces and ’ against '. Accents count. */
+/** A typed answer, compared ignoring case, extra spaces (also after an apostrophe) and ’ against '. Accents count. */
 export function sameAnswer(typed: string, accepted: readonly string[]): boolean {
-  const tidy = (text: string) => text.normalize('NFC').replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase()
+  const tidy = (text: string) =>
+    text.normalize('NFC').replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ').replace(/' /g, "'").trim().toLowerCase()
   return accepted.some((answer) => tidy(answer) === tidy(typed))
 }

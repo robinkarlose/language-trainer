@@ -74,7 +74,9 @@ export function lessonReviewQuestion(
     kind: sameAnswer(response, accepted.map(plainText)) ? 'correct' : 'wrong',
     expected: answer,
   })
-  const filled = prompt.replace(BLANK, () => `**${answer}**`)
+  // An elided answer joins the next word: "parce qu'elle", not "parce qu' elle".
+  const gap = /['’]$/.test(answer) ? new RegExp(`${BLANK} ?`) : BLANK
+  const filled = prompt.replace(gap, () => `**${answer}**`)
   const asked: Question = {
     id,
     type: question.type === 'choice' ? 'lesson-choice' : 'lesson-type',

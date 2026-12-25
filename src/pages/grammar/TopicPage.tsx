@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router'
 import PageHeader from '../../components/PageHeader.tsx'
 import Loading from '../../components/Loading.tsx'
+import RichText from '../../components/grammar/RichText.tsx'
 import { interactiveSurface } from '../../components/ui.ts'
 import { useGrammar, useTopics } from '../../lib/grammar/useGrammar.ts'
 import NotFoundPage from '../NotFoundPage.tsx'
@@ -15,7 +16,7 @@ export default function TopicPage() {
 
   return (
     <div className="max-w-3xl">
-      <PageHeader title={outline.title} subtitle={topic?.intro} />
+      <PageHeader title={outline.title} subtitle={topic && <RichText text={topic.intro} />} />
       {failed ? (
         <p role="alert" className="text-bad">
           The lessons could not be loaded. Reload the page to try again.

@@ -297,8 +297,9 @@ function Backup() {
       <div className="border-t border-line pt-5">
         <button
           type="button"
-          onClick={() => {
-            if (confirmingReset) {
+          onClick={(event) => {
+            // The second click of a double click is not a confirmation.
+            if (confirmingReset && event.detail <= 1) {
               resetAll()
               setConfirmingReset(false)
               setMessage({ ok: true, text: 'All progress deleted.' })

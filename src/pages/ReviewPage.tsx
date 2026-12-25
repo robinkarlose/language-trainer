@@ -60,6 +60,7 @@ function countLabel(words: number, conjugations: number, grammar = 0): string {
 export default function ReviewPage() {
   const [params] = useSearchParams()
   const { wordCount, loadGrammar } = useLanguage()
+  const { conjugationReviewCap } = useSettings()
   const list = useWordList()
   const tricky = params.get('tricky') === '1'
   const sectionRef = tricky ? undefined : parseSectionKey(params.get('section'), wordCount)
@@ -67,8 +68,8 @@ export default function ReviewPage() {
   // Only words that are in the word list (all of them, once every batch is written).
   const dueIds = useDueItems(sectionIds).filter((id) => list.byId.has(id))
   const dueTotal = useDueCount(sectionIds)
-  // Conjugations belong to no section, and a language without grammar has none.
-  const withConjugations = !sectionRef && loadGrammar !== undefined
+  // Conjugations belong to no section, a language without grammar has none, and a cap of 0 leaves them out.
+  const withConjugations = !sectionRef && loadGrammar !== undefined && conjugationReviewCap > 0
   const dueConjugations = useDueItems(undefined, 'conjugation')
   const conjugationTotal = useDueCount(undefined, 'conjugation')
   const conjugationIds = withConjugations ? dueConjugations : []

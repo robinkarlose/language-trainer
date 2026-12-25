@@ -114,7 +114,7 @@ export function getDefaultBackend(): KeyValueBackend {
 }
 
 export interface ProgressStorage {
-  /** Never throws: unreadable or invalid saved data gives empty data. */
+  /** Never throws: unreadable saved data gives empty data, and invalid entries are left out. */
   load(): AppData
   /** Returns false if saving failed (for example the storage is full). */
   save(data: AppData): boolean
@@ -126,7 +126,8 @@ export function createStorage(backend: KeyValueBackend, key: string = STORAGE_KE
       try {
         const text = backend.getItem(key)
         if (text === null) return emptyAppData()
-        const result = parseAppData(text)
+        // One damaged entry must not cost the rest: the next save would overwrite it all.
+        const result = parseAppData(text, { repair: true })
         return result.ok ? result.data : emptyAppData()
       } catch {
         return emptyAppData()
@@ -198,8 +199,11 @@ export function sanitizeSettings(value: unknown): Settings {
 
 export type ParseResult = { ok: true; data: AppData } | { ok: false; error: string }
 
-/** Parses and validates JSON text (a saved copy or an exported file). Never throws. */
-export function parseAppData(text: string): ParseResult {
+/**
+ * Parses and validates JSON text (a saved copy or an exported file). Never throws.
+ * With `repair`, invalid progress and activity entries are left out instead of failing.
+ */
+export function parseAppData(text: string, { repair = false } = {}): ParseResult {
   let raw: unknown
   try {
     raw = JSON.parse(text)
@@ -218,19 +222,21 @@ export function parseAppData(text: string): ParseResult {
   const progress: Record<string, ItemProgress> = {}
   for (const [id, entry] of Object.entries(raw.progress)) {
     const problem = describeProgressProblem(entry)
+    if (problem && repair) continue
     if (problem) return { ok: false, error: `The progress entry for "${id}" ${problem}.` }
     progress[id] = entry as ItemProgress
   }
 
   const activity: Record<DateString, DayActivity> = {}
-  if (raw.activity !== undefined) {
-    if (!isRecord(raw.activity)) return { ok: false, error: 'The activity log is not valid.' }
-    for (const [date, day] of Object.entries(raw.activity)) {
-      if (!isDateString(date) || !isRecord(day) || !isCount(day.newWords) || !isCount(day.reviews)) {
-        return { ok: false, error: `The activity entry for "${date}" is not valid.` }
-      }
-      activity[date] = { newWords: day.newWords, reviews: day.reviews }
+  if (raw.activity !== undefined && !isRecord(raw.activity) && !repair) {
+    return { ok: false, error: 'The activity log is not valid.' }
+  }
+  for (const [date, day] of Object.entries(isRecord(raw.activity) ? raw.activity : {})) {
+    if (!isDateString(date) || !isRecord(day) || !isCount(day.newWords) || !isCount(day.reviews)) {
+      if (repair) continue
+      return { ok: false, error: `The activity entry for "${date}" is not valid.` }
     }
+    activity[date] = { newWords: day.newWords, reviews: day.reviews }
   }
 
   return { ok: true, data: { version: SCHEMA_VERSION, progress, settings: sanitizeSettings(raw.settings), activity } }

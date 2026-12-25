@@ -44,6 +44,27 @@ describe('storage backend', () => {
     expect(storage.load()).toEqual(emptyAppData())
   })
 
+  it('keeps the valid entries when a saved entry is damaged (the next save would lose them all)', () => {
+    const backend = createMemoryBackend()
+    const storage = createStorage(backend, 'k')
+    const good = item({ due: TODAY })
+    backend.setItem('k', JSON.stringify({
+      version: 1,
+      progress: { a: good, b: { status: 'review' }, c: 5 },
+      settings: { reviewCap: 20 },
+      activity: { '2025-03-01': { newWords: 2, reviews: 3 }, 'not-a-date': { newWords: 1, reviews: 1 } },
+    }))
+    expect(storage.load()).toEqual({
+      ...dataWith({ a: good }),
+      settings: { ...DEFAULT_SETTINGS, reviewCap: 20 },
+      activity: { '2025-03-01': { newWords: 2, reviews: 3 } },
+    })
+    backend.setItem('k', JSON.stringify({ version: 1, progress: { a: good }, activity: 'broken' }))
+    expect(storage.load()).toEqual(dataWith({ a: good }))
+    // An import stays strict: a bad file changes nothing.
+    expect(importAppData(backend.getItem('k')!).ok).toBe(false)
+  })
+
   it('reports a failed save instead of throwing', () => {
     const full = { ...createMemoryBackend(), setItem: () => { throw new Error('quota') } }
     expect(createStorage(full).save(emptyAppData())).toBe(false)
