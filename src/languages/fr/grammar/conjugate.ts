@@ -264,6 +264,22 @@ function simpleForms(verb: VerbData): Simple {
 /** Verbs of the être list that have no table of their own. */
 const UNLISTED_ETRE = ['monter', 'rentrer', 'retourner']
 
+/** One consonant, or a consonant and r or l ("sevrer", "célébrer"), before the -er. */
+const BEFORE_ER = '(?:[bcdfgjklmnpqrstvz]|[bcdfgptv][rl])er$'
+
+/**
+ * The spelling change of an unlisted -er verb, from its ending (group 1 table): e + consonant
+ * + er takes è (promener, peser; -eler and -eter too, as the 1990 spelling allows: appeler and
+ * jeter, which double, are listed); é + consonant + er takes è before a silent e (céder).
+ */
+function unknownSpelling(bare: string): SpellingClass[] {
+  if (bare.endsWith('ayer')) return ['y-optional']
+  if (/[ou]yer$/.test(bare)) return ['y-to-i']
+  if (new RegExp(`é${BEFORE_ER}`).test(bare)) return ['e-acute']
+  if (new RegExp(`(^|[^aeéiouy])e${BEFORE_ER}`).test(bare)) return ['e-grave']
+  return []
+}
+
 /** A verb that is not in VERBS, taken as regular for its ending. */
 function unknownVerb(written: string): VerbData {
   const bare = bareInfinitive(written)
@@ -279,8 +295,7 @@ function unknownVerb(written: string): VerbData {
     noImperative: false,
   }
   if (bare.endsWith('er')) {
-    const spelling: SpellingClass[] = bare.endsWith('ayer') ? ['y-optional'] : /[ou]yer$/.test(bare) ? ['y-to-i'] : []
-    return { ...base, group: 1, pastParticiple: `${bare.slice(0, -2)}é`, spelling }
+    return { ...base, group: 1, pastParticiple: `${bare.slice(0, -2)}é`, spelling: unknownSpelling(bare) }
   }
   if (bare.endsWith('oir')) {
     return { ...base, group: 3, pastParticiple: `${bare.slice(0, -3)}u`, parts: oirParts(bare) }
@@ -289,12 +304,41 @@ function unknownVerb(written: string): VerbData {
   return { ...base, group: 3, pastParticiple: `${bare.slice(0, -2)}u` }
 }
 
+/**
+ * An unlisted reflexive verb whose plain verb is listed ("se lever", "se sentir") conjugates
+ * like it, with être. Undefined when the plain verb is not listed either.
+ */
+function reflexiveOfListed(written: string): VerbData | undefined {
+  const bare = bareInfinitive(written)
+  const plain = bare !== written ? findVerb(bare) : undefined
+  if (!plain || plain.reflexive || plain.impersonal) return undefined
+  return {
+    id: verbId(written),
+    infinitive: written,
+    meaning: '',
+    group: plain.group,
+    auxiliary: 'être',
+    pastParticiple: plain.pastParticiple,
+    family: [],
+    reflexive: true,
+    impersonal: false,
+    noImperative: plain.noImperative,
+    ...(plain.spelling ? { spelling: plain.spelling } : {}),
+    ...(plain.parts ? { parts: plain.parts } : {}),
+  }
+}
+
 function resolve(verb: string | VerbData): VerbData {
-  return typeof verb === 'string' ? (findVerb(verb) ?? unknownVerb(verb)) : verb
+  return typeof verb === 'string' ? (findVerb(verb) ?? reflexiveOfListed(verb) ?? unknownVerb(verb)) : verb
 }
 
 /** A verb's data, listed or not (an unlisted verb is taken as regular for its ending). */
 export const verbData = resolve
+
+/** True when the engine knows a verb's forms: it is listed, or it is "se" + a listed verb. */
+export function isKnownVerb(written: string): boolean {
+  return findVerb(written) !== undefined || reflexiveOfListed(written) !== undefined
+}
 
 /* ---------- Pronouns and agreement ---------- */
 

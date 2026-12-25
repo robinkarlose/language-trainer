@@ -256,6 +256,11 @@ export type DrillItem = {
   tense: string
   /** 1 to 3 wrong tenses offered as choices */
   others: string[]
+  /**
+   * Tenses that are also right here when the form is typed, e.g. ["futur-proche"] beside the
+   * futur simple. Never offered as choices; the feedback names their forms.
+   */
+  also?: string[]
   en: string
   /** One line: why this tense */
   why: string

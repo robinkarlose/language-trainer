@@ -3,7 +3,7 @@
   brackets. The right form is the engine's form for the item's person and tense; typed
   answers are checked as strictly as conjugation practice.
 */
-import type { AnswerResult } from '../../../lib/answers.ts'
+import { isCorrect, type AnswerResult } from '../../../lib/answers.ts'
 import type { DrillItem, DrillQuestion, DrillSet } from '../../../lib/grammar/types.ts'
 import { shuffle, type Rng } from '../../../lib/quiz/random.ts'
 import type { Question } from '../../../lib/quiz/types.ts'
@@ -36,12 +36,15 @@ export function drillQuestion(set: DrillSet, item: DrillItem, kind: 'choice' | '
     const other = drillTarget(item, tense)
     return (other && acceptedForms(other)[0]) || []
   })
+  const alsoTargets = (item.also ?? []).flatMap((tense) => drillTarget(item, tense) ?? [])
+  const alsoForms = alsoTargets.flatMap((other) => acceptedForms(other)[0] ?? [])
+  const note = alsoForms.length > 0 ? `${item.why} Also right here: ${alsoForms.join(', ')}.` : item.why
 
   const base = {
     id: `drill:${set.slug}:${item.id}`,
     wordId: drillItemId('fr', set.slug, item.id),
     answer,
-    feedback: { sentence: filledSentence(item, answer), translation: item.en, note: item.why },
+    feedback: { sentence: filledSentence(item, answer), translation: item.en, note },
   }
   const prompt = { text: item.sentence, sentence: true, reveal: item.en }
   const question: Question =
@@ -61,7 +64,16 @@ export function drillQuestion(set: DrillSet, item: DrillItem, kind: 'choice' | '
           input: 'text',
           options: [],
           // The learner may type the pronoun too; show the bare form, as the sentence has it.
-          check: (typed) => ({ ...checkConjugation(typed, target), expected: answer }),
+          check: (typed): AnswerResult => {
+            const result = checkConjugation(typed, target)
+            if (!isCorrect(result)) {
+              for (const other of alsoTargets) {
+                const alternative = checkConjugation(typed, other)
+                if (isCorrect(alternative)) return { ...alternative, expected: answer }
+              }
+            }
+            return { ...result, expected: answer }
+          },
         }
 
   const text = filledSentence(item, answer).replaceAll('**', '')

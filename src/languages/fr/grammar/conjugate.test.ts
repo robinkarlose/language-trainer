@@ -1,6 +1,6 @@
 import lefffJson from 'french-verbs-lefff/dist/conjugations.json'
 import { describe, expect, it } from 'vitest'
-import { conjugate, isIrregular, PERSONS, TENSE_SLUGS, withPronoun } from './conjugate.ts'
+import { conjugate, isIrregular, isKnownVerb, PERSONS, TENSE_SLUGS, verbData, withPronoun } from './conjugate.ts'
 import type { Person, TenseSlug } from './conjugate.ts'
 import { bareInfinitive, VERBS } from './verbs.ts'
 import type { VerbData } from './verbs.ts'
@@ -354,5 +354,31 @@ describe('isIrregular', () => {
     expect(isIrregular('avoir', 'participe-present', null)).toBe(true)
     expect(isIrregular('prendre', 'futur-proche', 'je')).toBe(false)
     expect(isIrregular('falloir', 'present', 'je')).toBe(false)
+  })
+})
+
+describe('verbs the engine does not list', () => {
+  const form = (verb: string, tense: TenseSlug, person: Person) => {
+    const result = conjugate(verbData(verb), tense)
+    return result.kind === 'persons' ? result.forms[person] : null
+  }
+
+  it('conjugates "se" + a listed verb like that verb, with être', () => {
+    expect(form('se lever', 'present', 'il')).toEqual(['se lève'])
+    expect(form('se lever', 'futur-simple', 'nous')).toEqual(['nous lèverons'])
+    expect(form('se sentir', 'present', 'elle')).toEqual(['se sent'])
+    expect(form('se sentir', 'passe-compose', 'elle')).toEqual(["s'est sentie"])
+    expect(isKnownVerb('se sentir')).toBe(true)
+    expect(isKnownVerb('se promener')).toBe(false)
+  })
+
+  it('applies the group 1 spelling changes from the ending', () => {
+    expect(form('se promener', 'present', 'je')).toEqual(['me promène'])
+    expect(form('peser', 'futur-simple', 'il')).toEqual(['pèsera'])
+    expect(form('céder', 'present', 'ils')).toEqual(['cèdent'])
+    expect(form('célébrer', 'present', 'il')).toEqual(['célèbre'])
+    expect(form('visiter', 'present', 'il')).toEqual(['visite'])
+    expect(form('créer', 'present', 'il')).toEqual(['crée'])
+    expect(form('regretter', 'present', 'il')).toEqual(['regrette'])
   })
 })

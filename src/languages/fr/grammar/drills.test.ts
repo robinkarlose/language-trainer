@@ -50,6 +50,10 @@ describe('drill sets', () => {
     ['no gap', { sentence: 'Il pleuvait.' }, /exactly once/],
     ['a choice that would need an apostrophe', { sentence: 'Je _____ (avoir) faim.', verb: 'avoir', person: 'je', others: ['passe-compose'] }, /apostrophe/],
     ['être with a person that hides the agreement', { sentence: 'Nous _____ (partir).', verb: 'partir', person: 'nous', tense: 'passe-compose', others: ['imparfait'] }, /agreement/],
+    ['an "also" tense that is offered as a wrong choice', { also: ['passe-compose'] }, /already the right tense or a wrong one/],
+    ['an "also" tense that is unknown', { also: ['aorist'] }, /unknown tense/],
+    ['an empty "also"', { also: [] }, /"also" must list/],
+    ['an "also" form that would need ne inside it', { sentence: "Il ne _____ (venir) pas.", verb: 'venir', tense: 'futur-simple', others: ['imparfait'], also: ['futur-proche'] }, /no "ne" before the gap/],
   ])('reports %s', (_name, change, message) => {
     expect(problemsWith(change).join('\n')).toMatch(message)
   })
@@ -72,6 +76,29 @@ describe('drill questions', () => {
     expect(built.question.answer).toBe('pleuvait')
     expect(built.question.feedback?.sentence).toBe('Depuis des heures, il **pleuvait** à verse.')
     expect(built.missed.text).toBe('Depuis des heures, il pleuvait à verse.')
+  })
+
+  it('accepts the "also" tenses when typed, never offers them, and names them after', () => {
+    const future: DrillItem = {
+      id: 'fut-01',
+      sentence: 'On se demande si les glaciers _____ (survivre) jusqu’en 2150.',
+      verb: 'survivre',
+      person: 'ils',
+      tense: 'futur-simple',
+      others: ['present'],
+      also: ['futur-proche'],
+      en: 'We wonder whether the glaciers will survive until 2150.',
+      why: 'Si = whether: the future is right.',
+    }
+    expect(problemsWith(future)).toEqual([])
+    const typed = drillQuestion(set, future, 'type', rng)!.question
+    expect(typed.check('survivront').kind).toBe('correct')
+    expect(typed.check('vont survivre').kind).toBe('correct')
+    expect(typed.check('survivent').kind).toBe('wrong')
+    expect(typed.check('vont survivre').expected).toBe('survivront')
+    expect(typed.feedback?.note).toBe('Si = whether: the future is right. Also right here: vont survivre.')
+    const choice = drillQuestion(set, future, 'choice', rng)!.question
+    expect([...choice.options].sort()).toEqual(['survivent', 'survivront'])
   })
 
   it('checks typed answers as strictly as conjugation practice', () => {

@@ -22,13 +22,17 @@
       "person": "il",                    subject of the gap: je, tu, il, elle, nous, vous, ils, elles
       "tense": "imparfait",              the right tense (a slug from conjugate.ts)
       "others": ["passe-compose"],       1 to 3 wrong tenses, offered as choices
+      "also": ["futur-proche"],          optional: tenses that are also right when typed
+                                         (never offered as choices; the feedback names them)
       "en": "When I arrived, it was pouring.",
       "why": "One line: why this tense."
     }
 
   Writing items:
   - The French sentence itself should fix the tense: the learner also types it without the
-    other choices. No "other" tense may be acceptable for the meaning in "en".
+    other choices. No "other" tense may be acceptable for the meaning in "en". When a second
+    tense is just as right (the futur proche beside the futur simple, say), list it in "also"
+    rather than lose the sentence; never list a tense that is only "less likely".
   - The gap holds the whole verb form, the reflexive pronoun included. Keep "que", "qu'il"
     and subject pronouns outside it.
   - With être in a compound tense, use il, elle, ils or elles, and make a noun subject's

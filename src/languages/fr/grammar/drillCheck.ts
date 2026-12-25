@@ -5,7 +5,7 @@
 import type { DrillItem, DrillSet } from '../../../lib/grammar/types.ts'
 import { french } from '../../fr.ts'
 import { acceptedForms } from './check.ts'
-import { TENSE_SLUGS, isTenseSlug } from './conjugate.ts'
+import { TENSE_SLUGS, isKnownVerb, isTenseSlug } from './conjugate.ts'
 import { DRILL_OUTLINE } from './drills.ts'
 import { DRILL_GAP, drillTarget } from './drillQuestions.ts'
 import { GUIDES } from './guides.ts'
@@ -14,7 +14,7 @@ import { findVerb } from './verbs.ts'
 export const MIN_ITEMS = 12
 
 const SET_FIELDS = ['slug', 'title', 'intro', 'guide', 'items']
-const ITEM_FIELDS = ['id', 'sentence', 'verb', 'person', 'tense', 'others', 'en', 'why']
+const ITEM_FIELDS = ['id', 'sentence', 'verb', 'person', 'tense', 'others', 'also', 'en', 'why']
 
 type Fields = Record<string, unknown>
 const isObject = (value: unknown): value is Fields => typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -61,10 +61,12 @@ export function checkDrillSet(slug: string, value: unknown): DrillReport {
       continue
     }
     for (const key of Object.keys(entry)) if (!ITEM_FIELDS.includes(key)) error(where, `unknown field "${key}"`)
-    const missing = ITEM_FIELDS.filter((key) => key !== 'others' && !isText(entry[key]))
+    const missing = ITEM_FIELDS.filter((key) => key !== 'others' && key !== 'also' && !isText(entry[key]))
     for (const key of missing) error(where, `"${key}" must be a non-empty string`)
     const others = Array.isArray(entry.others) && entry.others.every(isText) ? entry.others : []
     if (others.length < 1 || others.length > 3) error(where, '"others" must list 1 to 3 tense slugs')
+    const also = Array.isArray(entry.also) && entry.also.every(isText) ? entry.also : []
+    if (entry.also !== undefined && (also.length < 1 || also.length > 2)) error(where, '"also" must list 1 or 2 tense slugs')
     if (missing.length > 0) continue
     const item = { ...entry, others } as DrillItem
 
@@ -112,7 +114,7 @@ export function checkDrillSet(slug: string, value: unknown): DrillReport {
 
     const right = forms(item.tense)
     if (right.length === 0) continue
-    if (!listed) warnings.push(`${where}: ${item.verb} is not in the verb list, check the form "${right[0]}" by hand`)
+    if (!isKnownVerb(item.verb)) warnings.push(`${where}: ${item.verb} is not in the verb list, check the form "${right[0]}" by hand`)
 
     const target = drillTarget(item)!
     if (target.verb.auxiliary === 'être' && COMPOUND.has(target.tense) && ['je', 'tu', 'nous', 'vous'].includes(item.person)) {
@@ -135,15 +137,30 @@ export function checkDrillSet(slug: string, value: unknown): DrillReport {
       shown.push(other[0]!)
     }
 
+    // Tenses that are also right when typed: never a choice, and they must fit the gap too.
+    const fitting = [...shown]
+    for (const tense of also) {
+      if (tenses.has(tense)) {
+        error(where, `"${tense}" in "also" is already the right tense or a wrong one`)
+        continue
+      }
+      tenses.add(tense)
+      const other = forms(tense)
+      if (other.length === 0) continue
+      if (other.some((form) => taken.has(comparable(form)))) error(where, `"${tense}" in "also" gives the same form as a choice (${other[0]})`)
+      other.forEach((form) => taken.add(comparable(form)))
+      fitting.push(other[0]!)
+    }
+
     // What stands around the gap must suit every choice.
     const before = item.sentence.slice(0, gap.index)
     const after = item.sentence.slice(gap.index + gap[0].length)
     if (/['’]$/.test(before)) {
-      if (!shown.every(startsWithVowel)) error(where, `every choice must start with a vowel after "${before.slice(-3)}": ${shown.join(', ')}`)
-    } else if (/(^|[\s-])(je|ne|le|la|de|me|te|se|que) $/i.test(before) && shown.some(startsWithVowel)) {
-      error(where, `a choice starts with a vowel, so the word before the gap would need an apostrophe: ${shown.join(', ')}`)
+      if (!fitting.every(startsWithVowel)) error(where, `every choice must start with a vowel after "${before.slice(-3)}": ${fitting.join(', ')}`)
+    } else if (/(^|[\s-])(je|ne|le|la|de|me|te|se|que) $/i.test(before) && fitting.some(startsWithVowel)) {
+      error(where, `a choice starts with a vowel, so the word before the gap would need an apostrophe: ${fitting.join(', ')}`)
     }
-    const spaced = shown.some((form) => form.includes(' '))
+    const spaced = fitting.some((form) => form.includes(' '))
     if (spaced && /(^|\s)(ne |n['’])(l['’]|le |la |les |me |te |se |y |en )?$/i.test(before)) {
       error(where, 'no "ne" before the gap when a choice has two words (ne goes around the first one only)')
     }
