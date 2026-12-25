@@ -1,17 +1,17 @@
 /*
-  Settings (spec section 10): audio, study numbers, flashcard direction, background photos,
-  and backup: export and import of all progress as a JSON file, plus a reset.
+  Settings (spec section 10): audio, study numbers, flashcard direction, keyboard shortcuts,
+  background photos, and backup: export and import of all progress as a JSON file, plus a reset.
 */
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import PageHeader from '../components/PageHeader.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../components/ui.ts'
 import { todayString } from '../lib/date.ts'
 import { bestVoice, speak, speechSupported } from '../lib/speech.ts'
-import type { Settings } from '../lib/storage.ts'
+import { MAX_BACKGROUND_OPACITY, type Settings } from '../lib/storage.ts'
 import { exportProgress, importProgress, resetAll, updateSettings, useLanguage, useSettings, useStats } from '../state/index.ts'
 
 const headingClass = 'text-sm font-semibold tracking-widest text-fg-muted uppercase'
-const inputClass = 'min-h-11 w-28 rounded-xl border border-line bg-panel px-3 text-fg focus:border-accent/70 focus:outline-none'
+const inputClass = 'min-h-11 w-28 rounded-xl border border-line-strong bg-panel px-3 text-fg focus:border-accent focus:outline-none'
 
 export default function SettingsPage() {
   const settings = useSettings()
@@ -96,6 +96,12 @@ export default function SettingsPage() {
               ))}
             </div>
           </fieldset>
+          <Toggle
+            label="Keyboard shortcuts"
+            description="Keys 1 to 4 answer quiz questions and grade flashcards, Space turns a card over, and arrows and letters sort words in quick sort. Enter, Escape and Tab always work."
+            checked={settings.keyboardShortcuts}
+            onChange={(keyboardShortcuts) => updateSettings({ keyboardShortcuts })}
+          />
         </Section>
 
         <Section title="Background photos">
@@ -110,15 +116,16 @@ export default function SettingsPage() {
               <span className="text-fg">Photo strength</span>
               <span className="text-sm text-fg-muted tabular-nums">{settings.backgroundOpacity}%</span>
             </span>
+            {/* At most 15%: a stronger photo makes the muted text hard to read. h-11: an easy target on a phone. */}
             <input
               type="range"
               min={0}
-              max={30}
+              max={MAX_BACKGROUND_OPACITY}
               step={1}
               value={settings.backgroundOpacity}
               disabled={!settings.backgroundsEnabled}
               onChange={(event) => updateSettings({ backgroundOpacity: Number(event.target.value) })}
-              className="mt-2 w-full accent-accent"
+              className="mt-1 h-11 w-full cursor-pointer accent-accent disabled:cursor-default"
             />
           </label>
         </Section>
@@ -149,17 +156,22 @@ function Toggle({ label, description, checked, onChange }: ToggleProps) {
         <p className="text-fg">{label}</p>
         {description && <p className="mt-0.5 text-sm text-fg-muted">{description}</p>}
       </div>
+      {/* A 44px tall target around the 28px track; the focus ring goes round the track. */}
       <button
         type="button"
         role="switch"
         aria-checked={checked}
         aria-label={label}
         onClick={() => onChange(!checked)}
-        className={`relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full border transition-colors ${
-          checked ? 'border-accent bg-accent' : 'border-line bg-panel-raised'
-        }`}
+        className="group -my-2 inline-flex h-11 w-12 shrink-0 cursor-pointer items-center focus-visible:outline-none"
       >
-        <span className={`inline-block h-5 w-5 rounded-full transition-transform ${checked ? 'translate-x-6 bg-accent-fg' : 'translate-x-1 bg-fg-muted'}`} />
+        <span
+          className={`inline-flex h-7 w-12 items-center rounded-full border transition-colors group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-accent ${
+            checked ? 'border-accent bg-accent' : 'border-line-strong bg-panel-raised'
+          }`}
+        >
+          <span className={`inline-block h-5 w-5 rounded-full transition-transform ${checked ? 'translate-x-6 bg-accent-fg' : 'translate-x-1 bg-fg-muted'}`} />
+        </span>
       </button>
     </div>
   )
@@ -270,7 +282,7 @@ function Backup() {
   return (
     <>
       <p className="text-sm text-fg-muted">
-        Your progress lives in this browser only ({stats.wordsLearned} words learned, {stats.known} marked as known). Save a
+        Your progress lives in this browser only ({stats.wordsLearned} words learned, {stats.known} of them marked as known). Save a
         copy now and then, so clearing the browser never loses it, or to move it to another device.
       </p>
       <div className="flex flex-wrap gap-3">

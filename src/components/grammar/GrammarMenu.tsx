@@ -1,7 +1,8 @@
 /*
   The hamburger menu (GRAMMAR SPEC.md 2.2): a native modal <dialog> that slides in from the left.
   It is rendered in the grammar pages, not the header, whose backdrop blur would trap it.
-  showModal() gives Escape, the dimmed page and focus inside the panel.
+  showModal() gives Escape, the dimmed page and focus inside the panel. Closed without choosing
+  another page, it gives the focus back to its button; a new page gives it to its heading (Layout).
 */
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { NavLink, useLocation } from 'react-router'
@@ -35,9 +36,9 @@ export default function GrammarMenu({ pack }: { pack: GrammarPack }) {
         <Panel
           pack={pack}
           topics={topics}
-          onClosed={() => {
+          onClosed={(navigated) => {
             setOpen(false)
-            buttonRef.current?.focus({ preventScroll: true })
+            if (!navigated) buttonRef.current?.focus({ preventScroll: true })
           }}
         />
       )}
@@ -48,7 +49,8 @@ export default function GrammarMenu({ pack }: { pack: GrammarPack }) {
 type PanelProps = {
   pack: GrammarPack
   topics: ReturnType<typeof useTopics>['topics']
-  onClosed: () => void
+  /** `navigated`: another page was chosen (its heading takes the focus). */
+  onClosed: (navigated: boolean) => void
 }
 
 function Panel({ pack, topics, onClosed }: PanelProps) {
@@ -58,7 +60,13 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
   const listRef = useRef<HTMLElement>(null)
   const openedAt = useRef(pathname)
+  const navigated = useRef(false)
   const close = () => dialogRef.current?.close()
+  /** Closes the menu as a link is followed. */
+  const follow = (to: string) => {
+    navigated.current = to !== pathname
+    close()
+  }
 
   useEffect(() => {
     const dialog = dialogRef.current
@@ -76,7 +84,9 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
 
   // The browser's Back button changes the page too.
   useEffect(() => {
-    if (pathname !== openedAt.current) close()
+    if (pathname === openedAt.current) return
+    navigated.current = true
+    close()
   }, [pathname])
 
   const item = (to: string, label: ReactNode, extra?: ReactNode) => (
@@ -84,7 +94,7 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
       <NavLink
         to={to}
         end
-        onClick={close}
+        onClick={() => follow(to)}
         className={({ isActive }) =>
           `flex min-h-11 items-center justify-between gap-2 rounded-lg px-3 py-1.5 transition-colors ${
             isActive ? 'bg-panel-raised font-medium text-accent' : 'text-fg hover:bg-panel-raised'
@@ -108,14 +118,14 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
     <dialog
       ref={dialogRef}
       aria-label="Grammar menu"
-      onClose={onClosed}
+      onClose={() => onClosed(navigated.current)}
       // A tap on the dimmed page hits the dialog itself; taps inside hit its contents.
       onClick={(event) => event.target === event.currentTarget && close()}
       className="fixed inset-y-0 left-0 m-0 h-dvh max-h-none w-80 max-w-[85vw] border-r border-line bg-panel p-0 text-fg transition-transform duration-200 backdrop:bg-black/60 starting:open:-translate-x-full"
     >
       <div className="flex h-full flex-col">
         <div className="flex items-center justify-between gap-2 border-b border-line px-3 py-2">
-          <NavLink to="/grammar" end onClick={close} className="inline-flex min-h-11 items-center px-3 font-display text-xl">
+          <NavLink to="/grammar" end onClick={() => follow('/grammar')} className="inline-flex min-h-11 items-center px-3 font-display text-xl">
             Grammar
           </NavLink>
           <button

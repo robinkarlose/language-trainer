@@ -30,7 +30,7 @@ export default function TensePage() {
   return (
     <article className="max-w-3xl space-y-10">
       <div>
-        <PageHeader title={tense.name} subtitle={tense.english} />
+        <PageHeader title={tense.name} titleLang={language.code} subtitle={tense.english} />
         <div className="-mt-4 flex flex-wrap items-center gap-3">
           <TagPill tag={tense.tag} />
           {tense.tag === 'literary' && <p className="text-sm text-fg-muted">Learn to recognise it. You won't need to say it.</p>}

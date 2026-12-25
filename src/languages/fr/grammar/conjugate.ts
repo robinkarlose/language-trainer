@@ -345,7 +345,8 @@ export function isKnownVerb(written: string): boolean {
 /** haïr and a few others start with an aspirated h: nothing is elided before them. */
 const ASPIRATED = /^(haï|hai[st]|harcel|harcèl|hurl|hât|heurt|hant)/
 
-const elides = (word: string): boolean => /^[aàâeéèêiîïoôuûh]/i.test(word) && !ASPIRATED.test(word)
+/** True when the word before this form is elided (j', m', qu'): it starts with a vowel or a silent h. */
+export const elides = (word: string): boolean => /^[aàâeéèêiîïoôuûh]/i.test(word) && !ASPIRATED.test(word)
 
 const REFLEXIVE: Record<Person, string> = {
   je: 'me', tu: 'te', il: 'se', elle: 'se', nous: 'nous', vous: 'vous', ils: 'se', elles: 'se',

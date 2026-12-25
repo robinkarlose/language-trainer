@@ -29,10 +29,8 @@ export default function LessonQuiz({ questions, itemId, next }: LessonQuizProps)
 
   if (!question) {
     return (
-      <div className={`${surface} p-5 sm:p-8`} aria-live="polite">
-        <p className="font-display text-2xl text-fg">
-          You got {score} of {questions.length}
-        </p>
+      <div className={`${surface} p-5 sm:p-8`}>
+        <Score score={score} total={questions.length} />
         <div className="mt-5 flex flex-wrap gap-3">
           <button
             type="button"
@@ -75,6 +73,17 @@ export default function LessonQuiz({ questions, itemId, next }: LessonQuizProps)
   )
 }
 
+/** The score replaces the last question, so it takes the focus (the button that was pressed is gone). */
+function Score({ score, total }: { score: number; total: number }) {
+  const ref = useRef<HTMLParagraphElement>(null)
+  useEffect(() => ref.current?.focus(), [])
+  return (
+    <p ref={ref} tabIndex={-1} className="font-display text-2xl text-fg">
+      You got {score} of {total}
+    </p>
+  )
+}
+
 type QuestionProps = {
   question: LessonQuestion
   /** Take the focus, for every question after the first (so opening the page does not scroll here). */
@@ -89,6 +98,8 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
   const [typed, setTyped] = useState('')
   const [chosen, setChosen] = useState<string | null>(null)
   const [correct, setCorrect] = useState<boolean | null>(null)
+  // The feedback, for screen readers, said once the focus has moved (the move would cut it off).
+  const [announced, setAnnounced] = useState(false)
   const [options] = useState(() => (question.type === 'choice' ? shuffle(question.options, Math.random) : []))
   const inputRef = useRef<HTMLInputElement>(null)
   const promptRef = useRef<HTMLParagraphElement>(null)
@@ -99,17 +110,17 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
     if (focus) (inputRef.current ?? promptRef.current)?.focus()
   }, [focus])
 
-  // After answering, Enter continues.
-  useEffect(() => {
-    if (answered) continueRef.current?.focus()
-  }, [answered])
-
   function answer(response: string) {
     if (answered) return
     const accepted = question.type === 'blank' ? [question.answer, ...(question.accept ?? [])] : [question.answer]
     const right = sameAnswer(response, accepted)
     setCorrect(right)
     onAnswer(right)
+    // After answering, Enter continues; the verdict is announced once the focus is there.
+    requestAnimationFrame(() => {
+      continueRef.current?.focus()
+      setAnnounced(true)
+    })
   }
 
   return (
@@ -176,8 +187,8 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
               spellCheck={false}
               aria-label="Your answer"
               placeholder="Type your answer"
-              className={`min-h-12 min-w-0 flex-1 rounded-xl border bg-panel px-4 text-lg text-fg placeholder:text-fg-muted/70 focus:outline-none ${
-                !answered ? 'border-line focus:border-accent/70' : correct ? 'border-good' : 'border-bad'
+              className={`min-h-12 min-w-0 flex-1 rounded-xl border bg-panel px-4 text-lg text-fg placeholder:text-fg-muted focus:outline-none ${
+                !answered ? 'border-line-strong focus:border-accent' : correct ? 'border-good' : 'border-bad'
               }`}
             />
             {!answered && (
@@ -195,9 +206,9 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
       )}
 
       {answered && (
-        <div className="mt-5 border-t border-line pt-4" aria-live="polite">
+        <div className="mt-5 border-t border-line pt-4" data-feedback>
           <p className={`text-lg font-medium ${correct ? 'text-good' : 'text-bad'}`}>
-            {correct ? 'Correct' : `Not quite. The answer is ${plainText(question.answer)}`}
+            <Verdict correct={correct} answer={question.answer} />
           </p>
           <p className="mt-2 text-fg-muted">
             <RichText text={question.explanation} />
@@ -207,6 +218,19 @@ function Question({ question, focus, last, onAnswer, onContinue }: QuestionProps
           </button>
         </div>
       )}
+      <p className="sr-only" aria-live="polite">
+        {announced && <Verdict correct={correct} answer={question.answer} />}
+      </p>
     </div>
+  )
+}
+
+function Verdict({ correct, answer }: { correct: boolean | null; answer: string }) {
+  const language = useLanguage()
+  if (correct) return 'Correct'
+  return (
+    <>
+      Not quite. The answer is <span lang={language.code}>{plainText(answer)}</span>
+    </>
   )
 }

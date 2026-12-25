@@ -9,6 +9,8 @@
   --color-panel: #161920;
   --color-panel-raised: #1d212a;
   --color-line: #2a2f3a;
+  /* Borders of fields and switches, which must stand out (3:1) from the panel. */
+  --color-line-strong: #6b7280;
   --color-fg: #e8e6e1;
   --color-fg-muted: #9aa1ad;
   --color-accent: #d4b46a;
@@ -39,6 +41,13 @@
     background-color: var(--color-canvas);
     color: var(--color-fg);
     -webkit-tap-highlight-color: transparent;
+    /* Whatever takes the focus scrolls clear of the sticky header (and, on phones, the answer bars). */
+    scroll-padding-top: 4.5rem;
+  }
+  @media (width < 40rem) {
+    html {
+      scroll-padding-bottom: 10rem;
+    }
   }
 
   body {
@@ -49,6 +58,11 @@
   :focus-visible {
     outline: 2px solid var(--color-accent);
     outline-offset: 2px;
+  }
+
+  /* Headings, prompts and cards that a script gives the focus to are not controls: no ring. */
+  [tabindex="-1"]:focus {
+    outline: none;
   }
 
   ::selection {

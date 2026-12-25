@@ -4,10 +4,12 @@
   Only the first try of each question counts: onFirstAnswer is called once per question,
   so the caller can update the schedule straight away (nothing is lost if the learner leaves).
 
-  Keys: 1 to 4 pick an option, Enter submits and continues.
+  Keys: 1 to 4 pick an option (unless keyboard shortcuts are off in Settings), Enter submits and
+  continues. Each question takes the focus, then the Continue button after the answer.
 */
-import { useEffect, useRef, useState, type RefObject } from 'react'
+import { useEffect, useId, useRef, useState, type RefObject } from 'react'
 import { isCorrect, type AnswerResult } from '../../lib/answers.ts'
+import { isTextField, withModifier } from '../../lib/keyboard.ts'
 import { BLANK } from '../../lib/quiz/blank.ts'
 import { answerCurrent, createSession, currentQuestion, isRetry, type QuizSession } from '../../lib/quiz/session.ts'
 import type { Question } from '../../lib/quiz/types.ts'
@@ -93,18 +95,30 @@ type QuestionCardProps = {
 
 function QuestionCard({ question, word, retry, onVerdict, onContinue }: QuestionCardProps) {
   const language = useLanguage()
-  const { audioAutoplay } = useSettings()
+  const { audioAutoplay, keyboardShortcuts } = useSettings()
   const [typed, setTyped] = useState('')
   const [chosen, setChosen] = useState<string | null>(null)
   const [result, setResult] = useState<AnswerResult | null>(null)
   const [verdict, setVerdict] = useState<boolean | null>(null)
+  // The feedback, for screen readers: it appears all at once, which is not reliably announced.
+  const [announced, setAnnounced] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
+  const promptRef = useRef<HTMLParagraphElement>(null)
   const continueRef = useRef<HTMLButtonElement>(null)
+  const instructionId = useId()
   const { prompt } = question
+  /** The options' and the answer's language: English for a meaning, else the language being learned. */
+  const answerLang = question.type === 'mc-meaning' || (question.type === 'listening' && question.answer === word?.meanings[0]) ? 'en' : language.code
 
   // For scripts/dev/check-pages.mjs: development builds show the answer to the test driver.
   useEffect(() => {
     if (import.meta.env.DEV) (window as Window & { __quizAnswer?: string }).__quizAnswer = question.answer
+  }, [question])
+
+  // A new question takes the focus (a typed one focuses its field), so the keyboard starts here
+  // and a screen reader reads the question.
+  useEffect(() => {
+    if (question.input === 'choice') promptRef.current?.focus()
   }, [question])
 
   // Audio questions play at once; the word itself plays if audio is on.
@@ -118,21 +132,27 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
     setVerdict(correct)
     onVerdict(correct)
     if (audioAutoplay && word && SAY_AFTER.has(question.type)) speak(spokenText(word), language.speechLang)
-    requestAnimationFrame(() => continueRef.current?.focus())
+    requestAnimationFrame(() => {
+      continueRef.current?.focus()
+      // Announced after the focus moves, which would otherwise cut it off.
+      setAnnounced(true)
+    })
   }
 
   function answer(response: string) {
     if (result) return
     const checked = question.check(response)
     setResult(checked)
-    if (checked.kind !== 'almost') settle(isCorrect(checked))
+    // "Almost" keeps the focus in the field and asks: say so at once.
+    if (checked.kind === 'almost') setAnnounced(true)
+    else settle(isCorrect(checked))
   }
 
   // 1-4 pick an option
   useEffect(() => {
-    if (question.input !== 'choice' || result) return
+    if (!keyboardShortcuts || question.input !== 'choice' || result) return
     function onKey(event: KeyboardEvent) {
-      if (event.metaKey || event.ctrlKey || event.altKey) return
+      if (withModifier(event) || isTextField(event.target)) return
       const index = Number(event.key) - 1
       if (Number.isInteger(index) && index >= 0 && index < question.options.length) {
         event.preventDefault()
@@ -150,17 +170,23 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
 
   return (
     <div className={`${surface} p-5 sm:p-8`}>
-      <p className="text-xs font-semibold tracking-widest text-accent uppercase">
+      <p id={instructionId} className="text-xs font-semibold tracking-widest text-accent uppercase">
         {prompt.instruction}
         {retry && <span className="ml-2 text-fg-muted normal-case">· one you missed</span>}
       </p>
 
       <div className="mt-4 flex items-start gap-2">
         <div className="min-w-0 flex-1">
+          {/* The question takes the focus (tabIndex -1); the instruction above is read after it. */}
           {prompt.audioOnly ? (
-            <p className="text-fg-muted">Listen, then pick an answer.</p>
+            <p ref={promptRef} tabIndex={-1} aria-describedby={instructionId} className="text-fg-muted">
+              Listen, then pick an answer.
+            </p>
           ) : (
             <p
+              ref={promptRef}
+              tabIndex={-1}
+              aria-describedby={instructionId}
               lang={promptIsEnglish ? 'en' : language.code}
               className={isSentence ? 'text-xl leading-relaxed text-fg sm:text-2xl' : 'font-display text-3xl text-fg sm:text-4xl'}
             >
@@ -200,7 +226,7 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
                       setChosen(option)
                       answer(option)
                     }}
-                    lang={question.type === 'mc-meaning' || (question.type === 'listening' && question.answer === word?.meanings[0]) ? 'en' : language.code}
+                    lang={answerLang}
                     className={`flex min-h-12 w-full cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 text-left text-lg transition-colors disabled:cursor-default ${
                       state === 'idle'
                         ? 'border-line bg-panel hover:border-accent/60'
@@ -211,7 +237,7 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
                             : 'border-line bg-panel text-fg-muted opacity-60'
                     }`}
                   >
-                    <span className="hidden w-5 shrink-0 text-sm text-fg-muted tabular-nums sm:inline">{index + 1}</span>
+                    {keyboardShortcuts && <span className="hidden w-5 shrink-0 text-sm text-fg-muted tabular-nums sm:inline">{index + 1}</span>}
                     <span className="min-w-0">{option}</span>
                   </button>
                 </li>
@@ -239,8 +265,8 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
                 spellCheck={false}
                 aria-label="Your answer"
                 placeholder="Type your answer"
-                className={`min-h-12 min-w-0 flex-1 rounded-xl border bg-panel px-4 text-lg text-fg placeholder:text-fg-muted/70 focus:outline-none ${
-                  !result ? 'border-line focus:border-accent/70' : verdict === false ? 'border-bad' : verdict ? 'border-good' : 'border-warn'
+                className={`min-h-12 min-w-0 flex-1 rounded-xl border bg-panel px-4 text-lg text-fg placeholder:text-fg-muted focus:outline-none ${
+                  !result ? 'border-line-strong focus:border-accent' : verdict === false ? 'border-bad' : verdict ? 'border-good' : 'border-warn'
                 }`}
               />
               {!result && (
@@ -261,13 +287,53 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
           result={result}
           question={question}
           word={word}
+          answerLang={answerLang}
           verdict={verdict}
           onDecide={settle}
           onContinue={() => verdict !== null && onContinue(verdict)}
           continueRef={continueRef}
         />
       )}
+      <p className="sr-only" aria-live="polite">
+        {announced && result && (
+          <>
+            <Headline result={result} answerLang={answerLang} />
+            {result.kind === 'almost' && verdict === null && '. Was it just a typo?'}
+          </>
+        )}
+      </p>
     </div>
+  )
+}
+
+/** The first line of the feedback: the verdict, then the answer when it was not exactly right. */
+function headline(result: AnswerResult): { lead: string; answer?: string; tone: string } {
+  switch (result.kind) {
+    case 'correct':
+      return { lead: 'Correct', tone: 'text-good' }
+    case 'accent':
+      return { lead: 'Correct, but mind the accents:', answer: result.expected, tone: 'text-warn' }
+    case 'almost':
+      return { lead: 'Almost! The answer is', answer: result.expected, tone: 'text-warn' }
+    case 'gender':
+      return { lead: 'Right word, wrong article:', answer: result.expected, tone: 'text-bad' }
+    case 'wrong':
+      return { lead: 'Not quite. The answer is', answer: result.expected, tone: 'text-bad' }
+  }
+}
+
+function Headline({ result, answerLang }: { result: AnswerResult; answerLang: string }) {
+  const { lead, answer } = headline(result)
+  return (
+    <>
+      {lead}
+      {answer !== undefined && (
+        <>
+          {' '}
+          <span lang={answerLang}>{answer}</span>
+        </>
+      )}
+    </>
   )
 }
 
@@ -275,6 +341,7 @@ type FeedbackProps = {
   result: AnswerResult
   question: Question
   word: Word | undefined
+  answerLang: string
   verdict: boolean | null
   onDecide: (correct: boolean) => void
   onContinue: () => void
@@ -285,33 +352,16 @@ type FeedbackProps = {
 const stickyBar =
   'sticky bottom-0 z-10 -mx-5 mt-5 border-t border-line/60 bg-panel/95 px-5 py-3 backdrop-blur sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:p-0 sm:backdrop-blur-none'
 
-function Feedback({ result, question, word, verdict, onDecide, onContinue, continueRef }: FeedbackProps) {
+function Feedback({ result, question, word, answerLang, verdict, onDecide, onContinue, continueRef }: FeedbackProps) {
   const language = useLanguage()
   const { feedback } = question
   const filled = !feedback && question.prompt.text?.includes(BLANK) ? question.prompt.text.replace(BLANK, question.answer) : null
 
-  let headline: { text: string; tone: string }
-  switch (result.kind) {
-    case 'correct':
-      headline = { text: 'Correct', tone: 'text-good' }
-      break
-    case 'accent':
-      headline = { text: `Correct, but mind the accents: ${result.expected}`, tone: 'text-warn' }
-      break
-    case 'almost':
-      headline = { text: `Almost! The answer is ${result.expected}`, tone: 'text-warn' }
-      break
-    case 'gender':
-      headline = { text: `Right word, wrong article: ${result.expected}`, tone: 'text-bad' }
-      break
-    case 'wrong':
-      headline = { text: `Not quite. The answer is ${result.expected}`, tone: 'text-bad' }
-      break
-  }
-
   return (
-    <div className="mt-6 border-t border-line pt-5" aria-live="polite">
-      <p className={`text-lg font-medium ${headline.tone}`}>{headline.text}</p>
+    <div className="mt-6 border-t border-line pt-5" data-feedback>
+      <p className={`text-lg font-medium ${headline(result).tone}`}>
+        <Headline result={result} answerLang={answerLang} />
+      </p>
 
       {filled && (
         <p lang={language.code} className="mt-2 text-fg">

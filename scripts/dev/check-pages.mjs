@@ -4,7 +4,10 @@
   (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these", the
   "Learnt / Not known" toggle, a review and the settings page, a conjugation practice quiz, a
   "tense in context" session, lesson questions coming back in the review, *italic* marks in
-  grammar text, review caps of 0, and double clicks that must not delete, answer or grade.
+  grammar text, review caps of 0, double clicks that must not delete, answer or grade, and the
+  keyboard: the focus never falls to the page after an answer, a grade or a new page, the hidden
+  side of a flashcard has no Tab stops, Space on a focused grade button grades, the shortcuts can
+  be turned off, and nothing scrolls sideways on a 320px screen.
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
@@ -135,6 +138,27 @@ class Page {
     await this.eval(`window.dispatchEvent(new KeyboardEvent('keydown', { key: ${JSON.stringify(key)}, bubbles: true }))`)
     await sleep(100)
   }
+  /** A real key press (Tab, Enter, Space or a digit), sent to whatever has the focus. */
+  async press(key, { shift = false } = {}) {
+    const [code, keyCode, text] = KEYS[key]
+    const base = { key, code, windowsVirtualKeyCode: keyCode, nativeVirtualKeyCode: keyCode, modifiers: shift ? 8 : 0 }
+    await this.send('Input.dispatchKeyEvent', { type: text ? 'keyDown' : 'rawKeyDown', ...base, ...(text ? { text, unmodifiedText: text } : {}) })
+    await this.send('Input.dispatchKeyEvent', { type: 'keyUp', ...base })
+    await sleep(120)
+  }
+  /** What has the focus: "body" when nothing does. */
+  focused() {
+    return this.eval(`(() => {
+      const element = document.activeElement
+      if (!element || element === document.body || element === document.documentElement) return 'body'
+      return element.tagName.toLowerCase() + ' "' + element.innerText.replace(/\\s+/g, ' ').trim().slice(0, 40) + '"'
+    })()`)
+  }
+  /** Fails when the focus has fallen back to the page. */
+  async expectFocus(after) {
+    const focus = await this.focused()
+    expect(focus !== 'body', `the focus fell back to the page after ${after}`)
+  }
   /** Types into the focused (or first) text input like a user would. */
   async type(text) {
     await this.eval(`(document.activeElement?.tagName === 'INPUT' ? document.activeElement : document.querySelector('input:not([type=checkbox])'))?.focus()`)
@@ -180,6 +204,8 @@ async function check(name, run) {
 function expect(condition, message) {
   if (!condition) throw new Error(message)
 }
+
+const KEYS = { Tab: ['Tab', 9], Enter: ['Enter', 13, '\r'], ' ': ['Space', 32, ' '], 3: ['Digit3', 51, '3'] }
 
 const MENU_BUTTON = 'button[aria-label="Grammar menu"]'
 
@@ -262,9 +288,11 @@ async function clickAt(page, element, counts = [1]) {
 }
 
 /** Answers quiz questions until the results show. Gets the first one wrong on purpose. */
-async function finishQuiz(page, { wrongFirst = true } = {}) {
+async function finishQuiz(page, { wrongFirst = true, checkFocus = false } = {}) {
   let answered = 0
   for (let guard = 0; guard < 80; guard++) {
+    // After each answer, Continue and the results, something must have the focus.
+    if (checkFocus) await page.expectFocus(`quiz step ${guard}`)
     const text = await page.text()
     if (text.includes('Right on the first try')) return answered
     const state = await page.eval(`({
@@ -277,7 +305,10 @@ async function finishQuiz(page, { wrongFirst = true } = {}) {
       throw new Error('no quiz answer to read: window.__quizAnswer is set only by the dev server, so quiz checks cannot run against a built site')
     }
     if (state.almost) await page.click('Count it wrong')
-    else if (state.canContinue) await page.click('Continue')
+    else if (state.canContinue) {
+      await page.eval(`[...document.querySelectorAll('button')].find((b) => b.innerText.trim() === 'Continue').click()`)
+      await sleep(120)
+    }
     else if (state.hasInput) {
       const wrong = wrongFirst && answered === 0
       await page.type(wrong ? 'zzzz' : String(state.answer).replace(/\s*\([^)]*\)\s*$/, ''))
@@ -365,10 +396,11 @@ async function main() {
         if (text.includes('Show the answer')) await page.key(' ')
         if (card === 0) await page.shot('flashcard-back')
         await page.key(card === 0 ? '1' : '3') // Again on the first card, then Good
+        await page.expectFocus(`grading card ${card + 1}`)
       }
       await page.waitFor(`document.body.innerText.includes('Question 1 of')`, 'the quiz')
       await page.shot('quiz-question')
-      const answered = await finishQuiz(page)
+      const answered = await finishQuiz(page, { checkFocus: true })
       expect(answered >= 10, `only ${answered} answers`)
       await page.shot('quiz-results')
     })
@@ -390,19 +422,25 @@ async function main() {
       await page.click('Finish')
       let text = await page.text()
       expect(/Already known\s*1\b/.test(text), 'expected 1 known word after quick sort')
+      let focus = await page.focused()
+      expect(focus.includes('Quick sort'), `after quick sort the focus is on ${focus}, not its button`)
       await page.click('I already know these')
       await page.eval(`document.querySelectorAll('input[type=checkbox]')[12].click()`)
       await page.click('as known')
       await page.click('Done')
       text = await page.text()
       expect(/Already known\s*2\b/.test(text), 'expected 2 known words')
-      // The "Learnt / Not known" toggle on one row: green when learnt, and back.
-      await page.eval(`document.querySelector('button[aria-label^="Not known"]').click()`)
+      focus = await page.focused()
+      expect(focus.includes('I already know these'), `after ticking words the focus is on ${focus}, not the button that started it`)
+      // The "Learnt / Not known" toggle on one row: green when learnt, and back; a screen reader hears it.
+      const toggle = (label) => page.eval(`[...document.querySelectorAll('main li button')].find((b) => b.innerText.startsWith(${JSON.stringify(label)})).click()`)
+      await toggle('Not known')
       await sleep(150)
       text = await page.text()
       expect(/Already known\s*3\b/.test(text), 'expected 3 known words after the Learnt toggle')
       expect(await page.eval(`document.querySelectorAll('li.bg-good\\\\/15').length >= 3`), 'expected the learnt rows to be green')
-      await page.eval(`document.querySelector('button[aria-label^="Learnt"]').click()`)
+      expect(await page.eval(`[...document.querySelectorAll('[aria-live]')].some((e) => /marked as learnt/.test(e.textContent))`), 'the toggle is not announced')
+      await toggle('Learnt')
       await sleep(150)
       expect(/Already known\s*2\b/.test(await page.text()), 'expected 2 known words after toggling back')
       await page.click('Phrases')
@@ -608,7 +646,7 @@ async function main() {
         await page.goto(`grammar/topics/${lesson.topic}/${lesson.lesson}`)
         await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
         await page.eval(`document.querySelector('[data-lesson-quiz] ul button').click()`)
-        await page.waitFor(`!!document.querySelector('[data-lesson-quiz] [aria-live] em')`, 'the italics in the explanation')
+        await page.waitFor(`!!document.querySelector('[data-lesson-quiz] [data-feedback] em')`, 'the italics in the explanation')
         expect(!(await stray('[data-lesson-quiz]')), 'a stray * in the explanation')
         // The same question in the Daily Review, alone.
         await page.eval(`(() => {
@@ -624,8 +662,8 @@ async function main() {
         await page.click('Start the review')
         await page.waitFor(`document.body.innerText.includes('Question 1 of 1')`, 'the review')
         await page.eval(`[...document.querySelectorAll('main ul button')].find((b) => b.innerText.includes(window.__quizAnswer)).click()`)
-        await page.waitFor(`!!document.querySelector('main [aria-live] em')`, 'the italics in the review feedback')
-        expect(!(await stray('main [aria-live]')), 'a stray * in the review feedback')
+        await page.waitFor(`!!document.querySelector('main [data-feedback] em')`, 'the italics in the review feedback')
+        expect(!(await stray('main [data-feedback]')), 'a stray * in the review feedback')
       }
     })
 
@@ -668,17 +706,94 @@ async function main() {
       await page.goto(`grammar/topics/${lesson}`)
       await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
       await clickAt(page, `document.querySelector('[data-lesson-quiz] ul button')`, [2])
-      expect(!(await page.eval(`!!document.querySelector('[data-lesson-quiz] [aria-live]')`)), 'it answered a lesson question')
+      expect(!(await page.eval(`!!document.querySelector('[data-lesson-quiz] [data-feedback]')`)), 'it answered a lesson question')
       await page.goto('grammar/drills/passe-compose-imparfait')
       await page.click('Start', 'main button')
       await page.waitFor(`/which form fits/i.test(document.body.innerText)`, 'a new sentence')
       await clickAt(page, `document.querySelector('main ul button')`, [2])
-      expect(!(await page.eval(`!!document.querySelector('main [aria-live]')`)), 'it answered a quiz question')
+      expect(!(await page.eval(`!!document.querySelector('main [data-feedback]')`)), 'it answered a quiz question')
       await page.goto(`study?section=general-${section}`)
       await page.click('Start flashcards')
       await page.key(' ')
       await clickAt(page, `[...document.querySelectorAll('main button')].find((b) => b.innerText.includes('Good'))`, [2])
       expect((await page.text()).includes('Card 1 of'), 'it graded a flashcard')
+    })
+
+    await check('keyboard: hidden card side, Space on a grade, a new page and the lesson score keep the focus', async () => {
+      await page.goto('') // the last check left this study page open: going there again would change nothing
+      await page.goto(`study?section=general-${section}`)
+      await page.click('Start flashcards')
+      await page.expectFocus('starting the flashcards')
+      // The back of the card is hidden: Tab must never land on it.
+      const intoHidden = `!!document.activeElement?.closest('.flip-face[aria-hidden="true"]')`
+      for (let tab = 0; tab < 6; tab++) {
+        await page.press('Tab')
+        expect(!(await page.eval(intoHidden)), `Tab ${tab + 1} reached the hidden side of the card`)
+      }
+      await page.eval(`document.activeElement.blur()`)
+      await page.key(' ')
+      expect(await page.eval(`!!document.querySelector('.flip-card-inner.is-flipped')`), 'Space did not turn the card')
+      await page.expectFocus('turning the card')
+      for (let tab = 0; tab < 4; tab++) {
+        await page.press('Tab')
+        expect(!(await page.eval(intoHidden)), `Tab ${tab + 1} reached the hidden front of the card`)
+      }
+      // Space on a focused grade button grades (it used to turn the card back).
+      const card = () => page.eval(`document.body.innerText.match(/Card (\\d+) of/)?.[1]`)
+      const before = await card()
+      await page.eval(`[...document.querySelectorAll('main button')].find((b) => b.innerText.includes('Good')).focus()`)
+      await page.press(' ')
+      expect((await card()) !== before, 'Space on "Good" did not grade the card')
+      expect(!(await page.eval(`!!document.querySelector('.flip-card-inner.is-flipped')`)), 'the next card shows its back')
+      await page.expectFocus('grading with Space')
+      // Following a link gives the new page's heading the focus.
+      await page.click('Grammar', 'header a')
+      await waitForHeading(page, 'Grammar')
+      await page.waitFor(`document.activeElement === document.querySelector('main h1')`, 'the focus on the new heading')
+      // The lesson score takes the focus when the last question is gone.
+      const lesson = await page.eval(`fetch('data/fr/grammar.json').then((r) => r.json()).then((topics) => topics[0].slug + '/' + topics[0].lessons[0].slug)`)
+      await page.goto(`grammar/topics/${lesson}`)
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
+      for (let question = 0; question < 8; question++) {
+        if (await page.eval(`!!document.querySelector('[data-lesson-quiz] input')`)) {
+          await page.eval(`document.querySelector('[data-lesson-quiz] input').focus()`)
+          await page.type('zzzz')
+          await page.press('Enter')
+        } else {
+          await page.eval(`document.querySelector('[data-lesson-quiz] ul button').click()`)
+          await sleep(120)
+        }
+        await page.expectFocus(`answering lesson question ${question + 1}`)
+        await page.press('Enter')
+      }
+      expect(/You got \d of 8/.test(await page.focused()), `after the last question the focus is on ${await page.focused()}, not the score`)
+    })
+
+    await check('keyboard shortcuts turned off: number keys and Space do nothing, Enter still turns the card', async () => {
+      await page.goto('settings')
+      await page.eval(`document.querySelector('button[aria-label="Keyboard shortcuts"]').click()`)
+      expect(await page.eval(`JSON.parse(localStorage.getItem('language-trainer')).settings.keyboardShortcuts === false`), 'the switch did not save')
+      await page.goto(`study?section=general-${section}`)
+      await page.click('Start flashcards')
+      await page.key(' ')
+      expect(!(await page.eval(`!!document.querySelector('.flip-card-inner.is-flipped')`)), 'Space turned the card')
+      await page.key('Enter')
+      expect(await page.eval(`!!document.querySelector('.flip-card-inner.is-flipped')`), 'Enter did not turn the card')
+      await page.key('3')
+      expect((await page.text()).includes('Card 1 of'), 'a number key graded the card')
+      await page.goto('settings')
+      await page.eval(`document.querySelector('button[aria-label="Keyboard shortcuts"]').click()`)
+    })
+
+    await check('a 320px screen: no sideways scrolling', async () => {
+      await page.viewport(320, 640, true)
+      for (const route of ['', `general/${section}`, 'settings', 'grammar', 'grammar/practice', 'grammar/verbs/recevoir']) {
+        await page.goto(route)
+        await page.waitFor(`!document.querySelector('[role=status]')`, `#/${route} to load`)
+        await expectNoSideScroll(page, 320, `#/${route || 'home'}`)
+      }
+      await page.shot('phone-320-grammar-verb')
+      await page.viewport(1280, 900)
     })
 
     await check('no errors in the console', async () => {

@@ -42,10 +42,8 @@ export default function PhraseList({ words }: { words: readonly Word[] }) {
                 </p>
                 <p className="text-sm text-fg-muted">
                   {phrase.en}
-                  <span className="text-fg-muted/70">
-                    {' · '}
-                    <span lang={language.code}>{spokenText(phrase.word)}</span>
-                  </span>
+                  {' · '}
+                  <span lang={language.code}>{spokenText(phrase.word)}</span>
                 </p>
               </div>
               <SpeakButton text={phrase.phrase} />

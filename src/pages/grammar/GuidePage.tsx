@@ -24,7 +24,7 @@ export default function GuidePage() {
           <ul key={index} className="list-disc space-y-3 pl-5 text-fg marker:text-accent">
             {block.items.map((item) => (
               <li key={item}>
-                <RichText text={item} />
+                <RichText text={item} boldLabels />
               </li>
             ))}
           </ul>

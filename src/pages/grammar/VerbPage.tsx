@@ -45,7 +45,7 @@ function Verb({ verb }: { verb: VerbInfo }) {
   return (
     <article className="space-y-10">
       <div>
-        <PageHeader title={verb.infinitive} subtitle={verb.meaning} back={{ to: '/grammar/verbs', label: 'Top 50 irregular verbs' }} />
+        <PageHeader title={verb.infinitive} titleLang={language.code} subtitle={verb.meaning} back={{ to: '/grammar/verbs', label: 'Top 50 irregular verbs' }} />
         <div className={`${surface} flex flex-wrap items-center gap-x-8 gap-y-3 p-4`}>
           <dl className="flex min-w-0 flex-1 flex-wrap gap-x-8 gap-y-3">
             <Fact term="Group">{verb.group}</Fact>
@@ -60,6 +60,10 @@ function Verb({ verb }: { verb: VerbInfo }) {
           </dl>
           <SpeakButton text={verb.infinitive} size="lg" />
         </div>
+        <p className="mt-3 text-sm text-fg-muted">
+          <span className="text-accent underline decoration-dotted decoration-2 underline-offset-4">Gold, underlined</span> forms are
+          irregular.
+        </p>
       </div>
 
       <Section title="The top 4">{tables(top4)}</Section>

@@ -12,6 +12,7 @@ import QuizResults from '../../components/quiz/QuizResults.tsx'
 import QuizRunner from '../../components/quiz/QuizRunner.tsx'
 import { buttonPrimary, buttonSecondary } from '../../components/ui.ts'
 import { conjugationPractice, type ConjugationQuiz } from '../../lib/grammar/practice.ts'
+import { focusPageHeading } from '../../lib/keyboard.ts'
 import type { TenseInfo } from '../../lib/grammar/types.ts'
 import { useGrammar } from '../../lib/grammar/useGrammar.ts'
 import { verbsById } from '../../lib/grammar/verbPage.ts'
@@ -36,6 +37,7 @@ type Run = ConjugationQuiz & { number: number }
 
 function Practice({ params }: { params: URLSearchParams }) {
   const pack = useGrammar()
+  const language = useLanguage()
   const { practice } = pack
   const [tenses, setTenses] = useState<readonly string[]>(() => {
     const asked = (params.get('tenses') ?? params.get('tense') ?? '').split(',')
@@ -70,7 +72,15 @@ function Practice({ params }: { params: URLSearchParams }) {
     return (
       <>
         <PageHeader title="Conjugation practice" subtitle={`${run.questions.length} questions`} compact />
-        <PracticeRun key={run.number} run={run} onAgain={start} onBack={() => setRun(null)} />
+        <PracticeRun
+          key={run.number}
+          run={run}
+          onAgain={start}
+          onBack={() => {
+            setRun(null)
+            focusPageHeading()
+          }}
+        />
       </>
     )
   }
@@ -84,7 +94,7 @@ function Practice({ params }: { params: URLSearchParams }) {
       {list.map((tense) => (
         <li key={tense.slug}>
           <button type="button" aria-pressed={tenses.includes(tense.slug)} onClick={() => toggle(tense.slug)} className={chipClass(tenses.includes(tense.slug))}>
-            <span>{tense.name}</span>
+            <span lang={language.code}>{tense.name}</span>
             {tense.tag !== 'everyday' && <TagPill tag={tense.tag} />}
           </button>
         </li>
@@ -170,7 +180,7 @@ function VerbSelect({ value, onChange }: { value: string; onChange: (id: string)
         value={value}
         onChange={(event) => onChange(event.target.value)}
         lang={language.code}
-        className="mt-1 block min-h-11 w-full max-w-sm rounded-xl border border-line bg-panel px-3 text-fg focus:border-accent/70 focus:outline-none"
+        className="mt-1 block min-h-11 w-full max-w-sm rounded-xl border border-line-strong bg-panel px-3 text-fg focus:border-accent focus:outline-none"
       >
         {sorted.map((verb) => (
           <option key={verb.id} value={verb.id}>

@@ -9,6 +9,8 @@ const TAGS: Record<TenseTag, { label: string; className: string }> = {
 export default function TagPill({ tag }: { tag: TenseTag }) {
   return (
     <span className={`inline-block shrink-0 rounded-full border px-2 py-0.5 text-xs font-medium ${TAGS[tag].className}`}>
+      {/* Next to a tense name in a button or link, screen readers would run the two together ("Passé simpleLiterary"). */}
+      <span className="sr-only">, </span>
       {TAGS[tag].label}
     </span>
   )

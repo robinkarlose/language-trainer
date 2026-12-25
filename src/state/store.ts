@@ -123,7 +123,7 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
       commit({ ...data, progress })
     },
 
-    /** Changes some settings. Bad values are corrected (for example opacity is kept within 0 to 30). */
+    /** Changes some settings. Bad values are corrected (for example opacity is kept within 0 to 15). */
     updateSettings(patch: Partial<Settings>) {
       commit({ ...data, settings: sanitizeSettings({ ...data.settings, ...patch }) })
     },

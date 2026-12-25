@@ -16,6 +16,7 @@ import Flashcards from '../components/study/Flashcards.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../components/ui.ts'
 import WordDetails from '../components/WordDetails.tsx'
 import WordName from '../components/WordName.tsx'
+import { focusPageHeading } from '../lib/keyboard.ts'
 import { generateRoundQuiz } from '../lib/quiz/generate.ts'
 import type { QuizSession } from '../lib/quiz/session.ts'
 import { parseSectionKey, sectionKey, sectionPath, sectionTitle, type SectionRef } from '../lib/sections.ts'
@@ -54,7 +55,16 @@ export default function StudyPage() {
     )
   }
   // A new key per round, so "Next 10" starts a fresh round.
-  return <StudyRound key={`${sectionKey(sectionRef)}:${round}`} sectionRef={sectionRef} onNextRound={() => setRound((value) => value + 1)} />
+  return (
+    <StudyRound
+      key={`${sectionKey(sectionRef)}:${round}`}
+      sectionRef={sectionRef}
+      onNextRound={() => {
+        setRound((value) => value + 1)
+        focusPageHeading()
+      }}
+    />
+  )
 }
 
 function StudyRound({ sectionRef, onNextRound }: { sectionRef: SectionRef; onNextRound: () => void }) {
@@ -146,6 +156,12 @@ function StudyRound({ sectionRef, onNextRound }: { sectionRef: SectionRef; onNex
 function StudyList({ words, onStart }: { words: readonly Word[]; onStart: () => void }) {
   return (
     <div className="mx-auto max-w-3xl">
+      {/* The list holds dozens of Tab stops: keyboard users can start from here (shown when focused). */}
+      <div className="sr-only focus-within:not-sr-only">
+        <button type="button" onClick={onStart} className={`${buttonPrimary} mb-4`}>
+          Start flashcards
+        </button>
+      </div>
       <p className="text-fg-muted">Read through the words at your own pace and listen to them. Then try them as flashcards.</p>
       <ol className="mt-6 space-y-4">
         {words.map((word, index) => (

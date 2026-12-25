@@ -13,6 +13,7 @@ import {
   selectDueItems,
   selectStats,
   selectTrickyItems,
+  unreadableKey,
 } from './storage.ts'
 import type { AppData } from './storage.ts'
 import { gradeProgress, knownProgress, newProgress } from './srs.ts'
@@ -65,6 +66,39 @@ describe('storage backend', () => {
     expect(importAppData(backend.getItem('k')!).ok).toBe(false)
   })
 
+  it('keeps a copy of saved data it cannot read, since the next save overwrites it', () => {
+    const backend = createMemoryBackend()
+    const storage = createStorage(backend, 'k')
+    backend.setItem('k', '{not json')
+    expect(storage.load()).toEqual(emptyAppData())
+    expect(backend.getItem(unreadableKey('k'))).toBe('{not json')
+    // The first copy is kept: a later unreadable save does not replace it.
+    const newer = JSON.stringify({ version: 99, progress: { a: item({}) } })
+    backend.setItem('k', newer)
+    expect(storage.load()).toEqual(emptyAppData())
+    expect(backend.getItem(unreadableKey('k'))).toBe('{not json')
+    // Data from a newer version of the app is copied too.
+    const fresh = createMemoryBackend()
+    fresh.setItem('k', newer)
+    expect(createStorage(fresh, 'k').load()).toEqual(emptyAppData())
+    expect(fresh.getItem(unreadableKey('k'))).toBe(newer)
+  })
+
+  it('makes no copy of data it can read, even with a damaged entry left out', () => {
+    const backend = createMemoryBackend()
+    const storage = createStorage(backend, 'k')
+    storage.load()
+    backend.setItem('k', JSON.stringify({ version: 1, progress: { a: item({}), b: 5 } }))
+    expect(Object.keys(storage.load().progress)).toEqual(['a'])
+    expect(backend.getItem(unreadableKey('k'))).toBeNull()
+  })
+
+  it('still loads when the copy cannot be saved', () => {
+    const backend = { ...createMemoryBackend(), setItem: () => { throw new Error('quota') } }
+    const storage = createStorage({ ...backend, getItem: (key) => (key === 'k' ? '{not json' : null) }, 'k')
+    expect(storage.load()).toEqual(emptyAppData())
+  })
+
   it('reports a failed save instead of throwing', () => {
     const full = { ...createMemoryBackend(), setItem: () => { throw new Error('quota') } }
     expect(createStorage(full).save(emptyAppData())).toBe(false)
@@ -83,17 +117,26 @@ describe('settings', () => {
       backgroundOpacity: 10,
       backgroundsEnabled: true,
       flashcardDirection: 'word-first',
+      keyboardShortcuts: true,
     })
   })
 
   it('clamps and repairs bad values', () => {
-    const s = sanitizeSettings({ language: 'xx', backgroundOpacity: 99, reviewCap: -4, flashcardDirection: 'x', audioAutoplay: 'yes' })
+    const s = sanitizeSettings({ language: 'xx', backgroundOpacity: 99, reviewCap: -4, flashcardDirection: 'x', audioAutoplay: 'yes', keyboardShortcuts: 0 })
     expect(s.language).toBe('fr')
-    expect(s.backgroundOpacity).toBe(30)
+    expect(s.backgroundOpacity).toBe(15)
+    expect(s.keyboardShortcuts).toBe(true)
     expect(s.reviewCap).toBe(1)
     expect(s.flashcardDirection).toBe('word-first')
     expect(s.audioAutoplay).toBe(true)
     expect(sanitizeSettings(null)).toEqual(DEFAULT_SETTINGS)
+  })
+
+  it('caps the photo at 15% (a stronger photo saved before stays readable) and keeps shortcuts off when turned off', () => {
+    expect(sanitizeSettings({ backgroundOpacity: 20 }).backgroundOpacity).toBe(15)
+    expect(sanitizeSettings({ backgroundOpacity: 15 }).backgroundOpacity).toBe(15)
+    expect(sanitizeSettings({ backgroundOpacity: 12 }).backgroundOpacity).toBe(12)
+    expect(sanitizeSettings({ keyboardShortcuts: false }).keyboardShortcuts).toBe(false)
   })
 })
 
@@ -193,7 +236,7 @@ describe('streak', () => {
 })
 
 describe('stats', () => {
-  it('summarises learned, mastered, known and today numbers', () => {
+  it('summarises learned (known words included), mastered, known and today numbers', () => {
     const data: AppData = {
       ...dataWith({
         a: item({ status: 'learning' }),
@@ -204,7 +247,7 @@ describe('stats', () => {
       activity: { [TODAY]: { newWords: 4, reviews: 12 } },
     }
     expect(selectStats(data, TODAY)).toEqual({
-      wordsLearned: 2,
+      wordsLearned: 3,
       mastered: 1,
       known: 1,
       streak: 1,

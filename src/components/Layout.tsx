@@ -1,7 +1,8 @@
-import { Suspense, useState } from 'react'
-import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
+import { Suspense, useEffect, useRef, useState } from 'react'
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router'
 import { APP_NAME } from '../lib/app.ts'
 import { photoOfTheDay, photoUrl, useBackgroundPhotos, type BackgroundPhoto } from '../lib/backgrounds.ts'
+import { focusPageHeading } from '../lib/keyboard.ts'
 import { store, useLanguage, useSettings } from '../state/index.ts'
 import Loading from './Loading.tsx'
 
@@ -19,6 +20,16 @@ export default function Layout() {
   const hasGrammar = language.loadGrammar !== undefined
   const navItems = NAV_ITEMS.filter((item) => item.to !== '/grammar' || hasGrammar)
 
+  // A new page takes the focus to its heading, as a page load would put a screen reader at the
+  // top; otherwise the focus is lost with the link that was followed. Not on the first load.
+  const { pathname } = useLocation()
+  const shownPath = useRef(pathname)
+  useEffect(() => {
+    if (shownPath.current === pathname) return
+    shownPath.current = pathname
+    return focusPageHeading()
+  }, [pathname])
+
   return (
     <div className="relative isolate flex min-h-dvh flex-col">
       {/* Atmospheric background: today's photo, very faint (spec 8.1), under a soft glow. */}
@@ -29,8 +40,9 @@ export default function Layout() {
       />
 
       <header className="sticky top-0 z-10 border-b border-line/70 bg-canvas/85 backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-3 px-4">
-          <Link to="/" className="font-display text-lg tracking-wide text-fg sm:text-xl">
+        {/* One row down to 320px wide; it wraps rather than scroll sideways with larger text. */}
+        <div className="mx-auto flex min-h-14 max-w-5xl flex-wrap items-center justify-between gap-x-2 px-4 py-1 sm:gap-x-3">
+          <Link to="/" className="font-display text-base tracking-wide text-fg min-[360px]:text-lg sm:text-xl">
             {APP_NAME}
           </Link>
           <nav aria-label="Main">
@@ -42,7 +54,7 @@ export default function Layout() {
                     to={item.to}
                     end={item.end}
                     className={({ isActive }) =>
-                      `inline-flex min-h-11 items-center rounded-lg px-2.5 text-sm font-medium transition-colors sm:px-3 ${
+                      `inline-flex min-h-11 items-center rounded-lg px-1 text-sm font-medium transition-colors min-[360px]:px-2 sm:px-3 ${
                         isActive ? 'text-accent' : 'text-fg-muted hover:text-fg'
                       }`
                     }

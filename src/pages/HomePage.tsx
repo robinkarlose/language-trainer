@@ -37,7 +37,7 @@ export default function HomePage() {
         <p lang={language.code} className="font-display text-lg text-accent italic">
           {language.greeting}
         </p>
-        <h1 className="mt-1 max-w-3xl font-display text-4xl leading-tight text-fg sm:text-5xl">
+        <h1 tabIndex={-1} className="mt-1 max-w-3xl font-display text-4xl leading-tight text-fg sm:text-5xl">
           The {wordCount} most useful {language.name} words
         </h1>
         <p className="mt-4 max-w-2xl text-fg-muted">

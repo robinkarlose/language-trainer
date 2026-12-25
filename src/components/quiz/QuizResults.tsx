@@ -1,9 +1,10 @@
 /*
   The end of a quiz (spec section 5, step 4): the first-try score and the words that were missed,
   each of which opens to be studied again, then the missed conjugations and grammar items.
-  The caller passes the buttons (Next 10, Back...).
+  The caller passes the buttons (Next 10, Back...). The score takes the focus, since the last
+  question and its Continue button are gone.
 */
-import { useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { MissedConjugation, MissedGrammar } from '../../lib/grammar/types.ts'
 import { firstTryScore, missedWordIds, type QuizSession } from '../../lib/quiz/session.ts'
@@ -35,6 +36,8 @@ function verdict(share: number): string {
 export default function QuizResults({ session, wordsById, conjugations, grammar, children }: QuizResultsProps) {
   const language = useLanguage()
   const [openId, setOpenId] = useState<string | null>(null)
+  const scoreRef = useRef<HTMLDivElement>(null)
+  useEffect(() => scoreRef.current?.focus(), [])
   const score = firstTryScore(session)
   const total = session.total
   const missedIds = missedWordIds(session)
@@ -51,7 +54,7 @@ export default function QuizResults({ session, wordsById, conjugations, grammar,
 
   return (
     <div className="mx-auto max-w-2xl space-y-8">
-      <div className={`${surface} p-6 text-center sm:p-8`}>
+      <div ref={scoreRef} tabIndex={-1} className={`${surface} p-6 text-center sm:p-8`}>
         <p className="text-xs font-semibold tracking-widest text-accent uppercase">Results</p>
         <p className="mt-3 font-display text-5xl text-fg tabular-nums">
           {score} <span className="text-fg-muted">/ {total}</span>
@@ -74,7 +77,7 @@ export default function QuizResults({ session, wordsById, conjugations, grammar,
                       type="button"
                       onClick={() => setOpenId(isOpen ? null : word.id)}
                       aria-expanded={isOpen}
-                      className="min-w-0 flex-1 cursor-pointer py-3 text-left"
+                      className="min-w-0 flex-1 cursor-pointer rounded-lg py-3 text-left focus-visible:-outline-offset-2"
                     >
                       <WordName word={word} className="text-lg text-fg" />
                       <span className="block truncate text-sm text-fg-muted">{word.meanings[0]}</span>
@@ -101,7 +104,7 @@ export default function QuizResults({ session, wordsById, conjugations, grammar,
           <ul className="mt-3 divide-y divide-line/70 overflow-hidden rounded-2xl border border-line bg-panel/70">
             {missedForms.map((entry) => (
               <li key={entry.id} className="flex items-center gap-1 pr-1 pl-4">
-                <Link to={entry.to} className="min-w-0 flex-1 py-3">
+                <Link to={entry.to} className="min-w-0 flex-1 rounded-lg py-3 focus-visible:-outline-offset-2">
                   <span lang={language.code} className="block text-lg text-fg">
                     {entry.form}
                   </span>
@@ -124,7 +127,7 @@ export default function QuizResults({ session, wordsById, conjugations, grammar,
           <ul className="mt-3 divide-y divide-line/70 overflow-hidden rounded-2xl border border-line bg-panel/70">
             {missedGrammar.map((entry) => (
               <li key={entry.id}>
-                <Link to={entry.to} className="block px-4 py-3">
+                <Link to={entry.to} className="block px-4 py-3 focus-visible:-outline-offset-2">
                   <span lang={language.code} className="block text-lg text-fg">
                     {entry.text}
                   </span>

@@ -17,7 +17,7 @@ npm run dev   # then open http://localhost:5173
 - `npm run preview`: serve the built site locally
 - `npm run lint`: check the code with oxlint
 - `npm test`: run the unit tests
-- `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, the Learnt toggle, a review, the grammar menu, conjugation tables, a lesson's quick practice, a conjugation practice quiz, a "tense in context" session, grammar questions in the daily review and the phone layout, with no console errors allowed. Screenshots go to your temp folder. Add `-- --all` to also follow every link in the app (every tense, verb, topic, lesson and drill page) on a phone and a desktop, which takes several minutes; `-- http://localhost:4173/ --smoke` checks a built site (`npm run preview`).
+- `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, the Learnt toggle, a review, the grammar menu, conjugation tables, a lesson's quick practice, a conjugation practice quiz, a "tense in context" session, grammar questions in the daily review, the phone layout and the keyboard (the focus after answers, grades and new pages, the hidden side of a flashcard, Space on a grade button, the shortcuts turned off, no sideways scrolling at 320px), with no console errors allowed. Screenshots go to your temp folder. Add `-- --all` to also follow every link in the app (every tense, verb, topic, lesson and drill page) on a phone and a desktop, which takes several minutes; `-- http://localhost:4173/ --smoke` checks a built site (`npm run preview`).
 - `npm run validate:words`: checks the finished word files (spec section 3.3)
 - `npm run fetch:backgrounds`: downloads the background photos from Wikimedia Commons and writes their credits
 - `npm run check:grammar` / `npm run build:grammar`: check the grammar topic files, then merge them into the file the app loads
@@ -49,7 +49,7 @@ The plan is in [GRAMMAR SPEC.md](GRAMMAR%20SPEC.md). It adds, under `/#/grammar`
 - `src/languages/`: one file per language (`fr.ts`): its articles, special letters, voice and word sources. Everything else is language-neutral.
 - `src/languages/fr/grammar/`: the French grammar: verbs, conjugation rules, tense, group and guide content, the topic and drill outlines, the answer and drill checkers, and `index.ts`, which hands it to the screens as a `GrammarPack`
 - `src/pages/grammar/`, `src/components/grammar/`, `src/lib/grammar/`: the grammar screens and their language-neutral logic (`types.ts` is the contract between them and a language's grammar)
-- `src/lib/`: app logic: sections and levels, spaced repetition, saved progress, answer checking and the quiz engine
+- `src/lib/`: app logic: sections and levels, spaced repetition, saved progress, answer checking and the quiz engine. Saved progress that cannot be read (damaged, or from a newer version of the app) is copied to the `language-trainer:unreadable` key in the browser's storage before anything overwrites it.
 - `src/state/`: the progress store and the React hooks that read it
 - `src/index.css`: the dark theme's colours and fonts
 - `scripts/fr/`: the French word-list builder and the batch tools for meanings and examples

@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from 'react'
+import { useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router'
 import PageHeader from '../components/PageHeader.tsx'
 import ProgressBar, { ProgressLegend } from '../components/ProgressBar.tsx'
@@ -16,6 +16,9 @@ import {
 } from '../lib/sections.ts'
 import { useDueCount, useLanguage, useStatusCounts, useWordList } from '../state/index.ts'
 import NotFoundPage from './NotFoundPage.tsx'
+
+const TABS = ['words', 'phrases'] as const
+type Tab = (typeof TABS)[number]
 
 type SectionPageProps = {
   /** "rank" for a General section (/general/3), "level" for a CEFR level (/levels/b1). */
@@ -45,8 +48,12 @@ function Section({ sectionRef }: { sectionRef: SectionRef }) {
   const ids = list.idsOf(sectionRef)
   const counts = useStatusCounts(ids)
   const due = useDueCount(ids)
-  const [tab, setTab] = useState<'words' | 'phrases'>('words')
+  const [tab, setTab] = useState<Tab>('words')
   const [mode, setMode] = useState<'browse' | 'select' | 'sort'>('browse')
+  // Back from quick sort, its button takes the focus again.
+  const [fromSort, setFromSort] = useState(false)
+  const tabsId = useId()
+  const tabRefs = useRef<Partial<Record<Tab, HTMLButtonElement | null>>>({})
   const phraseCount = useMemo(() => words.reduce((sum, word) => sum + word.collocations.length, 0), [words])
   const key = sectionKey(sectionRef)
 
@@ -62,6 +69,25 @@ function Section({ sectionRef }: { sectionRef: SectionRef }) {
           subtitle: `${LEVEL_NAMES[sectionRef.level]}. ${words.length.toLocaleString('en')} words at this CEFR level, most common first.`,
           back: { to: '/levels', label: 'Official levels' },
         }
+
+  function selectTab(name: Tab) {
+    setTab(name)
+    setFromSort(false)
+  }
+
+  function onTabKey(event: KeyboardEvent) {
+    const index = TABS.indexOf(tab)
+    const next =
+      event.key === 'ArrowRight' ? TABS[(index + 1) % TABS.length]
+      : event.key === 'ArrowLeft' ? TABS[(index + TABS.length - 1) % TABS.length]
+      : event.key === 'Home' ? TABS[0]
+      : event.key === 'End' ? TABS[TABS.length - 1]
+      : undefined
+    if (!next) return
+    event.preventDefault()
+    selectTab(next)
+    tabRefs.current[next]?.focus()
+  }
 
   return (
     <>
@@ -95,26 +121,43 @@ function Section({ sectionRef }: { sectionRef: SectionRef }) {
             </Link>
           </div>
 
-          <div role="tablist" aria-label="Section contents" className="mt-10 flex gap-1 border-b border-line">
-            <Tab selected={tab === 'words'} onSelect={() => setTab('words')}>
-              Words <span className="text-fg-muted tabular-nums">{words.length}</span>
-            </Tab>
-            <Tab selected={tab === 'phrases'} onSelect={() => setTab('phrases')}>
-              Phrases <span className="text-fg-muted tabular-nums">{phraseCount}</span>
-            </Tab>
+          {/* Tabs as screen readers expect them: Left and Right (Home, End) move between them. */}
+          <div role="tablist" aria-label="Section contents" onKeyDown={onTabKey} className="mt-10 flex gap-1 border-b border-line">
+            {TABS.map((name) => (
+              <TabButton
+                key={name}
+                ref={(element) => {
+                  tabRefs.current[name] = element
+                }}
+                id={`${tabsId}-${name}`}
+                panelId={`${tabsId}-panel`}
+                selected={tab === name}
+                onSelect={() => selectTab(name)}
+              >
+                {name === 'words' ? 'Words' : 'Phrases'}{' '}
+                <span className="text-fg-muted tabular-nums">{name === 'words' ? words.length : phraseCount}</span>
+              </TabButton>
+            ))}
           </div>
 
-          <div role="tabpanel" className="mt-5">
+          <div role="tabpanel" id={`${tabsId}-panel`} aria-labelledby={`${tabsId}-${tab}`} className="mt-5">
             {tab === 'phrases' ? (
               <PhraseList words={words} />
             ) : mode === 'sort' ? (
-              <QuickSort words={words} onDone={() => setMode('browse')} />
+              <QuickSort
+                words={words}
+                onDone={() => {
+                  setMode('browse')
+                  setFromSort(true)
+                }}
+              />
             ) : (
               <WordTable
                 words={words}
                 selecting={mode === 'select'}
                 onSelectingChange={(selecting) => setMode(selecting ? 'select' : 'browse')}
                 onQuickSort={() => setMode('sort')}
+                focusQuickSort={fromSort}
               />
             )}
           </div>
@@ -124,12 +167,26 @@ function Section({ sectionRef }: { sectionRef: SectionRef }) {
   )
 }
 
-function Tab({ selected, onSelect, children }: { selected: boolean; onSelect: () => void; children: ReactNode }) {
+type TabButtonProps = {
+  ref: (element: HTMLButtonElement | null) => void
+  id: string
+  panelId: string
+  selected: boolean
+  onSelect: () => void
+  children: ReactNode
+}
+
+/** Only the selected tab is a Tab stop; the arrows reach the other. */
+function TabButton({ ref, id, panelId, selected, onSelect, children }: TabButtonProps) {
   return (
     <button
+      ref={ref}
       type="button"
       role="tab"
+      id={id}
       aria-selected={selected}
+      aria-controls={panelId}
+      tabIndex={selected ? 0 : -1}
       onClick={onSelect}
       className={`-mb-px inline-flex min-h-11 cursor-pointer items-center gap-2 border-b-2 px-4 font-medium transition-colors ${
         selected ? 'border-accent text-fg' : 'border-transparent text-fg-muted hover:text-fg'

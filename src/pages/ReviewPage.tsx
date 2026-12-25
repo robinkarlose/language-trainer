@@ -25,6 +25,7 @@ import { isConjugationId, isGrammarItemId } from '../languages/codes.ts'
 import type { LanguagePack } from '../languages/index.ts'
 import { grammarReview, indexGrammarItems, orphanedIds } from '../lib/grammar/items.ts'
 import { loadGrammarPack } from '../lib/grammar/load.ts'
+import { focusPageHeading } from '../lib/keyboard.ts'
 import { conjugationReview } from '../lib/grammar/practice.ts'
 import { useGrammarContent, type GrammarContent } from '../lib/grammar/useGrammar.ts'
 import { generateReviewQuiz } from '../lib/quiz/generate.ts'
@@ -87,7 +88,14 @@ export default function ReviewPage() {
       <>
         <PageHeader title={title} subtitle={run.practice ? 'Drill · practice' : countLabel(run.ids.length, run.conjugationIds.length, run.grammarIds.length)} back={back} compact />
         <Suspense fallback={<Loading label="Loading the grammar…" />}>
-          <ReviewRun key={run.number} run={run} onBack={() => setRun(null)} />
+          <ReviewRun
+            key={run.number}
+            run={run}
+            onBack={() => {
+              setRun(null)
+              focusPageHeading()
+            }}
+          />
         </Suspense>
       </>
     )

@@ -23,7 +23,7 @@ export default function GroupPage() {
     <ul className="space-y-2 text-sm text-fg-muted">
       {group.notes.map((note) => (
         <li key={note}>
-          <RichText text={note} />
+          <RichText text={note} boldLabels />
         </li>
       ))}
     </ul>
@@ -36,7 +36,7 @@ export default function GroupPage() {
         <div className="max-w-3xl space-y-3 text-fg">
           {group.intro.map((paragraph) => (
             <p key={paragraph}>
-              <RichText text={paragraph} />
+              <RichText text={paragraph} boldLabels />
             </p>
           ))}
         </div>

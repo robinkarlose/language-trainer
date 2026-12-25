@@ -12,6 +12,7 @@ import { buttonPrimary, buttonSecondary, surface } from '../../components/ui.ts'
 import { drillItemId } from '../../languages/codes.ts'
 import { drillCounts, drillSession } from '../../lib/grammar/drills.ts'
 import type { DrillSet, MissedGrammar } from '../../lib/grammar/types.ts'
+import { focusPageHeading } from '../../lib/keyboard.ts'
 import { useDrills, useGrammar } from '../../lib/grammar/useGrammar.ts'
 import type { QuizSession } from '../../lib/quiz/session.ts'
 import type { Question } from '../../lib/quiz/types.ts'
@@ -70,7 +71,15 @@ function Drill({ set }: { set: DrillSet }) {
     return (
       <>
         <PageHeader title={set.title} subtitle={`${run.questions.length} sentences`} back={BACK} compact />
-        <DrillRun key={run.number} run={run} onAgain={start} onBack={() => setRun(null)} />
+        <DrillRun
+          key={run.number}
+          run={run}
+          onAgain={start}
+          onBack={() => {
+            setRun(null)
+            focusPageHeading()
+          }}
+        />
       </>
     )
   }

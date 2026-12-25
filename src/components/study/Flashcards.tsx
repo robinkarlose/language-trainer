@@ -2,9 +2,12 @@
   Flashcards (spec section 5, step 2): one word at a time. Tap the card or press Space to flip,
   then grade it Again / Hard / Good / Easy (keys 1 to 4), which feeds the spaced repetition.
   Again puts the card back at the end of the pile. The direction (word first or English first)
-  is a setting, switched from here too.
+  is a setting, switched from here too. Space and the number keys are shortcuts, which can be
+  turned off in Settings; Enter turns a new card over.
+  The side that shows takes the focus, so a screen reader reads it; the hidden side is inert.
 */
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { isTextField, onControl, withModifier } from '../../lib/keyboard.ts'
 import { speak } from '../../lib/speech.ts'
 import type { Grade, Word } from '../../lib/types.ts'
 import { POS_NAMES, spokenText } from '../../lib/words.ts'
@@ -23,11 +26,13 @@ const GRADES: { grade: Grade; label: string; hint: string; style: string }[] = [
 
 export default function Flashcards({ words, onDone }: { words: readonly Word[]; onDone: () => void }) {
   const language = useLanguage()
-  const { flashcardDirection: direction, audioAutoplay } = useSettings()
+  const { flashcardDirection: direction, audioAutoplay, keyboardShortcuts } = useSettings()
   const byId = useMemo(() => new Map(words.map((word) => [word.id, word])), [words])
   const [queue, setQueue] = useState<string[]>(() => words.map((word) => word.id))
   const [flipped, setFlipped] = useState(false)
   const [finished, setFinished] = useState(0)
+  const frontRef = useRef<HTMLDivElement>(null)
+  const backRef = useRef<HTMLDivElement>(null)
   const word = byId.get(queue[0])
   const wordFirst = direction === 'word-first'
 
@@ -36,6 +41,11 @@ export default function Flashcards({ words, onDone }: { words: readonly Word[]; 
     if (!word || !audioAutoplay) return
     if (wordFirst ? !flipped : flipped) speak(spokenText(word), language.speechLang)
   }, [word, flipped, wordFirst, audioAutoplay, language])
+
+  // The side that shows takes the focus (the button that turned the card, or the grade, is gone).
+  useEffect(() => {
+    ;(flipped ? backRef : frontRef).current?.focus({ preventScroll: true })
+  }, [word, flipped])
 
   function grade(value: Grade) {
     if (!word || !flipped) return
@@ -49,15 +59,16 @@ export default function Flashcards({ words, onDone }: { words: readonly Word[]; 
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
-      if (event.metaKey || event.ctrlKey || event.altKey || event.target instanceof HTMLInputElement) return
-      if (event.key === ' ' || (event.key === 'Enter' && !flipped)) {
-        if (event.target instanceof HTMLButtonElement && event.key === 'Enter') return
+      if (withModifier(event) || isTextField(event.target)) return
+      if ((event.key === ' ' && keyboardShortcuts) || (event.key === 'Enter' && !flipped)) {
+        // A focused button or link uses the key itself: Space on "Good" grades.
+        if (onControl(event)) return
         event.preventDefault()
         setFlipped((value) => !value)
         return
       }
       const index = Number(event.key) - 1
-      if (flipped && Number.isInteger(index) && index >= 0 && index < GRADES.length) {
+      if (keyboardShortcuts && flipped && Number.isInteger(index) && index >= 0 && index < GRADES.length) {
         event.preventDefault()
         grade(GRADES[index].grade)
       }
@@ -105,11 +116,23 @@ export default function Flashcards({ words, onDone }: { words: readonly Word[]; 
           className={`flip-card-inner cursor-pointer ${flipped ? 'is-flipped' : ''}`}
           onClick={() => setFlipped((value) => !value)}
         >
-          <div className="flip-face flex min-h-72 flex-col items-center justify-center rounded-2xl border border-line bg-panel p-6 sm:p-10" aria-hidden={flipped}>
+          <div
+            ref={frontRef}
+            tabIndex={-1}
+            aria-hidden={flipped}
+            inert={flipped}
+            className="flip-face flex min-h-72 flex-col items-center justify-center rounded-2xl border border-line bg-panel p-6 sm:p-10"
+          >
             {wordFirst ? wordSide : meaningSide}
-            <p className="mt-8 text-sm text-fg-muted">Tap the card or press Space to turn it over</p>
+            <p className="mt-8 text-sm text-fg-muted">{keyboardShortcuts ? 'Tap the card or press Space to turn it over' : 'Tap the card to turn it over'}</p>
           </div>
-          <div className="flip-face flip-back rounded-2xl border border-line bg-panel-raised p-6 sm:p-8" aria-hidden={!flipped}>
+          <div
+            ref={backRef}
+            tabIndex={-1}
+            aria-hidden={!flipped}
+            inert={!flipped}
+            className="flip-face flip-back rounded-2xl border border-line bg-panel-raised p-6 sm:p-8"
+          >
             {wordFirst ? (
               <>
                 <div className="flex items-center gap-1">
@@ -148,7 +171,7 @@ export default function Flashcards({ words, onDone }: { words: readonly Word[]; 
                 className={`flex min-h-14 cursor-pointer flex-col items-center justify-center rounded-xl border bg-panel px-3 py-2 transition-colors ${item.style}`}
               >
                 <span className="font-medium text-fg">
-                  <span className="mr-1.5 hidden text-xs text-fg-muted sm:inline">{index + 1}</span>
+                  {keyboardShortcuts && <span className="mr-1.5 hidden text-xs text-fg-muted sm:inline">{index + 1}</span>}
                   {item.label}
                 </span>
                 <span className="text-xs text-fg-muted">{item.hint}</span>

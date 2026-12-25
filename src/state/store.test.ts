@@ -60,7 +60,7 @@ describe('store', () => {
     store.recordNewWordsLearned(0)
     expect(store.getSnapshot().activity['2025-03-10']?.newWords).toBe(10)
     store.updateSettings({ backgroundOpacity: 80, dailyNewGoal: 15 })
-    expect(store.getSnapshot().settings).toMatchObject({ backgroundOpacity: 30, dailyNewGoal: 15 })
+    expect(store.getSnapshot().settings).toMatchObject({ backgroundOpacity: 15, dailyNewGoal: 15 })
   })
 
   it('exports and imports, and a bad import changes nothing', () => {

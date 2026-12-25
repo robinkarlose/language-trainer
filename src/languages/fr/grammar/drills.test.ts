@@ -58,6 +58,15 @@ describe('drill sets', () => {
     expect(problemsWith(change).join('\n')).toMatch(message)
   })
 
+  it('knows an aspirated h takes no apostrophe (je hurle), and a silent h does (j’habite)', () => {
+    const hurler = { sentence: 'Je _____ (hurler) de joie.', verb: 'hurler', person: 'je', tense: 'present', others: ['imparfait'] }
+    expect(problemsWith(hurler)).toEqual([])
+    expect(problemsWith({ ...hurler, sentence: 'J’_____ (hurler) de joie.' }).join('\n')).toMatch(/vowel or a silent h/)
+    const habiter = { sentence: 'J’_____ (habiter) à Lyon.', verb: 'habiter', person: 'je', tense: 'present', others: ['imparfait'] }
+    expect(problemsWith(habiter)).toEqual([])
+    expect(problemsWith({ ...habiter, sentence: 'Je _____ (habiter) à Lyon.' }).join('\n')).toMatch(/apostrophe/)
+  })
+
   it('needs enough items and unique ids', () => {
     const set = read('passe-compose-imparfait')
     expect(checkDrillSet(set.slug, { ...set, items: set.items.slice(0, MIN_ITEMS - 1) }).problems.join()).toMatch(/at least/)

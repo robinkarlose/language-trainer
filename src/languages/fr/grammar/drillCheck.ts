@@ -5,7 +5,7 @@
 import type { DrillItem, DrillSet } from '../../../lib/grammar/types.ts'
 import { french } from '../../fr.ts'
 import { acceptedForms } from './check.ts'
-import { TENSE_SLUGS, isKnownVerb, isTenseSlug } from './conjugate.ts'
+import { TENSE_SLUGS, elides, isKnownVerb, isTenseSlug } from './conjugate.ts'
 import { DRILL_OUTLINE } from './drills.ts'
 import { DRILL_GAP, drillTarget } from './drillQuestions.ts'
 import { GUIDES } from './guides.ts'
@@ -21,7 +21,6 @@ const isObject = (value: unknown): value is Fields => typeof value === 'object' 
 const isText = (value: unknown): value is string => typeof value === 'string' && value.trim() !== ''
 
 const comparable = (text: string) => french.foldSpelling(text.toLowerCase())
-const startsWithVowel = (form: string) => /^[aàâeéèêiîoôuûh]/i.test(form) && !/^ha[ïi]/i.test(form)
 /** Tenses made with avoir or être and a participle. */
 const COMPOUND = new Set(TENSE_SLUGS.filter((slug) => /passe$|passe-|plus-que-parfait|futur-anterieur/.test(slug) && slug !== 'passe-simple' && slug !== 'passe-recent' && slug !== 'participe-passe'))
 
@@ -155,9 +154,10 @@ export function checkDrillSet(slug: string, value: unknown): DrillReport {
     // What stands around the gap must suit every choice.
     const before = item.sentence.slice(0, gap.index)
     const after = item.sentence.slice(gap.index + gap[0].length)
+    // The engine's rule for which forms take an elision (an aspirated h, as in "je hurle", takes none).
     if (/['’]$/.test(before)) {
-      if (!fitting.every(startsWithVowel)) error(where, `every choice must start with a vowel after "${before.slice(-3)}": ${fitting.join(', ')}`)
-    } else if (/(^|[\s-])(je|ne|le|la|de|me|te|se|que) $/i.test(before) && fitting.some(startsWithVowel)) {
+      if (!fitting.every(elides)) error(where, `every choice must start with a vowel or a silent h after "${before.slice(-3)}": ${fitting.join(', ')}`)
+    } else if (/(^|[\s-])(je|ne|le|la|de|me|te|se|que) $/i.test(before) && fitting.some(elides)) {
       error(where, `a choice starts with a vowel, so the word before the gap would need an apostrophe: ${fitting.join(', ')}`)
     }
     const spaced = fitting.some((form) => form.includes(' '))

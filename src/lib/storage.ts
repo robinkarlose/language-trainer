@@ -39,11 +39,16 @@ export type Settings = {
   conjugationReviewCap: number
   /** Most lesson questions and drill sentences in one Daily Review. 0 leaves them out. */
   grammarReviewCap: number
-  /** Background photo opacity in percent, 0 to 30. */
+  /** Background photo opacity in percent, 0 to 15 (above that, muted text loses its contrast). */
   backgroundOpacity: number
   backgroundsEnabled: boolean
   flashcardDirection: FlashcardDirection
+  /** Single-key shortcuts: 1 to 4 in quizzes and flashcards, arrows and letters in quick sort. */
+  keyboardShortcuts: boolean
 }
+
+/** The strongest background photo (percent). */
+export const MAX_BACKGROUND_OPACITY = 15
 
 export const DEFAULT_SETTINGS: Settings = {
   language: DEFAULT_LANGUAGE,
@@ -55,6 +60,7 @@ export const DEFAULT_SETTINGS: Settings = {
   backgroundOpacity: 10,
   backgroundsEnabled: true,
   flashcardDirection: 'word-first',
+  keyboardShortcuts: true,
 }
 
 /** What happened on one day; used for streaks and "today" numbers. */
@@ -114,13 +120,30 @@ export function getDefaultBackend(): KeyValueBackend {
 }
 
 export interface ProgressStorage {
-  /** Never throws: unreadable saved data gives empty data, and invalid entries are left out. */
+  /**
+   * Never throws: unreadable saved data gives empty data, and invalid entries are left out.
+   * Saved text that cannot be read at all (broken, or from a newer version of the app) is
+   * first copied to `<key>:unreadable`, since the next save overwrites it. An older copy
+   * there is kept.
+   */
   load(): AppData
   /** Returns false if saving failed (for example the storage is full). */
   save(data: AppData): boolean
 }
 
+/** Where a copy of unreadable saved data goes (see ProgressStorage.load). */
+export const unreadableKey = (key: string) => `${key}:unreadable`
+
 export function createStorage(backend: KeyValueBackend, key: string = STORAGE_KEY): ProgressStorage {
+  /** Keeps the first copy of saved text that could not be read. */
+  function keepCopy(text: string) {
+    try {
+      if (backend.getItem(unreadableKey(key)) === null) backend.setItem(unreadableKey(key), text)
+    } catch {
+      // The storage is full or blocked: nothing more can be done.
+    }
+  }
+
   return {
     load() {
       try {
@@ -128,7 +151,9 @@ export function createStorage(backend: KeyValueBackend, key: string = STORAGE_KE
         if (text === null) return emptyAppData()
         // One damaged entry must not cost the rest: the next save would overwrite it all.
         const result = parseAppData(text, { repair: true })
-        return result.ok ? result.data : emptyAppData()
+        if (result.ok) return result.data
+        keepCopy(text)
+        return emptyAppData()
       } catch {
         return emptyAppData()
       }
@@ -187,13 +212,14 @@ export function sanitizeSettings(value: unknown): Settings {
     reviewCap: clampInt(input.reviewCap, 1, 500, d.reviewCap),
     conjugationReviewCap: clampInt(input.conjugationReviewCap, 0, 500, d.conjugationReviewCap),
     grammarReviewCap: clampInt(input.grammarReviewCap, 0, 500, d.grammarReviewCap),
-    backgroundOpacity: clampInt(input.backgroundOpacity, 0, 30, d.backgroundOpacity),
+    backgroundOpacity: clampInt(input.backgroundOpacity, 0, MAX_BACKGROUND_OPACITY, d.backgroundOpacity),
     backgroundsEnabled:
       typeof input.backgroundsEnabled === 'boolean' ? input.backgroundsEnabled : d.backgroundsEnabled,
     flashcardDirection:
       input.flashcardDirection === 'word-first' || input.flashcardDirection === 'meaning-first'
         ? input.flashcardDirection
         : d.flashcardDirection,
+    keyboardShortcuts: typeof input.keyboardShortcuts === 'boolean' ? input.keyboardShortcuts : d.keyboardShortcuts,
   }
 }
 
@@ -365,9 +391,10 @@ export function currentStreak(activity: Record<DateString, DayActivity>, today: 
 }
 
 export type Stats = {
-  /** Words started: learning, review or mastered (not "known", not "new"). */
+  /** Words learned: started in study (learning, review, mastered) or marked as known. Not "new". */
   wordsLearned: number
   mastered: number
+  /** Of the words learned, those marked as known. */
   known: number
   streak: number
   reviewsToday: number
@@ -384,9 +411,9 @@ export function selectStats(data: AppData, today: DateString, language?: Languag
   let mastered = 0
   let known = 0
   for (const [id, progress] of savedEntries(data, language)) {
-    if (kindOfItem(id) !== 'word') continue
+    if (kindOfItem(id) !== 'word' || progress.status === 'new') continue
+    wordsLearned++
     if (progress.status === 'known') known++
-    else if (progress.status !== 'new') wordsLearned++
     if (progress.status === 'mastered') mastered++
   }
   const todayActivity = data.activity[today]
