@@ -74,16 +74,19 @@ export function useDrills(pack: GrammarPack): { sets: DrillSet[] | undefined; fa
 
 export type GrammarContent = { pack: GrammarPack; topics: GrammarTopic[]; sets: DrillSet[] }
 
+/** Content loaded before, by language: the review screen comes back after a review and shows it at once. */
+const loadedContent = new Map<string, GrammarContent>()
+
 /**
  * Everything grammar items are made from, for the Daily Review (which is outside the grammar
  * pages). Loaded only when `needed`.
  */
 export function useGrammarContent(needed: boolean): { content: GrammarContent | undefined; failed: boolean } {
   const language = useLanguage()
-  const [state, setState] = useState<{ content: GrammarContent | undefined; failed: boolean }>({
-    content: undefined,
+  const [state, setState] = useState<{ content: GrammarContent | undefined; failed: boolean }>(() => ({
+    content: loadedContent.get(language.code),
     failed: false,
-  })
+  }))
   useEffect(() => {
     const { loadGrammar } = language
     if (!needed || !loadGrammar) return
@@ -91,12 +94,15 @@ export function useGrammarContent(needed: boolean): { content: GrammarContent | 
     loadGrammarPack({ ...language, loadGrammar })
       .then(async (pack) => ({ pack, topics: await topicsOf(pack), sets: await drillsOf(pack) }))
       .then(
-        (content) => current && setState({ content, failed: false }),
+        (content) => {
+          loadedContent.set(language.code, content)
+          if (current) setState({ content, failed: false })
+        },
         () => current && setState({ content: undefined, failed: true }),
       )
     return () => {
       current = false
     }
   }, [language, needed])
-  return state
+  return needed ? state : { content: undefined, failed: false }
 }

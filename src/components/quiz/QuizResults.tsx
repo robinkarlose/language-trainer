@@ -8,17 +8,17 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { MissedConjugation, MissedGrammar } from '../../lib/grammar/types.ts'
 import { firstTryScore, missedWordIds, type QuizSession } from '../../lib/quiz/session.ts'
-import type { Word } from '../../lib/types.ts'
+import type { WordEntry } from '../../lib/types.ts'
 import { spokenText } from '../../lib/words.ts'
 import { useLanguage } from '../../state/index.ts'
 import SpeakButton from '../SpeakButton.tsx'
 import { surface } from '../ui.ts'
-import WordDetails from '../WordDetails.tsx'
+import { LazyWordDetails } from '../WordDetails.tsx'
 import WordName from '../WordName.tsx'
 
 type QuizResultsProps = {
   session: QuizSession
-  wordsById: ReadonlyMap<string, Word>
+  wordsById: ReadonlyMap<string, WordEntry>
   /** The quiz's conjugations by item id, to list the missed ones. */
   conjugations?: ReadonlyMap<string, MissedConjugation>
   /** The quiz's lesson questions and drill sentences by item id. */
@@ -86,7 +86,7 @@ export default function QuizResults({ session, wordsById, conjugations, grammar,
                   </div>
                   {isOpen && (
                     <div className="border-t border-line/50 px-4 pt-3 pb-5">
-                      <WordDetails word={word} />
+                      <LazyWordDetails word={word} />
                     </div>
                   )}
                 </li>

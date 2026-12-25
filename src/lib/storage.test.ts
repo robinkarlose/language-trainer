@@ -10,8 +10,10 @@ import {
   exportAppData,
   importAppData,
   sanitizeSettings,
+  parseAppData,
   selectDueItems,
   selectStats,
+  selectSummary,
   selectTrickyItems,
   unreadableKey,
 } from './storage.ts'
@@ -297,5 +299,49 @@ describe('export and import', () => {
   it('accepts a file without activity or settings', () => {
     const result = importAppData('{"version":1,"progress":{}}')
     expect(result).toEqual({ ok: true, data: emptyAppData() })
+  })
+})
+
+describe('summary', () => {
+  it('gives in one pass the same numbers as the separate selectors', () => {
+    const data: AppData = {
+      ...dataWith({
+        'fr:a': item({ due: '2025-03-01', lapses: 2 }),
+        'fr:b': item({ status: 'mastered', interval: 30, due: '2025-04-01', lapses: 1 }),
+        'fr:c': knownProgress(),
+        'fr:d': item({ due: TODAY }),
+        'fr:conj:aller:present': item({ due: '2025-03-02', lapses: 3 }),
+        'fr:lesson:t:l:k': item({ due: '2025-03-09' }),
+        'fr:drill:s:1': item({ due: '2025-03-11' }),
+        'de:e': item({ due: '2025-03-02', lapses: 5 }),
+      }),
+      activity: { [TODAY]: { newWords: 3, reviews: 7 }, '2025-03-09': { newWords: 0, reviews: 2 } },
+    }
+    for (const language of ['fr', undefined] as const) {
+      const summary = selectSummary(data, TODAY, language)
+      expect(summary.stats).toEqual(selectStats(data, TODAY, language))
+      for (const kind of ['word', 'conjugation', 'grammar'] as const) {
+        expect(summary.due[kind]).toBe(countDueItems(data, TODAY, { kind, language }))
+      }
+      expect(summary.tricky).toBe(selectTrickyItems(data, { language, limit: Infinity }).length)
+    }
+    expect(selectSummary(data, TODAY, 'fr')).toMatchObject({ due: { word: 2, conjugation: 1, grammar: 1 }, tricky: 2 })
+  })
+})
+
+describe('dates in saved data', () => {
+  const saved = (due: string) => JSON.stringify({ version: 1, progress: { a: item({ due }) } })
+
+  it('checks saved dates quickly: the shape only, which the app’s own dates always have', () => {
+    expect(parseAppData(saved('2025-03-10'), { repair: true, quickDates: true }).ok && 'kept').toBe('kept')
+    for (const bad of ['tomorrow', '2025-3-10', '2025-13-01', '2025-03-32']) {
+      const result = parseAppData(saved(bad), { repair: true, quickDates: true })
+      expect(result.ok && Object.keys(result.data.progress)).toEqual([])
+    }
+  })
+
+  it('checks the calendar on import: an impossible date is refused', () => {
+    expect(importAppData(saved('2025-02-30')).ok).toBe(false)
+    expect(importAppData(saved('2024-02-29')).ok).toBe(true)
   })
 })

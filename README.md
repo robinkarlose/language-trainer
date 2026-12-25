@@ -18,7 +18,7 @@ npm run dev   # then open http://localhost:5173
 - `npm run lint`: check the code with oxlint
 - `npm test`: run the unit tests
 - `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, the Learnt toggle, a review, the grammar menu, conjugation tables, a lesson's quick practice, a conjugation practice quiz, a "tense in context" session, grammar questions in the daily review, the phone layout and the keyboard (the focus after answers, grades and new pages, the hidden side of a flashcard, Space on a grade button, the shortcuts turned off, no sideways scrolling at 320px), with no console errors allowed. Screenshots go to your temp folder. Add `-- --all` to also follow every link in the app (every tense, verb, topic, lesson and drill page) on a phone and a desktop, which takes several minutes; `-- http://localhost:4173/ --smoke` checks a built site (`npm run preview`).
-- `npm run validate:words`: checks the finished word files (spec section 3.3)
+- `npm run validate:words`: checks the finished word files (spec section 3.3), and that the list and the details files fit together
 - `npm run fetch:backgrounds`: downloads the background photos from Wikimedia Commons and writes their credits
 - `npm run check:grammar` / `npm run build:grammar`: check the grammar topic files, then merge them into the file the app loads
 - `npm run check:drills` / `npm run build:drills`: the same for the "tense in context" sets
@@ -27,7 +27,7 @@ npm run dev   # then open http://localhost:5173
 
 1. `npm run build:wordlist:fr` ranks the words from Lexique and adds CEFR levels from FLELex: `data/fr/wordlist.raw.json`, with a report to check it in `data/fr/wordlist-check.md`.
 2. Meanings, an example sentence and common phrases are written in batches of 100 words, following the guide in `scripts/fr/ENRICH.md`, into `data/fr/enriched/batch-NNN.json`. `node scripts/fr/enrich.ts status` shows which batches are done, `input N` lists a batch's words and `check N` checks a batch.
-3. `node scripts/fr/enrich.ts merge` joins them into `public/data/fr/words.json`, the file the app loads (`merge --partial` while some batches are missing).
+3. `node scripts/fr/enrich.ts merge` joins them into the files the app loads, in `public/data/fr/words/` (`merge --partial` while some batches are missing): `list.json` has every word with what the lists, search and multiple choice need, and `details-1.json` to `details-10.json` have the examples, phrases and notes, 500 words each by rank. The app loads the list at once and a details file when one of its words is opened, studied or reviewed, so the word pages open several times faster on a phone. The layout is described in `src/lib/wordFiles.ts`.
 
 If you change the cleaning rules in `scripts/fr/rules.ts` (for example to drop a word or bring one back), rebuild the list with step 1, then `node scripts/fr/enrich.ts prune` deletes the entries of words that left the list and `node scripts/fr/enrich.ts todo` lists the words that still need an entry.
 
@@ -55,7 +55,7 @@ The plan is in [GRAMMAR SPEC.md](GRAMMAR%20SPEC.md). It adds, under `/#/grammar`
 - `scripts/fr/`: the French word-list builder and the batch tools for meanings and examples
 - `scripts/lib/`: the checks shared by the word scripts
 - `data/fr/`: the French word list, its sources, the report for checking it, the written batches, and the grammar topics and drill sets (`grammar/`, `drills/`)
-- `public/data/`: the word lists and grammar files the app loads; `public/images/backgrounds/`: the background photos and their credits
+- `public/data/`: the word files (`<code>/words/`) and grammar files the app loads; `public/images/backgrounds/`: the background photos and their credits
 
 Page addresses use `#` (for example `/#/levels/b1`), so the built site works on any static host without extra setup.
 
@@ -65,6 +65,6 @@ The app shows one language at a time (the `language` setting). Every word id sta
 
 1. Write `src/languages/de.ts`, a language pack like `fr.ts`: name, voice, greeting, articles (der/die/das), special letters (ä, ö, ü, ß) and sources.
 2. Add `'de'` to `LANGUAGE_CODES` in `src/languages/codes.ts` and register the pack in `src/languages/index.ts`.
-3. Write a word-list builder in `scripts/de/` that writes `data/de/`, with ids starting with `de:`.
+3. Write a word-list builder in `scripts/de/` that writes `data/de/`, with ids starting with `de:`, and whose merge writes the app's files to `public/data/de/words/` with `writeWordFiles` from `scripts/lib/word-files.ts` (`npm run validate:words` then checks them too).
 4. German also needs a neuter gender: add `'n'` to `Gender` in `src/lib/types.ts` and update the places that use `Gender`.
 5. Grammar is optional: a language pack without `loadGrammar` shows no Grammar link or card. To add it, give the pack a `loadGrammar` that lazily imports a `GrammarPack` (see `src/languages/fr/grammar/index.ts`).

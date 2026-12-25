@@ -1,7 +1,7 @@
-import { describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { isConjugationId, languageOfItem } from '../languages/codes.ts'
 import { DEFAULT_SETTINGS, countDueItems, createMemoryBackend, createStorage, selectDueItems, selectStats, selectTrickyItems } from '../lib/storage.ts'
-import { createStore } from './store.ts'
+import { browserSaveTiming, createStore, type SaveTiming } from './store.ts'
 
 function makeStore(today = { value: '2025-03-10' }) {
   const backend = createMemoryBackend()
@@ -145,5 +145,118 @@ describe('store: conjugations', () => {
     expect(store.importProgress(JSON.stringify(old)).ok).toBe(true)
     expect(store.getSnapshot().settings.conjugationReviewCap).toBe(DEFAULT_SETTINGS.conjugationReviewCap)
     expect(DEFAULT_SETTINGS.conjugationReviewCap).toBe(15)
+  })
+})
+
+/* Saves wait for the next frame and are batched; leaving the page saves at once. */
+describe('store: saving', () => {
+  /** A store whose saves run only when the test says so, counting the writes. */
+  function makeTimedStore() {
+    const backend = createMemoryBackend()
+    const writes = vi.spyOn(backend, 'setItem')
+    const waiting: (() => void)[] = []
+    const leaving: (() => void)[] = []
+    const timing: SaveTiming = { schedule: (save) => void waiting.push(save), onLeave: (flush) => void leaving.push(flush) }
+    const store = createStore(createStorage(backend, 'k'), () => '2025-03-10', timing)
+    const saved = () => createStorage(backend, 'k').load()
+    const runWaiting = () => waiting.splice(0).forEach((save) => save())
+    const leave = () => leaving.forEach((flush) => flush())
+    return { store, writes, waiting, saved, runWaiting, leave }
+  }
+
+  it('updates the screen at once but saves after, once for several changes, with the latest data', () => {
+    const { store, writes, waiting, saved, runWaiting } = makeTimedStore()
+    const listener = vi.fn()
+    store.subscribe(listener)
+    store.gradeItem('a', 'good')
+    store.markKnown(['b'])
+    store.updateSettings({ dailyNewGoal: 20 })
+    expect(listener).toHaveBeenCalledTimes(3)
+    expect(store.getSnapshot().progress.b?.status).toBe('known')
+    expect(writes).not.toHaveBeenCalled()
+    expect(waiting).toHaveLength(1) // one save for the three changes
+    runWaiting()
+    expect(writes).toHaveBeenCalledTimes(1)
+    expect(saved().progress.a?.interval).toBe(1)
+    expect(saved().progress.b?.status).toBe('known')
+    expect(saved().settings.dailyNewGoal).toBe(20)
+  })
+
+  it('schedules a new save for changes after a save', () => {
+    const { store, writes, waiting, saved, runWaiting } = makeTimedStore()
+    store.gradeItem('a', 'good')
+    runWaiting()
+    store.markKnown(['b'])
+    expect(waiting).toHaveLength(1)
+    runWaiting()
+    expect(writes).toHaveBeenCalledTimes(2)
+    expect(saved().progress.b?.status).toBe('known')
+  })
+
+  it('saves at once when the page is hidden or left, and only what is waiting', () => {
+    const { store, writes, saved, runWaiting, leave } = makeTimedStore()
+    leave() // nothing waiting: nothing written
+    expect(writes).not.toHaveBeenCalled()
+    store.gradeItem('a', 'good')
+    leave()
+    expect(writes).toHaveBeenCalledTimes(1)
+    expect(saved().progress.a?.interval).toBe(1)
+    runWaiting() // the save that was scheduled finds nothing left to do
+    leave()
+    expect(writes).toHaveBeenCalledTimes(1)
+  })
+
+  it('saveNow writes what is waiting', () => {
+    const { store, writes, saved } = makeTimedStore()
+    store.markKnown(['a'])
+    store.saveNow()
+    expect(writes).toHaveBeenCalledTimes(1)
+    expect(saved().progress.a?.status).toBe('known')
+  })
+})
+
+/* The browser timing, with stand-ins for the browser's frame, timer and page events. */
+describe('store: browser save timing', () => {
+  function fakeBrowser(visibilityState: 'visible' | 'hidden') {
+    const handlers = new Map<string, () => void>()
+    const frames: (() => void)[] = []
+    const fakeDocument = { visibilityState, addEventListener: (type: string, handler: () => void) => handlers.set(type, handler) }
+    vi.stubGlobal('document', fakeDocument)
+    vi.stubGlobal('window', { addEventListener: (type: string, handler: () => void) => handlers.set(type, handler) })
+    vi.stubGlobal('requestAnimationFrame', (callback: () => void) => frames.push(callback))
+    return { handlers, frames, fakeDocument }
+  }
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    vi.useRealTimers()
+  })
+
+  it('saves after the next frame, or in a moment when the page is hidden', () => {
+    vi.useFakeTimers()
+    const { frames } = fakeBrowser('visible')
+    const save = vi.fn()
+    browserSaveTiming.schedule(save)
+    vi.runAllTimers()
+    expect(save).not.toHaveBeenCalled() // waits for the frame
+    frames.splice(0).forEach((frame) => frame())
+    vi.runAllTimers()
+    expect(save).toHaveBeenCalledTimes(1)
+
+    fakeBrowser('hidden')
+    browserSaveTiming.schedule(save)
+    vi.runAllTimers()
+    expect(save).toHaveBeenCalledTimes(2)
+  })
+
+  it('flushes on pagehide, and when the page becomes hidden', () => {
+    const { handlers, fakeDocument } = fakeBrowser('visible')
+    const flush = vi.fn()
+    browserSaveTiming.onLeave(flush)
+    handlers.get('visibilitychange')?.() // still visible: nothing
+    expect(flush).not.toHaveBeenCalled()
+    fakeDocument.visibilityState = 'hidden'
+    handlers.get('visibilitychange')?.()
+    handlers.get('pagehide')?.()
+    expect(flush).toHaveBeenCalledTimes(2)
   })
 })

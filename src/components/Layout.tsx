@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-rou
 import { APP_NAME } from '../lib/app.ts'
 import { photoOfTheDay, photoUrl, useBackgroundPhotos, type BackgroundPhoto } from '../lib/backgrounds.ts'
 import { focusPageHeading } from '../lib/keyboard.ts'
+import { wordListLoad } from '../lib/wordList.ts'
 import { store, useLanguage, useSettings } from '../state/index.ts'
 import Loading from './Loading.tsx'
 
@@ -16,7 +17,8 @@ const NAV_ITEMS = [
 export default function Layout() {
   const language = useLanguage()
   const { backgroundsEnabled, backgroundOpacity } = useSettings()
-  const photo = photoOfTheDay(useBackgroundPhotos(), store.getToday())
+  const dataSettled = usePageDataSettled()
+  const photo = photoOfTheDay(useBackgroundPhotos(backgroundsEnabled && dataSettled), store.getToday())
   const hasGrammar = language.loadGrammar !== undefined
   const navItems = NAV_ITEMS.filter((item) => item.to !== '/grammar' || hasGrammar)
 
@@ -89,6 +91,25 @@ export default function Layout() {
   )
 }
 
+/**
+ * False until the word list has come, if the first page asked for it: the background photo,
+ * much bigger and only decoration, waits so that it does not slow the words down on a phone.
+ */
+function usePageDataSettled(): boolean {
+  const { code } = useLanguage()
+  const [settled, setSettled] = useState(false)
+  useEffect(() => {
+    // Effects run after the first render, when a page that needs the words has started loading them.
+    let current = true
+    const done = () => current && setSettled(true)
+    void (wordListLoad(code) ?? Promise.resolve()).then(done, done)
+    return () => {
+      current = false
+    }
+  }, [code])
+  return settled
+}
+
 /** The background photo. It fades in once loaded and stays put while scrolling. */
 function Backdrop({ photo, opacity }: { photo: BackgroundPhoto; opacity: number }) {
   const [loaded, setLoaded] = useState(false)
@@ -97,6 +118,8 @@ function Backdrop({ photo, opacity }: { photo: BackgroundPhoto; opacity: number 
       src={photoUrl(photo)}
       alt=""
       aria-hidden="true"
+      fetchPriority="low"
+      decoding="async"
       onLoad={() => setLoaded(true)}
       className="pointer-events-none fixed inset-0 -z-20 h-full w-full object-cover transition-opacity duration-1000"
       style={{ opacity: loaded ? opacity : 0 }}

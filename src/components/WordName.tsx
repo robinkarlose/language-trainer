@@ -1,4 +1,4 @@
-import type { Gender, Word } from '../lib/types.ts'
+import type { Gender, WordEntry } from '../lib/types.ts'
 import { GENDER_NAMES, spokenText } from '../lib/words.ts'
 import { useLanguage } from '../state/index.ts'
 
@@ -23,7 +23,7 @@ export function GenderTag({ gender, className = '' }: { gender?: Gender; classNa
 }
 
 /** A word as the learner sees it: "la maison" plus the gender tag for nouns ("l'arbre" + m). */
-export default function WordName({ word, className = '' }: { word: Word; className?: string }) {
+export default function WordName({ word, className = '' }: { word: WordEntry; className?: string }) {
   const language = useLanguage()
   return (
     <span className={`inline-flex flex-wrap items-center gap-x-2 gap-y-1 ${className}`}>

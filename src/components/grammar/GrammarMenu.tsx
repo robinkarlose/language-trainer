@@ -3,9 +3,11 @@
   It is rendered in the grammar pages, not the header, whose backdrop blur would trap it.
   showModal() gives Escape, the dimmed page and focus inside the panel. Closed without choosing
   another page, it gives the focus back to its button; a new page gives it to its heading (Layout).
+  Speed: a topic's lessons are drawn only while it is open, and the current page is found by
+  comparing each link with the address once (plain links, not NavLinks that each watch it).
 */
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { NavLink, useLocation } from 'react-router'
+import { Link, NavLink, useLocation } from 'react-router'
 import type { GrammarPack, TenseInfo } from '../../lib/grammar/types.ts'
 import { useTopics } from '../../lib/grammar/useGrammar.ts'
 import { useLanguage } from '../../state/index.ts'
@@ -89,23 +91,24 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
     close()
   }, [pathname])
 
-  const item = (to: string, label: ReactNode, extra?: ReactNode) => (
-    <li key={to}>
-      <NavLink
-        to={to}
-        end
-        onClick={() => follow(to)}
-        className={({ isActive }) =>
-          `flex min-h-11 items-center justify-between gap-2 rounded-lg px-3 py-1.5 transition-colors ${
-            isActive ? 'bg-panel-raised font-medium text-accent' : 'text-fg hover:bg-panel-raised'
-          }`
-        }
-      >
-        <span className="min-w-0">{label}</span>
-        {extra}
-      </NavLink>
-    </li>
-  )
+  const item: MenuItem = (to, label, extra) => {
+    const current = to === pathname
+    return (
+      <li key={to}>
+        <Link
+          to={to}
+          aria-current={current ? 'page' : undefined}
+          onClick={() => follow(to)}
+          className={`flex min-h-11 items-center justify-between gap-2 rounded-lg px-3 py-1.5 transition-colors ${
+            current ? 'bg-panel-raised font-medium text-accent' : 'text-fg hover:bg-panel-raised'
+          }`}
+        >
+          <span className="min-w-0">{label}</span>
+          {extra}
+        </Link>
+      </li>
+    )
+  }
   const tense = (info: TenseInfo) =>
     item(`/grammar/tenses/${info.slug}`, <span lang={language.code}>{info.name}</span>, <TagPill tag={info.tag} />)
 
@@ -168,17 +171,14 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
               const base = `/grammar/topics/${outline.slug}`
               if (lessons.length === 0) return item(base, outline.title)
               return (
-                <li key={outline.slug}>
-                  <details open={pathname === base || pathname.startsWith(`${base}/`)}>
-                    <summary className="flex min-h-11 cursor-pointer items-center rounded-lg px-3 py-1.5 hover:bg-panel-raised">
-                      {outline.title}
-                    </summary>
-                    <ul className="ml-3 border-l border-line pl-2">
-                      {item(base, 'All lessons')}
-                      {lessons.map((lesson) => item(`${base}/${lesson.slug}`, lesson.title))}
-                    </ul>
-                  </details>
-                </li>
+                <Topic
+                  key={outline.slug}
+                  title={outline.title}
+                  base={base}
+                  lessons={lessons}
+                  current={pathname === base || pathname.startsWith(`${base}/`)}
+                  item={item}
+                />
               )
             })}
           </Group>
@@ -187,6 +187,30 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
         </nav>
       </div>
     </dialog>
+  )
+}
+
+/** One link of the menu, as a list item; the current page is marked. */
+type MenuItem = (to: string, label: ReactNode, extra?: ReactNode) => ReactNode
+
+type TopicProps = { title: string; base: string; lessons: readonly { slug: string; title: string }[]; current: boolean; item: MenuItem }
+
+/** A topic that opens to its lessons. They are drawn only while it is open (the menu holds some 160 lessons). */
+function Topic({ title, base, lessons, current, item }: TopicProps) {
+  // The current page's topic starts open.
+  const [open, setOpen] = useState(current)
+  return (
+    <li>
+      <details open={open} onToggle={(event) => setOpen(event.currentTarget.open)}>
+        <summary className="flex min-h-11 cursor-pointer items-center rounded-lg px-3 py-1.5 hover:bg-panel-raised">{title}</summary>
+        {open && (
+          <ul className="ml-3 border-l border-line pl-2">
+            {item(base, 'All lessons')}
+            {lessons.map((lesson) => item(`${base}/${lesson.slug}`, lesson.title))}
+          </ul>
+        )}
+      </details>
+    </li>
   )
 }
 

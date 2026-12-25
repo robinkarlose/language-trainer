@@ -8,6 +8,7 @@
 */
 import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
+import Loading, { LoadFailed } from '../components/Loading.tsx'
 import PageHeader from '../components/PageHeader.tsx'
 import QuizResults from '../components/quiz/QuizResults.tsx'
 import QuizRunner from '../components/quiz/QuizRunner.tsx'
@@ -22,7 +23,7 @@ import type { QuizSession } from '../lib/quiz/session.ts'
 import { parseSectionKey, sectionKey, sectionPath, sectionTitle, type SectionRef } from '../lib/sections.ts'
 import type { Word } from '../lib/types.ts'
 import { POS_NAMES, spokenText, statusOf } from '../lib/words.ts'
-import { gradeQuizAnswer, recordNewWordsLearned, useLanguage, useProgress, useWordList } from '../state/index.ts'
+import { gradeQuizAnswer, recordNewWordsLearned, useFullWords, useLanguage, useProgress, useWordList } from '../state/index.ts'
 
 const ROUND_SIZE = 10
 type Stage = 'list' | 'cards' | 'quiz' | 'results'
@@ -67,22 +68,21 @@ export default function StudyPage() {
   )
 }
 
-function StudyRound({ sectionRef, onNextRound }: { sectionRef: SectionRef; onNextRound: () => void }) {
-  const language = useLanguage()
+type RoundProps = { sectionRef: SectionRef; onNextRound: () => void }
+
+function StudyRound({ sectionRef, onNextRound }: RoundProps) {
   const list = useWordList()
   const progress = useProgress()
   // The round's words are fixed when it starts.
-  const [words] = useState(() =>
+  const [entries] = useState(() =>
     list.wordsOf(sectionRef).filter((word) => statusOf(progress[word.id]) === 'new').slice(0, ROUND_SIZE),
   )
-  const [questions] = useState(() => generateRoundQuiz(words, list.words, language))
-  const [stage, setStage] = useState<Stage>('list')
-  const [session, setSession] = useState<QuizSession | null>(null)
+  // Their examples and phrases, for the study list, the cards and the quiz (loaded at once if the section page did).
+  const { words, failed, retry } = useFullWords(entries)
   const title = sectionTitle(sectionRef)
   const back = { to: sectionPath(sectionRef), label: title }
-  const moreToLearn = list.wordsOf(sectionRef).some((word) => statusOf(progress[word.id]) === 'new' && !words.includes(word))
 
-  if (words.length === 0) {
+  if (entries.length === 0) {
     return (
       <>
         <PageHeader title="Study" subtitle={title} back={back} />
@@ -98,6 +98,29 @@ function StudyRound({ sectionRef, onNextRound }: { sectionRef: SectionRef; onNex
       </>
     )
   }
+  if (failed) {
+    return (
+      <>
+        <PageHeader title="Study" subtitle={title} back={back} />
+        <LoadFailed what="The words of this round" onRetry={retry} />
+      </>
+    )
+  }
+  if (!words) return <Loading />
+  return <Round words={words} sectionRef={sectionRef} onNextRound={onNextRound} />
+}
+
+/** The round itself, once its words are loaded. */
+function Round({ words, sectionRef, onNextRound }: RoundProps & { words: readonly Word[] }) {
+  const language = useLanguage()
+  const list = useWordList()
+  const progress = useProgress()
+  const [questions] = useState(() => generateRoundQuiz(words, list.words, language))
+  const [stage, setStage] = useState<Stage>('list')
+  const [session, setSession] = useState<QuizSession | null>(null)
+  const title = sectionTitle(sectionRef)
+  const back = { to: sectionPath(sectionRef), label: title }
+  const moreToLearn = list.wordsOf(sectionRef).some((word) => statusOf(progress[word.id]) === 'new' && !words.some((studied) => studied.id === word.id))
 
   return (
     <>

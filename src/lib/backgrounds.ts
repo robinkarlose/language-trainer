@@ -39,15 +39,16 @@ export function photoOfTheDay(photos: readonly BackgroundPhoto[], today: DateStr
   return photos[((dayNumber % photos.length) + photos.length) % photos.length]
 }
 
-/** The photo list, once loaded (empty until then). */
-export function useBackgroundPhotos(): readonly BackgroundPhoto[] {
+/** The photo list, once loaded (empty until then). Nothing is fetched until `wanted`. */
+export function useBackgroundPhotos(wanted = true): readonly BackgroundPhoto[] {
   const [photos, setPhotos] = useState<readonly BackgroundPhoto[]>([])
   useEffect(() => {
+    if (!wanted) return
     let current = true
     void loadBackgroundPhotos().then((list) => current && setPhotos(list))
     return () => {
       current = false
     }
-  }, [])
+  }, [wanted])
   return photos
 }

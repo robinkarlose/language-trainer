@@ -7,7 +7,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { isTextField, onControl, withModifier } from '../../lib/keyboard.ts'
 import { speak } from '../../lib/speech.ts'
-import type { Word } from '../../lib/types.ts'
+import type { WordEntry } from '../../lib/types.ts'
 import { spokenText, statusOf } from '../../lib/words.ts'
 import { markKnown, unmarkKnown, useLanguage, useProgress, useSettings } from '../../state/index.ts'
 import SpeakButton from '../SpeakButton.tsx'
@@ -19,7 +19,7 @@ type Decision = { id: string; knew: boolean }
 
 const kbd = 'rounded border border-current/30 px-1.5 text-xs opacity-70'
 
-export default function QuickSort({ words, onDone }: { words: readonly Word[]; onDone: () => void }) {
+export default function QuickSort({ words, onDone }: { words: readonly WordEntry[]; onDone: () => void }) {
   const progress = useProgress()
   const language = useLanguage()
   const { audioAutoplay, keyboardShortcuts } = useSettings()

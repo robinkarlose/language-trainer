@@ -12,7 +12,7 @@
 */
 import { DEFAULT_LANGUAGE, isConjugationId, isGrammarItemId, isLanguageCode, languageOfItem } from '../languages/codes.ts'
 import type { LanguageCode } from '../languages/codes.ts'
-import { addDays, isDateString } from './date.ts'
+import { addDays, isDateString, looksLikeDateString } from './date.ts'
 import type { DateString } from './date.ts'
 import { isDue, newProgress } from './srs.ts'
 import type { ItemProgress } from './srs.ts'
@@ -150,7 +150,8 @@ export function createStorage(backend: KeyValueBackend, key: string = STORAGE_KE
         const text = backend.getItem(key)
         if (text === null) return emptyAppData()
         // One damaged entry must not cost the rest: the next save would overwrite it all.
-        const result = parseAppData(text, { repair: true })
+        // The app wrote this itself, so its dates get the quick check (see looksLikeDateString).
+        const result = parseAppData(text, { repair: true, quickDates: true })
         if (result.ok) return result.data
         keepCopy(text)
         return emptyAppData()
@@ -182,17 +183,17 @@ function isCount(value: unknown): value is number {
 }
 
 /** Returns a problem description, or null if the value is a valid ItemProgress. */
-function describeProgressProblem(value: unknown): string | null {
+function describeProgressProblem(value: unknown, isDate: (value: unknown) => boolean): string | null {
   if (!isRecord(value)) return 'is not an object'
   if (!STATUSES.includes(value.status as ItemStatus)) return 'has an unknown status'
   if (typeof value.ease !== 'number' || !Number.isFinite(value.ease) || value.ease < 1 || value.ease > 10) {
     return 'has an invalid ease'
   }
   if (!isCount(value.interval) || value.interval > 100000) return 'has an invalid interval'
-  if (value.due !== null && !isDateString(value.due)) return 'has an invalid due date'
+  if (value.due !== null && !isDate(value.due)) return 'has an invalid due date'
   if (!isCount(value.lapses)) return 'has an invalid lapses count'
   if (!isCount(value.reps)) return 'has an invalid reps count'
-  if (value.lastReviewed !== null && !isDateString(value.lastReviewed)) return 'has an invalid last-reviewed date'
+  if (value.lastReviewed !== null && !isDate(value.lastReviewed)) return 'has an invalid last-reviewed date'
   return null
 }
 
@@ -228,8 +229,10 @@ export type ParseResult = { ok: true; data: AppData } | { ok: false; error: stri
 /**
  * Parses and validates JSON text (a saved copy or an exported file). Never throws.
  * With `repair`, invalid progress and activity entries are left out instead of failing.
+ * With `quickDates`, dates get the quick check (looksLikeDateString) instead of the calendar one.
  */
-export function parseAppData(text: string, { repair = false } = {}): ParseResult {
+export function parseAppData(text: string, { repair = false, quickDates = false } = {}): ParseResult {
+  const isDate = quickDates ? looksLikeDateString : isDateString
   let raw: unknown
   try {
     raw = JSON.parse(text)
@@ -247,7 +250,7 @@ export function parseAppData(text: string, { repair = false } = {}): ParseResult
 
   const progress: Record<string, ItemProgress> = {}
   for (const [id, entry] of Object.entries(raw.progress)) {
-    const problem = describeProgressProblem(entry)
+    const problem = describeProgressProblem(entry, isDate)
     if (problem && repair) continue
     if (problem) return { ok: false, error: `The progress entry for "${id}" ${problem}.` }
     progress[id] = entry as ItemProgress
@@ -258,7 +261,7 @@ export function parseAppData(text: string, { repair = false } = {}): ParseResult
     return { ok: false, error: 'The activity log is not valid.' }
   }
   for (const [date, day] of Object.entries(isRecord(raw.activity) ? raw.activity : {})) {
-    if (!isDateString(date) || !isRecord(day) || !isCount(day.newWords) || !isCount(day.reviews)) {
+    if (!isDate(date) || !isRecord(day) || !isCount(day.newWords) || !isCount(day.reviews)) {
       if (repair) continue
       return { ok: false, error: `The activity entry for "${date}" is not valid.` }
     }
@@ -340,14 +343,24 @@ export function selectDueItems(data: AppData, today: DateString, options: DueOpt
   return due.slice(0, cap).map((entry) => entry.id)
 }
 
-/** How many items are due (not capped). Use for badges. */
+/** How many items are due (not capped). Use for badges. Counts without sorting. */
 export function countDueItems(data: AppData, today: DateString, options: DueOptions = {}): number {
-  return selectDueItems(data, today, { ...options, cap: Infinity }).length
+  const kind = options.kind ?? 'word'
+  const candidates = options.ids ?? savedEntries(data, options.language).map(([id]) => id)
+  let count = 0
+  for (const id of candidates) {
+    const progress = data.progress[id]
+    if (progress && isDue(progress, today) && kindOfItem(id) === kind) count++
+  }
+  return count
 }
+
+/** How many tricky words are listed at most (the home page shows that many at most too). */
+export const TRICKY_LIMIT = 20
 
 /** Words the learner forgot most often (lapses of 1 or more), most lapses first. */
 export function selectTrickyItems(data: AppData, options: { limit?: number; language?: LanguageCode } = {}): string[] {
-  const { limit = 20, language } = options
+  const { limit = TRICKY_LIMIT, language } = options
   return savedEntries(data, language)
     .filter(([id, p]) => kindOfItem(id) === 'word' && p.lapses > 0 && p.status !== 'known')
     .sort(([idA, a], [idB, b]) => b.lapses - a.lapses || (idA < idB ? -1 : idA > idB ? 1 : 0))
@@ -407,17 +420,40 @@ export type Stats = {
  * the streak and today's numbers count study in any language.
  */
 export function selectStats(data: AppData, today: DateString, language?: LanguageCode): Stats {
+  return selectSummary(data, today, language).stats
+}
+
+/** Everything the home page counts: the stats, what is due of each kind, and the tricky words. */
+export type ProgressSummary = {
+  stats: Stats
+  /** Due today, not capped (as countDueItems) */
+  due: Record<ItemKind, number>
+  /** Tricky words (as selectTrickyItems, not limited) */
+  tricky: number
+}
+
+/**
+ * The home page's numbers in one pass over the progress, which holds thousands of items after
+ * a year of study: the same numbers as selectStats, countDueItems for each kind and selectTrickyItems.
+ */
+export function selectSummary(data: AppData, today: DateString, language?: LanguageCode): ProgressSummary {
   let wordsLearned = 0
   let mastered = 0
   let known = 0
+  let tricky = 0
+  const due: Record<ItemKind, number> = { word: 0, conjugation: 0, grammar: 0 }
   for (const [id, progress] of savedEntries(data, language)) {
-    if (kindOfItem(id) !== 'word' || progress.status === 'new') continue
+    const kind = kindOfItem(id)
+    if (isDue(progress, today)) due[kind]++
+    if (kind !== 'word') continue
+    if (progress.lapses > 0 && progress.status !== 'known') tricky++
+    if (progress.status === 'new') continue
     wordsLearned++
     if (progress.status === 'known') known++
     if (progress.status === 'mastered') mastered++
   }
   const todayActivity = data.activity[today]
-  return {
+  const stats = {
     wordsLearned,
     mastered,
     known,
@@ -426,4 +462,5 @@ export function selectStats(data: AppData, today: DateString, language?: Languag
     newWordsToday: todayActivity?.newWords ?? 0,
     dailyNewGoal: data.settings.dailyNewGoal,
   }
+  return { stats, due, tricky }
 }

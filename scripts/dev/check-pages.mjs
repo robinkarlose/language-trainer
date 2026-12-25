@@ -381,7 +381,7 @@ async function main() {
     }
 
     // A section that has words (while the word list is being written, not all do).
-    const section = await page.eval(`fetch('data/fr/words.json').then((r) => r.json()).then((words) => Math.ceil(words[0].rank / 500))`)
+    const section = await page.eval(`fetch('data/fr/words/list.json').then((r) => r.json()).then((words) => Math.ceil(words[0].rank / 500))`)
 
     await check(`a study round in section ${section}: list, flashcards, quiz, results`, async () => {
       await page.goto(`general/${section}`)
@@ -694,6 +694,7 @@ async function main() {
       const count = () => page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).length`)
       const before = await count()
       await clickAt(page, `[...document.querySelectorAll('main button')].find((b) => b.innerText.includes('Delete all progress'))`, [1, 2])
+      await sleep(300) // a deletion would be saved just after the next frame
       expect(before > 0 && (await count()) === before, 'the double click deleted the progress')
       expect((await page.text()).includes('Click again to delete everything'), 'the button still asks for a second click')
     })
@@ -772,7 +773,8 @@ async function main() {
     await check('keyboard shortcuts turned off: number keys and Space do nothing, Enter still turns the card', async () => {
       await page.goto('settings')
       await page.eval(`document.querySelector('button[aria-label="Keyboard shortcuts"]').click()`)
-      expect(await page.eval(`JSON.parse(localStorage.getItem('language-trainer')).settings.keyboardShortcuts === false`), 'the switch did not save')
+      // Changes are saved just after the next frame.
+      await page.waitFor(`JSON.parse(localStorage.getItem('language-trainer')).settings.keyboardShortcuts === false`, 'the switch to be saved', 2000)
       await page.goto(`study?section=general-${section}`)
       await page.click('Start flashcards')
       await page.key(' ')

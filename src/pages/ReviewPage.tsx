@@ -14,7 +14,7 @@
 import { Suspense, use, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { FlameIcon } from '../components/icons.tsx'
-import Loading from '../components/Loading.tsx'
+import Loading, { LoadFailed } from '../components/Loading.tsx'
 import PageHeader from '../components/PageHeader.tsx'
 import QuizResults from '../components/quiz/QuizResults.tsx'
 import QuizRunner from '../components/quiz/QuizRunner.tsx'
@@ -27,10 +27,12 @@ import { grammarReview, indexGrammarItems, orphanedIds } from '../lib/grammar/it
 import { loadGrammarPack } from '../lib/grammar/load.ts'
 import { focusPageHeading } from '../lib/keyboard.ts'
 import { conjugationReview } from '../lib/grammar/practice.ts'
+import type { GrammarPack } from '../lib/grammar/types.ts'
 import { useGrammarContent, type GrammarContent } from '../lib/grammar/useGrammar.ts'
 import { generateReviewQuiz } from '../lib/quiz/generate.ts'
 import type { QuizSession } from '../lib/quiz/session.ts'
-import { parseSectionKey, sectionKey, sectionPath, sectionTitle } from '../lib/sections.ts'
+import { parseSectionKey, sectionKey, sectionPath, sectionTitle, type SectionRef } from '../lib/sections.ts'
+import type { Word } from '../lib/types.ts'
 import { spokenText } from '../lib/words.ts'
 import {
   forgetItems,
@@ -40,7 +42,9 @@ import {
   useAllDueItems,
   useDueCount,
   useDueItems,
+  useFullWords,
   useLanguage,
+  usePrefetchDetails,
   useProgress,
   useSettings,
   useStats,
@@ -58,31 +62,23 @@ function countLabel(words: number, conjugations: number, grammar = 0): string {
   return parts.length > 2 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts.join(' and ')
 }
 
+type Back = { to: string; label: string }
+type Start = (ids: readonly string[], practice: boolean, extra?: Extra) => void
+
 export default function ReviewPage() {
   const [params] = useSearchParams()
-  const { wordCount, loadGrammar } = useLanguage()
-  const { conjugationReviewCap } = useSettings()
-  const list = useWordList()
+  const { wordCount } = useLanguage()
   const tricky = params.get('tricky') === '1'
   const sectionRef = tricky ? undefined : parseSectionKey(params.get('section'), wordCount)
-  const sectionIds = sectionRef ? list.idsOf(sectionRef) : undefined
-  // Only words that are in the word list (all of them, once every batch is written).
-  const dueIds = useDueItems(sectionIds).filter((id) => list.byId.has(id))
-  const dueTotal = useDueCount(sectionIds)
-  // Conjugations belong to no section, a language without grammar has none, and a cap of 0 leaves them out.
-  const withConjugations = !sectionRef && loadGrammar !== undefined && conjugationReviewCap > 0
-  const dueConjugations = useDueItems(undefined, 'conjugation')
-  const conjugationTotal = useDueCount(undefined, 'conjugation')
-  const conjugationIds = withConjugations ? dueConjugations : []
-  const { grammar, grammarLoading, grammarFailed } = useDueGrammar(!tricky && !sectionRef && loadGrammar !== undefined)
-  const trickyIds = useTrickyItems(20).filter((id) => list.byId.has(id))
   const [run, setRun] = useState<Run | null>(null)
 
   const title = tricky ? 'Tricky words' : sectionRef ? `Review: ${sectionTitle(sectionRef)}` : 'Daily review'
   const back = sectionRef ? { to: sectionPath(sectionRef), label: sectionTitle(sectionRef) } : { to: '/', label: 'Home' }
-  const start = (ids: readonly string[], practice: boolean, extra: Extra = { conjugationIds: [], grammarIds: [] }) =>
+  const start: Start = (ids, practice, extra = { conjugationIds: [], grammarIds: [] }) =>
     setRun((current) => ({ ids, ...extra, practice, number: (current?.number ?? 0) + 1 }))
 
+  // The due lists are worked out by ReviewHome, which is not there during a review: every
+  // answer changes the progress, and working them out again each time would slow the answers.
   if (run) {
     return (
       <>
@@ -100,6 +96,30 @@ export default function ReviewPage() {
       </>
     )
   }
+  return <ReviewHome tricky={tricky} sectionRef={sectionRef} title={title} back={back} start={start} />
+}
+
+type ReviewHomeProps = { tricky: boolean; sectionRef: SectionRef | undefined; title: string; back: Back; start: Start }
+
+/** What is due (or the tricky words), with the button that starts the review. */
+function ReviewHome({ tricky, sectionRef, title, back, start }: ReviewHomeProps) {
+  const { loadGrammar } = useLanguage()
+  const { conjugationReviewCap } = useSettings()
+  const list = useWordList()
+  const sectionIds = sectionRef ? list.idsOf(sectionRef) : undefined
+  // Only words that are in the word list (all of them, once every batch is written).
+  const dueIds = useDueItems(sectionIds).filter((id) => list.byId.has(id))
+  const dueTotal = useDueCount(sectionIds)
+  // Conjugations belong to no section, a language without grammar has none, and a cap of 0 leaves them out.
+  const withConjugations = !sectionRef && loadGrammar !== undefined && conjugationReviewCap > 0
+  const dueConjugations = useDueItems(undefined, 'conjugation')
+  const conjugationTotal = useDueCount(undefined, 'conjugation')
+  const conjugationIds = withConjugations ? dueConjugations : []
+  const { grammar, grammarLoading, grammarFailed } = useDueGrammar(!tricky && !sectionRef && loadGrammar !== undefined)
+  const trickyIds = useTrickyItems(20).filter((id) => list.byId.has(id))
+  // The review needs these words' examples: load them while the learner reads this screen
+  // (after the grammar, which the screen itself waits for).
+  usePrefetchDetails(grammarLoading ? [] : (tricky ? trickyIds : dueIds).flatMap((id) => list.byId.get(id) ?? []))
 
   return (
     <>
@@ -270,17 +290,30 @@ function TrickyWords({ ids, onDrill, preview = false }: { ids: readonly string[]
   )
 }
 
-function ReviewRun({ run, onBack }: { run: Run; onBack: () => void }) {
+type RunProps = { run: Run; onBack: () => void }
+
+function ReviewRun({ run, onBack }: RunProps) {
   const language = useLanguage()
   const list = useWordList()
   const grammar = useGrammarFor(language, run.conjugationIds.length > 0)
+  // The words' examples and phrases, for the questions (loading since the review screen showed).
+  const entries = useMemo(() => run.ids.flatMap((id) => list.byId.get(id) ?? []), [run.ids, list])
+  const { words, failed, retry } = useFullWords(entries)
+  if (failed) return <LoadFailed what="The words of this review" onRetry={retry} />
+  if (!words) return <Loading />
+  return <ReviewQuiz run={run} onBack={onBack} words={words} grammar={grammar} />
+}
+
+/** The review's questions and results, once everything they need is loaded. */
+function ReviewQuiz({ run, onBack, words, grammar }: RunProps & { words: readonly Word[]; grammar: GrammarPack | undefined }) {
+  const language = useLanguage()
+  const list = useWordList()
   const progress = useProgress()
   const [quiz] = useState(() => {
     const { content } = run
     const questions =
       content &&
       grammarReview(content.pack, indexGrammarItems(language.code, content.topics, content.sets), run.grammarIds, progress, Math.random)
-    const words = run.ids.flatMap((id) => list.byId.get(id) ?? [])
     const forms = grammar && conjugationReview(grammar.practice, run.conjugationIds, progress, Math.random)
     return {
       // Words first, then conjugations, then grammar.

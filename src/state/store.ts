@@ -1,8 +1,13 @@
 /*
-  The app's data store. It keeps one AppData object in memory, saves it on every change,
+  The app's data store. It keeps one AppData object in memory, saves it after every change,
   and lets React subscribe (see hooks.ts) so every screen updates together.
   Data is never changed in place: each action builds a new AppData object, which is how
   React can tell something changed.
+
+  Saving writes about 1 MB of JSON after a year of study, which takes a phone tens of
+  milliseconds. So it happens just after the screen has updated (after the next frame), and
+  changes made in the meantime are saved together. When the page is hidden or left, anything
+  still waiting is saved at once, so nothing is lost.
 */
 import { todayString } from '../lib/date.ts'
 import type { DateString } from '../lib/date.ts'
@@ -16,14 +21,53 @@ export type ImportResult = { ok: true; itemCount: number } | { ok: false; error:
 
 export type Store = ReturnType<typeof createStore>
 
-/** Makes a store. `getToday` is a parameter so tests can control the date. */
-export function createStore(storage: ProgressStorage, getToday: () => DateString = todayString) {
+/** When saves happen. A parameter of createStore, so tests can run them by hand. */
+export type SaveTiming = {
+  /** Runs `save` a little later. */
+  schedule(save: () => void): void
+  /** Calls `flush` whenever the page is hidden or left. */
+  onLeave(flush: () => void): void
+}
+
+/** In the browser: after the next frame, and at once when the page is hidden. Elsewhere (tests): at once. */
+export const browserSaveTiming: SaveTiming = {
+  schedule(save) {
+    if (typeof requestAnimationFrame !== 'function') save()
+    // A hidden page draws no frames: save in a moment instead.
+    else if (document.visibilityState === 'hidden') setTimeout(save, 0)
+    else requestAnimationFrame(() => setTimeout(save, 0))
+  },
+  onLeave(flush) {
+    if (typeof window === 'undefined') return
+    // pagehide covers closing and reloading; a phone may close a hidden tab without either.
+    window.addEventListener('pagehide', flush)
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') flush()
+    })
+  },
+}
+
+/** Makes a store. `getToday` and `saveTiming` are parameters so tests can control the date and the saves. */
+export function createStore(storage: ProgressStorage, getToday: () => DateString = todayString, saveTiming: SaveTiming = browserSaveTiming) {
   let data: AppData = storage.load()
   const listeners = new Set<() => void>()
+  let unsaved = false
+
+  /** Saves the latest data if anything changed since the last save. */
+  function flush() {
+    if (!unsaved) return
+    unsaved = false
+    storage.save(data)
+  }
+  saveTiming.onLeave(flush)
 
   function commit(next: AppData) {
     data = next
-    storage.save(data)
+    // One save per batch of changes: a save already waiting will write this data too.
+    if (!unsaved) {
+      unsaved = true
+      saveTiming.schedule(flush)
+    }
     for (const listener of listeners) listener()
   }
 
@@ -64,6 +108,9 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
       return () => void listeners.delete(listener)
     },
     getToday,
+
+    /** Saves at once whatever is waiting to be saved. */
+    saveNow: flush,
 
     /**
      * Grades one item. Returns { progress, requeue }: when requeue is true (after Again)

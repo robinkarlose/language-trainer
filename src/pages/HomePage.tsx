@@ -2,23 +2,22 @@ import { Suspense, useMemo } from 'react'
 import { Link } from 'react-router'
 import { ChevronIcon, FlameIcon } from '../components/icons.tsx'
 import { buttonPrimary, buttonSecondary, interactiveSurface, surface } from '../components/ui.ts'
-import { RANK_SECTION_SIZE, rankSectionKey, rankSections } from '../lib/sections.ts'
+import { RANK_SECTION_SIZE, rankSectionKey, rankSections, type RankSection } from '../lib/sections.ts'
 import { useDocumentTitle } from '../lib/useDocumentTitle.ts'
+import { TRICKY_LIMIT } from '../lib/storage.ts'
 import { spokenText, statusOf } from '../lib/words.ts'
-import { useDueCount, useLanguage, useProgress, useSettings, useStats, useTrickyItems, useWordList } from '../state/index.ts'
+import { useLanguage, useProgress, useSettings, useSummary, useWordList } from '../state/index.ts'
 
 export default function HomePage() {
   useDocumentTitle()
   const language = useLanguage()
-  const stats = useStats()
-  const dueWords = useDueCount()
-  const dueConjugations = useDueCount(undefined, 'conjugation')
-  const dueGrammar = useDueCount(undefined, 'grammar')
+  // One pass over the progress for every number here (it holds thousands of items after a year).
+  const { stats, due: dueByKind, tricky } = useSummary()
   const { conjugationReviewCap, grammarReviewCap } = useSettings()
   // A language without grammar has no conjugations or grammar questions to review, and a cap of 0 leaves a kind out.
-  const dueInGrammar = (conjugationReviewCap > 0 ? dueConjugations : 0) + (grammarReviewCap > 0 ? dueGrammar : 0)
-  const due = dueWords + (language.loadGrammar ? dueInGrammar : 0)
-  const trickyCount = useTrickyItems().length
+  const dueInGrammar = (conjugationReviewCap > 0 ? dueByKind.conjugation : 0) + (grammarReviewCap > 0 ? dueByKind.grammar : 0)
+  const due = dueByKind.word + (language.loadGrammar ? dueInGrammar : 0)
+  const trickyCount = Math.min(tricky, TRICKY_LIMIT)
   const wordCount = language.wordCount.toLocaleString('en')
   const sectionCount = rankSections(language.wordCount).length
   const goal = stats.dailyNewGoal
@@ -63,7 +62,7 @@ export default function HomePage() {
           Browse the words
         </h2>
         {/* Waits for the word list on its own, so the rest of the page shows at once. */}
-        <Suspense fallback={null}>
+        <Suspense fallback={<ContinueCardSpace />}>
           <ContinueCard />
         </Suspense>
         <div className="grid gap-4 sm:grid-cols-2">
@@ -135,22 +134,39 @@ function ContinueCard() {
     return undefined
   }, [list, progress, language])
   if (!next) return null
+  return <ContinueCardView section={next.section} preview={next.preview.map(spokenText).join(', ')} />
+}
 
+/**
+ * The card's place, kept while the word list loads: the cards below do not jump down when it comes.
+ * Invisible, so it shows nothing and has no Tab stops.
+ */
+function ContinueCardSpace() {
+  const { wordCount } = useLanguage()
+  return (
+    <div aria-hidden="true" className="invisible">
+      <ContinueCardView section={rankSections(wordCount)[0]} preview="…" />
+    </div>
+  )
+}
+
+function ContinueCardView({ section, preview }: { section: RankSection; preview: string }) {
+  const language = useLanguage()
   return (
     <div className="mb-4">
-      <Link to={`/study?section=${rankSectionKey(next.section)}`} className={`${interactiveSurface} flex items-center gap-4 p-5 sm:p-6`}>
+      <Link to={`/study?section=${rankSectionKey(section)}`} className={`${interactiveSurface} flex items-center gap-4 p-5 sm:p-6`}>
         <div className="min-w-0 flex-1">
           <p className="text-xs font-semibold tracking-widest text-accent uppercase">Continue learning</p>
-          <p className="mt-2 font-display text-2xl text-fg">The next 10 words of <span className="whitespace-nowrap">{next.section.label}</span></p>
+          <p className="mt-2 font-display text-2xl text-fg">The next 10 words of <span className="whitespace-nowrap">{section.label}</span></p>
           <p lang={language.code} className="mt-1 truncate text-fg-muted">
-            {next.preview.map(spokenText).join(', ')}…
+            {preview}…
           </p>
         </div>
         <ChevronIcon className="h-6 w-6 shrink-0 text-fg-muted" />
       </Link>
       <p className="mt-2 px-1 text-sm text-fg-muted">
         Know a lot of these already?{' '}
-        <Link to={`/general/${next.section.number}`} className="text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent">
+        <Link to={`/general/${section.number}`} className="text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent">
           Sort them quickly first
         </Link>
         .

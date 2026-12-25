@@ -32,6 +32,17 @@ export function isDateString(value: unknown): value is DateString {
   return date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day
 }
 
+const DATE_SHAPE = /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/
+
+/**
+ * The quick check: "YYYY-MM-DD" with a month from 01 to 12 and a day from 01 to 31, without
+ * building a Date (so "2025-02-30" passes). For the app's own saved data, read at every start:
+ * a year of study holds thousands of dates, and the app never writes an impossible one.
+ */
+export function looksLikeDateString(value: unknown): value is DateString {
+  return typeof value === 'string' && DATE_SHAPE.test(value)
+}
+
 /** Parses "YYYY-MM-DD" into a local Date at midnight. Call only with valid strings. */
 function parse(value: DateString): Date {
   const [year, month, day] = value.split('-').map(Number)

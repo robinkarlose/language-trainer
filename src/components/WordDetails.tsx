@@ -1,12 +1,13 @@
+import { useMemo } from 'react'
 import { splitAroundForm } from '../lib/quiz/blank.ts'
-import type { Word } from '../lib/types.ts'
-import { useLanguage } from '../state/index.ts'
+import type { Word, WordEntry } from '../lib/types.ts'
+import { useFullWords, useLanguage } from '../state/index.ts'
 import SpeakButton from './SpeakButton.tsx'
 
 const labelClass = 'text-xs font-semibold tracking-widest text-fg-muted uppercase'
 
 /** The meanings, in order of how common they are: the first stands out. */
-export function Meanings({ word, className = '' }: { word: Word; className?: string }) {
+export function Meanings({ word, className = '' }: { word: WordEntry; className?: string }) {
   const [first, ...others] = word.meanings
   return (
     <p className={className}>
@@ -79,6 +80,34 @@ export default function WordDetails({ word, showMeanings = true }: { word: Word;
 
       {word.notes && (
         <p className="rounded-lg border-l-2 border-accent/60 bg-panel-raised/70 px-3 py-2 text-sm text-fg">{word.notes}</p>
+      )}
+    </div>
+  )
+}
+
+/**
+ * WordDetails for a word from the list: the meanings show at once, the phrases, example and note
+ * once the word's details file is loaded (at once if it was loaded before).
+ */
+export function LazyWordDetails({ word, showMeanings = true }: { word: WordEntry; showMeanings?: boolean }) {
+  const entries = useMemo(() => [word], [word])
+  const { words, failed, retry } = useFullWords(entries)
+  const full = words?.[0]
+  if (full) return <WordDetails word={full} showMeanings={showMeanings} />
+  return (
+    <div className="space-y-4">
+      {showMeanings && <Meanings word={word} className="text-lg" />}
+      {failed ? (
+        <p role="alert" className="text-sm text-fg-muted">
+          The example and phrases could not be loaded.{' '}
+          <button type="button" onClick={retry} className="inline-flex min-h-11 cursor-pointer items-center text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent">
+            Try again
+          </button>
+        </p>
+      ) : (
+        <p role="status" className="text-sm text-fg-muted">
+          Loading the example…
+        </p>
       )}
     </div>
   )

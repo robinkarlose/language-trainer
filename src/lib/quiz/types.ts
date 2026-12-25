@@ -6,7 +6,7 @@
   (grammar later) just needs to produce a Question and, to be generated, a QuestionType.
 */
 import type { LanguagePack } from '../../languages/types.ts'
-import type { Word } from '../types.ts'
+import type { Word, WordEntry } from '../types.ts'
 import type { AnswerResult } from '../answers.ts'
 import type { Rng } from './random.ts'
 
@@ -63,8 +63,8 @@ export type Question = {
 export type MakeContext = {
   /** The language being learned: its name, articles and spelling rules. */
   language: LanguagePack
-  /** The whole word list, used for wrong options. */
-  allWords: readonly Word[]
+  /** The whole word list, used for wrong options (only their entries: no examples needed). */
+  allWords: readonly WordEntry[]
   rng: Rng
   /** Complete-the-phrase: "choice" gives 4 options (brand new words), "typed" makes the learner type it. */
   phraseMode: 'choice' | 'typed'

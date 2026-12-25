@@ -14,7 +14,7 @@ import { BLANK } from '../../lib/quiz/blank.ts'
 import { answerCurrent, createSession, currentQuestion, isRetry, type QuizSession } from '../../lib/quiz/session.ts'
 import type { Question } from '../../lib/quiz/types.ts'
 import { speak } from '../../lib/speech.ts'
-import type { Word } from '../../lib/types.ts'
+import type { WordEntry } from '../../lib/types.ts'
 import { spokenText } from '../../lib/words.ts'
 import { plainText } from '../../lib/grammar/text.ts'
 import { useLanguage, useSettings } from '../../state/index.ts'
@@ -27,7 +27,7 @@ import WordName from '../WordName.tsx'
 type QuizRunnerProps = {
   questions: readonly Question[]
   /** The words the questions are about, to show them after an answer. */
-  wordsById: ReadonlyMap<string, Word>
+  wordsById: ReadonlyMap<string, WordEntry>
   /** Called once per question, when its first answer is final. */
   onFirstAnswer: (question: Question, correct: boolean) => void
   /** Called when every question has been answered correctly once. */
@@ -86,7 +86,7 @@ export default function QuizRunner({ questions, wordsById, onFirstAnswer, onFini
 
 type QuestionCardProps = {
   question: Question
-  word: Word | undefined
+  word: WordEntry | undefined
   retry: boolean
   /** The answer is final (right or wrong). */
   onVerdict: (correct: boolean) => void
@@ -340,7 +340,7 @@ function Headline({ result, answerLang }: { result: AnswerResult; answerLang: st
 type FeedbackProps = {
   result: AnswerResult
   question: Question
-  word: Word | undefined
+  word: WordEntry | undefined
   answerLang: string
   verdict: boolean | null
   onDecide: (correct: boolean) => void

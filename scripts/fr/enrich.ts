@@ -9,23 +9,28 @@
     node scripts/fr/enrich.ts status            which batches are done
     node scripts/fr/enrich.ts input 7           the 100 words of batch 7 (ranks 601 to 700)
     node scripts/fr/enrich.ts check 7           checks batch-007.json ("check all" checks every batch)
-    node scripts/fr/enrich.ts merge             writes public/data/fr/words.json from all batches
+    node scripts/fr/enrich.ts merge             writes the app's word files, public/data/fr/words/, from all batches
     node scripts/fr/enrich.ts merge --partial   the same, leaving out words with no batch yet (for development)
     node scripts/fr/enrich.ts todo              words with no entry in any batch (after the word list was rebuilt)
     node scripts/fr/enrich.ts prune             deletes entries for words no longer in the word list
 */
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { french } from '../../src/languages/fr.ts'
 import type { Gender, Topic, Word } from '../../src/lib/types.ts'
+import { WORDS_FOLDER } from '../../src/lib/wordFiles.ts'
 import { checkWord, checkWordList, printProblems, themedShare, THEMED_TARGET, TOPICS, type Problem } from '../lib/word-checks.ts'
+import { readWordFiles, writeWordFiles } from '../lib/word-files.ts'
 import type { RawWord } from './pipeline.ts'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..')
 const RAW_FILE = join(ROOT, 'data/fr/wordlist.raw.json')
 const BATCH_DIR = join(ROOT, 'data/fr/enriched')
-const OUTPUT_FILE = join(ROOT, 'public/data/fr/words.json')
+/** The list and details files the app loads (see src/lib/wordFiles.ts) */
+const OUTPUT_FOLDER = join(ROOT, 'public/data/fr', WORDS_FOLDER)
+/** The single file the app loaded before the words were split: deleted by merge. */
+const OLD_OUTPUT_FILE = join(ROOT, 'public/data/fr/words.json')
 export const BATCH_SIZE = 100
 
 /** One word as written in a batch file. See scripts/fr/ENRICH.md. */
@@ -294,10 +299,18 @@ function merge(partial: boolean): void {
     console.log(`\n${errors} errors (and ${warnings} warnings): nothing written. Run "check" on the batches to see the details.`)
     process.exit(1)
   }
-  mkdirSync(dirname(OUTPUT_FILE), { recursive: true })
-  // one word per line: small, and still easy to read and compare
-  writeFileSync(OUTPUT_FILE, `[\n${words.map((word) => JSON.stringify(word)).join(',\n')}\n]\n`)
-  console.log(`Wrote ${words.length} words to public/data/fr/words.json${missing ? ` (${missing} words have no batch yet and were left out)` : ''}. ${warnings} warnings.`)
+  const files = writeWordFiles(OUTPUT_FOLDER, words)
+  rmSync(OLD_OUTPUT_FILE, { force: true })
+  // Read back, so a mistake in the split shows here rather than in the app.
+  const readBack = readWordFiles(OUTPUT_FOLDER)
+  if (printProblems(readBack.problems) > 0 || readBack.words.length !== words.length) {
+    console.log('\nThe files written do not read back as the same words.')
+    process.exit(1)
+  }
+  console.log(
+    `Wrote ${words.length} words to public/data/fr/${WORDS_FOLDER}/ (${files.length} files)` +
+      `${missing ? ` (${missing} words have no batch yet and were left out)` : ''}. ${warnings} warnings.`,
+  )
 }
 
 const [command, argument] = process.argv.slice(2)

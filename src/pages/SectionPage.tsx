@@ -14,7 +14,8 @@ import {
   sectionKey,
   type SectionRef,
 } from '../lib/sections.ts'
-import { useDueCount, useLanguage, useStatusCounts, useWordList } from '../state/index.ts'
+import { statusOf } from '../lib/words.ts'
+import { useDueCount, useLanguage, usePrefetchDetails, useProgress, useStatusCounts, useWordList } from '../state/index.ts'
 import NotFoundPage from './NotFoundPage.tsx'
 
 const TABS = ['words', 'phrases'] as const
@@ -54,7 +55,11 @@ function Section({ sectionRef }: { sectionRef: SectionRef }) {
   const [fromSort, setFromSort] = useState(false)
   const tabsId = useId()
   const tabRefs = useRef<Partial<Record<Tab, HTMLButtonElement | null>>>({})
-  const phraseCount = useMemo(() => words.reduce((sum, word) => sum + word.collocations.length, 0), [words])
+  const phraseCount = list.phraseCountOf(sectionRef)
+  // "Learn next 10" needs these words' examples: load them while the learner looks at the list.
+  const progress = useProgress()
+  const nextToLearn = useMemo(() => words.filter((word) => statusOf(progress[word.id]) === 'new').slice(0, 10), [words, progress])
+  usePrefetchDetails(nextToLearn)
   const key = sectionKey(sectionRef)
 
   const heading =

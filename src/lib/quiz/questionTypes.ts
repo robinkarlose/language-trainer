@@ -4,7 +4,7 @@
   and builds the Question (make). Grammar can add more later.
   Language-specific parts (the language's name, articles, spelling rules) come from context.language.
 */
-import type { Word } from '../types.ts'
+import type { Word, WordEntry } from '../types.ts'
 import { checkAnswer, checkAnswerForms, normalise, type AnswerResult } from '../answers.ts'
 import { answerForms, bareLemma, GENDER_NAMES, spokenText } from '../words.ts'
 import { blankOut } from './blank.ts'
@@ -17,13 +17,13 @@ const OPTION_COUNT = 4
 // ---------- small helpers ----------
 
 /** The first English meaning. */
-const meaningOf = (word: Word) => word.meanings[0]
+const meaningOf = (word: WordEntry) => word.meanings[0]
 
 /** What to show for a word as an option or answer, e.g. "la maison". */
-const shownWord = (word: Word) => word.display
+const shownWord = (word: WordEntry) => word.display
 
 /** "noun, masculine" for the gender hint of nouns. */
-function genderHint(word: Word): string | undefined {
+function genderHint(word: WordEntry): string | undefined {
   if (word.pos !== 'noun' || !word.gender) return undefined
   return `noun, ${GENDER_NAMES[word.gender]}`
 }
@@ -40,7 +40,7 @@ function makeChoiceQuestion(
   context: MakeContext,
   prompt: QuestionPrompt,
   answer: string,
-  distractorLabel: (candidate: Word) => string,
+  distractorLabel: (candidate: WordEntry) => string,
   forbidden: readonly string[] = [],
 ): Question {
   const distractors = pickDistractors(

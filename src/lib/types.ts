@@ -48,6 +48,18 @@ export type Word = {
   levelEstimated: boolean
 }
 
+/**
+ * The part of a word every screen needs: lists, search, flashcard fronts, multiple-choice
+ * options. The app loads all of them at once (see wordFiles.ts). A full Word is one too.
+ */
+export type WordEntry = Pick<Word, 'id' | 'rank' | 'lemma' | 'pos' | 'gender' | 'display' | 'meanings' | 'level' | 'levelEstimated'>
+
+/** The rest of a word: loaded when the word is opened, studied or reviewed. */
+export type WordDetail = Pick<Word, 'example' | 'exampleEn' | 'exampleClozeForm' | 'collocations' | 'notes' | 'topic'>
+
+/** A line of the list file: the entry, and how many phrases its details hold (for the Phrases tab's count). */
+export type WordListItem = WordEntry & { phraseCount: number }
+
 /** Learning status of any studied item (spec section 7). */
 export type ItemStatus = 'new' | 'learning' | 'review' | 'mastered' | 'known'
 

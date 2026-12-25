@@ -4,7 +4,7 @@
     generateReviewQuiz: a review session, mixing in phrase questions (spec section 7)
 */
 import type { LanguagePack } from '../../languages/types.ts'
-import type { Word } from '../types.ts'
+import type { Word, WordEntry } from '../types.ts'
 import { defaultQuestionTypes } from './questionTypes.ts'
 import { randomInt, shuffle, type Rng } from './random.ts'
 import type { MakeContext, Question, QuestionType } from './types.ts'
@@ -59,7 +59,7 @@ function spreadOutWords(questions: Question[]): Question[] {
  */
 export function generateRoundQuiz(
   roundWords: readonly Word[],
-  allWords: readonly Word[],
+  allWords: readonly WordEntry[],
   language: LanguagePack,
   options: RoundQuizOptions = {},
 ): Question[] {
@@ -109,7 +109,7 @@ export function generateRoundQuiz(
  */
 export function generateReviewQuiz(
   words: readonly Word[],
-  allWords: readonly Word[],
+  allWords: readonly WordEntry[],
   language: LanguagePack,
   options: ReviewQuizOptions = {},
 ): Question[] {
