@@ -8,8 +8,8 @@ const WIDE = 4
 
 /**
  * A table from a group page, guide or lesson. On a narrow screen a narrow table scrolls
- * sideways inside itself if it must, and a wide one is shown as one card per row: the first
- * cell as its title, then each other cell under its column's name.
+ * sideways inside itself if it must, and a wide one is shown as one card per row, each cell
+ * beside its column's name (the first one in bold).
  */
 export default function GrammarTableView({ table }: { table: GrammarTable }) {
   const wide = table.head.length >= WIDE
@@ -44,17 +44,14 @@ export default function GrammarTableView({ table }: { table: GrammarTable }) {
         <ul className={`${surface} divide-y divide-line/50 sm:hidden`}>
           {table.rows.map((row, rowIndex) => (
             <li key={rowIndex} className="px-4 py-3 text-sm">
-              <p className="font-semibold text-fg">
-                <RichText text={row[0] ?? ''} />
-              </p>
-              <dl className="mt-1.5 grid grid-cols-[minmax(0,7rem)_minmax(0,1fr)] gap-x-3 gap-y-1.5">
-                {row.slice(1).map((cell, index) =>
+              <dl className="grid grid-cols-[minmax(0,7rem)_minmax(0,1fr)] gap-x-3 gap-y-1.5">
+                {row.map((cell, index) =>
                   cell.trim() === '' ? null : (
                     <Fragment key={index}>
                       <dt className="text-fg-muted">
-                        <RichText text={table.head[index + 1] ?? ''} />
+                        <RichText text={table.head[index] ?? ''} />
                       </dt>
-                      <dd className="text-fg">
+                      <dd className={index === 0 ? 'font-semibold text-fg' : 'text-fg'}>
                         <RichText text={cell} />
                       </dd>
                     </Fragment>
