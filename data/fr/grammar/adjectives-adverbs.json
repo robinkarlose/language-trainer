@@ -1,0 +1,739 @@
+{
+  "slug": "adjectives-adverbs",
+  "title": "Adjectives and adverbs",
+  "intro": "Describing things and actions: making adjectives agree, placing them, comparing, and turning them into adverbs.",
+  "lessons": [
+    {
+      "slug": "agreement",
+      "title": "Agreement",
+      "answer": "An adjective agrees in gender and number with the noun or pronoun it describes.",
+      "points": [
+        "The usual pattern is *-e* for the feminine and *-s* for the plural: *petit, petite, petits, petites*. An adjective that already ends in *-e* does not add another one.",
+        "Several endings change in the feminine: *-eux* to *-euse*, *-if* to *-ive*, *-er* to *-ère*, *-el* to *-elle*. Some, like *blanc*, *doux* or *long*, have to be learnt one by one.",
+        "*Beau*, *nouveau* and *vieux* become *bel*, *nouvel* and *vieil* before a masculine singular noun starting with a vowel or a silent h: *un vieil homme*.",
+        "An adjective ending in *-s* or *-x* does not change in the masculine plural. Most in *-al* become *-aux* (*national, nationaux*), with exceptions such as *banals*.",
+        "A few colours never change, for example *marron*, *orange* and two-word colours: *des chaussettes bleu clair*."
+      ],
+      "table": {
+        "head": [
+          "Masculine",
+          "Feminine",
+          "Masculine plural"
+        ],
+        "rows": [
+          [
+            "heureux",
+            "heureuse",
+            "heureux"
+          ],
+          [
+            "actif",
+            "active",
+            "actifs"
+          ],
+          [
+            "premier",
+            "première",
+            "premiers"
+          ],
+          [
+            "naturel",
+            "naturelle",
+            "naturels"
+          ],
+          [
+            "gentil",
+            "gentille",
+            "gentils"
+          ],
+          [
+            "blanc",
+            "blanche",
+            "blancs"
+          ],
+          [
+            "beau (bel)",
+            "belle",
+            "beaux"
+          ],
+          [
+            "national",
+            "nationale",
+            "nationaux"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ma voisine est très **curieuse**.",
+          "en": "My neighbour is very curious."
+        },
+        {
+          "fr": "Ils ont deux filles très **sportives**.",
+          "en": "They have two very sporty daughters."
+        },
+        {
+          "fr": "Nous avons passé un **bel** été.",
+          "en": "We had a lovely summer."
+        }
+      ],
+      "mistake": {
+        "wrong": "C'est un nouveau appartement.",
+        "right": "C'est un nouvel appartement.",
+        "why": "Before a masculine singular noun starting with a vowel, *nouveau* becomes *nouvel*."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Elle porte une robe _____ (blanc).",
+          "en": "She is wearing a white dress.",
+          "answer": "blanche",
+          "explanation": "Une robe is feminine, and blanc becomes blanche."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les deux filles de Paul sont très _____ (gentil).",
+          "en": "Paul's two daughters are very kind.",
+          "answer": "gentilles",
+          "explanation": "Feminine plural: gentil, gentille, gentilles."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nous avons dormi dans un très _____ hôtel.",
+          "en": "We slept in a very nice hotel.",
+          "options": [
+            "beau",
+            "bel",
+            "beaux"
+          ],
+          "answer": "bel",
+          "explanation": "Masculine singular before a silent h: un bel hôtel."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tous les journaux _____ (national) en ont parlé.",
+          "en": "All the national newspapers reported it.",
+          "answer": "nationaux",
+          "explanation": "Masculine plural of national: nationaux."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il a mis ses chaussures _____ pour le mariage.",
+          "en": "He wore his brown shoes for the wedding.",
+          "options": [
+            "marron",
+            "marrons",
+            "marronnes"
+          ],
+          "answer": "marron",
+          "explanation": "Marron never changes."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle a une voix très _____ (doux).",
+          "en": "She has a very soft voice.",
+          "answer": "douce",
+          "explanation": "Une voix is feminine, and doux becomes douce."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mes deux frères sont très _____ de leur voyage.",
+          "en": "My two brothers are very happy with their trip.",
+          "options": [
+            "heureux",
+            "heureuxs",
+            "heureuses"
+          ],
+          "answer": "heureux",
+          "explanation": "An adjective ending in -x does not change in the masculine plural."
+        },
+        {
+          "type": "blank",
+          "prompt": "La semaine _____ (dernier), j'étais en congé.",
+          "en": "Last week I was off work.",
+          "answer": "dernière",
+          "explanation": "La semaine is feminine, and -er becomes -ère."
+        }
+      ]
+    },
+    {
+      "slug": "position",
+      "title": "Before or after the noun",
+      "answer": "Most adjectives follow the noun, a small set of common ones comes first, and a few change meaning when they move.",
+      "points": [
+        "Colours, shapes, nationalities and most longer adjectives go after the noun: *une table ronde*, *un film italien*.",
+        "Short, very common ones usually go before: *beau, joli, jeune, vieux, nouveau, bon, mauvais, grand, petit, gros*.",
+        "Some change meaning with position: *un ancien ami* is a former friend, but *un meuble ancien* is an old or antique piece of furniture.",
+        "*Dernier* goes after a date word to mean \"last\" (*l'année dernière*) and before it to mean \"final\" (*la dernière année du lycée*)."
+      ],
+      "table": {
+        "head": [
+          "Adjective",
+          "Before the noun",
+          "After the noun"
+        ],
+        "rows": [
+          [
+            "ancien",
+            "former",
+            "old, antique"
+          ],
+          [
+            "cher",
+            "dear",
+            "expensive"
+          ],
+          [
+            "propre",
+            "own",
+            "clean"
+          ],
+          [
+            "grand (of a person)",
+            "great",
+            "tall"
+          ],
+          [
+            "pauvre",
+            "unfortunate",
+            "without money"
+          ],
+          [
+            "seul",
+            "only, single",
+            "alone"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Elle conduit une voiture **rouge**.",
+          "en": "She drives a red car."
+        },
+        {
+          "fr": "Nous avons un **petit** jardin.",
+          "en": "We have a small garden."
+        },
+        {
+          "fr": "J'ai déjeuné avec un **ancien** collègue.",
+          "en": "I had lunch with a former colleague."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'ai une rouge voiture.",
+        "right": "J'ai une voiture rouge.",
+        "why": "In everyday French, colours go after the noun."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "J'ai revu _____ au supermarché.",
+          "en": "I saw my former boss again at the supermarket.",
+          "options": [
+            "mon ancien chef",
+            "mon chef ancien",
+            "mon chef vieux"
+          ],
+          "answer": "mon ancien chef",
+          "explanation": "Before the noun, ancien means former."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'y vais pas souvent : c'est _____.",
+          "en": "I don't go there often: it's an expensive restaurant.",
+          "options": [
+            "un restaurant cher",
+            "un cher restaurant",
+            "cher un restaurant"
+          ],
+          "answer": "un restaurant cher",
+          "explanation": "After the noun, cher means expensive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ma fille a enfin _____.",
+          "en": "My daughter finally has her own room.",
+          "options": [
+            "sa propre chambre",
+            "sa chambre propre",
+            "propre sa chambre"
+          ],
+          "answer": "sa propre chambre",
+          "explanation": "Before the noun, propre means own."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour beaucoup de gens, Victor Hugo est _____.",
+          "en": "For many people, Victor Hugo is a great man.",
+          "options": [
+            "un grand homme",
+            "un homme grand",
+            "un homme gros"
+          ],
+          "answer": "un grand homme",
+          "explanation": "Un grand homme is a great man; un homme grand is a tall one."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai déménagé _____.",
+          "en": "I moved house last month.",
+          "options": [
+            "le mois dernier",
+            "le dernier mois",
+            "dernier le mois"
+          ],
+          "answer": "le mois dernier",
+          "explanation": "After the noun, dernier means the one just gone."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il cherche _____.",
+          "en": "He is looking for his black jumper.",
+          "options": [
+            "son pull noir",
+            "son noir pull",
+            "noir son pull"
+          ],
+          "answer": "son pull noir",
+          "explanation": "Colours go after the noun."
+        },
+        {
+          "type": "blank",
+          "prompt": "C'est la _____ solution possible. (seul)",
+          "en": "It's the only possible solution.",
+          "answer": "seule",
+          "explanation": "Before the noun, seul means only; it agrees with la solution."
+        },
+        {
+          "type": "blank",
+          "prompt": "Nous avons visité une église très _____ (ancien).",
+          "en": "We visited a very old church.",
+          "answer": "ancienne",
+          "explanation": "After the noun, ancien means old; the feminine is ancienne."
+        }
+      ]
+    },
+    {
+      "slug": "comparisons",
+      "title": "Comparing: plus, moins, aussi",
+      "answer": "Compare with *plus*, *moins* or *aussi* before an adjective or adverb, and *que* before the second item.",
+      "points": [
+        "With a noun, use *plus de*, *moins de* or *autant de*: *autant de travail que moi*.",
+        "After a verb, use *plus*, *moins* or *autant*: *je lis autant que toi*.",
+        "Before a number or quantity, \"more than\" is *plus de*: *plus de vingt euros*.",
+        "For \"the most\", add *le*, *la* or *les*, and use *de* for \"in\": *la plus haute tour de la ville*.",
+        "*Bon* and *bien* have their own forms, *meilleur* and *mieux*. For *mauvais*, both *pire* and *plus mauvais* exist."
+      ],
+      "table": {
+        "head": [
+          "Comparing",
+          "More",
+          "Less",
+          "As much"
+        ],
+        "rows": [
+          [
+            "adjective or adverb",
+            "plus ... que",
+            "moins ... que",
+            "aussi ... que"
+          ],
+          [
+            "noun",
+            "plus de ... que",
+            "moins de ... que",
+            "autant de ... que"
+          ],
+          [
+            "verb",
+            "plus que",
+            "moins que",
+            "autant que"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le train est **plus** rapide **que** le bus.",
+          "en": "The train is faster than the bus."
+        },
+        {
+          "fr": "J'ai **moins de** travail **que** la semaine dernière.",
+          "en": "I have less work than last week."
+        },
+        {
+          "fr": "Il cuisine **aussi** bien **que** son père.",
+          "en": "He cooks as well as his father."
+        }
+      ],
+      "mistake": {
+        "wrong": "Mon frère est plus grand de moi.",
+        "right": "Mon frère est plus grand que moi.",
+        "why": "\"Than\" in a comparison between two people or things is *que*."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Mon village est plus calme _____ la ville.",
+          "en": "My village is quieter than the town.",
+          "answer": "que",
+          "explanation": "Plus + adjective + que."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle est _____ grande que sa mère : elles font la même taille.",
+          "en": "She is as tall as her mother: they are the same height.",
+          "options": [
+            "aussi",
+            "autant",
+            "plus",
+            "moins"
+          ],
+          "answer": "aussi",
+          "explanation": "Same degree with an adjective: aussi ... que."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai _____ livres que toi.",
+          "en": "I have as many books as you.",
+          "options": [
+            "autant de",
+            "aussi",
+            "autant",
+            "aussi de"
+          ],
+          "answer": "autant de",
+          "explanation": "With a noun: autant de ... que."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il travaille _____ que moi.",
+          "en": "He works as much as I do.",
+          "options": [
+            "autant",
+            "aussi",
+            "autant de",
+            "aussi de"
+          ],
+          "answer": "autant",
+          "explanation": "After a verb, \"as much as\" is autant que."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce film dure plus _____ trois heures.",
+          "en": "This film lasts more than three hours.",
+          "answer": "de",
+          "explanation": "Before a quantity: plus de."
+        },
+        {
+          "type": "blank",
+          "prompt": "C'est la plus jolie plage _____ la région.",
+          "en": "It's the prettiest beach in the region.",
+          "answer": "de",
+          "explanation": "After a superlative, \"in\" is de."
+        },
+        {
+          "type": "choice",
+          "prompt": "Aujourd'hui, il fait _____ chaud qu'hier : on a perdu dix degrés.",
+          "en": "Today it's less warm than yesterday: it's ten degrees colder.",
+          "options": [
+            "moins",
+            "plus",
+            "autant",
+            "aussi"
+          ],
+          "answer": "moins",
+          "explanation": "The temperature has dropped: moins ... que."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je n'ai pas _____ de patience que toi.",
+          "en": "I don't have as much patience as you.",
+          "answer": "autant",
+          "accept": [
+            "tant"
+          ],
+          "explanation": "Autant de + noun + que."
+        }
+      ]
+    },
+    {
+      "slug": "meilleur-mieux",
+      "title": "Meilleur or mieux",
+      "answer": "*Meilleur* is the \"better\" of *bon* and describes a noun; *mieux* is the \"better\" of *bien* and usually goes with a verb.",
+      "points": [
+        "*Meilleur* is an adjective, so it agrees: *meilleur, meilleure, meilleurs, meilleures*. *Mieux* never changes.",
+        "Do not say *plus bon* or *plus bien* to mean \"better\": use *meilleur* or *mieux*.",
+        "\"The best\" is *le meilleur* (*la meilleure*, *les meilleurs*) for a noun and *le mieux* for an action.",
+        "*Mieux* can also follow *être* or *aller* to talk about a situation or health: *c'est mieux comme ça*, *je vais mieux*. In casual speech it often describes a thing too: *ce film est mieux*."
+      ],
+      "table": {
+        "head": [
+          "Base word",
+          "Better",
+          "The best"
+        ],
+        "rows": [
+          [
+            "bon (adjective)",
+            "meilleur",
+            "le meilleur"
+          ],
+          [
+            "bien (adverb)",
+            "mieux",
+            "le mieux"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Cette boulangerie fait un **meilleur** pain.",
+          "en": "This bakery makes better bread."
+        },
+        {
+          "fr": "Tu chantes **mieux** que moi.",
+          "en": "You sing better than I do."
+        },
+        {
+          "fr": "C'est **le meilleur** café du quartier.",
+          "en": "It's the best café in the area."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il parle français meilleur que moi.",
+        "right": "Il parle français mieux que moi.",
+        "why": "It describes how he speaks, so it needs *mieux*, the comparative of *bien*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Elle cuisine _____ que moi.",
+          "en": "She cooks better than I do.",
+          "options": [
+            "mieux",
+            "meilleur",
+            "meilleure",
+            "plus bien"
+          ],
+          "answer": "mieux",
+          "explanation": "It describes how she cooks: mieux."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est une _____ idée.",
+          "en": "That's a better idea.",
+          "options": [
+            "meilleure",
+            "mieux",
+            "plus bonne"
+          ],
+          "answer": "meilleure",
+          "explanation": "It describes the noun idée: meilleure."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il a bien dormi et il se sent beaucoup _____.",
+          "en": "He slept well and feels much better.",
+          "answer": "mieux",
+          "explanation": "Se sentir bien becomes se sentir mieux."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est l'un des _____ moments de mes vacances.",
+          "en": "It's one of the best moments of my holiday.",
+          "options": [
+            "meilleurs",
+            "meilleur",
+            "mieux"
+          ],
+          "answer": "meilleurs",
+          "explanation": "It describes a plural noun: meilleurs."
+        },
+        {
+          "type": "blank",
+          "prompt": "Parle un peu plus fort, on t'entendra _____.",
+          "en": "Speak a bit louder and we'll hear you better.",
+          "answer": "mieux",
+          "explanation": "It describes how we hear: mieux."
+        },
+        {
+          "type": "choice",
+          "prompt": "De tous mes amis, c'est Karim qui danse _____.",
+          "en": "Of all my friends, Karim dances the best.",
+          "options": [
+            "le mieux",
+            "le meilleur",
+            "la meilleure",
+            "le plus bien"
+          ],
+          "answer": "le mieux",
+          "explanation": "The best way of doing an action: le mieux."
+        },
+        {
+          "type": "blank",
+          "prompt": "À mon avis, c'est le _____ restaurant du quartier.",
+          "en": "In my opinion, it's the best restaurant in the area.",
+          "answer": "meilleur",
+          "explanation": "It describes the noun restaurant: le meilleur."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est déjà bien, mais tu peux faire encore _____.",
+          "en": "That's already good, but you can do even better.",
+          "options": [
+            "mieux",
+            "meilleur",
+            "plus bien"
+          ],
+          "answer": "mieux",
+          "explanation": "Faire bien becomes faire mieux."
+        }
+      ]
+    },
+    {
+      "slug": "adverbs-ment",
+      "title": "Adverbs in -ment",
+      "answer": "Many adverbs are formed by adding *-ment* to the feminine form of the adjective.",
+      "points": [
+        "Take the feminine and add *-ment*: *lent, lente, lentement*; *heureux, heureuse, heureusement*.",
+        "If the masculine ends in a vowel, start from the masculine: *vrai, vraiment*; *poli, poliment*.",
+        "Adjectives in *-ant* and *-ent* usually give *-amment* and *-emment*, both pronounced the same way. *Lent* is an exception: *lentement*.",
+        "Some are irregular: *gentil, gentiment*; *précis, précisément*; and *bon, bien*; *mauvais, mal*."
+      ],
+      "table": {
+        "head": [
+          "Adjective",
+          "Adverb"
+        ],
+        "rows": [
+          [
+            "lent",
+            "lentement"
+          ],
+          [
+            "doux",
+            "doucement"
+          ],
+          [
+            "vrai",
+            "vraiment"
+          ],
+          [
+            "prudent",
+            "prudemment"
+          ],
+          [
+            "courant",
+            "couramment"
+          ],
+          [
+            "précis",
+            "précisément"
+          ],
+          [
+            "gentil",
+            "gentiment"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le guide parle **lentement**.",
+          "en": "The guide speaks slowly."
+        },
+        {
+          "fr": "Il conduit **prudemment**.",
+          "en": "He drives carefully."
+        },
+        {
+          "fr": "J'ai **vraiment** aimé ce film.",
+          "en": "I really liked that film."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il conduit prudentement.",
+        "right": "Il conduit prudemment.",
+        "why": "An adjective in *-ent* like *prudent* gives an adverb in *-emment*."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Il pleuvait, mais _____ (heureux), j'avais un parapluie.",
+          "en": "It was raining, but luckily I had an umbrella.",
+          "answer": "heureusement",
+          "explanation": "Feminine heureuse + -ment."
+        },
+        {
+          "type": "blank",
+          "prompt": "La route est glissante, roulez _____ (prudent).",
+          "en": "The road is slippery, so drive carefully.",
+          "answer": "prudemment",
+          "explanation": "-ent gives -emment."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle parle _____ (courant) trois langues.",
+          "en": "She speaks three languages fluently.",
+          "answer": "couramment",
+          "explanation": "-ant gives -amment."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il a répondu très _____ (poli).",
+          "en": "He answered very politely.",
+          "answer": "poliment",
+          "explanation": "Poli ends in a vowel: add -ment to it."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu viens à la fête ? _____ !",
+          "en": "Are you coming to the party? Of course!",
+          "options": [
+            "Évidemment",
+            "Évidentement",
+            "Évidament"
+          ],
+          "answer": "Évidemment",
+          "explanation": "Évident ends in -ent: évidemment."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ferme la porte _____, le bébé dort.",
+          "en": "Close the door gently, the baby is asleep.",
+          "options": [
+            "doucement",
+            "douxment",
+            "doucment"
+          ],
+          "answer": "doucement",
+          "explanation": "Feminine douce + -ment."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il m'a _____ proposé de m'accompagner.",
+          "en": "He kindly offered to go with me.",
+          "options": [
+            "gentiment",
+            "gentillement",
+            "gentilment"
+          ],
+          "answer": "gentiment",
+          "explanation": "Gentil has an irregular adverb: gentiment."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle range _____ ses affaires avant de partir.",
+          "en": "She slowly puts her things away before leaving.",
+          "options": [
+            "lentement",
+            "lemment",
+            "lentment"
+          ],
+          "answer": "lentement",
+          "explanation": "Lent is an exception to -emment: feminine lente + -ment."
+        }
+      ]
+    }
+  ]
+}

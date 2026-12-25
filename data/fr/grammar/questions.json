@@ -1,0 +1,168 @@
+{
+  "slug": "questions",
+  "title": "Questions",
+  "intro": "French has several ways of asking the same thing. Which one you choose depends mostly on how formal you want to sound.",
+  "lessons": [
+    {
+      "slug": "three-ways",
+      "title": "Rising tone, est-ce que and inversion",
+      "answer": "Ask with a rising tone in everyday speech, with *est-ce que* in any situation, or by inversion when you want to sound formal.",
+      "points": [
+        "Rising tone keeps the order of a statement: *tu viens ?* It is the usual form in conversation.",
+        "*Est-ce que* goes in front of a normal sentence, with no other change: *est-ce que tu viens ?* A question word goes before it: *où est-ce que tu vas ?*",
+        "Inversion puts the subject pronoun after the verb, with a hyphen: *viens-tu ?* It is common in writing and formal speech, and in some set questions such as *quelle heure est-il ?*",
+        "When a verb ending in a vowel meets *il*, *elle* or *on*, add *-t-*: *a-t-il*, *parle-t-elle*.",
+        "With a noun subject, keep the noun and add a pronoun: *Paul vient-il ?*"
+      ],
+      "table": {
+        "head": ["Style", "Yes or no", "With où"],
+        "rows": [
+          ["everyday speech", "Tu viens ?", "Tu vas où ?"],
+          ["neutral", "Est-ce que tu viens ?", "Où est-ce que tu vas ?"],
+          ["formal", "Viens-tu ?", "Où vas-tu ?"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Est-ce que** tu as réservé ?", "en": "Have you booked?" },
+        { "fr": "Où **allez-vous** cet été ?", "en": "Where are you going this summer?" },
+        { "fr": "Tu viens **avec nous ?**", "en": "Are you coming with us?" }
+      ],
+      "mistake": {
+        "wrong": "Est-ce que viens-tu ?",
+        "right": "Est-ce que tu viens ?",
+        "why": "*Est-ce que* already makes the question, so the sentence after it keeps the normal order."
+      },
+      "questions": [
+        { "type": "choice", "prompt": "_____ tu aimes le jazz ?", "en": "Do you like jazz?", "options": ["Est-ce que", "Qu'est-ce que", "Est-ce qui"], "answer": "Est-ce que", "explanation": "A yes-or-no question starts with est-ce que." },
+        { "type": "choice", "prompt": "_____ des enfants ?", "en": "Does she have children?", "options": ["A-t-elle", "A-elle", "At-elle"], "answer": "A-t-elle", "explanation": "A vowel meets elle, so add -t- between two hyphens." },
+        { "type": "blank", "prompt": "Où est-ce _____ vous habitez ?", "en": "Where do you live?", "answer": "que", "explanation": "Question word + est-ce que + normal order." },
+        { "type": "choice", "prompt": "Quand est-ce que _____ ?", "en": "When does the train leave?", "options": ["le train part", "part-il le train", "le train part-il"], "answer": "le train part", "explanation": "After est-ce que, there is no inversion." },
+        { "type": "blank", "prompt": "Monsieur Morel travaille-t-_____ encore ici ?", "en": "Does Mr Morel still work here?", "answer": "il", "explanation": "The name stays and a pronoun follows the verb." },
+        { "type": "choice", "prompt": "Which of these is the most formal way to ask \"Are you leaving tomorrow?\"", "options": ["Pars-tu demain ?", "Tu pars demain ?", "Est-ce que tu pars demain ?"], "answer": "Pars-tu demain ?", "explanation": "Inversion is the most formal of the three." },
+        { "type": "blank", "prompt": "Comment t'appelles-_____ ?", "en": "What's your name?", "answer": "tu", "explanation": "Inversion: the subject pronoun follows the verb." },
+        { "type": "choice", "prompt": "Pourquoi _____ si tôt ?", "en": "Why is he leaving so early?", "options": ["part-il", "part-t-il", "part il"], "answer": "part-il", "explanation": "Part already ends in t, so only a hyphen is needed." }
+      ]
+    },
+    {
+      "slug": "quel-lequel",
+      "title": "Quel or lequel",
+      "answer": "*Quel* goes with a noun (\"which film\"), while *lequel* replaces the noun (\"which one\").",
+      "points": [
+        "*Quel* comes just before the noun, or before *être* and the noun: *quel jour ?*, *quel est ton numéro ?*",
+        "Both agree with the noun: *quel, quelle, quels, quelles* and *lequel, laquelle, lesquels, lesquelles*.",
+        "*Lequel* is often followed by *de*: *laquelle de ces deux robes ?*",
+        "After *à* and *de*, most forms combine: *auquel*, *auxquels*, *auxquelles*, *duquel*, *desquels*, *desquelles*. *À laquelle* and *de laquelle* stay as two words.",
+        "*Quel* also makes exclamations: *quelle chance !*"
+      ],
+      "table": {
+        "head": ["Gender and number", "With a noun", "Replacing a noun"],
+        "rows": [
+          ["masculine singular", "quel", "lequel"],
+          ["feminine singular", "quelle", "laquelle"],
+          ["masculine plural", "quels", "lesquels"],
+          ["feminine plural", "quelles", "lesquelles"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Quel** train prends-tu ?", "en": "Which train are you taking?" },
+        { "fr": "Il y a deux menus : **lequel** préfères-tu ?", "en": "There are two set menus: which one do you prefer?" },
+        { "fr": "**Quelles** sont tes séries préférées ?", "en": "What are your favourite series?" }
+      ],
+      "mistake": {
+        "wrong": "Qu'est ton adresse ?",
+        "right": "Quelle est ton adresse ?",
+        "why": "To ask \"what is\" followed by a noun, French uses *quel* + *être*."
+      },
+      "questions": [
+        { "type": "choice", "prompt": "_____ film veux-tu voir ?", "en": "Which film do you want to see?", "options": ["Quel", "Lequel", "Que"], "answer": "Quel", "explanation": "There is a noun right after it: quel." },
+        { "type": "choice", "prompt": "Voici deux pulls. _____ préfères-tu ?", "en": "Here are two jumpers. Which one do you prefer?", "options": ["Lequel", "Quel", "Lesquels"], "answer": "Lequel", "explanation": "It replaces one jumper: lequel." },
+        { "type": "choice", "prompt": "Parmi toutes ces photos, _____ choisis-tu pour l'album ?", "en": "Out of all these photos, which ones are you choosing for the album?", "options": ["lesquelles", "quelles", "quelle"], "answer": "lesquelles", "explanation": "No noun follows, and \"which ones\" is plural." },
+        { "type": "choice", "prompt": "_____ est ton numéro de téléphone ?", "en": "What is your phone number?", "options": ["Quel", "Que", "Quoi"], "answer": "Quel", "explanation": "Quel + être + noun." },
+        { "type": "blank", "prompt": "_____ est le meilleur moment pour t'appeler ?", "en": "What is the best time to call you?", "answer": "Quel", "explanation": "Quel + être + le moment." },
+        { "type": "blank", "prompt": "Il y a un train à midi et un autre à treize heures : _____ prends-tu ?", "en": "There is a train at twelve and another at one: which one are you taking?", "answer": "lequel", "explanation": "It replaces un train: lequel." },
+        { "type": "choice", "prompt": "Tu as reçu deux messages. _____ as-tu répondu ?", "en": "You got two messages. Which one did you reply to?", "options": ["Auquel", "Lequel", "Duquel"], "answer": "Auquel", "explanation": "Répondre à: à + lequel gives auquel." },
+        { "type": "choice", "prompt": "_____ surprise ! Je ne t'attendais pas.", "en": "What a surprise! I wasn't expecting you.", "options": ["Quelle", "Laquelle", "Quoi"], "answer": "Quelle", "explanation": "Exclamations use quel before the noun." }
+      ]
+    },
+    {
+      "slug": "quest-ce-qui-que",
+      "title": "Qu'est-ce qui or qu'est-ce que",
+      "answer": "Use *qu'est-ce qui* when \"what\" is the subject, and *qu'est-ce que* when it is the object.",
+      "points": [
+        "After *qu'est-ce qui* comes the verb (sometimes with a pronoun before it): *qu'est-ce qui te plaît ?*",
+        "After *qu'est-ce que* comes a subject: *qu'est-ce que tu veux ?* The formal version is *que* with inversion: *que veux-tu ?*",
+        "In casual speech, *quoi* often goes at the end: *tu fais quoi ?*, *c'est quoi ?*",
+        "After a preposition, \"what\" is *quoi*: *à quoi penses-tu ?*",
+        "For people, use *qui est-ce qui* (or just *qui*) for the subject, and *qui est-ce que* for the object."
+      ],
+      "table": {
+        "head": ["Asking about", "Subject", "Object"],
+        "rows": [
+          ["person", "qui est-ce qui / qui", "qui est-ce que"],
+          ["thing", "qu'est-ce qui", "qu'est-ce que / que"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Qu'est-ce qui** fait ce bruit ?", "en": "What is making that noise?" },
+        { "fr": "**Qu'est-ce que** tu fais ce soir ?", "en": "What are you doing tonight?" },
+        { "fr": "Tu cherches **quoi** ?", "en": "What are you looking for?" }
+      ],
+      "mistake": {
+        "wrong": "Qu'est-ce que se passe ?",
+        "right": "Qu'est-ce qui se passe ?",
+        "why": "\"What\" is the subject of *se passe*, so it needs *qui*."
+      },
+      "questions": [
+        { "type": "choice", "prompt": "_____ se passe ?", "en": "What's going on?", "options": ["Qu'est-ce qui", "Qu'est-ce que", "Que est-ce"], "answer": "Qu'est-ce qui", "explanation": "It is the subject of se passe." },
+        { "type": "choice", "prompt": "_____ tu veux boire ?", "en": "What do you want to drink?", "options": ["Qu'est-ce que", "Qu'est-ce qui", "Quoi est-ce que"], "answer": "Qu'est-ce que", "explanation": "Tu is the subject, so \"what\" is the object." },
+        { "type": "blank", "prompt": "Qu'est-ce _____ te fait rire ?", "en": "What is making you laugh?", "answer": "qui", "explanation": "\"What\" is the subject of fait rire." },
+        { "type": "blank", "prompt": "Qu'est-ce _____ vous avez prévu ce week-end ?", "en": "What have you got planned this weekend?", "answer": "que", "explanation": "Vous is the subject, so use que." },
+        { "type": "choice", "prompt": "_____ est arrivé à ta voiture ?", "en": "What happened to your car?", "options": ["Qu'est-ce qui", "Qu'est-ce que", "Quoi"], "answer": "Qu'est-ce qui", "explanation": "It is the subject of est arrivé." },
+        { "type": "choice", "prompt": "De _____ parlez-vous ?", "en": "What are you talking about?", "options": ["quoi", "que", "qu'est-ce que"], "answer": "quoi", "explanation": "After a preposition, use quoi." },
+        { "type": "choice", "prompt": "Qui est-ce _____ a mangé le dernier yaourt ?", "en": "Who ate the last yoghurt?", "options": ["qui", "que", "quoi"], "answer": "qui", "explanation": "The person is the subject of a mangé." },
+        { "type": "choice", "prompt": "_____ fais-tu dans la vie ?", "en": "What do you do for a living?", "options": ["Que", "Quoi", "Qu'est-ce que"], "answer": "Que", "explanation": "With inversion, the object \"what\" is que." }
+      ]
+    },
+    {
+      "slug": "indirect-questions",
+      "title": "Indirect questions",
+      "answer": "A question placed inside another sentence takes normal word order, without *est-ce que*.",
+      "points": [
+        "A yes-or-no question starts with *si*: *je me demande si c'est ouvert*. *Si* becomes *s'* before *il* and *ils* only.",
+        "Question words stay: *je ne sais pas où il habite*.",
+        "*Qu'est-ce que* becomes *ce que*, and *qu'est-ce qui* becomes *ce qui*.",
+        "Do not invert a subject pronoun: *je sais où il va*, not *je sais où va-t-il*. With a noun subject, though, the verb can often come first: *je me demande où travaille Marie*.",
+        "There is a question mark only if the whole sentence is a question: *sais-tu où il est ?*"
+      ],
+      "table": {
+        "head": ["Direct", "Indirect"],
+        "rows": [
+          ["Est-ce que tu viens ?", "Dis-moi si tu viens."],
+          ["Où vas-tu ?", "Dis-moi où tu vas."],
+          ["Qu'est-ce que tu veux ?", "Dis-moi ce que tu veux."],
+          ["Qu'est-ce qui se passe ?", "Dis-moi ce qui se passe."]
+        ]
+      },
+      "examples": [
+        { "fr": "Je me demande **s'il** va pleuvoir.", "en": "I wonder whether it's going to rain." },
+        { "fr": "Je ne sais pas **où** elle travaille.", "en": "I don't know where she works." },
+        { "fr": "Dis-moi **ce que** tu veux manger.", "en": "Tell me what you want to eat." }
+      ],
+      "mistake": {
+        "wrong": "Je ne sais pas qu'est-ce qu'il veut.",
+        "right": "Je ne sais pas ce qu'il veut.",
+        "why": "Inside a sentence, *qu'est-ce que* becomes *ce que*. You may hear the first version in casual speech, but it is not standard."
+      },
+      "questions": [
+        { "type": "choice", "prompt": "Je me demande _____ tu vas faire.", "en": "I wonder what you are going to do.", "options": ["ce que", "qu'est-ce que", "que"], "answer": "ce que", "explanation": "Indirect \"what\" as object: ce que." },
+        { "type": "choice", "prompt": "Elle veut savoir _____ s'est passé.", "en": "She wants to know what happened.", "options": ["ce qui", "ce que", "qu'est-ce qui"], "answer": "ce qui", "explanation": "Indirect \"what\" as subject: ce qui." },
+        { "type": "blank", "prompt": "Dis-moi _____ tu as faim.", "en": "Tell me whether you're hungry.", "answer": "si", "explanation": "A yes-or-no question starts with si." },
+        { "type": "blank", "prompt": "Tu peux me dire _____ elle habite ?", "en": "Can you tell me where she lives?", "answer": "où", "explanation": "The question word stays, followed by normal order." },
+        { "type": "choice", "prompt": "Je ne comprends pas _____.", "en": "I don't understand why he left.", "options": ["pourquoi il est parti", "pourquoi est-il parti", "pourquoi est-ce qu'il est parti"], "answer": "pourquoi il est parti", "explanation": "Normal order, with no inversion and no est-ce que." },
+        { "type": "choice", "prompt": "Demande-lui _____ dîner avec nous.", "en": "Ask him whether he wants to have dinner with us.", "options": ["s'il veut", "si il veut", "est-ce qu'il veut"], "answer": "s'il veut", "explanation": "Si becomes s' before il." },
+        { "type": "blank", "prompt": "Il m'a demandé ce _____ je pensais de son idée.", "en": "He asked me what I thought of his idea.", "answer": "que", "explanation": "Je is the subject, so \"what\" is ce que." },
+        { "type": "choice", "prompt": "Sais-tu à quelle heure _____ ?", "en": "Do you know what time the shop closes?", "options": ["le magasin ferme", "ferme-t-il le magasin", "est-ce que le magasin ferme"], "answer": "le magasin ferme", "explanation": "Indirect question: normal order." }
+      ]
+    }
+  ]
+}
