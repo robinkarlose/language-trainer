@@ -50,7 +50,7 @@ export default function SettingsPage() {
           />
           {language.loadGrammar && (
             <NumberSetting
-              label="Conjugation reviews per day"
+              label="Most conjugations in a daily review"
               description="Asked after the words. 0 leaves them out."
               value={settings.conjugationReviewCap}
               min={0}
@@ -60,7 +60,7 @@ export default function SettingsPage() {
           )}
           {language.loadGrammar && (
             <NumberSetting
-              label="Grammar questions per review"
+              label="Most grammar questions in a daily review"
               description="Lesson questions and tense-in-context sentences, asked last. 0 leaves them out."
               value={settings.grammarReviewCap}
               min={0}
