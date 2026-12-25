@@ -291,7 +291,7 @@
     },
     {
       "slug": "dislocation",
-      "title": "Moi, je… : dislocation in speech",
+      "title": "Moi, je…: dislocation in speech",
       "answer": "Everyday spoken French often puts a word first or last, separated by a comma, and repeats it with a pronoun.",
       "points": [
         "A stressed pronoun doubles the subject to contrast people: *moi, je reste ; lui, il part*.",
@@ -564,7 +564,7 @@
         {
           "type": "choice",
           "prompt": "In the sentence \"Le loyer est élevé, aussi cherche-t-elle un autre logement\", what does aussi mean?",
-          "en": "The rent is high, ___ she is looking for another place.",
+          "en": "The rent is high, _____ she is looking for another place.",
           "options": [
             "therefore",
             "also",
