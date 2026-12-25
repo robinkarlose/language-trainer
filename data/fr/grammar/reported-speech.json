@@ -1,0 +1,405 @@
+{
+  "slug": "reported-speech",
+  "title": "Reported speech",
+  "intro": "Passing on what someone said, asked or ordered, without quoting the exact words.",
+  "lessons": [
+    {
+      "slug": "il-dit-que",
+      "title": "il dit que, il a dit que",
+      "answer": "Put *que* after the reporting verb, then change the pronouns to match who is speaking now.",
+      "points": [
+        "French cannot drop *que*, although English often drops \"that\": *Il dit qu'il a faim.*",
+        "With two reported clauses, repeat *que*: *Elle dit qu'elle est prête et qu'elle arrive.*",
+        "Change *je*, *tu*, *mon* and *ton* to fit the new speaker: *« Ma voiture est en panne »* becomes *Il dit que sa voiture est en panne.*",
+        "If the reporting verb is in the present (*il dit*), the tense of the original words stays the same.",
+        "Other useful verbs: *expliquer*, *répondre*, *ajouter*, *promettre*, *annoncer*."
+      ],
+      "examples": [
+        {
+          "fr": "Marc **dit qu'**il est fatigué.",
+          "en": "Marc says that he is tired."
+        },
+        {
+          "fr": "Ma voisine **explique qu'**elle part en vacances et **qu'**elle revient lundi.",
+          "en": "My neighbour explains that she is going on holiday and that she is coming back on Monday."
+        },
+        {
+          "fr": "Le garagiste **répond que** la voiture est prête.",
+          "en": "The mechanic answers that the car is ready."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il dit il est en retard.",
+        "right": "Il dit qu'il est en retard.",
+        "why": "French needs *que* to join the two clauses."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Léa dit _____ elle arrive dans dix minutes.",
+          "en": "Léa says she'll be here in ten minutes.",
+          "answer": "qu'",
+          "explanation": "Que becomes qu' before elle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Paul : « J'ai un nouveau vélo. » Paul dit _____ un nouveau vélo.",
+          "en": "Paul says that he has a new bike.",
+          "options": [
+            "qu'il a",
+            "que j'ai",
+            "il a",
+            "qu'il ai"
+          ],
+          "answer": "qu'il a",
+          "explanation": "Je becomes il, the tense stays, and que is needed."
+        },
+        {
+          "type": "choice",
+          "prompt": "Sophie : « Mon frère habite à Nantes. » Sophie dit que _____ frère habite à Nantes.",
+          "en": "Sophie says that her brother lives in Nantes.",
+          "options": [
+            "son",
+            "mon",
+            "ton"
+          ],
+          "answer": "son",
+          "explanation": "Mon becomes son when you report her words."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il dit qu'il est pressé et _____ il n'a pas le temps.",
+          "en": "He says he is in a hurry and hasn't got time.",
+          "answer": "qu'",
+          "explanation": "Repeat que for the second reported clause."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mes parents : « Nous sommes contents. » Mes parents disent qu'_____ contents.",
+          "en": "My parents say they are happy.",
+          "options": [
+            "ils sont",
+            "nous sommes",
+            "ils est"
+          ],
+          "answer": "ils sont",
+          "explanation": "Nous becomes ils, and the verb changes with it."
+        },
+        {
+          "type": "choice",
+          "prompt": "Léo te dit : « Je t'attends. » → Tu racontes : Léo dit qu'il _____ attend.",
+          "en": "Leo says he is waiting for me.",
+          "options": [
+            "m'",
+            "t'",
+            "l'"
+          ],
+          "answer": "m'",
+          "explanation": "You are the person he speaks to, so te becomes me."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le directeur annonce _____ le bureau sera fermé vendredi.",
+          "en": "The manager announces that the office will be closed on Friday.",
+          "answer": "que",
+          "explanation": "Annoncer que + clause."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle dit : « Je viendrai. » Elle dit qu'elle _____.",
+          "en": "She says she will come.",
+          "options": [
+            "viendra",
+            "viendrai",
+            "vienne"
+          ],
+          "answer": "viendra",
+          "explanation": "The reporting verb is in the present, so the future stays."
+        }
+      ]
+    },
+    {
+      "slug": "tense-shift",
+      "title": "How the tenses shift",
+      "answer": "After a past reporting verb like *il a dit que*, the tenses usually move one step back.",
+      "points": [
+        "Présent becomes imparfait, passé composé becomes plus-que-parfait, and futur becomes conditionnel présent.",
+        "The imparfait, the plus-que-parfait and the conditionnel do not change.",
+        "If the fact is still true, the shift is optional: *Il m'a dit qu'il habite à Lyon* is also heard and correct.",
+        "Time words often change too: *aujourd'hui* becomes *ce jour-là*, *demain* becomes *le lendemain*, *hier* becomes *la veille*. Keep the original word if you report on the same day."
+      ],
+      "table": {
+        "head": [
+          "What was said",
+          "After il a dit que"
+        ],
+        "rows": [
+          [
+            "présent: je pars",
+            "imparfait: il partait"
+          ],
+          [
+            "passé composé: je suis parti",
+            "plus-que-parfait: il était parti"
+          ],
+          [
+            "futur: je partirai",
+            "conditionnel: il partirait"
+          ],
+          [
+            "futur antérieur: je serai parti",
+            "conditionnel passé: il serait parti"
+          ],
+          [
+            "imparfait: je partais",
+            "imparfait: il partait"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Elle m'a dit qu'elle **avait** un entretien le lendemain.",
+          "en": "She told me she had an interview the next day."
+        },
+        {
+          "fr": "Il a expliqué qu'il **avait raté** son train.",
+          "en": "He explained that he had missed his train."
+        },
+        {
+          "fr": "Ils ont promis qu'ils **viendraient** nous voir en été.",
+          "en": "They promised they would come to see us in the summer."
+        }
+      ],
+      "mistake": {
+        "wrong": "Hier, il a dit qu'il viendra, mais il n'est pas venu.",
+        "right": "Hier, il a dit qu'il viendrait, mais il n'est pas venu.",
+        "why": "The time he spoke about is over, so the futur becomes the conditionnel."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Shift the tense. Elle a dit : « J'ai faim. » → Elle a dit qu'elle _____ faim.",
+          "en": "She said she was hungry.",
+          "answer": "avait",
+          "explanation": "Présent becomes imparfait."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il a dit : « J'ai fini. » → Il a dit qu'il _____ fini.",
+          "en": "He said he had finished.",
+          "options": [
+            "avait",
+            "ait",
+            "avoir"
+          ],
+          "answer": "avait",
+          "explanation": "Passé composé becomes plus-que-parfait: avait fini."
+        },
+        {
+          "type": "blank",
+          "prompt": "Shift the tense. Ils ont dit : « Nous reviendrons. » → Ils ont dit qu'ils _____ (revenir).",
+          "en": "They said they would come back.",
+          "answer": "reviendraient",
+          "explanation": "Futur becomes conditionnel présent."
+        },
+        {
+          "type": "choice",
+          "prompt": "La semaine dernière, Ana a dit : « Je déménage demain. » → Ana a dit qu'elle déménageait _____.",
+          "en": "Ana said she was moving the next day.",
+          "options": [
+            "le lendemain",
+            "la veille",
+            "hier"
+          ],
+          "answer": "le lendemain",
+          "explanation": "Demain, reported later, becomes le lendemain."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il a dit : « J'étais malade. » → Il a dit qu'il _____ malade.",
+          "en": "He said he was ill.",
+          "options": [
+            "était",
+            "soit",
+            "être"
+          ],
+          "answer": "était",
+          "explanation": "The imparfait does not change."
+        },
+        {
+          "type": "blank",
+          "prompt": "Shift the tense. Tu as dit : « Je suis arrivé. » → Tu as dit que tu _____ arrivé.",
+          "en": "You said you had arrived.",
+          "answer": "étais",
+          "explanation": "Passé composé becomes plus-que-parfait with être."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which of these can stay in the present after il m'a dit que?",
+          "options": [
+            "Something that is still true now",
+            "Something that ended long ago",
+            "Something that never happened"
+          ],
+          "answer": "Something that is still true now",
+          "explanation": "The shift is optional when the fact still holds."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle a promis : « Je t'écrirai. » → Elle a promis qu'elle m'_____.",
+          "en": "She promised she would write to me.",
+          "options": [
+            "écrirait",
+            "écrirais",
+            "écrive"
+          ],
+          "answer": "écrirait",
+          "explanation": "Futur becomes conditionnel: elle écrirait."
+        }
+      ]
+    },
+    {
+      "slug": "questions-and-orders",
+      "title": "Reported questions and orders",
+      "answer": "Report a yes-or-no question with *si*, other questions with the question word, and an order with *de* + infinitive.",
+      "points": [
+        "Yes-or-no question: *si*. *« Tu viens ? »* becomes *Il demande si je viens.* *Si* becomes *s'* only before *il* and *ils*.",
+        "*Qu'est-ce que* becomes *ce que*, and *qu'est-ce qui* becomes *ce qui*. *Où*, *quand*, *pourquoi* and *comment* stay.",
+        "A reported question has no *est-ce que*, no question mark and no inversion of a pronoun: *où tu vas*, not *où vas-tu*.",
+        "Orders: *dire* or *demander à quelqu'un de* + infinitive. *« Attends ! »* becomes *Il me dit d'attendre.*",
+        "Negative orders keep *ne pas* together: *Il me dit de ne pas bouger.*"
+      ],
+      "table": {
+        "head": [
+          "Direct",
+          "Reported"
+        ],
+        "rows": [
+          [
+            "Tu viens ?",
+            "Il demande si je viens."
+          ],
+          [
+            "Qu'est-ce que tu fais ?",
+            "Il demande ce que je fais."
+          ],
+          [
+            "Qu'est-ce qui se passe ?",
+            "Il demande ce qui se passe."
+          ],
+          [
+            "Où vas-tu ?",
+            "Il demande où je vais."
+          ],
+          [
+            "Ferme la porte !",
+            "Il me dit de fermer la porte."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ma mère me demande **si** j'ai bien dormi.",
+          "en": "My mother asks me if I slept well."
+        },
+        {
+          "fr": "Il voudrait savoir **ce que** nous faisons ce week-end.",
+          "en": "He would like to know what we are doing this weekend."
+        },
+        {
+          "fr": "La professeure nous a demandé **de** travailler en groupes.",
+          "en": "The teacher asked us to work in groups."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il demande qu'est-ce que tu veux.",
+        "right": "Il demande ce que tu veux.",
+        "why": "In a reported question, *qu'est-ce que* becomes *ce que*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Elle demande _____ tu as faim.",
+          "en": "She asks whether you're hungry.",
+          "options": [
+            "si",
+            "que",
+            "est-ce que"
+          ],
+          "answer": "si",
+          "explanation": "A yes-or-no question is reported with si."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je ne sais pas _____ il viendra ce soir.",
+          "en": "I don't know if he'll come tonight.",
+          "answer": "s'",
+          "explanation": "Si becomes s' before il, and the future is fine after si meaning \"whether\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "« Qu'est-ce que tu lis ? » → Il me demande _____ je lis.",
+          "en": "He asks me what I'm reading.",
+          "options": [
+            "ce que",
+            "ce qui",
+            "qu'est-ce que",
+            "si"
+          ],
+          "answer": "ce que",
+          "explanation": "The thing is the object of lire: ce que."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dis-moi _____ te ferait plaisir.",
+          "en": "Tell me what would please you.",
+          "options": [
+            "ce qui",
+            "ce que",
+            "qu'est-ce qui"
+          ],
+          "answer": "ce qui",
+          "explanation": "The thing is the subject of ferait: ce qui."
+        },
+        {
+          "type": "blank",
+          "prompt": "« Ferme la fenêtre ! » → Il me demande _____ fermer la fenêtre.",
+          "en": "He asks me to close the window.",
+          "answer": "de",
+          "explanation": "Demander de + infinitive for an order or request."
+        },
+        {
+          "type": "choice",
+          "prompt": "« Ne touche pas ! » → Il me dit _____ toucher.",
+          "en": "He tells me not to touch.",
+          "options": [
+            "de ne pas",
+            "que ne pas",
+            "de pas ne"
+          ],
+          "answer": "de ne pas",
+          "explanation": "De, then ne pas together, then the infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "« Où habites-tu ? » → Elle veut savoir _____.",
+          "en": "She wants to know where I live.",
+          "options": [
+            "où j'habite",
+            "où habite-je",
+            "si où j'habite"
+          ],
+          "answer": "où j'habite",
+          "explanation": "The question word stays, then subject and verb in the normal order."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le médecin m'a dit _____ me reposer.",
+          "en": "The doctor told me to rest.",
+          "answer": "de",
+          "explanation": "Dire à quelqu'un de + infinitive."
+        }
+      ]
+    }
+  ]
+}

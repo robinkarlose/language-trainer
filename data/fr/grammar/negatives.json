@@ -1,0 +1,518 @@
+{
+  "slug": "negatives",
+  "title": "Negatives",
+  "intro": "Going beyond *ne ... pas*: never, nothing, nobody, only, neither ... nor, and what happens to *ne* when people talk.",
+  "lessons": [
+    {
+      "slug": "plus-jamais-rien-personne",
+      "title": "ne ... plus, jamais, rien, personne, aucun",
+      "answer": "These words take the place of *pas*: *ne* goes before the verb and the negative word carries the meaning.",
+      "points": [
+        "*Ne ... plus* means \"no longer\", *jamais* \"never\", *rien* \"nothing\", *personne* \"nobody\" and *aucun* \"not a single\". Do not add *pas*.",
+        "In compound tenses, *plus*, *jamais* and *rien* go before the participle (*je n'ai rien vu*), but *personne* and *aucun* go after it (*je n'ai vu personne*).",
+        "*Rien*, *personne* and *aucun* can be the subject. They come first, and *ne* stays: *Personne ne répond.*",
+        "*Aucun* agrees with its noun (*aucune idée*) and is normally singular.",
+        "Two negative words can be combined: *Il ne dit jamais rien.*"
+      ],
+      "table": {
+        "head": [
+          "Negative",
+          "Meaning",
+          "Compound tense"
+        ],
+        "rows": [
+          [
+            "ne ... plus",
+            "no longer",
+            "Je n'ai plus mangé."
+          ],
+          [
+            "ne ... jamais",
+            "never",
+            "Je n'ai jamais essayé."
+          ],
+          [
+            "ne ... rien",
+            "nothing",
+            "Je n'ai rien fait."
+          ],
+          [
+            "ne ... personne",
+            "nobody",
+            "Je n'ai appelé personne."
+          ],
+          [
+            "ne ... aucun(e)",
+            "not any",
+            "Je n'ai fait aucune erreur."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je **ne** fume **plus** depuis janvier.",
+          "en": "I haven't smoked since January."
+        },
+        {
+          "fr": "Nous **n'**avons **rien** acheté.",
+          "en": "We didn't buy anything."
+        },
+        {
+          "fr": "**Personne ne** connaît la réponse.",
+          "en": "Nobody knows the answer."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je n'ai pas vu personne.",
+        "right": "Je n'ai vu personne.",
+        "why": "*Personne* already does the job of *pas*, so the two are not used together."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Il habitait ici avant, mais il n'habite _____ ici.",
+          "en": "He used to live here, but he doesn't live here any more.",
+          "options": [
+            "plus",
+            "rien",
+            "personne",
+            "aucun"
+          ],
+          "answer": "plus",
+          "explanation": "Something that has stopped: ne ... plus."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'ai _____ compris à son explication.",
+          "en": "I didn't understand anything of the explanation.",
+          "options": [
+            "rien",
+            "personne",
+            "aucun"
+          ],
+          "answer": "rien",
+          "explanation": "Rien means nothing and goes before the participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dans la rue, nous n'avons croisé _____.",
+          "en": "We didn't pass anyone in the street.",
+          "options": [
+            "personne",
+            "rien",
+            "jamais"
+          ],
+          "answer": "personne",
+          "explanation": "Nobody, after the participle: personne."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle n'est _____ allée en Asie, mais elle aimerait y aller un jour. (j...)",
+          "en": "She has never been to Asia, but she would like to go one day.",
+          "answer": "jamais",
+          "explanation": "Never: ne ... jamais, before the participle."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ n'a sonné à la porte.",
+          "en": "Nobody rang the doorbell.",
+          "options": [
+            "Personne",
+            "Jamais",
+            "Pas",
+            "Plus"
+          ],
+          "answer": "Personne",
+          "explanation": "As a subject, personne comes first and ne stays."
+        },
+        {
+          "type": "choice",
+          "prompt": "Choose the correct sentence: \"I did nothing.\"",
+          "options": [
+            "Je n'ai rien fait.",
+            "Je n'ai fait rien.",
+            "Je n'ai pas rien fait."
+          ],
+          "answer": "Je n'ai rien fait.",
+          "explanation": "Rien goes before the participle, without pas."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je n'ai aucune envie _____ sortir ce soir.",
+          "en": "I have no wish at all to go out tonight.",
+          "answer": "de",
+          "explanation": "Avoir envie de stays the same with aucune."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le frigo est vide : il n'y a _____ rien à manger. (p...)",
+          "en": "The fridge is empty: there's nothing left to eat.",
+          "answer": "plus",
+          "explanation": "Plus and rien combine: nothing left."
+        }
+      ]
+    },
+    {
+      "slug": "ne-que",
+      "title": "ne ... que: only",
+      "answer": "*Ne ... que* means \"only\": it is not really a negative, and *que* goes just before the thing being limited.",
+      "points": [
+        "*Que* stands before the part that is limited: *Je ne travaille que le matin* (only in the morning).",
+        "Because the sentence is positive in meaning, *un*, *une*, *du* and *des* do not change to *de*: *Je ne bois que de l'eau.*",
+        "*Seulement* says the same thing without *ne*: *Je bois seulement de l'eau.*",
+        "Before a vowel, *que* becomes *qu'*: *Il n'a qu'un vélo.*",
+        "In casual speech, *pas que* means \"not only\": *Il n'y a pas que le travail.*"
+      ],
+      "examples": [
+        {
+          "fr": "Il **ne** reste **que** deux places.",
+          "en": "There are only two seats left."
+        },
+        {
+          "fr": "Ma grand-mère **ne** mange **que** du poisson le vendredi.",
+          "en": "My grandmother eats only fish on Fridays."
+        },
+        {
+          "fr": "Je **n'**ai dormi **que** quatre heures.",
+          "en": "I only slept for four hours."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je ne bois que d'eau.",
+        "right": "Je ne bois que de l'eau.",
+        "why": "*Ne ... que* is not a real negative, so *de l'* stays."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Il n'a _____ dix euros sur lui.",
+          "en": "He only has ten euros on him.",
+          "options": [
+            "que",
+            "rien",
+            "aucun"
+          ],
+          "answer": "que",
+          "explanation": "Only ten euros: ne ... que."
+        },
+        {
+          "type": "blank",
+          "prompt": "Toujours la même chose : elle ne parle _____ de son nouveau travail !",
+          "en": "Always the same thing: she only talks about her new job!",
+          "answer": "que",
+          "explanation": "The only subject is the job: ne ... que."
+        },
+        {
+          "type": "choice",
+          "prompt": "Au petit déjeuner, je ne prends que _____ café.",
+          "en": "At breakfast I only have coffee.",
+          "options": [
+            "du",
+            "de",
+            "pas de"
+          ],
+          "answer": "du",
+          "explanation": "Ne ... que keeps du."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence means \"I only work on Mondays\"?",
+          "options": [
+            "Je ne travaille que le lundi.",
+            "Je ne que travaille le lundi.",
+            "Je ne travaille pas que le lundi."
+          ],
+          "answer": "Je ne travaille que le lundi.",
+          "explanation": "Que goes just before le lundi. With pas it would mean \"not only\"."
+        },
+        {
+          "type": "blank",
+          "prompt": "On n'est parti _____ à midi, à cause de la neige.",
+          "en": "We didn't leave until midday, because of the snow.",
+          "answer": "qu'",
+          "explanation": "Ne ... que + a time means \"not until\". Que becomes qu' before à."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il n'y a pas que le sport dans la vie ! What does it mean?",
+          "options": [
+            "Sport is not the only thing in life.",
+            "There is only sport in life.",
+            "There is no sport in life."
+          ],
+          "answer": "Sport is not the only thing in life.",
+          "explanation": "Pas que means \"not only\"."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je n'ai _____ une question.",
+          "en": "I only have one question.",
+          "answer": "qu'",
+          "explanation": "Que becomes qu' before a vowel."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai _____ cinq minutes, fais vite.",
+          "en": "I only have five minutes, be quick.",
+          "options": [
+            "seulement",
+            "ne que",
+            "que ne"
+          ],
+          "answer": "seulement",
+          "explanation": "Without ne, use seulement."
+        }
+      ]
+    },
+    {
+      "slug": "ni-ni",
+      "title": "ni ... ni: neither ... nor",
+      "answer": "*Ne ... ni ... ni* means \"neither ... nor\": put *ne* before the verb, *ni* before each item, and leave out *pas*.",
+      "points": [
+        "Do not add *pas* to *ni ... ni*: *Je n'aime ni le thé ni le café.* A different pattern with a single *ni* does use it: *Je n'aime pas le thé ni le café.*",
+        "*Un*, *une*, *du*, *de la* and *des* normally disappear after *ni*: *Je n'ai ni frère ni sœur.*",
+        "*Le*, *la*, *les* and words like *mon* stay: *Il n'a appelé ni son père ni sa mère.*",
+        "As the subject, *ni ... ni* comes first and *ne* follows: *Ni Paul ni Zoé ne sont venus.* The singular is also possible in some sentences."
+      ],
+      "examples": [
+        {
+          "fr": "Je ne bois **ni** café **ni** thé.",
+          "en": "I drink neither coffee nor tea."
+        },
+        {
+          "fr": "**Ni** le bus **ni** le métro ne roulent aujourd'hui.",
+          "en": "Neither the bus nor the metro is running today."
+        },
+        {
+          "fr": "Elle n'est **ni** triste **ni** fâchée.",
+          "en": "She is neither sad nor angry."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je n'ai pas ni chien ni chat.",
+        "right": "Je n'ai ni chien ni chat.",
+        "why": "*Ni ... ni* replaces *pas*, and *un* disappears."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Il ne parle _____ anglais ni espagnol.",
+          "en": "He speaks neither English nor Spanish.",
+          "options": [
+            "ni",
+            "ou",
+            "et"
+          ],
+          "answer": "ni",
+          "explanation": "The pair is ni ... ni."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce plat n'est ni chaud _____ froid.",
+          "en": "This dish is neither hot nor cold.",
+          "answer": "ni",
+          "explanation": "Ni goes before each item."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'ai ni _____ ni crayon.",
+          "en": "I have neither a pen nor a pencil.",
+          "options": [
+            "stylo",
+            "un stylo",
+            "de stylo"
+          ],
+          "answer": "stylo",
+          "explanation": "The article disappears after ni."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle n'aime ni _____ ni les chats.",
+          "en": "She likes neither dogs nor cats.",
+          "options": [
+            "les chiens",
+            "chiens",
+            "de chiens"
+          ],
+          "answer": "les chiens",
+          "explanation": "The definite article stays after ni."
+        },
+        {
+          "type": "choice",
+          "prompt": "Choose the correct sentence: \"We ate neither meat nor fish.\"",
+          "options": [
+            "Nous n'avons mangé ni viande ni poisson.",
+            "Nous n'avons pas mangé ni viande ni poisson.",
+            "Nous avons mangé ni viande ni poisson."
+          ],
+          "answer": "Nous n'avons mangé ni viande ni poisson.",
+          "explanation": "Keep ne and leave out pas."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ni mon frère ni moi _____ sommes au courant.",
+          "en": "Neither my brother nor I know about it.",
+          "answer": "ne",
+          "explanation": "When ni ... ni is the subject, ne still goes before the verb."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il est parti sans veste _____ pull.",
+          "en": "He left with neither a jacket nor a jumper.",
+          "options": [
+            "ni",
+            "pas",
+            "non"
+          ],
+          "answer": "ni",
+          "explanation": "After sans, ni adds the second thing."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ la pluie ni le froid ne l'arrêtent.",
+          "en": "Neither rain nor cold stops him.",
+          "options": [
+            "Ni",
+            "Pas",
+            "Ou"
+          ],
+          "answer": "Ni",
+          "explanation": "As the subject, ni goes before each noun and ne follows."
+        }
+      ]
+    },
+    {
+      "slug": "dropping-ne",
+      "title": "Dropping ne in speech",
+      "answer": "In everyday speech *ne* is very often left out, but in writing you should keep it.",
+      "points": [
+        "In conversation you will hear *Je sais pas*, *C'est pas grave*, *J'ai rien fait*. The second word carries the negative meaning.",
+        "In formal writing and careful speech, keep *ne*. Casual messages often drop it.",
+        "Only *ne* is dropped. *Pas*, *jamais*, *rien* and *plus* must stay.",
+        "With *plus*, the sound helps in speech: \"no more\" is usually said without the final *s*, while \"more\" often has it: *J'en veux plus*.",
+        "Very casual speech also shortens other words: *Je sais pas* can sound like *chais pas*. Recognise it; you do not need to say it."
+      ],
+      "table": {
+        "head": [
+          "Written",
+          "Spoken"
+        ],
+        "rows": [
+          [
+            "Je ne sais pas.",
+            "Je sais pas."
+          ],
+          [
+            "Ce n'est pas vrai.",
+            "C'est pas vrai."
+          ],
+          [
+            "Il n'y a rien.",
+            "Y a rien."
+          ],
+          [
+            "Tu ne viens jamais.",
+            "Tu viens jamais."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "T'inquiète, c'est **pas** grave.",
+          "en": "Don't worry, it's no big deal."
+        },
+        {
+          "fr": "J'ai **rien** compris !",
+          "en": "I didn't understand a thing!"
+        },
+        {
+          "fr": "Il vient **jamais** le dimanche.",
+          "en": "He never comes on Sundays."
+        }
+      ],
+      "mistake": {
+        "wrong": "Madame, je peux pas venir à la réunion.",
+        "right": "Madame, je ne peux pas venir à la réunion.",
+        "why": "A formal message keeps *ne*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "A friend says « J'ai pas le temps ». What would you write in a formal email?",
+          "options": [
+            "Je n'ai pas le temps.",
+            "J'ai ne pas le temps.",
+            "Je ne pas ai le temps."
+          ],
+          "answer": "Je n'ai pas le temps.",
+          "explanation": "Ne goes before the verb, pas after it."
+        },
+        {
+          "type": "blank",
+          "prompt": "Written French: Je _____ comprends pas la question.",
+          "en": "I don't understand the question.",
+          "answer": "ne",
+          "explanation": "Writing keeps ne before the verb."
+        },
+        {
+          "type": "blank",
+          "prompt": "Written French: Ce _____ est pas possible.",
+          "en": "That isn't possible.",
+          "answer": "n'",
+          "explanation": "Ne becomes n' before a vowel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which word is dropped in « Je fais rien ce soir » ?",
+          "options": [
+            "ne",
+            "pas",
+            "rien"
+          ],
+          "answer": "ne",
+          "explanation": "The full form is Je ne fais rien. There is no pas with rien."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which is the casual spoken version of « Il n'y a plus de pain » ?",
+          "options": [
+            "Y a plus de pain.",
+            "Il n'y a de pain.",
+            "Y a ne plus de pain."
+          ],
+          "answer": "Y a plus de pain.",
+          "explanation": "Ne is dropped, and il often goes with it. Plus stays."
+        },
+        {
+          "type": "choice",
+          "prompt": "Where is it best to keep ne?",
+          "options": [
+            "A letter to your bank",
+            "A chat with a friend",
+            "A quick shout across the kitchen"
+          ],
+          "answer": "A letter to your bank",
+          "explanation": "Formal writing keeps ne."
+        },
+        {
+          "type": "blank",
+          "prompt": "Written French: Nous _____ avons jamais reçu votre lettre.",
+          "en": "We never received your letter.",
+          "answer": "n'",
+          "explanation": "Ne ... jamais, with n' before a vowel."
+        },
+        {
+          "type": "choice",
+          "prompt": "« On se voit plus. » In casual speech, said without the s of plus, what does it mean?",
+          "options": [
+            "We don't see each other any more.",
+            "We see each other more.",
+            "We will see each other soon."
+          ],
+          "answer": "We don't see each other any more.",
+          "explanation": "Ne has been dropped: on ne se voit plus."
+        }
+      ]
+    }
+  ]
+}

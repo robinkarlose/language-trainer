@@ -1,0 +1,476 @@
+{
+  "slug": "reflexive-verbs",
+  "title": "Reflexive verbs",
+  "intro": "Verbs that carry their own pronoun, such as se lever: how to build them, how they can mean \"each other\", and when the pronoun changes the meaning.",
+  "lessons": [
+    {
+      "slug": "how-they-work",
+      "title": "How they work",
+      "answer": "A reflexive verb has a pronoun that matches the subject (*me, te, se, nous, vous, se*) and takes *être* in compound tenses.",
+      "points": [
+        "The pronoun goes before the verb, also in an infinitive: *je ne me lève pas tôt*, *tu vas te coucher*.",
+        "In a positive command it follows: *lève-toi*, *dépêchez-vous*. Negative: *ne te lève pas*.",
+        "In the passé composé, use *être*: *je me suis levé(e)*.",
+        "The participle usually agrees with the subject (*elle s'est levée*), but not when a direct object follows: *elle s'est lavé les mains*.",
+        "Many are reflexive in French but not in English: *se souvenir*, *s'ennuyer*, *se promener*."
+      ],
+      "table": {
+        "head": [
+          "Subject",
+          "se lever (présent)",
+          "passé composé"
+        ],
+        "rows": [
+          [
+            "je",
+            "me lève",
+            "me suis levé(e)"
+          ],
+          [
+            "tu",
+            "te lèves",
+            "t'es levé(e)"
+          ],
+          [
+            "il, elle, on",
+            "se lève",
+            "s'est levé(e)"
+          ],
+          [
+            "nous",
+            "nous levons",
+            "nous sommes levé(e)s"
+          ],
+          [
+            "vous",
+            "vous levez",
+            "vous êtes levé(e)(s)"
+          ],
+          [
+            "ils, elles",
+            "se lèvent",
+            "se sont levé(e)s"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le week-end, je **me lève** vers dix heures.",
+          "en": "At the weekend I get up around ten."
+        },
+        {
+          "fr": "Ils **se sont promenés** dans le vieux quartier.",
+          "en": "They went for a walk in the old quarter."
+        },
+        {
+          "fr": "**Dépêche-toi**, on va être en retard !",
+          "en": "Hurry up, we're going to be late!"
+        }
+      ],
+      "mistake": {
+        "wrong": "Nous avons bien amusés.",
+        "right": "Nous nous sommes bien amusés.",
+        "why": "*S'amuser* keeps its pronoun and takes *être*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Demain, je dois _____ lever à cinq heures.",
+          "en": "Tomorrow I have to get up at five.",
+          "options": [
+            "me",
+            "se",
+            "te"
+          ],
+          "answer": "me",
+          "explanation": "The pronoun matches je, even before an infinitive."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je ne _____ souviens pas de son nom.",
+          "en": "I don't remember their name.",
+          "answer": "me",
+          "explanation": "Se souvenir with je: me."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu vas _____ ennuyer tout seul.",
+          "en": "You're going to get bored on your own.",
+          "options": [
+            "t'",
+            "te",
+            "toi"
+          ],
+          "answer": "t'",
+          "explanation": "Te becomes t' before a vowel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ne _____ inquiète pas, tout va bien.",
+          "en": "Don't worry, everything's fine.",
+          "options": [
+            "t'",
+            "toi",
+            "te"
+          ],
+          "answer": "t'",
+          "explanation": "A negative command keeps the pronoun before the verb."
+        },
+        {
+          "type": "choice",
+          "prompt": "Assieds-_____, je t'apporte un verre.",
+          "en": "Sit down, I'll bring you a drink.",
+          "options": [
+            "toi",
+            "te",
+            "tu"
+          ],
+          "answer": "toi",
+          "explanation": "After a positive command, te becomes toi."
+        },
+        {
+          "type": "choice",
+          "prompt": "Hier, nous _____ promenés au bord de la mer.",
+          "en": "Yesterday we went for a walk by the sea.",
+          "options": [
+            "nous sommes",
+            "avons",
+            "nous avons"
+          ],
+          "answer": "nous sommes",
+          "explanation": "Reflexive verbs take être and keep the pronoun."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ma fille _____ réveillée à midi.",
+          "en": "My daughter woke up at midday.",
+          "options": [
+            "s'est",
+            "a",
+            "s'a"
+          ],
+          "answer": "s'est",
+          "explanation": "Se réveiller takes être."
+        },
+        {
+          "type": "blank",
+          "prompt": "Vous _____ couchez toujours aussi tard ?",
+          "en": "Do you always go to bed so late?",
+          "answer": "vous",
+          "explanation": "Se coucher with vous: vous vous couchez."
+        }
+      ]
+    },
+    {
+      "slug": "each-other",
+      "title": "Each other",
+      "answer": "With a plural subject or *on*, the same pronouns can mean \"each other\": *ils se parlent* is \"they talk to each other\".",
+      "points": [
+        "*Ils se regardent* can mean \"they look at each other\" or \"at themselves\"; context usually decides.",
+        "To be clear, add *l'un l'autre* (two people) or *les uns les autres* (more). With *à* verbs: *l'un à l'autre*.",
+        "In everyday speech, *on se* often replaces *nous nous*: *on se voit demain ?*",
+        "In the passé composé, the participle agrees only if the pronoun is the direct object: *ils se sont vus*, but *ils se sont parlé* (*parler à*)."
+      ],
+      "table": {
+        "head": [
+          "Verb",
+          "Pronoun is",
+          "Passé composé"
+        ],
+        "rows": [
+          [
+            "voir quelqu'un",
+            "direct",
+            "ils se sont vus"
+          ],
+          [
+            "rencontrer quelqu'un",
+            "direct",
+            "ils se sont rencontrés"
+          ],
+          [
+            "parler à quelqu'un",
+            "indirect",
+            "ils se sont parlé"
+          ],
+          [
+            "téléphoner à quelqu'un",
+            "indirect",
+            "ils se sont téléphoné"
+          ],
+          [
+            "écrire à quelqu'un",
+            "indirect",
+            "ils se sont écrit"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Nous **nous écrivons** depuis des années.",
+          "en": "We have been writing to each other for years."
+        },
+        {
+          "fr": "Les deux voisins ne **se parlent** plus.",
+          "en": "The two neighbours no longer speak to each other."
+        },
+        {
+          "fr": "On **se retrouve** devant la gare ?",
+          "en": "Shall we meet in front of the station?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Ils se sont téléphonés hier.",
+        "right": "Ils se sont téléphoné hier.",
+        "why": "You phone *à* someone, so *se* is indirect and the participle does not agree."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Marie et Paul _____ téléphonent tous les soirs.",
+          "en": "Marie and Paul phone each other every evening.",
+          "options": [
+            "se",
+            "s'",
+            "les"
+          ],
+          "answer": "se",
+          "explanation": "Each other: the pronoun se."
+        },
+        {
+          "type": "blank",
+          "prompt": "Vous _____ connaissez, tous les deux ?",
+          "en": "Do you two know each other?",
+          "answer": "vous",
+          "explanation": "With vous, \"each other\" is vous."
+        },
+        {
+          "type": "choice",
+          "prompt": "On _____ retrouve devant le cinéma à huit heures ?",
+          "en": "Shall we meet in front of the cinema at eight?",
+          "options": [
+            "se",
+            "s'",
+            "leur"
+          ],
+          "answer": "se",
+          "explanation": "On takes se, even when it means \"we\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ils ne se sont pas _____ depuis Noël.",
+          "en": "They haven't spoken to each other since Christmas.",
+          "options": [
+            "parlé",
+            "parlés",
+            "parler"
+          ],
+          "answer": "parlé",
+          "explanation": "Parler à: se is indirect, so no agreement."
+        },
+        {
+          "type": "blank",
+          "prompt": "Mes parents _____ sont rencontrés à l'université.",
+          "en": "My parents met each other at university.",
+          "answer": "se",
+          "explanation": "Se rencontrer: meet each other."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les deux frères s'aident toujours _____.",
+          "en": "The two brothers always help each other.",
+          "options": [
+            "l'un l'autre",
+            "les uns les autres",
+            "l'un à l'autre"
+          ],
+          "answer": "l'un l'autre",
+          "explanation": "Two people, and aider takes a direct object."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les deux sœurs s'entendent bien, mais elles ne se confient jamais _____.",
+          "en": "The two sisters get on well, but they never confide in each other.",
+          "options": [
+            "l'un à l'autre",
+            "l'un l'autre",
+            "les uns les autres"
+          ],
+          "answer": "l'un à l'autre",
+          "explanation": "Two people, and se confier takes à."
+        },
+        {
+          "type": "choice",
+          "prompt": "Depuis leur déménagement, nous nous _____ rarement.",
+          "en": "Since they moved, we rarely see each other.",
+          "options": [
+            "voyons",
+            "voient",
+            "voir"
+          ],
+          "answer": "voyons",
+          "explanation": "Nous nous voyons: the verb agrees with nous."
+        }
+      ]
+    },
+    {
+      "slug": "change-of-meaning",
+      "title": "Verbs that change meaning",
+      "answer": "Some verbs mean something quite different once you add *se*.",
+      "points": [
+        "*Tromper* is to deceive or to cheat on someone; *se tromper* is to be wrong. *Se tromper de* + noun: to get the wrong one.",
+        "Learn the preposition with the pair: *s'attendre à*, *se servir de*, *se mettre à*.",
+        "Like all reflexive verbs, these take *être*: *je me suis demandé*.",
+        "In *se rendre compte*, the participle does not agree: *elle s'est rendu compte*."
+      ],
+      "table": {
+        "head": [
+          "Without se",
+          "With se"
+        ],
+        "rows": [
+          [
+            "tromper (deceive)",
+            "se tromper (be wrong)"
+          ],
+          [
+            "passer (pass, spend)",
+            "se passer (happen)"
+          ],
+          [
+            "attendre (wait for)",
+            "s'attendre à (expect)"
+          ],
+          [
+            "entendre (hear)",
+            "s'entendre (get on)"
+          ],
+          [
+            "demander (ask)",
+            "se demander (wonder)"
+          ],
+          [
+            "servir (serve)",
+            "se servir de (use)"
+          ],
+          [
+            "mettre (put)",
+            "se mettre à (start)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je crois que tu **te trompes** : c'est mardi.",
+          "en": "I think you're wrong: it's Tuesday."
+        },
+        {
+          "fr": "Je **me demande** où il est passé.",
+          "en": "I wonder where he has got to."
+        },
+        {
+          "fr": "Elle **s'entend** bien avec sa belle-mère.",
+          "en": "She gets on well with her mother-in-law."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'ai trompé de route.",
+        "right": "Je me suis trompé de route.",
+        "why": "\"To take the wrong road\" is *se tromper de route*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Je crois que vous _____ de porte : ici, c'est le 12.",
+          "en": "I think you've got the wrong door: this is number 12.",
+          "options": [
+            "vous trompez",
+            "trompez",
+            "vous trompez à"
+          ],
+          "answer": "vous trompez",
+          "explanation": "Se tromper de: get the wrong one."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les apparences nous _____ souvent.",
+          "en": "Appearances often deceive us.",
+          "options": [
+            "trompent",
+            "se trompent",
+            "trompons"
+          ],
+          "answer": "trompent",
+          "explanation": "Tromper without se: to deceive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Raconte-moi ce qui _____ pendant la réunion.",
+          "en": "Tell me what happened during the meeting.",
+          "options": [
+            "s'est passé",
+            "a passé",
+            "s'est passé de"
+          ],
+          "answer": "s'est passé",
+          "explanation": "Se passer: to happen."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ils _____ très bien avec leurs voisins.",
+          "en": "They get on very well with their neighbours.",
+          "options": [
+            "s'entendent",
+            "entendent",
+            "s'attendent"
+          ],
+          "answer": "s'entendent",
+          "explanation": "S'entendre avec: to get on with."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je ne _____ pas à une telle nouvelle !",
+          "en": "I wasn't expecting news like that!",
+          "options": [
+            "m'attendais",
+            "attendais",
+            "m'entendais"
+          ],
+          "answer": "m'attendais",
+          "explanation": "S'attendre à: to expect."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tout à coup, il _____ à pleuvoir.",
+          "en": "Suddenly it started to rain.",
+          "options": [
+            "s'est mis",
+            "a mis",
+            "s'est passé"
+          ],
+          "answer": "s'est mis",
+          "explanation": "Se mettre à: to start."
+        },
+        {
+          "type": "choice",
+          "prompt": "Pour ouvrir le paquet, je me _____ d'un couteau.",
+          "en": "To open the parcel, I use a knife.",
+          "options": [
+            "sers",
+            "sert",
+            "mets"
+          ],
+          "answer": "sers",
+          "explanation": "Se servir de: to use."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je _____ demande bien où j'ai mis mes clés.",
+          "en": "I really wonder where I put my keys.",
+          "answer": "me",
+          "explanation": "Se demander: to wonder."
+        }
+      ]
+    }
+  ]
+}

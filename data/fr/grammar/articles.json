@@ -1,0 +1,448 @@
+{
+  "slug": "articles",
+  "title": "Articles",
+  "intro": "French almost always puts a small word before a noun. Here is how to choose it, when it shrinks to de, and how that affects c'est and il est.",
+  "lessons": [
+    {
+      "slug": "le-un-du",
+      "title": "Le, un or du",
+      "answer": "Use *le*, *la*, *les* for a known thing or a thing in general, *un*, *une*, *des* for countable things, and *du*, *de la* for an amount of something.",
+      "points": [
+        "General statements and tastes take *le*, *la*, *les*: *j'aime le café*, *les chiens sont fidèles*.",
+        "*Un* or *une* is one item; *des* is the plural, where English often says nothing: *j'ai des amis à Lille*.",
+        "*Du*, *de la*, *de l'* mean an unmeasured amount: *je bois du café*, *il faut de la patience*.",
+        "*Un café* can also mean one cup of coffee: *je voudrais un café*."
+      ],
+      "table": {
+        "head": [
+          "Meaning",
+          "masc.",
+          "fem.",
+          "before a vowel",
+          "plural"
+        ],
+        "rows": [
+          [
+            "the, or in general",
+            "le",
+            "la",
+            "l'",
+            "les"
+          ],
+          [
+            "a, some",
+            "un",
+            "une",
+            "un, une",
+            "des"
+          ],
+          [
+            "an amount of",
+            "du",
+            "de la",
+            "de l'",
+            "des"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J'adore **le** chocolat noir.",
+          "en": "I love dark chocolate."
+        },
+        {
+          "fr": "Il reste **du** chocolat, si tu en veux.",
+          "en": "There's some chocolate left, if you want any."
+        },
+        {
+          "fr": "Ils ont **un** chat et **des** poissons rouges.",
+          "en": "They have a cat and some goldfish."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'aime du fromage.",
+        "right": "J'aime le fromage.",
+        "why": "Liking is about cheese in general, so it takes *le*, not *du*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Je déteste _____ bruit.",
+          "en": "I hate noise.",
+          "options": [
+            "le",
+            "un",
+            "du"
+          ],
+          "answer": "le",
+          "explanation": "A dislike is about the thing in general: le."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il faut _____ courage pour faire ça.",
+          "en": "It takes courage to do that.",
+          "options": [
+            "du",
+            "le",
+            "un"
+          ],
+          "answer": "du",
+          "explanation": "An amount of an uncountable quality: du."
+        },
+        {
+          "type": "choice",
+          "prompt": "Vous voulez encore _____ riz ?",
+          "en": "Would you like some more rice?",
+          "options": [
+            "du",
+            "le",
+            "un"
+          ],
+          "answer": "du",
+          "explanation": "More of an unmeasured amount: du."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mon voisin a _____ chien qui aboie toute la nuit.",
+          "en": "My neighbour has a dog that barks all night.",
+          "options": [
+            "un",
+            "le",
+            "du"
+          ],
+          "answer": "un",
+          "explanation": "One countable thing, mentioned for the first time: un."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle a toujours _____ chance au jeu.",
+          "en": "She is always lucky at games.",
+          "options": [
+            "de la",
+            "la",
+            "une"
+          ],
+          "answer": "de la",
+          "explanation": "Avoir de la chance: an amount of luck."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle adore _____ animaux, tous sans exception.",
+          "en": "She loves animals, every single one.",
+          "answer": "les",
+          "explanation": "Animals in general: les."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tu as _____ frères et sœurs ?",
+          "en": "Do you have any brothers and sisters?",
+          "answer": "des",
+          "explanation": "An unknown number of countable people: des."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ argent ne fait pas le bonheur.",
+          "en": "Money can't buy happiness.",
+          "options": [
+            "L'",
+            "De l'",
+            "Un"
+          ],
+          "answer": "L'",
+          "explanation": "A general truth about money: l'."
+        }
+      ]
+    },
+    {
+      "slug": "de-negative-quantity",
+      "title": "De after a negative or a quantity",
+      "answer": "After a negative or a word of quantity, *du*, *de la*, *des*, *un* and *une* usually shrink to *de* (*d'* before a vowel).",
+      "points": [
+        "*J'ai des enfants* → *je n'ai pas d'enfants*. The same goes with *plus* and *jamais*.",
+        "*Le*, *la*, *les* do not change: *je n'aime pas le café*.",
+        "After *être*, the article stays: *ce n'est pas du sucre*. It can also stay to correct or contrast: *je n'ai pas un chien, mais deux*.",
+        "After *beaucoup*, *trop*, *assez*, *peu*, *un kilo*, *un verre*, use *de* alone: *beaucoup de monde*.",
+        "Exceptions: *la plupart des*, *bien des*, and a precise group: *beaucoup des amis de Paul*."
+      ],
+      "table": {
+        "head": [
+          "Positive",
+          "After a negative or quantity"
+        ],
+        "rows": [
+          [
+            "du pain",
+            "pas de pain"
+          ],
+          [
+            "de la soupe",
+            "un bol de soupe"
+          ],
+          [
+            "de l'eau",
+            "plus d'eau"
+          ],
+          [
+            "des amis",
+            "beaucoup d'amis"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je n'ai **pas de** monnaie sur moi.",
+          "en": "I haven't got any change on me."
+        },
+        {
+          "fr": "Il y a **beaucoup de** monde ce soir.",
+          "en": "There are a lot of people tonight."
+        },
+        {
+          "fr": "Elle ne mange **jamais de** viande.",
+          "en": "She never eats meat."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'ai beaucoup des devoirs ce soir.",
+        "right": "J'ai beaucoup de devoirs ce soir.",
+        "why": "After *beaucoup*, use *de* without an article."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Désolé, il n'y a plus _____ pain.",
+          "en": "Sorry, there's no bread left.",
+          "options": [
+            "de",
+            "du",
+            "le"
+          ],
+          "answer": "de",
+          "explanation": "After ne ... plus, du becomes de."
+        },
+        {
+          "type": "blank",
+          "prompt": "Nous n'avons pas _____ voiture.",
+          "en": "We don't have a car.",
+          "answer": "de",
+          "explanation": "After a negative, une becomes de."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'aime pas _____ épinards.",
+          "en": "I don't like spinach.",
+          "options": [
+            "les",
+            "de",
+            "d'"
+          ],
+          "answer": "les",
+          "explanation": "Les does not change after a negative."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce n'est pas _____ café, c'est du thé.",
+          "en": "It's not coffee, it's tea.",
+          "options": [
+            "du",
+            "de",
+            "le"
+          ],
+          "answer": "du",
+          "explanation": "After être, the article stays."
+        },
+        {
+          "type": "blank",
+          "prompt": "J'ai trop _____ travail cette semaine.",
+          "en": "I have too much work this week.",
+          "answer": "de",
+          "explanation": "Trop takes de alone."
+        },
+        {
+          "type": "choice",
+          "prompt": "La plupart _____ gens préfèrent l'été.",
+          "en": "Most people prefer summer.",
+          "options": [
+            "des",
+            "de",
+            "d'"
+          ],
+          "answer": "des",
+          "explanation": "La plupart des is an exception."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu peux m'apporter une bouteille _____ eau ?",
+          "en": "Can you bring me a bottle of water?",
+          "options": [
+            "d'",
+            "de l'",
+            "de"
+          ],
+          "answer": "d'",
+          "explanation": "After a container, de alone, shortened before a vowel."
+        },
+        {
+          "type": "blank",
+          "prompt": "Achète un kilo _____ pommes, s'il te plaît.",
+          "en": "Buy a kilo of apples, please.",
+          "answer": "de",
+          "explanation": "A measure takes de alone."
+        }
+      ]
+    },
+    {
+      "slug": "cest-or-il-est",
+      "title": "C'est or il est",
+      "answer": "Use *c'est* before a noun with a determiner, a name or a pronoun, and *il est* or *elle est* before an adjective or a bare job title.",
+      "points": [
+        "*C'est un bon médecin*, *c'est ma sœur*, *c'est Paul*, *c'est moi*. In the plural, *ce sont* (speech often keeps *c'est*).",
+        "*Il est médecin*, *elle est gentille*: a job, nationality or adjective describing someone already mentioned, with no article.",
+        "For an idea or a whole situation, use *c'est* + adjective: *tu viens ? C'est génial !*",
+        "Before *de* or *que* + a new idea, writing prefers *il est* (*il est important de dormir*); speech usually says *c'est*.",
+        "For the time, use *il est*: *il est trois heures*."
+      ],
+      "table": {
+        "head": [
+          "Followed by",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "article or possessive + noun",
+            "c'est, ce sont",
+            "C'est une artiste."
+          ],
+          [
+            "name or pronoun",
+            "c'est",
+            "C'est Léo."
+          ],
+          [
+            "adjective about a person",
+            "il est, elle est",
+            "Il est timide."
+          ],
+          [
+            "job without article",
+            "il est, elle est",
+            "Elle est avocate."
+          ],
+          [
+            "adjective about a situation",
+            "c'est",
+            "C'est dommage."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je te présente Karim, **c'est** mon colocataire.",
+          "en": "This is Karim, he's my flatmate."
+        },
+        {
+          "fr": "Ma tante adore son métier : **elle est** infirmière.",
+          "en": "My aunt loves her job: she's a nurse."
+        },
+        {
+          "fr": "Tu ne peux pas venir ? **C'est** dommage.",
+          "en": "You can't come? That's a shame."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il est un très bon professeur.",
+        "right": "C'est un très bon professeur.",
+        "why": "Before *un* + noun, use *c'est*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Tu connais Marc ? _____ médecin à l'hôpital.",
+          "en": "Do you know Marc? He's a doctor at the hospital.",
+          "options": [
+            "Il est",
+            "C'est",
+            "Il y a"
+          ],
+          "answer": "Il est",
+          "explanation": "A job with no article: il est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Julie ? _____ une amie d'enfance.",
+          "en": "Julie? She's a childhood friend.",
+          "options": [
+            "C'est",
+            "Elle est",
+            "Il y a"
+          ],
+          "answer": "C'est",
+          "explanation": "Before une + noun: c'est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu as réussi du premier coup ! _____ formidable !",
+          "en": "You passed first time! That's wonderful!",
+          "options": [
+            "C'est",
+            "Il est",
+            "Il y a"
+          ],
+          "answer": "C'est",
+          "explanation": "The adjective describes the whole situation: c'est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ces gens, là-bas ? _____ mes voisins.",
+          "en": "Those people over there? They're my neighbours.",
+          "options": [
+            "Ce sont",
+            "Ils sont",
+            "Il est"
+          ],
+          "answer": "Ce sont",
+          "explanation": "Before a plural possessive + noun: ce sont."
+        },
+        {
+          "type": "blank",
+          "prompt": "Quelle heure est-il ? — _____ huit heures et quart.",
+          "en": "What time is it? — It's a quarter past eight.",
+          "answer": "Il est",
+          "explanation": "The time takes il est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Voici ma nouvelle collègue. _____ très sympathique.",
+          "en": "This is my new colleague. She's very nice.",
+          "options": [
+            "Elle est",
+            "C'est",
+            "Il y a"
+          ],
+          "answer": "Elle est",
+          "explanation": "An adjective about a person already mentioned: elle est."
+        },
+        {
+          "type": "blank",
+          "prompt": "Qui a sonné ? — _____ moi !",
+          "en": "Who rang? — It's me!",
+          "answer": "C'est",
+          "explanation": "Before a pronoun: c'est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Regarde cet homme : _____ le directeur de l'école.",
+          "en": "Look at that man: he's the head of the school.",
+          "options": [
+            "c'est",
+            "il est",
+            "il y a"
+          ],
+          "answer": "c'est",
+          "explanation": "Before le + noun: c'est."
+        }
+      ]
+    }
+  ]
+}

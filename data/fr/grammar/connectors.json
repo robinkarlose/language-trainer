@@ -1,0 +1,734 @@
+{
+  "slug": "connectors",
+  "title": "Connectors",
+  "intro": "The words that tie your ideas together: cause, contrast, result and purpose, and which of them call for the subjunctive.",
+  "lessons": [
+    {
+      "slug": "cause",
+      "title": "Cause: parce que, puisque, car",
+      "answer": "*Parce que* gives a reason, *puisque* starts from a reason the listener already knows, and *car* explains, mostly in writing.",
+      "points": [
+        "*Parce que* is the everyday word, and it is the one that answers *pourquoi ?*: *Parce que j'ai faim.*",
+        "*Puisque* means \"since, given that\": the reason is obvious or already known. *Puisque tu insistes, je reste.*",
+        "*Car* means \"for, because\". It is mostly written, it comes after the statement it explains, and it does not answer *pourquoi ?*.",
+        "Before a vowel, *que* is shortened: *parce qu'il*, *puisqu'on*.",
+        "Before a noun, use *à cause de*: *à cause de la pluie*. *Grâce à* is the one for a good result."
+      ],
+      "table": {
+        "head": [
+          "Word",
+          "Use",
+          "Register"
+        ],
+        "rows": [
+          [
+            "parce que",
+            "gives the reason",
+            "everyday"
+          ],
+          [
+            "puisque",
+            "reason already known",
+            "everyday and written"
+          ],
+          [
+            "car",
+            "explains what was just said",
+            "mostly written"
+          ],
+          [
+            "à cause de + noun",
+            "because of",
+            "everyday"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je prends un manteau **parce qu'**il fait froid.",
+          "en": "I'm taking a coat because it's cold."
+        },
+        {
+          "fr": "**Puisque** tu connais le chemin, passe devant.",
+          "en": "Since you know the way, go first."
+        },
+        {
+          "fr": "Le magasin sera fermé lundi, **car** des travaux sont prévus.",
+          "en": "The shop will be closed on Monday, as building work is planned."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je suis en retard parce que les bouchons.",
+        "right": "Je suis en retard à cause des bouchons.",
+        "why": "*Parce que* needs a clause with a verb. Before a noun, use *à cause de*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "– Pourquoi tu ris ? – _____ ta chemise est à l'envers !",
+          "en": "\"Why are you laughing?\" \"Because your shirt is inside out!\"",
+          "options": [
+            "Parce que",
+            "Car",
+            "Puisque",
+            "Donc"
+          ],
+          "answer": "Parce que",
+          "explanation": "An answer to pourquoi starts with parce que, not car or puisque."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ tu es déjà debout, tu peux ouvrir la fenêtre ?",
+          "en": "Since you're already up, could you open the window?",
+          "options": [
+            "Puisque",
+            "Car",
+            "À cause de",
+            "Pourtant"
+          ],
+          "answer": "Puisque",
+          "explanation": "The listener already knows the reason: puisque. Car cannot open a sentence like this."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le vol est annulé à cause _____ brouillard.",
+          "en": "The flight is cancelled because of the fog.",
+          "options": [
+            "du",
+            "que",
+            "parce que"
+          ],
+          "answer": "du",
+          "explanation": "À cause de + noun, and de + le becomes du."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle se couche tôt parce _____ elle commence à six heures.",
+          "en": "She goes to bed early because she starts at six.",
+          "answer": "qu'",
+          "explanation": "Parce que becomes parce qu' before a vowel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nous vous demandons de patienter, _____ le service est très chargé.",
+          "en": "We ask you to wait, as the service is very busy.",
+          "options": [
+            "car",
+            "donc",
+            "à cause de",
+            "pour que"
+          ],
+          "answer": "car",
+          "explanation": "It explains the request, in formal style: car. À cause de needs a noun alone."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tout s'est bien passé _____ ton aide. Merci !",
+          "en": "It all went well thanks to your help. Thank you!",
+          "options": [
+            "grâce à",
+            "parce que",
+            "puisque",
+            "car"
+          ],
+          "answer": "grâce à",
+          "explanation": "A noun and a good result: grâce à. The other three need a clause."
+        },
+        {
+          "type": "blank",
+          "prompt": "On a raté le début à _____ de la circulation.",
+          "en": "We missed the start because of the traffic.",
+          "answer": "cause",
+          "explanation": "À cause de + noun."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je ne sors pas, _____ j'ai encore du travail.",
+          "en": "I'm not going out, because I still have work to do.",
+          "options": [
+            "parce que",
+            "donc",
+            "pourtant",
+            "pour que"
+          ],
+          "answer": "parce que",
+          "explanation": "The second part is the reason, so parce que. Donc would turn it into a result."
+        }
+      ]
+    },
+    {
+      "slug": "contrast",
+      "title": "Contrast: mais, pourtant, cependant, alors que",
+      "answer": "*Mais* is \"but\", *pourtant* is \"and yet\", *cependant* is a more formal \"however\" and *alors que* sets two facts side by side.",
+      "points": [
+        "*Mais* is the everyday \"but\". It also corrects a negative: *pas lundi, mais mardi*.",
+        "*Pourtant* stresses that something is surprising. It can follow *et* or move inside the sentence: *Il a pourtant essayé.*",
+        "*Cependant* is close to *pourtant* or *toutefois* and is more common in writing. In speech, *mais* is usually enough.",
+        "*Alors que* + a clause means \"whereas\" or \"while\", for two facts that clash. It takes the indicative and can start the sentence."
+      ],
+      "table": {
+        "head": [
+          "Word",
+          "English",
+          "Where it goes"
+        ],
+        "rows": [
+          [
+            "mais",
+            "but",
+            "between the two ideas"
+          ],
+          [
+            "pourtant",
+            "and yet",
+            "start of the clause or after the verb"
+          ],
+          [
+            "cependant",
+            "however",
+            "start of the clause or after the verb"
+          ],
+          [
+            "alors que",
+            "whereas, while",
+            "before a clause"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J'aimerais venir, **mais** je travaille samedi.",
+          "en": "I'd like to come, but I'm working on Saturday."
+        },
+        {
+          "fr": "Il a échoué. Il avait **pourtant** beaucoup révisé.",
+          "en": "He failed. And yet he had revised a lot."
+        },
+        {
+          "fr": "Léa adore la mer, **alors que** son frère préfère la montagne.",
+          "en": "Léa loves the sea, whereas her brother prefers the mountains."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il sort sans manteau alors qu'il fasse froid.",
+        "right": "Il sort sans manteau alors qu'il fait froid.",
+        "why": "*Alors que* takes the indicative, even though it expresses a contrast. *Bien que* is the one that takes the subjunctive."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Ce n'est pas mon sac, _____ celui de ma sœur.",
+          "en": "It isn't my bag, but my sister's.",
+          "options": [
+            "mais",
+            "pourtant",
+            "cependant",
+            "alors que"
+          ],
+          "answer": "mais",
+          "explanation": "To correct a negative with the right item, French uses mais."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ mes voisins se lèvent à cinq heures, moi, je dors jusqu'à neuf heures.",
+          "en": "Whereas my neighbours get up at five, I sleep until nine.",
+          "options": [
+            "Alors que",
+            "Pourtant",
+            "Cependant",
+            "Donc"
+          ],
+          "answer": "Alors que",
+          "explanation": "Only alors que can open the first of two linked clauses."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il dit qu'il n'a pas faim, et _____ il n'a rien mangé depuis hier.",
+          "en": "He says he isn't hungry, and yet he hasn't eaten anything since yesterday.",
+          "options": [
+            "pourtant",
+            "mais",
+            "alors que",
+            "car"
+          ],
+          "answer": "pourtant",
+          "explanation": "Et pourtant means \"and yet\". The others cannot follow et here."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tu regardes la télé alors _____ tu devrais réviser !",
+          "en": "You're watching TV when you should be revising!",
+          "answer": "que",
+          "explanation": "Alors que + clause."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les résultats sont bons. Ils restent _____ fragiles.",
+          "en": "The results are good. They remain fragile, however.",
+          "options": [
+            "cependant",
+            "mais",
+            "alors que",
+            "parce que"
+          ],
+          "answer": "cependant",
+          "explanation": "Cependant can sit after the verb. Mais and alors que cannot."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle chante très bien, alors qu'elle n'_____ jamais pris de cours.",
+          "en": "She sings very well, although she has never had lessons.",
+          "options": [
+            "a",
+            "ait",
+            "avoir"
+          ],
+          "answer": "a",
+          "explanation": "Alors que takes the indicative: elle a."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il neige, et _____ il sort en short ! (p...)",
+          "en": "It's snowing, and yet he goes out in shorts!",
+          "answer": "pourtant",
+          "explanation": "Et pourtant stresses the surprise."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which one belongs most to formal writing?",
+          "options": [
+            "cependant",
+            "mais",
+            "alors que"
+          ],
+          "answer": "cependant",
+          "explanation": "Cependant is mostly written. Mais and alors que are common in speech."
+        }
+      ]
+    },
+    {
+      "slug": "result",
+      "title": "Result: donc, alors, du coup",
+      "answer": "*Donc* is a neutral \"so, therefore\", *alors* a spoken \"so, then\", and *du coup* a casual \"so, as a result\".",
+      "points": [
+        "*Donc* works in speech and in writing. It can join two clauses or sit after the verb: *Je dois donc partir.*",
+        "*Alors* also means \"then\", and it often opens a question or a reaction: *Alors, ça va ?*",
+        "*Du coup* is very common in conversation. Avoid it in formal writing, where *par conséquent* or *c'est pourquoi* fit better.",
+        "*Donc* can also add surprise or impatience to a question: *Qu'est-ce que tu fais donc ?*"
+      ],
+      "table": {
+        "head": [
+          "Register",
+          "Word",
+          "Example"
+        ],
+        "rows": [
+          [
+            "casual",
+            "du coup",
+            "J'ai raté le bus, du coup je marche."
+          ],
+          [
+            "neutral",
+            "donc, alors",
+            "Il est tard, donc je rentre."
+          ],
+          [
+            "formal",
+            "par conséquent",
+            "Le vote est annulé ; par conséquent, rien ne change."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "La boulangerie était fermée, **donc** j'ai acheté du pain au supermarché.",
+          "en": "The bakery was closed, so I bought bread at the supermarket."
+        },
+        {
+          "fr": "Tu ne réponds pas, **alors** je laisse un message.",
+          "en": "You're not answering, so I'm leaving a message."
+        },
+        {
+          "fr": "Mon train est annulé, **du coup** je reste une nuit de plus.",
+          "en": "My train is cancelled, so I'm staying one more night."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il pleuvait, alors que j'ai pris le bus.",
+        "right": "Il pleuvait, alors j'ai pris le bus.",
+        "why": "*Alors que* means \"whereas\" or \"while\". For a result, use *alors* without *que*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Which one would you avoid in a formal letter?",
+          "options": [
+            "du coup",
+            "donc",
+            "par conséquent"
+          ],
+          "answer": "du coup",
+          "explanation": "Du coup is casual conversation."
+        },
+        {
+          "type": "choice",
+          "prompt": "« Je pense, _____ je suis », a écrit Descartes.",
+          "en": "\"I think, therefore I am,\" Descartes wrote.",
+          "options": [
+            "donc",
+            "car",
+            "pourtant",
+            "pour que"
+          ],
+          "answer": "donc",
+          "explanation": "Being follows from thinking: donc."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il n'y avait plus de métro, du _____ on a pris un taxi.",
+          "en": "There were no more metro trains, so we took a taxi.",
+          "answer": "coup",
+          "explanation": "Du coup means \"so, as a result\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____, tu viens ou tu ne viens pas ?",
+          "en": "So, are you coming or not?",
+          "options": [
+            "Alors",
+            "Car",
+            "Parce que",
+            "Pour que"
+          ],
+          "answer": "Alors",
+          "explanation": "Alors can open a question that asks for a decision."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mais où sont _____ passées mes lunettes ?",
+          "en": "Where on earth have my glasses got to?",
+          "options": [
+            "donc",
+            "car",
+            "pour",
+            "parce que"
+          ],
+          "answer": "donc",
+          "explanation": "Donc adds impatience or surprise to a question."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il a beaucoup neigé ; par _____, les écoles restent fermées.",
+          "en": "It has snowed heavily; as a result, the schools remain closed.",
+          "options": [
+            "conséquent",
+            "coup",
+            "donc",
+            "alors"
+          ],
+          "answer": "conséquent",
+          "explanation": "Par conséquent is the formal \"consequently\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai oublié mon parapluie, _____ je suis trempé.",
+          "en": "I forgot my umbrella, so I'm soaked.",
+          "options": [
+            "donc",
+            "parce que",
+            "pourtant",
+            "pour que"
+          ],
+          "answer": "donc",
+          "explanation": "Being soaked is the result: donc. Parce que would give the cause."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le musée ferme le mardi ; nous irons _____ mercredi. (d...)",
+          "en": "The museum is closed on Tuesdays, so we'll go on Wednesday.",
+          "answer": "donc",
+          "explanation": "Donc can sit right after the verb."
+        }
+      ]
+    },
+    {
+      "slug": "purpose",
+      "title": "Purpose: pour que, afin de",
+      "answer": "Use *pour* or *afin de* + infinitive when the subject stays the same, and *pour que* or *afin que* + subjunctive when it changes.",
+      "points": [
+        "Same subject: *Je travaille pour gagner ma vie.* Different subjects: *Je travaille pour que mes enfants puissent étudier.*",
+        "*Afin de* and *afin que* mean the same as *pour* and *pour que* but sound more formal.",
+        "In the negative, *ne pas* stays together before the infinitive: *pour ne pas oublier*.",
+        "Before a vowel: *afin d'arriver*, *pour qu'il*."
+      ],
+      "table": {
+        "head": [
+          "Subject",
+          "Everyday",
+          "Formal"
+        ],
+        "rows": [
+          [
+            "same",
+            "pour + infinitive",
+            "afin de + infinitive"
+          ],
+          [
+            "different",
+            "pour que + subjunctive",
+            "afin que + subjunctive"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Elle met un réveil **pour** ne pas rater son train.",
+          "en": "She sets an alarm so as not to miss her train."
+        },
+        {
+          "fr": "Je t'envoie l'adresse **pour que** tu puisses nous rejoindre.",
+          "en": "I'm sending you the address so that you can join us."
+        },
+        {
+          "fr": "Merci d'arriver en avance **afin de** remplir le formulaire.",
+          "en": "Please arrive early in order to fill in the form."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'appelle pour que je réserve une table.",
+        "right": "J'appelle pour réserver une table.",
+        "why": "The subject is the same in both parts, so French uses *pour* + infinitive."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Je laisse la lumière allumée _____ tu voies l'escalier.",
+          "en": "I'm leaving the light on so that you can see the stairs.",
+          "options": [
+            "pour que",
+            "pour",
+            "afin de",
+            "parce que"
+          ],
+          "answer": "pour que",
+          "explanation": "The subject changes and the verb is subjunctive: pour que."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il se lève à six heures _____ courir avant le travail.",
+          "en": "He gets up at six to go running before work.",
+          "options": [
+            "pour",
+            "pour que",
+            "afin que",
+            "parce que"
+          ],
+          "answer": "pour",
+          "explanation": "Same subject, followed by an infinitive: pour."
+        },
+        {
+          "type": "blank",
+          "prompt": "Nous économisons afin _____ acheter un appartement.",
+          "en": "We are saving in order to buy a flat.",
+          "answer": "d'",
+          "explanation": "Afin de becomes afin d' before a vowel."
+        },
+        {
+          "type": "blank",
+          "prompt": "Parle plus fort pour que tout le monde t'_____ (entendre).",
+          "en": "Speak up so that everyone can hear you.",
+          "answer": "entende",
+          "explanation": "Pour que takes the subjunctive: que tout le monde entende."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il marche sur la pointe des pieds pour _____ réveiller le bébé.",
+          "en": "He walks on tiptoe so as not to wake the baby.",
+          "options": [
+            "ne pas",
+            "pas ne",
+            "que ne pas"
+          ],
+          "answer": "ne pas",
+          "explanation": "Ne pas stays together before an infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je répète la question afin que vous _____ bien.",
+          "en": "I'll repeat the question so that you understand properly.",
+          "options": [
+            "compreniez",
+            "comprenez",
+            "comprendre",
+            "comprendrez"
+          ],
+          "answer": "compreniez",
+          "explanation": "Afin que takes the subjunctive: que vous compreniez."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle prend des cours du soir _____ changer de métier.",
+          "en": "She is taking evening classes in order to change jobs.",
+          "options": [
+            "afin de",
+            "afin que",
+            "pour que",
+            "parce que"
+          ],
+          "answer": "afin de",
+          "explanation": "Same subject, followed by an infinitive: afin de."
+        },
+        {
+          "type": "blank",
+          "prompt": "J'ai noté le code pour _____ pas l'oublier.",
+          "en": "I wrote the code down so as not to forget it.",
+          "answer": "ne",
+          "explanation": "Pour ne pas + infinitive, with a pronoun after ne pas."
+        }
+      ]
+    },
+    {
+      "slug": "subjunctive-or-not",
+      "title": "Which connectors take the subjunctive",
+      "answer": "Purpose, \"although\", \"before\", \"until\" and \"unless\" take the subjunctive; cause, result, \"while\" and \"after\" take the indicative.",
+      "points": [
+        "Subjunctive: *pour que*, *afin que*, *bien que*, *avant que*, *jusqu'à ce que*, *à moins que*.",
+        "Indicative: *parce que*, *puisque*, *alors que*, *pendant que*, *dès que*, *donc*.",
+        "*Après que* takes the indicative in standard French, although you will often hear the subjunctive after it.",
+        "When the subject is the same, many of these become a preposition + infinitive: *avant de partir*, *pour comprendre*.",
+        "In careful writing you may see an extra *ne* after *avant que* and *à moins que*. It does not make the sentence negative."
+      ],
+      "table": {
+        "head": [
+          "Subjunctive",
+          "Indicative"
+        ],
+        "rows": [
+          [
+            "pour que, afin que",
+            "parce que, puisque"
+          ],
+          [
+            "bien que",
+            "alors que"
+          ],
+          [
+            "avant que",
+            "après que"
+          ],
+          [
+            "jusqu'à ce que",
+            "pendant que, dès que"
+          ],
+          [
+            "à moins que",
+            "donc"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Bien qu'**il soit fatigué, il continue.",
+          "en": "Although he is tired, he carries on."
+        },
+        {
+          "fr": "Rentrons **avant qu'**il fasse nuit.",
+          "en": "Let's go home before it gets dark."
+        },
+        {
+          "fr": "Je prépare le dîner **pendant que** tu finis ton travail.",
+          "en": "I'll make dinner while you finish your work."
+        }
+      ],
+      "mistake": {
+        "wrong": "Bien qu'il est riche, il vit simplement.",
+        "right": "Bien qu'il soit riche, il vit simplement.",
+        "why": "*Bien que* always takes the subjunctive in standard French, even when the fact is certain."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Bien qu'il _____ tard, la boutique est encore ouverte.",
+          "en": "Although it is late, the shop is still open.",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "answer": "soit",
+          "explanation": "Bien que takes the subjunctive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle reste à la maison parce qu'elle _____ un rhume.",
+          "en": "She is staying at home because she has a cold.",
+          "options": [
+            "a",
+            "ait",
+            "avoir"
+          ],
+          "answer": "a",
+          "explanation": "Parce que takes the indicative."
+        },
+        {
+          "type": "blank",
+          "prompt": "Range ta chambre avant que les invités _____ (être) là.",
+          "en": "Tidy your room before the guests get here.",
+          "answer": "soient",
+          "explanation": "Avant que takes the subjunctive: qu'ils soient."
+        },
+        {
+          "type": "blank",
+          "prompt": "J'attendrai jusqu'à ce que tu _____ (revenir).",
+          "en": "I'll wait until you come back.",
+          "answer": "reviennes",
+          "explanation": "Jusqu'à ce que takes the subjunctive."
+        },
+        {
+          "type": "choice",
+          "prompt": "On ira à pied, à moins qu'il ne _____.",
+          "en": "We'll walk, unless it rains.",
+          "options": [
+            "pleuve",
+            "pleut",
+            "pleuvra"
+          ],
+          "answer": "pleuve",
+          "explanation": "À moins que takes the subjunctive, here with the extra ne."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dès que tu _____ prêt, on y va.",
+          "en": "As soon as you're ready, we'll go.",
+          "options": [
+            "seras",
+            "sois",
+            "être"
+          ],
+          "answer": "seras",
+          "explanation": "Dès que takes the indicative, often the future when the action is still to come."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which connector takes the subjunctive?",
+          "options": [
+            "pour que",
+            "parce que",
+            "pendant que",
+            "puisque"
+          ],
+          "answer": "pour que",
+          "explanation": "Purpose takes the subjunctive; cause and time \"while\" do not."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ferme la porte avant _____ partir.",
+          "en": "Shut the door before you leave.",
+          "answer": "de",
+          "explanation": "Same subject: avant de + infinitive, not avant que."
+        }
+      ]
+    }
+  ]
+}

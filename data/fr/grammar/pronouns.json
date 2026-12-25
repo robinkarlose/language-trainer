@@ -1,0 +1,1076 @@
+{
+  "slug": "pronouns",
+  "title": "Pronouns",
+  "intro": "The short words that stand in for a noun, or join two ideas together: which one to pick, and where to put it.",
+  "lessons": [
+    {
+      "slug": "le-la-les-lui-leur",
+      "title": "Le, la, les or lui, leur",
+      "answer": "Use *le*, *la*, *les* for a direct object (no preposition), and *lui*, *leur* for *à* + a person.",
+      "points": [
+        "Ask what the verb takes: *voir quelqu'un* gives *je le vois*, but *parler à quelqu'un* gives *je lui parle*.",
+        "*Lui* is \"to him\" or \"to her\" and *leur* is \"to them\": gender does not show.",
+        "English can mislead: *téléphoner à*, *répondre à* and *demander à* take *lui*, while *attendre*, *écouter* and *regarder* take *le*, *la*, *les*.",
+        "The pronoun goes before the verb it belongs to: *je ne le vois pas*, *je vais lui écrire*. *Le* and *la* become *l'* before a vowel.",
+        "Some verbs keep *à* + *moi*, *toi*, *lui*, *elle*... after them: *je pense à elle*, *je tiens à eux*."
+      ],
+      "table": {
+        "head": [
+          "Person",
+          "Direct",
+          "Indirect (à)"
+        ],
+        "rows": [
+          [
+            "me",
+            "me",
+            "me"
+          ],
+          [
+            "you",
+            "te",
+            "te"
+          ],
+          [
+            "him / her / it",
+            "le, la",
+            "lui"
+          ],
+          [
+            "us",
+            "nous",
+            "nous"
+          ],
+          [
+            "you (plural or polite)",
+            "vous",
+            "vous"
+          ],
+          [
+            "them",
+            "les",
+            "leur"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ce film, je **l'**ai déjà vu.",
+          "en": "I have already seen that film."
+        },
+        {
+          "fr": "Ma mère habite loin, alors je **lui** téléphone le dimanche.",
+          "en": "My mother lives far away, so I phone her on Sundays."
+        },
+        {
+          "fr": "Tes voisins partent en vacances ? Je peux **leur** garder le chat.",
+          "en": "Are your neighbours going on holiday? I can look after the cat for them."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je l'ai téléphoné hier soir.",
+        "right": "Je lui ai téléphoné hier soir.",
+        "why": "French says *téléphoner à quelqu'un*, so the person is an indirect object: *lui*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Mon frère a besoin d'aide, alors je _____ aide.",
+          "en": "My brother needs help, so I am helping him.",
+          "options": [
+            "l'",
+            "lui",
+            "leur"
+          ],
+          "answer": "l'",
+          "explanation": "Aider quelqu'un takes a direct object, so le, shortened to l'."
+        },
+        {
+          "type": "choice",
+          "prompt": "Paul habite loin, alors je vais _____ écrire une carte.",
+          "en": "Paul lives far away, so I'm going to write him a card.",
+          "options": [
+            "lui",
+            "le",
+            "les",
+            "leur"
+          ],
+          "answer": "lui",
+          "explanation": "Écrire quelque chose à quelqu'un: one person, so lui."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les enfants veulent une histoire ; je _____ raconte toujours la même.",
+          "en": "The children want a story; I always tell them the same one.",
+          "options": [
+            "les",
+            "leur",
+            "lui"
+          ],
+          "answer": "leur",
+          "explanation": "Raconter quelque chose à quelqu'un: several people, so leur."
+        },
+        {
+          "type": "choice",
+          "prompt": "Où sont mes lunettes ? Je ne _____ trouve pas.",
+          "en": "Where are my glasses? I can't find them.",
+          "options": [
+            "les",
+            "leur",
+            "lui"
+          ],
+          "answer": "les",
+          "explanation": "Trouver takes a direct object, and lunettes is plural."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tu as invité les voisins ? — Oui, je _____ ai invités.",
+          "en": "Have you invited the neighbours? — Yes, I've invited them.",
+          "answer": "les",
+          "explanation": "Inviter quelqu'un: direct object, plural."
+        },
+        {
+          "type": "blank",
+          "prompt": "Mes parents s'inquiètent, je dois _____ téléphoner.",
+          "en": "My parents are worried, I must phone them.",
+          "answer": "leur",
+          "explanation": "Téléphoner à quelqu'un: leur for several people."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ta sœur t'a posé une question. Réponds-_____ !",
+          "en": "Your sister asked you a question. Answer her!",
+          "options": [
+            "la",
+            "lui",
+            "leur"
+          ],
+          "answer": "lui",
+          "explanation": "Répondre à quelqu'un takes lui, after the verb in a positive command."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ma voisine chante bien, je _____ écoute souvent par la fenêtre.",
+          "en": "My neighbour sings well; I often listen to her through the window.",
+          "options": [
+            "l'",
+            "lui",
+            "leur"
+          ],
+          "answer": "l'",
+          "explanation": "Écouter has no preposition in French, so the pronoun is direct."
+        }
+      ]
+    },
+    {
+      "slug": "y-and-en",
+      "title": "Y and en",
+      "answer": "*Y* replaces *à* + a thing or a place; *en* replaces *de* + something, including an amount.",
+      "points": [
+        "*Y* also replaces other place phrases (*dans*, *sur*, *chez*, *en* + place): *Tu es chez toi ? — Oui, j'y suis.*",
+        "With a number or a quantity, *en* is compulsory and the quantity stays: *j'en ai trois*, *j'en veux un peu*.",
+        "For a person after *à*, use *lui* or *leur* (*je lui parle*), or keep *à lui* with verbs like *penser à*: *je pense à lui*.",
+        "For a person after *de*, standard French prefers *de lui*, *d'elle*: *je parle de lui*. In speech you may hear *j'en parle* for a person too.",
+        "With the future and conditional of *aller*, *y* is dropped: *j'irai*, not *j'y irai*."
+      ],
+      "table": {
+        "head": [
+          "It replaces",
+          "Pronoun",
+          "Example"
+        ],
+        "rows": [
+          [
+            "à + thing",
+            "y",
+            "Je pense à mon examen → J'y pense."
+          ],
+          [
+            "à / dans / chez + place",
+            "y",
+            "Je vais à Lyon → J'y vais."
+          ],
+          [
+            "de + thing or place",
+            "en",
+            "Je reviens de Lyon → J'en reviens."
+          ],
+          [
+            "du, de la, des, a number",
+            "en",
+            "J'ai deux chats → J'en ai deux."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "La piscine ? J'**y** vais tous les mardis.",
+          "en": "The pool? I go there every Tuesday."
+        },
+        {
+          "fr": "Il reste du gâteau, tu **en** veux ?",
+          "en": "There's some cake left, do you want some?"
+        },
+        {
+          "fr": "Des cousins ? J'**en** ai au moins douze.",
+          "en": "Cousins? I have at least twelve."
+        }
+      ],
+      "mistake": {
+        "wrong": "Tu as des enfants ? — Oui, j'ai deux.",
+        "right": "Tu as des enfants ? — Oui, j'en ai deux.",
+        "why": "A number on its own needs *en* to say two of what."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Tu vas à la bibliothèque ? — Oui, j'_____ vais tout de suite.",
+          "en": "Are you going to the library? — Yes, I'm going there right now.",
+          "options": [
+            "y",
+            "en",
+            "lui"
+          ],
+          "answer": "y",
+          "explanation": "À + place: y."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu veux des fraises ? — Oui, j'_____ veux bien.",
+          "en": "Do you want some strawberries? — Yes, I'd love some.",
+          "options": [
+            "y",
+            "en",
+            "les"
+          ],
+          "answer": "en",
+          "explanation": "Des fraises means some strawberries: en."
+        },
+        {
+          "type": "blank",
+          "prompt": "Combien de stylos as-tu ? — J'_____ ai quatre.",
+          "en": "How many pens do you have? — I have four.",
+          "answer": "en",
+          "explanation": "With a number, en is compulsory."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu penses à ton avenir ? — Oui, j'_____ pense souvent.",
+          "en": "Do you think about your future? — Yes, I often think about it.",
+          "options": [
+            "y",
+            "en",
+            "lui"
+          ],
+          "answer": "y",
+          "explanation": "Penser à + thing: y."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu as besoin de la voiture ? — Oui, j'_____ ai besoin ce soir.",
+          "en": "Do you need the car? — Yes, I need it tonight.",
+          "options": [
+            "y",
+            "en",
+            "la"
+          ],
+          "answer": "en",
+          "explanation": "Avoir besoin de + thing: en."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tu es déjà allé au Maroc ? — Oui, j'_____ suis allé deux fois.",
+          "en": "Have you ever been to Morocco? — Yes, I've been there twice.",
+          "answer": "y",
+          "explanation": "Y replaces au Maroc."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ils parlent souvent de leur voyage ? — Oui, ils _____ parlent tout le temps.",
+          "en": "Do they often talk about their trip? — Yes, they talk about it all the time.",
+          "answer": "en",
+          "explanation": "Parler de + thing: en."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ton grand-père te manque ? — Oui, je pense souvent _____.",
+          "en": "Do you miss your grandfather? — Yes, I often think about him.",
+          "options": [
+            "à lui",
+            "de lui",
+            "y"
+          ],
+          "answer": "à lui",
+          "explanation": "Penser à + person keeps à with a stressed pronoun."
+        }
+      ]
+    },
+    {
+      "slug": "pronoun-order",
+      "title": "Two pronouns together",
+      "answer": "Before the verb, the order is *me, te, nous, vous* (or *se*), then *le, la, les*, then *lui, leur*, then *y*, then *en*.",
+      "points": [
+        "So it is *il me le donne*, but *je le lui donne*: with *lui* and *leur*, the direct pronoun comes first.",
+        "*Y* and *en* always come last: *je t'en parlerai*, *il y en a*.",
+        "In a positive command the pronouns follow the verb, direct one first: *donne-le-moi*. *Moi* and *toi* replace *me* and *te*.",
+        "A negative command goes back to the usual order: *ne me le donne pas*.",
+        "In casual speech you may hear *je lui ai dit* for *je le lui ai dit*, or *donne-moi-le*. In writing, keep the standard forms."
+      ],
+      "table": {
+        "head": [
+          "1st",
+          "2nd",
+          "3rd",
+          "4th",
+          "5th"
+        ],
+        "rows": [
+          [
+            "me, te, se, nous, vous",
+            "le, la, les",
+            "lui, leur",
+            "y",
+            "en"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ton adresse ? Tu peux **me l'**envoyer par message.",
+          "en": "Your address? You can send it to me by text."
+        },
+        {
+          "fr": "Ces photos, je **les leur** montrerai demain.",
+          "en": "I'll show them these photos tomorrow."
+        },
+        {
+          "fr": "Du pain ? Il n'**y en** a plus.",
+          "en": "Bread? There isn't any left."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je lui le donne demain.",
+        "right": "Je le lui donne demain.",
+        "why": "When *le* and *lui* meet, *le* comes first."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Tu prêtes ton vélo à Julie ? — Oui, je _____ prête.",
+          "en": "Are you lending Julie your bike? — Yes, I'm lending it to her.",
+          "options": [
+            "le lui",
+            "lui le",
+            "le leur",
+            "lui en"
+          ],
+          "answer": "le lui",
+          "explanation": "Le (the bike) comes before lui (Julie)."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce secret, ne _____ répète pas !",
+          "en": "This secret: don't repeat it to me!",
+          "options": [
+            "me le",
+            "le me",
+            "moi le"
+          ],
+          "answer": "me le",
+          "explanation": "In a negative command, me comes before le."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ta carte d'identité ? Donne-_____, s'il te plaît.",
+          "en": "Your identity card? Give it to me, please. (standard French)",
+          "options": [
+            "la-moi",
+            "me-la",
+            "moi-la"
+          ],
+          "answer": "la-moi",
+          "explanation": "Standard French in a positive command: direct pronoun first, then moi."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mes enfants adorent cette histoire, je _____ lis tous les soirs.",
+          "en": "My children love this story; I read it to them every evening.",
+          "options": [
+            "la leur",
+            "leur la",
+            "les lui",
+            "leur en"
+          ],
+          "answer": "la leur",
+          "explanation": "La (the story) then leur (the children)."
+        },
+        {
+          "type": "blank",
+          "prompt": "Des questions ? Il y _____ a beaucoup.",
+          "en": "Questions? There are lots of them.",
+          "answer": "en",
+          "explanation": "Y comes before en: il y en a."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu as parlé de ce problème à ton chef ? — Oui, je _____ ai parlé.",
+          "en": "Did you talk to your boss about this problem? — Yes, I talked to him about it.",
+          "options": [
+            "lui en",
+            "en lui",
+            "le lui"
+          ],
+          "answer": "lui en",
+          "explanation": "Lui (the boss), then en (of the problem)."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il m'a demandé mes clés et je _____ ai données.",
+          "en": "He asked me for my keys and I gave them to him.",
+          "options": [
+            "les lui",
+            "lui les",
+            "les leur",
+            "lui en"
+          ],
+          "answer": "les lui",
+          "explanation": "Les (the keys) before lui (him)."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu veux voir mon nouveau bureau ? Je vais _____ montrer.",
+          "en": "Do you want to see my new office? I'll show it to you.",
+          "options": [
+            "te le",
+            "le te",
+            "toi le"
+          ],
+          "answer": "te le",
+          "explanation": "Te comes before le, in front of the infinitive."
+        }
+      ]
+    },
+    {
+      "slug": "qui-que-dont-ou",
+      "title": "Qui, que, dont, où",
+      "answer": "*Qui* is the subject of what follows, *que* its object, *dont* stands for *de* + noun, and *où* for a place or a time.",
+      "points": [
+        "*Qui* is followed by a verb (or a pronoun and a verb): *la femme qui chante*. It never loses its i.",
+        "*Que* is followed by a new subject: *la femme que je connais*. Before a vowel it becomes *qu'*.",
+        "*Dont* goes with words that take *de*: *parler de*, *avoir besoin de*, *être fier de*. It can also mean \"whose\": *un ami dont le père est pilote*.",
+        "*Où* works for places and also for times: *l'année où je suis né*, where English says \"when\".",
+        "In speech you may hear *le truc que j'ai besoin*. The standard form is *dont j'ai besoin*."
+      ],
+      "table": {
+        "head": [
+          "Pronoun",
+          "Role",
+          "Example"
+        ],
+        "rows": [
+          [
+            "qui",
+            "subject",
+            "l'homme qui parle"
+          ],
+          [
+            "que, qu'",
+            "direct object",
+            "l'homme que je vois"
+          ],
+          [
+            "dont",
+            "de + noun, whose",
+            "l'homme dont je parle"
+          ],
+          [
+            "où",
+            "place or time",
+            "la ville où je vis"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J'ai un collègue **qui** parle cinq langues.",
+          "en": "I have a colleague who speaks five languages."
+        },
+        {
+          "fr": "Le gâteau **que** tu as fait était délicieux.",
+          "en": "The cake you made was delicious."
+        },
+        {
+          "fr": "C'est un film **dont** tout le monde parle.",
+          "en": "It's a film everyone is talking about."
+        }
+      ],
+      "mistake": {
+        "wrong": "C'est l'outil que j'ai besoin.",
+        "right": "C'est l'outil dont j'ai besoin.",
+        "why": "The expression is *avoir besoin de*, and *de* + the noun becomes *dont*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "J'ai une voisine _____ travaille la nuit.",
+          "en": "I have a neighbour who works nights.",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "qui",
+          "explanation": "It is the subject of travaille."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le livre _____ tu m'as prêté est passionnant.",
+          "en": "The book you lent me is fascinating.",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "que",
+          "explanation": "Tu is the subject; the book is the object of prêter."
+        },
+        {
+          "type": "choice",
+          "prompt": "Voilà le dossier _____ j'ai besoin.",
+          "en": "Here is the file I need.",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "dont",
+          "explanation": "Avoir besoin de gives dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "La ville _____ je suis né a beaucoup changé.",
+          "en": "The town where I was born has changed a lot.",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "où",
+          "explanation": "A place: où."
+        },
+        {
+          "type": "blank",
+          "prompt": "C'est l'année _____ nous avons déménagé.",
+          "en": "That's the year we moved.",
+          "answer": "où",
+          "explanation": "Time expressions use où, where English says \"when\"."
+        },
+        {
+          "type": "blank",
+          "prompt": "J'ai un ami _____ la mère est chirurgienne.",
+          "en": "I have a friend whose mother is a surgeon.",
+          "answer": "dont",
+          "explanation": "Dont means whose here."
+        },
+        {
+          "type": "choice",
+          "prompt": "Comment s'appelle la chanson _____ passe à la radio ?",
+          "en": "What's the name of the song that's playing on the radio?",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "qui",
+          "explanation": "The song is doing the action: subject."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le projet _____ je suis le plus fier, c'est mon jardin.",
+          "en": "The project I'm proudest of is my garden.",
+          "answer": "dont",
+          "accept": [
+            "duquel"
+          ],
+          "explanation": "Être fier de gives dont."
+        }
+      ]
+    },
+    {
+      "slug": "lequel",
+      "title": "Lequel and its forms",
+      "answer": "After a preposition, use *lequel* (*laquelle*, *lesquels*, *lesquelles*) to refer back to a thing.",
+      "points": [
+        "It agrees with the noun it replaces: *le sac dans lequel*, *la boîte dans laquelle*.",
+        "With *à* and *de* it combines: *auquel*, *auxquels*, *auxquelles* and *duquel*, *desquels*, *desquelles*. *À laquelle* and *de laquelle* stay as two words.",
+        "For a person, *qui* is usual after a preposition (*l'ami avec qui je voyage*); *lequel* is also possible.",
+        "*De* + noun is normally *dont*. Use *duquel* after a longer preposition: *près duquel*, *à côté de laquelle*, *au cours duquel*.",
+        "On its own, *lequel ?* asks \"which one?\"."
+      ],
+      "table": {
+        "head": [
+          "Use",
+          "masc. sing.",
+          "fem. sing.",
+          "masc. plur.",
+          "fem. plur."
+        ],
+        "rows": [
+          [
+            "alone",
+            "lequel",
+            "laquelle",
+            "lesquels",
+            "lesquelles"
+          ],
+          [
+            "with à",
+            "auquel",
+            "à laquelle",
+            "auxquels",
+            "auxquelles"
+          ],
+          [
+            "with de",
+            "duquel",
+            "de laquelle",
+            "desquels",
+            "desquelles"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Voici la raison pour **laquelle** je suis parti.",
+          "en": "That is the reason why I left."
+        },
+        {
+          "fr": "C'est un détail **auquel** je n'avais pas pensé.",
+          "en": "It's a detail I hadn't thought of."
+        },
+        {
+          "fr": "Il y a un grand lac au bord **duquel** on peut camper.",
+          "en": "There is a big lake on whose shore you can camp."
+        }
+      ],
+      "mistake": {
+        "wrong": "C'est le projet sur que je travaille.",
+        "right": "C'est le projet sur lequel je travaille.",
+        "why": "After a preposition such as *sur*, *que* is impossible: use *lequel*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "C'est un outil sans _____ je ne peux pas travailler.",
+          "en": "It's a tool I can't work without.",
+          "options": [
+            "lequel",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "lequel",
+          "explanation": "After sans, a thing takes lequel."
+        },
+        {
+          "type": "choice",
+          "prompt": "La réunion à _____ j'ai assisté était très longue.",
+          "en": "The meeting I attended was very long.",
+          "options": [
+            "laquelle",
+            "que",
+            "qui",
+            "dont"
+          ],
+          "answer": "laquelle",
+          "explanation": "À + la réunion: à laquelle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le club _____ je suis inscrit ferme en août.",
+          "en": "The club I belong to closes in August.",
+          "options": [
+            "auquel",
+            "à lequel",
+            "duquel",
+            "dont"
+          ],
+          "answer": "auquel",
+          "explanation": "Inscrit à: à + lequel becomes auquel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le parc près _____ nous habitons est très calme.",
+          "en": "The park we live near is very quiet.",
+          "options": [
+            "duquel",
+            "auquel",
+            "de lequel",
+            "dont"
+          ],
+          "answer": "duquel",
+          "explanation": "Près de + lequel becomes duquel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les vraies raisons pour _____ il a démissionné restent mystérieuses.",
+          "en": "The true reasons why he resigned remain a mystery.",
+          "options": [
+            "lesquelles",
+            "laquelle",
+            "que",
+            "dont"
+          ],
+          "answer": "lesquelles",
+          "explanation": "Several reasons (vraies raisons) after pour: lesquelles."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ces nouveaux logiciels, avec _____ je travaille maintenant, sont très rapides.",
+          "en": "These new programs, which I work with now, are very fast.",
+          "options": [
+            "lesquels",
+            "lequel",
+            "que",
+            "dont"
+          ],
+          "answer": "lesquels",
+          "explanation": "Masculine plural after avec: lesquels."
+        },
+        {
+          "type": "blank",
+          "prompt": "Voici deux très bons desserts : _____ préfères-tu ?",
+          "en": "Here are two desserts: which one do you prefer?",
+          "answer": "lequel",
+          "explanation": "Asking which one of the desserts: lequel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce sont des problèmes sérieux _____ il faut réfléchir.",
+          "en": "These are serious problems that need thinking about.",
+          "options": [
+            "auxquels",
+            "à lesquels",
+            "dont",
+            "que"
+          ],
+          "answer": "auxquels",
+          "explanation": "Réfléchir à: à + lesquels becomes auxquels."
+        }
+      ]
+    },
+    {
+      "slug": "celui-celle-ceux",
+      "title": "Celui, celle, ceux",
+      "answer": "*Celui*, *celle*, *ceux*, *celles* mean \"the one\" or \"those\", and they need something after them.",
+      "points": [
+        "The form agrees with the noun replaced: *celui* (le), *celle* (la), *ceux* and *celles* in the plural.",
+        "Follow it with *de* (belonging), a relative (*celui qui*, *celui que*, *celui dont*) or *-ci* / *-là*.",
+        "It cannot stand alone: \"I want that one\" is *je veux celui-là*.",
+        "*-ci* and *-là* can contrast two things (\"this one, that one\"); in everyday speech *-là* is used for both.",
+        "For an idea rather than a noun, use *ce qui*, *ce que*, or *ça*."
+      ],
+      "table": {
+        "head": [
+          "Gender",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "masculine",
+            "celui",
+            "ceux"
+          ],
+          [
+            "feminine",
+            "celle",
+            "celles"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Mon téléphone est vieux ; **celui de** ma sœur est tout neuf.",
+          "en": "My phone is old; my sister's is brand new."
+        },
+        {
+          "fr": "De toutes ces vestes, je prends **celle qui** est en solde.",
+          "en": "Of all these jackets, I'll take the one that's in the sale."
+        },
+        {
+          "fr": "Quels gâteaux veux-tu ? — **Ceux-là**, au fond.",
+          "en": "Which cakes would you like? — Those ones, at the back."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'ai oublié mon parapluie, je prends le de Marie.",
+        "right": "J'ai oublié mon parapluie, je prends celui de Marie.",
+        "why": "French cannot say *le de*: \"Marie's one\" is *celui de Marie*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Mon vélo est cassé, je vais prendre _____ de mon frère.",
+          "en": "My bike is broken, I'll take my brother's.",
+          "options": [
+            "celui",
+            "ceux",
+            "celui-ci",
+            "ce"
+          ],
+          "answer": "celui",
+          "explanation": "One masculine thing followed by de: celui."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tes résultats sont bons, mais _____ de Léa sont excellents.",
+          "en": "Your results are good, but Léa's are excellent.",
+          "options": [
+            "ceux",
+            "celui",
+            "ces",
+            "ceux-là"
+          ],
+          "answer": "ceux",
+          "explanation": "Plural, followed by de: ceux."
+        },
+        {
+          "type": "choice",
+          "prompt": "La valise bleue, c'est _____ que j'ai achetée hier.",
+          "en": "The blue suitcase is the one I bought yesterday.",
+          "options": [
+            "celle",
+            "ce",
+            "laquelle",
+            "la"
+          ],
+          "answer": "celle",
+          "explanation": "Before que, use the plain form: celle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu vois ces deux pulls ? Je préfère _____.",
+          "en": "See those two jumpers? I prefer that one.",
+          "options": [
+            "celui-là",
+            "celui",
+            "ce",
+            "cet"
+          ],
+          "answer": "celui-là",
+          "explanation": "With nothing after it, add -ci or -là."
+        },
+        {
+          "type": "blank",
+          "prompt": "De tous les films de l'année, _____ qui m'a le plus plu est un documentaire.",
+          "en": "Of all the films this year, the one I liked most is a documentary.",
+          "answer": "celui",
+          "explanation": "The film (masculine singular), followed by qui."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ces chaussures noires sont trop petites ; essaie plutôt _____ qui sont en vitrine.",
+          "en": "These black shoes are too small; try the ones in the window instead.",
+          "answer": "celles",
+          "explanation": "Plural and feminine (chaussures noires), followed by qui."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ma voisine, _____ dont je t'ai parlé, déménage.",
+          "en": "My neighbour, the one I told you about, is moving.",
+          "options": [
+            "celle",
+            "ce",
+            "elle",
+            "celle-ci"
+          ],
+          "answer": "celle",
+          "explanation": "Celle dont: the one about whom."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le train de sept heures est complet ; prends _____ de huit heures.",
+          "en": "The seven o'clock train is full; take the eight o'clock one.",
+          "answer": "celui",
+          "explanation": "One masculine noun (le train), followed by de."
+        }
+      ]
+    },
+    {
+      "slug": "le-mien-le-tien",
+      "title": "Le mien, le tien",
+      "answer": "*Le mien*, *le tien*, *le sien* and the others replace a possessive + noun: \"mine\", \"yours\", \"his\" or \"hers\".",
+      "points": [
+        "They keep the article and agree with the thing owned, not with the owner: *le sien* can be \"his\" or \"hers\".",
+        "*Le nôtre* and *le vôtre* have a circumflex; the adjectives *notre* and *votre* do not.",
+        "With *à* and *de*, the article combines as usual: *au mien*, *du tien*, *aux miens*.",
+        "To say who something belongs to, speech often uses *à moi*: *Ce sac est à moi*."
+      ],
+      "table": {
+        "head": [
+          "Owner",
+          "masc. sing.",
+          "fem. sing.",
+          "plural"
+        ],
+        "rows": [
+          [
+            "I",
+            "le mien",
+            "la mienne",
+            "les miens, les miennes"
+          ],
+          [
+            "you (tu)",
+            "le tien",
+            "la tienne",
+            "les tiens, les tiennes"
+          ],
+          [
+            "he, she",
+            "le sien",
+            "la sienne",
+            "les siens, les siennes"
+          ],
+          [
+            "we",
+            "le nôtre",
+            "la nôtre",
+            "les nôtres"
+          ],
+          [
+            "you (vous)",
+            "le vôtre",
+            "la vôtre",
+            "les vôtres"
+          ],
+          [
+            "they",
+            "le leur",
+            "la leur",
+            "les leurs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J'ai mes clés, mais où sont **les tiennes** ?",
+          "en": "I've got my keys, but where are yours?"
+        },
+        {
+          "fr": "Votre jardin est plus grand que **le nôtre**.",
+          "en": "Your garden is bigger than ours."
+        },
+        {
+          "fr": "Mon frère a fini son travail, mais ma sœur n'a pas fini **le sien**.",
+          "en": "My brother has finished his work, but my sister hasn't finished hers."
+        }
+      ],
+      "mistake": {
+        "wrong": "Ton appartement est plus clair que mien.",
+        "right": "Ton appartement est plus clair que le mien.",
+        "why": "*Mien* needs its article: *le mien*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Ton ordinateur est rapide ; _____ est très lent.",
+          "en": "Your computer is fast; mine is very slow.",
+          "options": [
+            "le mien",
+            "mon",
+            "mien",
+            "à moi"
+          ],
+          "answer": "le mien",
+          "explanation": "A pronoun for mon ordinateur: le mien."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mes parents sont à la retraite. Et _____ ?",
+          "en": "My parents are retired. What about yours?",
+          "options": [
+            "les tiens",
+            "tes",
+            "le tien",
+            "tiens"
+          ],
+          "answer": "les tiens",
+          "explanation": "Plural: les tiens."
+        },
+        {
+          "type": "blank",
+          "prompt": "Notre train est à l'heure, mais le _____ a du retard (votre train).",
+          "en": "Our train is on time, but yours is late.",
+          "answer": "vôtre",
+          "explanation": "Le vôtre, with a circumflex."
+        },
+        {
+          "type": "choice",
+          "prompt": "Paul a son billet, mais Emma a perdu _____.",
+          "en": "Paul has his ticket, but Emma has lost hers.",
+          "options": [
+            "le sien",
+            "la leur",
+            "son",
+            "le tien"
+          ],
+          "answer": "le sien",
+          "explanation": "The form follows the ticket (le billet), not Emma."
+        },
+        {
+          "type": "blank",
+          "prompt": "J'ai fait tous mes devoirs, et toi, tu as fait les _____ ?",
+          "en": "I've done all my homework; have you done yours?",
+          "answer": "tiens",
+          "explanation": "Les devoirs, belonging to tu: les tiens."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nos voisins ont une grande voiture ; _____ est toute petite.",
+          "en": "Our neighbours have a big car; ours is tiny.",
+          "options": [
+            "la nôtre",
+            "notre",
+            "nôtre",
+            "à nous"
+          ],
+          "answer": "la nôtre",
+          "explanation": "Voiture is feminine (une grande voiture): la nôtre."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mon fils joue avec ton fils et aussi avec _____ (les enfants de Sam et Zoé).",
+          "en": "My son plays with your son and also with theirs.",
+          "options": [
+            "les leurs",
+            "leur",
+            "le leur",
+            "leurs"
+          ],
+          "answer": "les leurs",
+          "explanation": "Several children, several owners: les leurs."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu téléphones à tes parents, et moi je vais téléphoner _____.",
+          "en": "You're phoning your parents, and I'm going to phone mine.",
+          "options": [
+            "aux miens",
+            "à les miens",
+            "les miens",
+            "des miens"
+          ],
+          "answer": "aux miens",
+          "explanation": "À + les miens becomes aux miens."
+        }
+      ]
+    }
+  ]
+}
