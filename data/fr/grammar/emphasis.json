@@ -60,7 +60,7 @@
       "mistake": {
         "wrong": "C'est de ce problème dont je voulais parler.",
         "right": "C'est de ce problème que je voulais parler.",
-        "why": "*De* is already there, so *dont* would say it a second time. *C'est ce problème dont je voulais parler* is also right."
+        "why": "*De* is already there, so *dont* says it a second time. You will hear it, but careful French avoids it. *C'est ce problème dont je voulais parler* is also right."
       },
       "questions": [
         {
@@ -296,7 +296,7 @@
       "points": [
         "A stressed pronoun doubles the subject to contrast people: *moi, je reste ; lui, il part*.",
         "The topic can come first (*ce film, je l'ai adoré*) or last (*je l'aime bien, ce film*). Last, it sounds like an afterthought or a reminder.",
-        "The pronoun must match the job of the word: *le*, *la*, *les* for a direct object, *lui* for *à* + person, *y* for a place, *en* for *de* or a quantity.",
+        "The pronoun must match the job of the word: *le*, *la*, *les* for a direct object, *lui* or *leur* for *à* + person, *y* for a place, *en* for *de* or a quantity.",
         "At the end, the preposition stays (*j'y vais souvent, à Nice*). At the start, it is often dropped in casual speech (*Nice, j'y vais souvent*).",
         "This is normal in conversation and informal messages. In an essay or report, write the plain sentence, or use *quant à* or a *c'est … que* frame."
       ],
@@ -339,9 +339,9 @@
         }
       ],
       "mistake": {
-        "wrong": "Ce restaurant, je connais bien.",
-        "right": "Ce restaurant, je le connais bien.",
-        "why": "In careful French, a direct object moved to the front is picked up by a pronoun. Casual speech sometimes leaves it out."
+        "wrong": "Mes parents, je les téléphone tous les dimanches.",
+        "right": "Mes parents, je leur téléphone tous les dimanches.",
+        "why": "The pronoun must do the job the noun does in the plain sentence: *téléphoner à quelqu'un* takes an indirect object, so it is *leur*, not *les*."
       },
       "questions": [
         {
@@ -381,7 +381,7 @@
           "en": "Your sister, I sent her a message yesterday.",
           "options": [
             "lui",
-            "la",
+            "l'",
             "y"
           ],
           "answer": "lui",

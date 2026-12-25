@@ -10,7 +10,7 @@
       "points": [
         "*Ce qui* is a subject, *ce que* a direct object: *fais ce qui te plaît*, *fais ce que tu veux*.",
         "*Ce dont* goes with *de* (*avoir besoin de*, *se souvenir de*); *ce à quoi* goes with *à* (*s'attendre à*, *penser à*).",
-        "*Tout* can go in front: *tout ce que je sais*, *tout ce dont tu as besoin*. *Tout que* does not exist.",
+        "*Tout* can go in front, always with *ce*: *tout ce que je sais*, *tout ce dont tu as besoin*, never *tout que je sais*.",
         "After a comma, these can sum up a whole idea: *il a refusé, ce qui m'a surpris* (\"which surprised me\").",
         "In casual speech you hear *ce que j'ai besoin*. Write *ce dont j'ai besoin*."
       ],
@@ -58,9 +58,9 @@
         }
       ],
       "mistake": {
-        "wrong": "Il a encore annulé, que m'énerve.",
+        "wrong": "Il a encore annulé, qui m'énerve.",
         "right": "Il a encore annulé, ce qui m'énerve.",
-        "why": "\"Which\" refers to the whole event, so French needs *ce*, and *qui* because it is the subject of *énerve*."
+        "why": "\"Which\" refers to the whole event, not to a noun, so French needs *ce*: *ce qui*, because it is the subject of *énerve*."
       },
       "questions": [
         {

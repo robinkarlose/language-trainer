@@ -154,7 +154,7 @@
         "A participle often keeps the verb's complements: *des enfants obéissant à leurs parents* (who obey).",
         "An adjective can follow *être* or take *très*: *des enfants très obéissants*, *la route est glissante*.",
         "Several verbs have two spellings: participle *fatiguant*, adjective *fatigant*.",
-        "A *ne … pas* around the *-ant* word shows that it is a participle: *une eau ne bouillant pas*."
+        "A *ne … pas* around the *-ant* word shows that it is a participle: *des enfants n'obéissant pas*."
       ],
       "table": {
         "head": [
@@ -249,7 +249,7 @@
             "convainquantes"
           ],
           "answer": "convaincantes",
-          "explanation": "An adjective: spelled with c and agreeing with des explications."
+          "explanation": "An adjective: spelled with c and agreeing with ses explications (feminine plural)."
         },
         {
           "type": "choice",
@@ -277,15 +277,15 @@
         },
         {
           "type": "choice",
-          "prompt": "Voici des consignes _____ des précédentes sur deux points.",
-          "en": "Here are instructions which differ from the previous ones on two points.",
+          "prompt": "Le ministre a tenu des propos _____ la colère des agriculteurs.",
+          "en": "The minister made remarks that provoked anger among farmers.",
           "options": [
-            "différant",
-            "différentes",
-            "différants"
+            "provoquant",
+            "provocants",
+            "provoquants"
           ],
-          "answer": "différant",
-          "explanation": "It means qui diffèrent de, a verb: invariable, spelled with a."
+          "answer": "provoquant",
+          "explanation": "It has a direct object (la colère), which only a verb can take: the participle, invariable and spelled with qu."
         },
         {
           "type": "blank",
@@ -441,7 +441,7 @@
         "With *en*, the usual rule is no agreement: *des cerises ? j'en ai mangé*.",
         "*Fait* followed by an infinitive never agrees: *la maison qu'ils ont fait construire*.",
         "Impersonal verbs never agree: *les efforts qu'il a fallu*, *la chaleur qu'il a fait*.",
-        "An indirect object never causes agreement (*les amies à qui j'ai écrit*). In speech the agreement is often not heard or not made, but it is expected in writing."
+        "An indirect object never causes agreement (*les amies à qui j'ai écrit*). In speech, agreement with *avoir* is often not heard or not made, but it is expected in writing."
       ],
       "table": {
         "head": [

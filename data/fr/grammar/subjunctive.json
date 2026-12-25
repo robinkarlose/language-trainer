@@ -25,7 +25,7 @@
       },
       "examples": [
         { "fr": "Mes voisins aimeraient que nous **fassions** moins de bruit.", "en": "My neighbours would like us to make less noise." },
-        { "fr": "Ça m'étonne qu'il **ne soit pas** encore arrivé.", "en": "I'm surprised he hasn't arrived yet." },
+        { "fr": "Ça m'étonne qu'il ne **soit** pas encore **arrivé**.", "en": "I'm surprised he hasn't arrived yet." },
         { "fr": "Il est important que chacun **puisse** donner son avis.", "en": "It is important that everyone can give their opinion." }
       ],
       "mistake": {
@@ -50,9 +50,9 @@
       "answer": "Doubt and denial take the subjunctive; certainty, belief and probability take the indicative.",
       "points": [
         "Subjunctive after *douter que*, *nier que*, *il est possible / impossible que*, *il n'est pas certain que*, *je ne suis pas sûr que*.",
-        "Indicative after *je suis sûr que*, *il est certain / évident / probable que*, *je pense que*, *je crois que*. Watch *possible* (subjunctive) against *probable* (indicative).",
-        "*Penser* and *croire* in the negative, or in an inverted question, usually take the subjunctive: *penses-tu qu'il vienne ?* The indicative is possible if you treat the fact as real, and is the norm in everyday questions (*tu penses qu'il va venir ?*).",
-        "*Il me semble que* (I have the impression) takes the indicative; *il semble que* (it appears, but who knows) generally takes the subjunctive.",
+        "Indicative after *je suis sûr que*, *il est certain / évident / probable que*, *je pense que*, *je crois que*. Watch *possible* (subjunctive) against *probable* (indicative), but *il est peu probable que* takes the subjunctive.",
+        "*Penser* and *croire* in the negative usually take the subjunctive (*je ne pense pas qu'il vienne*); the indicative is possible if you treat the fact as real. In questions both moods occur: *crois-tu qu'il vienne ?* or, as in everyday speech, *tu crois qu'il va venir ?*",
+        "*Il me semble que* (I have the impression) takes the indicative; *il semble que* (it appears) usually takes the subjunctive, although the indicative is also used when the fact looks fairly certain.",
         "Do not confuse *douter que* (to doubt, subjunctive) with *se douter que* (to suspect, to guess, indicative): *je me doute qu'il est déçu*."
       ],
       "table": {
@@ -93,7 +93,7 @@
         "After a superlative, *le seul*, *l'unique*, *le premier*, *le dernier*: the subjunctive is usual in careful French and marks a personal judgement (*le meilleur film que j'aie vu*).",
         "The indicative is also used there, especially for a plain, checkable fact: *c'est le seul train qui va à Nice*. This is a choice, not an error.",
         "Looking for something hypothetical: *je cherche quelqu'un qui puisse m'aider* (does such a person exist?). Talking about someone real: *je connais quelqu'un qui peut m'aider*.",
-        "After a negative antecedent the subjunctive is the rule: *il n'y a personne qui sache*, *je ne vois rien qui puisse l'expliquer*."
+        "After a negative antecedent, standard French uses the subjunctive: *il n'y a personne qui sache*, *je ne vois rien qui puisse l'expliquer*. The indicative is heard in casual speech."
       ],
       "table": {
         "head": ["Antecedent", "Mood", "Example"],
@@ -112,7 +112,7 @@
       "mistake": {
         "wrong": "Il n'y a personne qui peut me remplacer.",
         "right": "Il n'y a personne qui puisse me remplacer.",
-        "why": "The person is said not to exist, so the relative clause takes the subjunctive."
+        "why": "The person is said not to exist, so standard French puts the relative clause in the subjunctive. *Qui peut* is heard in casual speech, but not in careful French."
       },
       "questions": [
         { "type": "blank", "prompt": "C'est le meilleur film que j'_____ (voir, subjunctive) de ma vie.", "en": "It's the best film I have seen in my life.", "answer": "aie vu", "explanation": "After a superlative, careful French uses the subjunctive; the film was seen, so it is the past subjunctive." },
@@ -122,16 +122,16 @@
         { "type": "choice", "prompt": "C'est la plus belle ville que je _____.", "en": "It's the most beautiful city I know.", "options": ["connaisse", "connaisses", "connaissant"], "answer": "connaisse", "explanation": "Subjunctive after a superlative: que je connaisse." },
         { "type": "blank", "prompt": "Y a-t-il quelqu'un qui _____ (pouvoir, subjunctive) me renseigner ?", "en": "Is there anyone who could give me some information?", "answer": "puisse", "explanation": "You do not know whether such a person is there: qui puisse." },
         { "type": "choice", "prompt": "Il nous faut une personne qui _____ disponible le week-end.", "en": "We need someone who is free at weekends (we haven't found anyone yet).", "options": ["soit", "sois", "être"], "answer": "soit", "explanation": "The person is still to be found: subjunctive, third person." },
-        { "type": "blank", "prompt": "Je ne vois rien qui _____ (pouvoir) expliquer cette erreur.", "en": "I can't see anything that could explain this mistake.", "answer": "puisse", "explanation": "A negative antecedent (rien) takes the subjunctive." }
+        { "type": "blank", "prompt": "Je ne vois rien qui _____ (pouvoir, subjunctive) expliquer cette erreur.", "en": "I can't see anything that could explain this mistake.", "answer": "puisse", "explanation": "A negative antecedent (rien) takes the subjunctive. The conditional pourrait would also be correct, hence the cue." }
       ]
     },
     {
       "slug": "past-subjunctive-and-avoiding-it",
       "title": "Past subjunctive, and how to avoid the subjunctive",
-      "answer": "Use the past subjunctive for something already completed, and use an infinitive or a noun when that says the same thing more simply.",
+      "answer": "Use the past subjunctive for something already completed. When both verbs have the same subject, use an infinitive instead; a noun can often replace the clause too.",
       "points": [
         "Present subjunctive: same time as the main verb, or later (*je suis content que tu viennes*). Past subjunctive: already done (*je suis content que tu sois venu*). It can also mark a deadline: *il faut que j'aie fini avant midi*.",
-        "If both clauses have the same subject, use the infinitive: *je veux partir*, *je suis content d'être là*. Not *je suis content que je sois là*.",
+        "If both clauses have the same subject, use the infinitive after a verb or an adjective (*je veux partir*, *je suis content d'être là*, not *je suis content que je sois là*), and switch *pour que*, *avant que*, *sans que* to *pour*, *avant de*, *sans*. *Bien que* has no infinitive form: *bien que je sois fatigué, je viendrai*.",
         "For an earlier action with the same subject, use the past infinitive: *je regrette d'avoir dit ça*, *il est ravi d'être venu*.",
         "A noun often replaces a whole clause, especially in writing: *avant ton départ* (*avant que tu partes*), *depuis son arrivée*, *malgré son absence*.",
         "The imperfect and pluperfect subjunctive belong to literature. In speech and ordinary writing, the present and past subjunctive do their job."
