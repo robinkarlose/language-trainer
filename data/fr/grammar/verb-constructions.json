@@ -1,0 +1,582 @@
+{
+  "slug": "verb-constructions",
+  "title": "Verbs with tricky constructions",
+  "intro": "Verbs whose French pattern does not follow the English one: who is the subject, who takes *à*, and which preposition changes the meaning.",
+  "lessons": [
+    {
+      "slug": "manquer-plaire",
+      "title": "Manquer and plaire: the sentence turns round",
+      "answer": "With *manquer* (to be missed) and *plaire* (to be liked), the English object is the French subject, and the English subject takes *à*.",
+      "points": [
+        "*X manque à Y* means \"Y misses X\": *Paris manque à Léo* = Léo misses Paris. The verb agrees with X.",
+        "*X plaît à Y* means \"Y likes X\". The person is an indirect object (*me*, *te*, *lui*, *nous*, *vous*, *leur*), so the past participle *plu* never changes.",
+        "*Il me manque* + noun means \"I am short of\": *il me manque un euro*. Here *il* is impersonal and the verb stays singular.",
+        "Other patterns of *manquer*: *manquer de* + noun (to lack: *il manque de patience*) and *manquer* + direct object (to miss a train or a class)."
+      ],
+      "table": {
+        "head": [
+          "French",
+          "English"
+        ],
+        "rows": [
+          [
+            "Tu me manques.",
+            "I miss you."
+          ],
+          [
+            "Je te manque ?",
+            "Do you miss me?"
+          ],
+          [
+            "Ce film m'a plu.",
+            "I liked this film."
+          ],
+          [
+            "Il me manque un euro.",
+            "I am one euro short."
+          ],
+          [
+            "Ça manque de sel.",
+            "It needs salt."
+          ],
+          [
+            "J'ai manqué le train.",
+            "I missed the train."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Tu me manques** beaucoup.",
+          "en": "I miss you a lot."
+        },
+        {
+          "fr": "Ce film **m'a** beaucoup **plu**.",
+          "en": "I really liked this film."
+        },
+        {
+          "fr": "**Il me manque** deux euros.",
+          "en": "I am two euros short."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je te manque beaucoup. (meaning \"I miss you\")",
+        "right": "Tu me manques beaucoup.",
+        "why": "The person who is missed is the subject. *Je te manque* means that you miss me."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Mes parents _____ beaucoup.",
+          "en": "I miss my parents a lot.",
+          "options": [
+            "me manquent",
+            "me manque",
+            "manquent de moi"
+          ],
+          "answer": "me manquent",
+          "explanation": "*Mes parents* is the subject, so the verb is plural, and *me* is the person who misses them."
+        },
+        {
+          "type": "blank",
+          "prompt": "Est-ce que ce cadeau a _____ à ta sœur ? (plaire)",
+          "en": "Did your sister like this present?",
+          "answer": "plu",
+          "explanation": "The past participle of *plaire* is *plu*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il habitait à Rome, et la ville _____ manque encore.",
+          "en": "He used to live in Rome, and he still misses the city.",
+          "options": [
+            "lui",
+            "le",
+            "il"
+          ],
+          "answer": "lui",
+          "explanation": "*Manquer à quelqu'un* takes an indirect pronoun: *lui*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il _____ deux chaises.",
+          "en": "We are two chairs short.",
+          "options": [
+            "nous manque",
+            "nous manquons",
+            "manquons de"
+          ],
+          "answer": "nous manque",
+          "explanation": "Impersonal *il manque*, with *nous* for the people who are short."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les vacances _____ beaucoup plu aux enfants.",
+          "en": "The children really enjoyed the holidays.",
+          "options": [
+            "ont",
+            "sont",
+            "ont été"
+          ],
+          "answer": "ont",
+          "explanation": "*Plaire* takes *avoir*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il est intelligent, mais il manque _____ patience.",
+          "en": "He is clever, but he lacks patience.",
+          "answer": "de",
+          "explanation": "*Manquer de* + noun means to lack something."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dis-moi, est-ce que _____ ?",
+          "en": "Tell me, do you miss me?",
+          "options": [
+            "je te manque",
+            "tu me manques",
+            "je manque à toi"
+          ],
+          "answer": "je te manque",
+          "explanation": "The one being missed (*je*) is the subject. With a pronoun, the person who misses is *te*, not *à toi*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Mes grands-parents habitent loin, et je sais que je _____ manque.",
+          "en": "My grandparents live far away, and I know they miss me.",
+          "answer": "leur",
+          "explanation": "*Je leur manque* = they miss me."
+        }
+      ]
+    },
+    {
+      "slug": "a-de-with-people",
+      "title": "Asking, allowing, helping: à or de with a person",
+      "answer": "Some verbs take *à quelqu'un de* + infinitive and others *quelqu'un à* or *quelqu'un de*, and the person's pronoun changes with them.",
+      "points": [
+        "*À quelqu'un de* + infinitive: *permettre*, *conseiller*, *interdire*, *demander*, *dire*, *promettre*. The pronoun is indirect: *je lui ai conseillé de partir*.",
+        "*Quelqu'un à* + infinitive: *aider*, *encourager*, *inviter*, *obliger*. The pronoun is direct: *je l'ai aidé à déménager*.",
+        "*Quelqu'un de* + infinitive: *empêcher*, *remercier*, *accuser*, *convaincre*. The pronoun is direct: *je l'ai empêché de tomber*.",
+        "Usually the person named does the second action. With *promettre*, the person who promises does it: *il m'a promis de venir* means that he will come.",
+        "*Demander à* + infinitive, with no person, is about your own action: *il demande à partir* (he asks to leave)."
+      ],
+      "table": {
+        "head": [
+          "à qqn de",
+          "qqn à",
+          "qqn de"
+        ],
+        "rows": [
+          [
+            "permettre",
+            "aider",
+            "empêcher"
+          ],
+          [
+            "conseiller",
+            "encourager",
+            "remercier"
+          ],
+          [
+            "interdire",
+            "inviter",
+            "accuser"
+          ],
+          [
+            "demander",
+            "obliger",
+            "convaincre"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je **lui ai conseillé de** prendre le train.",
+          "en": "I advised him to take the train."
+        },
+        {
+          "fr": "Je **l'ai aidé à** déménager.",
+          "en": "I helped him move house."
+        },
+        {
+          "fr": "La pluie **nous a empêchés de** sortir.",
+          "en": "The rain stopped us going out."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je l'ai demandé de venir.",
+        "right": "Je lui ai demandé de venir.",
+        "why": "You ask *à* someone, so the pronoun is indirect: *lui*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Sa mère ne _____ permet pas de sortir seul.",
+          "en": "His mother doesn't allow him to go out alone.",
+          "options": [
+            "lui",
+            "le",
+            "il"
+          ],
+          "answer": "lui",
+          "explanation": "*Permettre à quelqu'un de*: indirect pronoun."
+        },
+        {
+          "type": "blank",
+          "prompt": "Nous vous invitons _____ visiter notre nouveau magasin.",
+          "en": "We invite you to visit our new shop.",
+          "answer": "à",
+          "explanation": "*Inviter quelqu'un à* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le bruit m'empêche _____ dormir.",
+          "en": "The noise stops me sleeping.",
+          "options": [
+            "à",
+            "de",
+            "(nothing)"
+          ],
+          "answer": "de",
+          "explanation": "*Empêcher quelqu'un de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ma collègue hésitait, mais je _____ ai encouragée à postuler.",
+          "en": "My colleague was hesitating, but I encouraged her to apply.",
+          "options": [
+            "l'",
+            "lui",
+            "la"
+          ],
+          "answer": "l'",
+          "explanation": "*Encourager* takes a direct object; *la* becomes *l'* before a vowel."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le médecin lui a interdit _____ fumer.",
+          "en": "The doctor has forbidden him to smoke.",
+          "answer": "de",
+          "explanation": "*Interdire à quelqu'un de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mes amis ? Je _____ ai promis d'appeler.",
+          "en": "My friends? I promised them I would call.",
+          "options": [
+            "leur",
+            "les",
+            "eux"
+          ],
+          "answer": "leur",
+          "explanation": "*Promettre à quelqu'un de*: indirect pronoun."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Il m'a promis de venir.* Qui va venir ?",
+          "en": "He promised me he would come. Who is going to come?",
+          "options": [
+            "lui",
+            "moi",
+            "nous deux"
+          ],
+          "answer": "lui",
+          "explanation": "With *promettre*, the one who promises does the action."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle m'a remercié _____ l'avoir aidée.",
+          "en": "She thanked me for helping her.",
+          "answer": "de",
+          "explanation": "*Remercier quelqu'un de* + infinitive is the standard form."
+        }
+      ]
+    },
+    {
+      "slug": "one-verb-several-meanings",
+      "title": "One verb, different prepositions",
+      "answer": "With verbs such as *servir*, *penser*, *tenir* and *jouer*, changing the preposition changes the meaning.",
+      "points": [
+        "*Servir à* = to be used for; *servir de* = to act as; *se servir de* = to use: *je me sers d'un dictionnaire*.",
+        "*Penser à* = to have in mind; *penser de* = to have an opinion about, mostly in questions: *que penses-tu de ce film ?*",
+        "*Tenir à* = to care about, or be keen to; *tenir de* = to take after. *Profiter de* = to make the most of, or take advantage of.",
+        "*Jouer à* + a sport or game; *jouer de* + a musical instrument.",
+        "With a thing, *à* + noun becomes *y* and *de* + noun becomes *en*: *j'y pense*, *je m'en sers*. With a person after *penser à*, say *je pense à elle*."
+      ],
+      "table": {
+        "head": [
+          "Construction",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "servir à",
+            "be used for",
+            "Ça sert à couper."
+          ],
+          [
+            "servir de",
+            "act as",
+            "La boîte sert de table."
+          ],
+          [
+            "se servir de",
+            "use",
+            "Je me sers d'un couteau."
+          ],
+          [
+            "penser à",
+            "think about",
+            "Je pense à toi."
+          ],
+          [
+            "penser de",
+            "have an opinion",
+            "Tu en penses quoi ?"
+          ],
+          [
+            "tenir à",
+            "care about",
+            "Je tiens à ce bijou."
+          ],
+          [
+            "tenir de",
+            "take after",
+            "Il tient de sa mère."
+          ],
+          [
+            "jouer à / de",
+            "play a game / an instrument",
+            "jouer au foot, jouer du piano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Cette clé **sert à** ouvrir la cave.",
+          "en": "This key is for opening the cellar."
+        },
+        {
+          "fr": "**Profitez du** beau temps !",
+          "en": "Make the most of the fine weather!"
+        },
+        {
+          "fr": "Léa **joue du** violon depuis l'âge de six ans.",
+          "en": "Léa has played the violin since the age of six."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je joue le piano.",
+        "right": "Je joue du piano.",
+        "why": "An instrument takes *jouer de*: *de* + *le* = *du*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Ce bouton sert _____ allumer l'écran.",
+          "en": "This button is for switching on the screen.",
+          "options": [
+            "à",
+            "de",
+            "(nothing)"
+          ],
+          "answer": "à",
+          "explanation": "*Servir à* = to be used for."
+        },
+        {
+          "type": "choice",
+          "prompt": "Quand des amis viennent, le canapé sert _____ lit.",
+          "en": "When friends come, the sofa serves as a bed.",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "answer": "de",
+          "explanation": "*Servir de* + noun = to act as."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je me sers _____ mon téléphone pour payer.",
+          "en": "I use my phone to pay.",
+          "options": [
+            "de",
+            "à",
+            "(nothing)"
+          ],
+          "answer": "de",
+          "explanation": "*Se servir de* = to use."
+        },
+        {
+          "type": "blank",
+          "prompt": "Voilà notre nouveau site. Qu'est-ce que tu _____ penses ?",
+          "en": "Here is our new website. What do you think of it?",
+          "answer": "en",
+          "explanation": "*Penser de* gives an opinion, so \"of it\" is *en*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ta grand-mère est seule ce soir : pense _____ l'appeler.",
+          "en": "Your grandmother is on her own tonight: remember to call her.",
+          "answer": "à",
+          "explanation": "*Penser à* + infinitive = to remember to."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je tiens _____ vous remercier en personne.",
+          "en": "I am keen to thank you in person.",
+          "options": [
+            "à",
+            "de",
+            "(nothing)"
+          ],
+          "answer": "à",
+          "explanation": "*Tenir à* + infinitive = to be keen to."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il est têtu : il tient _____ son père.",
+          "en": "He is stubborn: he takes after his father.",
+          "options": [
+            "de",
+            "à",
+            "avec"
+          ],
+          "answer": "de",
+          "explanation": "*Tenir de* = to take after. *Tenir à son père* would mean he cares about him."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les enfants jouent _____ cartes dans le salon.",
+          "en": "The children are playing cards in the living room.",
+          "options": [
+            "aux",
+            "des",
+            "les"
+          ],
+          "answer": "aux",
+          "explanation": "Games take *jouer à*: *à* + *les* = *aux*."
+        }
+      ]
+    },
+    {
+      "slug": "impersonal-verbs",
+      "title": "Impersonal constructions with il",
+      "answer": "In *il s'agit de*, *il vaut mieux* or *il suffit de*, *il* stands for nobody, and no noun can replace it.",
+      "points": [
+        "*Il s'agit de* = it is about, it is a matter of. A book or a film cannot be its subject: say *dans ce livre, il s'agit de...* or *ce livre parle de...*",
+        "*Il est question de* = there is talk of, or the subject is. *Il paraît que* + indicative reports what you have heard (\"apparently\").",
+        "*Il vaut mieux* + infinitive, or + *que* + subjunctive, means \"it is better to\".",
+        "*Il reste* + noun = there is/are... left (*il me reste dix euros*); the verb stays singular.",
+        "*Il suffit de* + infinitive or noun, or *il suffit que* + subjunctive: \"you only need to\", \"all it takes is\"."
+      ],
+      "examples": [
+        {
+          "fr": "**Il s'agit d'**une erreur.",
+          "en": "It is a mistake."
+        },
+        {
+          "fr": "**Il paraît qu'**il va neiger.",
+          "en": "Apparently it is going to snow."
+        },
+        {
+          "fr": "**Il suffit d'**appuyer sur ce bouton.",
+          "en": "All you need to do is press this button."
+        }
+      ],
+      "mistake": {
+        "wrong": "Ce film s'agit d'une famille italienne.",
+        "right": "Dans ce film, il s'agit d'une famille italienne.",
+        "why": "*S'agir de* only takes the impersonal *il* as its subject."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Dans ce roman, il _____ d'un vieux marin.",
+          "en": "This novel is about an old sailor.",
+          "options": [
+            "s'agit",
+            "agit",
+            "s'agite"
+          ],
+          "answer": "s'agit",
+          "explanation": "The set phrase is *il s'agit de*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il _____ que le maire va démissionner.",
+          "en": "Apparently the mayor is going to resign.",
+          "options": [
+            "paraît",
+            "semble de",
+            "parle"
+          ],
+          "answer": "paraît",
+          "explanation": "*Il paraît que* reports a rumour or news you have heard."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il vaut _____ partir tôt.",
+          "en": "It is better to leave early.",
+          "answer": "mieux",
+          "explanation": "*Il vaut mieux* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il vaut mieux que tu _____ un parapluie.",
+          "en": "You had better take an umbrella.",
+          "options": [
+            "prennes",
+            "prends",
+            "prendras"
+          ],
+          "answer": "prennes",
+          "explanation": "*Il vaut mieux que* takes the subjunctive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il me _____ dix euros.",
+          "en": "I have ten euros left.",
+          "options": [
+            "reste",
+            "reste de",
+            "restons"
+          ],
+          "answer": "reste",
+          "explanation": "Impersonal *il reste*, with *me* for the person."
+        },
+        {
+          "type": "blank",
+          "prompt": "Pour avoir un reçu, il suffit _____ demander.",
+          "en": "To get a receipt, you only have to ask.",
+          "answer": "de",
+          "explanation": "*Il suffit de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il est _____ de fermer cette école.",
+          "en": "There is talk of closing this school.",
+          "options": [
+            "question",
+            "demande",
+            "parole"
+          ],
+          "answer": "question",
+          "explanation": "*Il est question de* = there is talk of."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il suffit que vous _____ ici.",
+          "en": "All you need to do is sign here.",
+          "options": [
+            "signiez",
+            "signez",
+            "signerez"
+          ],
+          "answer": "signiez",
+          "explanation": "*Il suffit que* takes the subjunctive: *que vous signiez*."
+        }
+      ]
+    }
+  ]
+}

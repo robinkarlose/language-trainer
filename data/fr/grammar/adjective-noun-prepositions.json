@@ -1,0 +1,436 @@
+{
+  "slug": "adjective-noun-prepositions",
+  "title": "Prepositions after adjectives and nouns",
+  "intro": "Adjectives and nouns also choose their preposition: *difficile à* or *de*, *fier de*, *fort en*, *avoir du mal à*.",
+  "lessons": [
+    {
+      "slug": "il-est-or-cest-difficile",
+      "title": "Difficile de or difficile à",
+      "answer": "With adjectives like *facile* or *difficile*, use *de* when the object comes after the infinitive and *à* when it has been named before the adjective.",
+      "points": [
+        "*Il est* + adjective + *de* + infinitive: here *il* is impersonal and the object follows the verb: *il est difficile de comprendre ce texte*.",
+        "Noun or pronoun + *être* + *facile*, *difficile*, *impossible*... + *à* + infinitive: the noun is what the verb acts on: *ce texte est difficile à comprendre*. Nothing follows the infinitive.",
+        "*C'est* + adjective + *à* + infinitive refers back to something just mentioned: *ce mot, c'est difficile à prononcer*.",
+        "In speech, *c'est difficile de comprendre ce texte* is very common. In formal writing, use *il est* for this pattern."
+      ],
+      "table": {
+        "head": [
+          "Pattern",
+          "When",
+          "Example"
+        ],
+        "rows": [
+          [
+            "il est + adj. + de",
+            "the object comes after",
+            "Il est facile de résoudre ce problème."
+          ],
+          [
+            "noun + être + adj. + à",
+            "the object comes before",
+            "Ce problème est facile à résoudre."
+          ],
+          [
+            "c'est + adj. + à",
+            "it refers back",
+            "Ce problème ? C'est facile à résoudre."
+          ],
+          [
+            "c'est + adj. + de",
+            "spoken: the object comes after",
+            "C'est facile de résoudre ça."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Il est difficile de** comprendre ce texte.",
+          "en": "It is hard to understand this text."
+        },
+        {
+          "fr": "Ce texte est **difficile à** comprendre.",
+          "en": "This text is hard to understand."
+        },
+        {
+          "fr": "Il parle très vite : **c'est difficile à** suivre.",
+          "en": "He talks very fast: it is hard to follow."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il est difficile à comprendre ce texte.",
+        "right": "Il est difficile de comprendre ce texte.",
+        "why": "The object *ce texte* comes after the verb, so *il* is impersonal and takes *de*. *Il est difficile à comprendre* is right only when *il* means a particular person or thing."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Il est important _____ bien dormir avant un examen.",
+          "en": "It is important to sleep well before an exam.",
+          "options": [
+            "de",
+            "à",
+            "(nothing)"
+          ],
+          "answer": "de",
+          "explanation": "Impersonal *il est* + adjective + *de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Cette question est facile _____ résoudre.",
+          "en": "This question is easy to solve.",
+          "options": [
+            "à",
+            "de",
+            "(nothing)"
+          ],
+          "answer": "à",
+          "explanation": "*Cette question* is what gets solved, and it comes first: *à*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il est impossible _____ prévoir la date exacte.",
+          "en": "It is impossible to predict the exact date.",
+          "answer": "de",
+          "explanation": "The object follows the infinitive: impersonal *il est... de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce plat est délicieux, mais long _____ préparer.",
+          "en": "This dish is delicious but takes a long time to make.",
+          "answer": "à",
+          "explanation": "*Long à préparer*: the dish is what you prepare."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Panneau, style formel) _____ est interdit de stationner devant cette porte.",
+          "en": "(Formal sign) It is forbidden to park in front of this door.",
+          "options": [
+            "Il",
+            "Ça",
+            "Elle"
+          ],
+          "answer": "Il",
+          "explanation": "Formal French uses the impersonal *il*. In speech you may hear *c'est interdit de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce proverbe est presque impossible _____ traduire.",
+          "en": "This proverb is almost impossible to translate.",
+          "answer": "à",
+          "explanation": "*Ce proverbe* is what gets translated, so *à*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le soir, il est agréable _____ se promener au bord de l'eau.",
+          "en": "In the evening, it is pleasant to stroll by the water.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*Il est agréable de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ton écriture, franchement, elle est difficile _____ lire.",
+          "en": "Your handwriting is honestly hard to read.",
+          "options": [
+            "à",
+            "de",
+            "(nothing)"
+          ],
+          "answer": "à",
+          "explanation": "*Elle* stands for *ton écriture*, the thing being read: *à*."
+        }
+      ]
+    },
+    {
+      "slug": "adjectives-a-de-en-pour",
+      "title": "Adjectives with à, de, en or pour",
+      "answer": "Each adjective has its usual preposition: *prêt à*, *fier de*, *fort en*, *bon pour*.",
+      "points": [
+        "*À*: *prêt à*, *habitué à*, *décidé à* (determined to), *lent à*, *disposé à*.",
+        "*De*: *capable de*, *fier de*, *content de*, *heureux de*, *sûr de*, *certain de*, *las de* (tired of, formal).",
+        "For school subjects and skills, *fort en*, *bon en* and the familiar *nul en* (hopeless at): *fort en maths*.",
+        "*Bon pour* = good for: *bon pour la santé*."
+      ],
+      "table": {
+        "head": [
+          "à",
+          "de",
+          "en / pour"
+        ],
+        "rows": [
+          [
+            "prêt à",
+            "capable de",
+            "fort en"
+          ],
+          [
+            "habitué à",
+            "fier de",
+            "bon en"
+          ],
+          [
+            "décidé à",
+            "content de",
+            "nul en"
+          ],
+          [
+            "lent à",
+            "sûr de",
+            "bon pour"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je suis **prêt à** partir.",
+          "en": "I am ready to leave."
+        },
+        {
+          "fr": "Elle est **fière de** ses enfants.",
+          "en": "She is proud of her children."
+        },
+        {
+          "fr": "Mon frère est très **fort en** maths.",
+          "en": "My brother is very good at maths."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je suis habitué de me lever tôt.",
+        "right": "Je suis habitué à me lever tôt.",
+        "why": "*Habitué* takes *à*, like the verb *s'habituer à*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Nous sommes prêts _____ commencer.",
+          "en": "We are ready to start.",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "answer": "à",
+          "explanation": "*Prêt à* + infinitive."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je suis sûr _____ l'avoir déjà vu.",
+          "en": "I am sure I have seen him before.",
+          "answer": "de",
+          "explanation": "*Sûr de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Tu es tout à fait capable _____ le faire seul.",
+          "en": "You are quite capable of doing it on your own.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*Capable de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle n'est pas habituée _____ conduire la nuit.",
+          "en": "She is not used to driving at night.",
+          "answer": "à",
+          "explanation": "*Habitué à* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Marcher tous les jours est bon _____ la santé.",
+          "en": "Walking every day is good for your health.",
+          "options": [
+            "pour",
+            "à",
+            "en"
+          ],
+          "answer": "pour",
+          "explanation": "*Bon pour* = good for."
+        },
+        {
+          "type": "choice",
+          "prompt": "Mon fils est très fort _____ histoire.",
+          "en": "My son is very good at history.",
+          "options": [
+            "en",
+            "à",
+            "de"
+          ],
+          "answer": "en",
+          "explanation": "School subjects take *fort en*."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Style soutenu) Je suis las _____ répéter la même chose.",
+          "en": "(Formal) I am weary of repeating the same thing.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*Las de* = tired of. It is more literary than *j'en ai assez de*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Après dix ans dans la même entreprise, Paul est décidé _____ changer de métier.",
+          "en": "After ten years at the same company, Paul is determined to change careers.",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "answer": "à",
+          "explanation": "A person is *décidé à* do something. The verb is different: *décider de*."
+        }
+      ]
+    },
+    {
+      "slug": "nouns-and-set-phrases",
+      "title": "Nouns and set phrases with de or à",
+      "answer": "Most of these nouns take *de* before an infinitive, but several *avoir* expressions take *à*, so learn them as whole phrases.",
+      "points": [
+        "Noun + *de* + infinitive: *le besoin de*, *l'envie de*, *la peur de*, *l'occasion de*, *avoir hâte de*, *être en droit de* (to be entitled to).",
+        "*Avoir du mal à* (to find it hard to), *avoir tendance à* (to tend to) and *avoir intérêt à* (had better) take *à*.",
+        "*Avoir intérêt à* is often a warning in speech: *tu as intérêt à venir !*",
+        "*Avoir hâte de* is for your own action; with a new subject, use *hâte que* + subjunctive: *j'ai hâte que tu viennes*."
+      ],
+      "table": {
+        "head": [
+          "with de",
+          "with à"
+        ],
+        "rows": [
+          [
+            "avoir besoin de",
+            "avoir du mal à"
+          ],
+          [
+            "avoir envie de",
+            "avoir tendance à"
+          ],
+          [
+            "avoir peur de",
+            "avoir intérêt à"
+          ],
+          [
+            "avoir l'occasion de",
+            "avoir de la peine à"
+          ],
+          [
+            "avoir hâte de",
+            "avoir tout à gagner à"
+          ],
+          [
+            "être en droit de",
+            "avoir du plaisir à"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J'ai **du mal à** me réveiller le matin.",
+          "en": "I find it hard to wake up in the morning."
+        },
+        {
+          "fr": "J'ai **hâte de** te revoir.",
+          "en": "I can't wait to see you again."
+        },
+        {
+          "fr": "Vous êtes **en droit de** refuser.",
+          "en": "You are entitled to refuse. (formal)"
+        }
+      ],
+      "mistake": {
+        "wrong": "J'ai hâte à te voir.",
+        "right": "J'ai hâte de te voir.",
+        "why": "In standard French, *avoir hâte* takes *de* before an infinitive."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Il fait beau, j'ai envie _____ sortir.",
+          "en": "The weather is nice, I feel like going out.",
+          "options": [
+            "de",
+            "à",
+            "(nothing)"
+          ],
+          "answer": "de",
+          "explanation": "*Avoir envie de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il a tendance _____ exagérer.",
+          "en": "He tends to exaggerate.",
+          "answer": "à",
+          "explanation": "*Avoir tendance à*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'ai pas encore eu l'occasion _____ lui parler.",
+          "en": "I haven't had the chance to talk to him yet.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*L'occasion de* + infinitive."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les enfants ont du mal _____ s'endormir.",
+          "en": "The children find it hard to fall asleep.",
+          "answer": "à",
+          "explanation": "*Avoir du mal à*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Vous êtes en droit _____ demander un remboursement.",
+          "en": "You are entitled to ask for a refund.",
+          "answer": "de",
+          "explanation": "*Être en droit de* = to be entitled to."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle a très peur _____ prendre l'avion.",
+          "en": "She is very afraid of flying.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*Avoir peur de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "L'examen est demain : tu as intérêt _____ réviser !",
+          "en": "The exam is tomorrow: you had better revise!",
+          "answer": "à",
+          "explanation": "*Avoir intérêt à* = had better."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Tu as intérêt à partir maintenant.*",
+          "en": "Choose what this sentence means.",
+          "options": [
+            "You had better leave now.",
+            "You are interested in leaving now.",
+            "You have the right to leave now."
+          ],
+          "answer": "You had better leave now.",
+          "explanation": "*Avoir intérêt à* is advice or a warning, not interest. \"Have the right to\" is *être en droit de*."
+        }
+      ]
+    }
+  ]
+}

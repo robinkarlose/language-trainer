@@ -1,0 +1,620 @@
+{
+  "slug": "register",
+  "title": "Formal and everyday French",
+  "intro": "The same message sounds different in a text to a friend and in a letter to a stranger: how to choose your words, and how to read the literary forms.",
+  "lessons": [
+    {
+      "slug": "everyday-or-formal",
+      "title": "Everyday or formal in writing",
+      "answer": "Match the words to the reader: a friend gets everyday French, while a stranger, a company or an exam essay gets formal French.",
+      "points": [
+        "In formal writing, prefer *nous* to *on* when you mean \"we\", and *cela* to *ça*. Keep *ne* in every negative.",
+        "*Du coup* is everyday: write *donc*, *par conséquent* or *c'est pourquoi*. *Mais* is correct in any style; *cependant* and *toutefois* are more formal.",
+        "Swap casual words: *plein de* → *beaucoup de* or *de nombreux*, *un truc* → *une chose*, *le boulot* → *le travail*.",
+        "Questions: a rising tone is everyday, *est-ce que* is neutral, and inversion (*pourriez-vous... ?*) is the most formal.",
+        "An email to a stranger opens with *Madame, Monsieur,* and ends with *Cordialement* or a longer formula. A text to a friend can open with *Salut* and end with *Bises*."
+      ],
+      "table": {
+        "head": [
+          "Everyday",
+          "Formal"
+        ],
+        "rows": [
+          [
+            "on (= we)",
+            "nous"
+          ],
+          [
+            "ça",
+            "cela"
+          ],
+          [
+            "du coup",
+            "par conséquent, c'est pourquoi"
+          ],
+          [
+            "mais",
+            "cependant, toutefois"
+          ],
+          [
+            "plein de",
+            "beaucoup de, de nombreux"
+          ],
+          [
+            "Tu peux... ?",
+            "Pourriez-vous... ?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Nous** vous contacterons dès que possible.",
+          "en": "We will contact you as soon as possible. (formal)"
+        },
+        {
+          "fr": "**Pourriez-vous** me confirmer la date du rendez-vous ?",
+          "en": "Could you confirm the date of the appointment? (formal)"
+        },
+        {
+          "fr": "Il y avait **plein de** monde, **du coup** on est partis.",
+          "en": "There were loads of people, so we left. (everyday)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Madame, Monsieur, j'ai un truc à vous demander.",
+        "right": "Madame, Monsieur, je me permets de vous écrire afin de vous demander un renseignement.",
+        "why": "*Un truc* is everyday French and clashes with the formal opening of a letter to strangers."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "(Lettre officielle) Nous avons bien reçu votre dossier. _____, il manque une pièce.",
+          "en": "(Official letter) We have received your file. However, one document is missing.",
+          "options": [
+            "Cependant",
+            "Du coup",
+            "Par conséquent"
+          ],
+          "answer": "Cependant",
+          "explanation": "*Cependant* is a formal \"however\"; the other two mean \"so, as a result\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Rapport) Les ventes ont fortement baissé ; _____, l'entreprise doit réduire ses coûts.",
+          "en": "(Formal report) Sales have fallen sharply; consequently, the company must cut its costs.",
+          "options": [
+            "du coup",
+            "par conséquent",
+            "pourtant"
+          ],
+          "answer": "par conséquent",
+          "explanation": "*Par conséquent* is the formal \"consequently\". *Du coup* is too casual for a report."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Courriel à un inconnu) _____ disponible lundi ?",
+          "en": "(Email to a stranger, most formal wording) Are you available on Monday?",
+          "options": [
+            "Êtes-vous",
+            "T'es",
+            "Est-ce que t'es"
+          ],
+          "answer": "Êtes-vous",
+          "explanation": "Inversion with *vous* is formal; *t'es* belongs to casual speech and messages."
+        },
+        {
+          "type": "blank",
+          "prompt": "(Lettre formelle) _____ vous informons que votre demande a été acceptée.",
+          "en": "(Formal letter) We inform you that your request has been accepted.",
+          "answer": "Nous",
+          "explanation": "The verb *informons* goes with *nous*, which formal writing prefers to *on*."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Dissertation) La ville construit des pistes cyclables. _____ permet de réduire la pollution.",
+          "en": "(Essay) The city is building cycle lanes. This helps to reduce pollution.",
+          "options": [
+            "Cela",
+            "Ça",
+            "Il"
+          ],
+          "answer": "Cela",
+          "explanation": "*Cela* is the written form of *ça*."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Courriel à un client) Nous avons reçu _____ demandes cette semaine.",
+          "en": "(Email to a client) We have received a great many requests this week.",
+          "options": [
+            "plein de",
+            "de nombreuses",
+            "des tas de"
+          ],
+          "answer": "de nombreuses",
+          "explanation": "*De nombreuses* suits formal writing; *plein de* and *des tas de* are casual."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Texto à un ami) On se voit samedi ? _____",
+          "en": "(Text to a friend) See you on Saturday? Love!",
+          "options": [
+            "Bises !",
+            "Veuillez agréer mes salutations distinguées.",
+            "Dans l'attente de votre réponse, je vous prie de croire à mon profond respect."
+          ],
+          "answer": "Bises !",
+          "explanation": "*Bises* is a friendly sign-off. The other two belong in formal letters."
+        },
+        {
+          "type": "blank",
+          "prompt": "(Lettre formelle) Je vous serais reconnaissant de bien _____ me répondre rapidement.",
+          "en": "(Formal letter) I would be grateful if you would kindly reply quickly.",
+          "answer": "vouloir",
+          "explanation": "*Bien vouloir* + infinitive is a set formula of polite requests."
+        }
+      ]
+    },
+    {
+      "slug": "formal-ne",
+      "title": "Ne on its own in formal French",
+      "answer": "In formal French, *ne* can make a sentence negative without *pas* after a few verbs, and an optional *ne* can appear where nothing is negative at all.",
+      "points": [
+        "With *cesser*, *oser* and *pouvoir* followed by an infinitive, formal writing may drop *pas*: *il ne cesse de pleuvoir*. The meaning stays negative.",
+        "*Je ne saurais* + infinitive is a polite, formal \"I cannot\": *je ne saurais vous dire*. Here *savoir* in the conditional means \"be able to\".",
+        "The *ne explétif* may follow *avant que*, *à moins que*, *craindre que*, *avoir peur que* and comparisons with *plus... que* or *moins... que*. It adds no negation and can always be left out.",
+        "With a verb of fearing, *ne... pas* is a real negative: *je crains qu'il ne vienne* (that he will come) but *je crains qu'il ne vienne pas* (that he will not come)."
+      ],
+      "table": {
+        "head": [
+          "Formal",
+          "Everyday equivalent",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Il ne cesse de parler.",
+            "Il arrête pas de parler.",
+            "He never stops talking."
+          ],
+          [
+            "Je n'ose le dire.",
+            "J'ose pas le dire.",
+            "I dare not say it."
+          ],
+          [
+            "Je ne peux accepter.",
+            "Je peux pas accepter.",
+            "I cannot accept."
+          ],
+          [
+            "avant qu'il ne parte",
+            "avant qu'il parte",
+            "before he leaves"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je **ne saurais** vous dire quand il reviendra.",
+          "en": "I could not tell you when he will be back. (formal)"
+        },
+        {
+          "fr": "Depuis lundi, il **ne cesse de** pleuvoir.",
+          "en": "It has not stopped raining since Monday. (formal)"
+        },
+        {
+          "fr": "Rentrons avant qu'il **ne** pleuve.",
+          "en": "Let's go in before it rains. (careful style)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Partons avant qu'il ne pleuve pas.",
+        "right": "Partons avant qu'il ne pleuve.",
+        "why": "This *ne* is not a negative, so no *pas* goes with it: the sentence is about rain coming."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Depuis son arrivée, il ne _____ de se plaindre.",
+          "en": "(Formal) Since arriving, he has not stopped complaining.",
+          "options": [
+            "cesse",
+            "arrête",
+            "finit"
+          ],
+          "answer": "cesse",
+          "explanation": "*Cesser* can take *ne* without *pas*. With *arrêter*, you need *pas*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je crains qu'il _____ trop tard.",
+          "en": "I fear it is too late.",
+          "options": [
+            "ne soit",
+            "ne soit pas",
+            "ne soit plus"
+          ],
+          "answer": "ne soit",
+          "explanation": "This *ne* is explétif: it does not negate. *Ne... pas* and *ne... plus* would change the meaning."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je n'_____ vous déranger plus longtemps. (oser)",
+          "en": "(Formal) I dare not trouble you any longer.",
+          "answer": "ose",
+          "explanation": "*Oser* can be negated with *ne* alone."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je ne _____ trop vous remercier.",
+          "en": "(Formal) I cannot thank you enough.",
+          "options": [
+            "saurais",
+            "connaîtrais",
+            "devrais"
+          ],
+          "answer": "saurais",
+          "explanation": "*Je ne saurais* + infinitive is a formal \"I cannot\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Finissons avant qu'il ne parte.* Ici, *ne*...",
+          "en": "Let's finish before he leaves. What does *ne* do here?",
+          "options": [
+            "ne change rien au sens",
+            "veut dire qu'il ne partira pas",
+            "veut dire qu'il est déjà parti"
+          ],
+          "answer": "ne change rien au sens",
+          "explanation": "After *avant que*, *ne* is optional and adds no negation."
+        },
+        {
+          "type": "blank",
+          "prompt": "(Style soigné) À moins qu'il _____ pleuve, nous dînerons dehors.",
+          "en": "(Careful style) Unless it rains, we will have dinner outside.",
+          "answer": "ne",
+          "explanation": "*À moins que* + subjunctive often takes the *ne explétif* in careful writing."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Je ne peux vous répondre.*",
+          "en": "Choose what this formal sentence means.",
+          "options": [
+            "I cannot answer you.",
+            "I can only answer you.",
+            "I can certainly answer you."
+          ],
+          "answer": "I cannot answer you.",
+          "explanation": "*Ne* alone is enough to negate *pouvoir* + infinitive. \"Only\" would need *ne... que*."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est plus compliqué que je _____ pensais.",
+          "en": "It is more complicated than I thought.",
+          "options": [
+            "ne le",
+            "le pas",
+            "ne pas"
+          ],
+          "answer": "ne le",
+          "explanation": "Comparisons can take the *ne explétif*, often with *le*: *que je ne le pensais*."
+        }
+      ]
+    },
+    {
+      "slug": "reading-literary-tenses",
+      "title": "Reading the passé simple and subjonctif imparfait",
+      "answer": "In novels and history books, the passé simple tells past events, and the subjonctif imparfait is a literary subjunctive after a past verb: you only need to recognise them.",
+      "points": [
+        "Passé simple: read it like a passé composé (*il entra* = *il est entré*). It is normal in written narrative and very rare in conversation.",
+        "Typical endings: *-a* and *-èrent* for *-er* verbs; *-it*, *-irent*, *-ut*, *-urent* for many others. Some stems change a lot: *fut* (être), *eut* (avoir), *fit* (faire), *vint* (venir), *naquit* (naître).",
+        "Subjonctif imparfait: read it like a present subjunctive (*qu'il vînt* = *qu'il vienne*). The *il/elle* form has a circumflex: *qu'il parlât*, *qu'il fût*, *qu'il eût*.",
+        "The accent matters: *il fut*, *il eut*, *il fit* are passé simple; *qu'il fût*, *qu'il eût*, *qu'il fît* are subjunctive."
+      ],
+      "table": {
+        "head": [
+          "In the text",
+          "Verb",
+          "Tense",
+          "Today you would say"
+        ],
+        "rows": [
+          [
+            "il fut",
+            "être",
+            "passé simple",
+            "il a été"
+          ],
+          [
+            "ils eurent",
+            "avoir",
+            "passé simple",
+            "ils ont eu"
+          ],
+          [
+            "elle vint",
+            "venir",
+            "passé simple",
+            "elle est venue"
+          ],
+          [
+            "il vit",
+            "voir",
+            "passé simple",
+            "il a vu"
+          ],
+          [
+            "qu'il fût",
+            "être",
+            "subjonctif imparfait",
+            "qu'il soit"
+          ],
+          [
+            "qu'elle pût",
+            "pouvoir",
+            "subjonctif imparfait",
+            "qu'elle puisse"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il **entra**, **posa** son chapeau et **s'assit**.",
+          "en": "He came in, put down his hat and sat down. (literary)"
+        },
+        {
+          "fr": "Victor Hugo **naquit** en 1802.",
+          "en": "Victor Hugo was born in 1802. (written narrative)"
+        },
+        {
+          "fr": "Elle voulait qu'il **vînt** avec elle.",
+          "en": "She wanted him to come with her. (literary)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Il fallait qu'il fut là.",
+        "right": "Il fallait qu'il fût là.",
+        "why": "After *il fallait que* the verb is subjunctive, spelt *fût*. *Fut* without the accent is the passé simple."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "*Il vit la mer pour la première fois.*",
+          "en": "He saw the sea for the first time. Which verb is *vit*?",
+          "options": [
+            "voir",
+            "vivre",
+            "venir"
+          ],
+          "answer": "voir",
+          "explanation": "*Il vit* is the passé simple of *voir*. It looks like the present of *vivre*, so use the context."
+        },
+        {
+          "type": "blank",
+          "prompt": "*Ils eurent très peur.* The infinitive of *eurent* is _____.",
+          "en": "They were very frightened.",
+          "answer": "avoir",
+          "explanation": "*Eurent* is the passé simple of *avoir*."
+        },
+        {
+          "type": "choice",
+          "prompt": "*La reine fit construire un château.* Aujourd'hui : La reine _____ construire un château.",
+          "en": "The queen had a castle built.",
+          "options": [
+            "a fait",
+            "fera",
+            "ferait"
+          ],
+          "answer": "a fait",
+          "explanation": "The passé simple *fit* corresponds to the passé composé *a fait*."
+        },
+        {
+          "type": "blank",
+          "prompt": "*Il naquit dans un petit village.* The infinitive of *naquit* is _____.",
+          "en": "He was born in a small village.",
+          "answer": "naître",
+          "accept": [
+            "naitre"
+          ],
+          "explanation": "*Naquit* is the passé simple of *naître*."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Il fallait qu'il partît.* La forme *partît* est...",
+          "en": "He had to leave. Name the form.",
+          "options": [
+            "un subjonctif imparfait",
+            "un passé simple",
+            "un futur simple"
+          ],
+          "answer": "un subjonctif imparfait",
+          "explanation": "It follows *il fallait que* and has the circumflex of the subjonctif imparfait."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Elle eut un fils.* La forme *eut* est...",
+          "en": "She had a son. Name the form.",
+          "options": [
+            "un passé simple",
+            "un subjonctif imparfait",
+            "un présent"
+          ],
+          "answer": "un passé simple",
+          "explanation": "No accent and no *que*: this is the passé simple of *avoir*."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Bien qu'il fût malade, il sortit.* Aujourd'hui : Bien qu'il _____ malade, il est sorti.",
+          "en": "Although he was ill, he went out.",
+          "options": [
+            "soit",
+            "serait",
+            "sera"
+          ],
+          "answer": "soit",
+          "explanation": "Everyday French replaces the subjonctif imparfait *fût* with the present subjunctive *soit*."
+        },
+        {
+          "type": "blank",
+          "prompt": "*Nous crûmes à une plaisanterie.* The infinitive of *crûmes* is _____.",
+          "en": "We thought it was a joke.",
+          "answer": "croire",
+          "explanation": "*Crûmes* is here the passé simple of *croire*."
+        }
+      ]
+    },
+    {
+      "slug": "nominalisation",
+      "title": "Nouns instead of verbs",
+      "answer": "Formal French often turns a verb or a whole clause into a noun: *parce que le train était en retard* becomes *en raison du retard du train*.",
+      "points": [
+        "A verb and its object become noun + *de*: *réduire les coûts* → *la réduction des coûts*.",
+        "*Après avoir* + participle can become *après* + noun: *après avoir signé* → *après la signature*.",
+        "A clause can become a preposition + noun: *parce que* → *en raison de*, *quand il est arrivé* → *à son arrivée*.",
+        "The noun is not always predictable (*partir* → *le départ*), so learn it with the verb. Use this style in reports and essays, but not so much that the text becomes heavy."
+      ],
+      "table": {
+        "head": [
+          "Verb",
+          "Noun"
+        ],
+        "rows": [
+          [
+            "réduire",
+            "la réduction"
+          ],
+          [
+            "augmenter",
+            "l'augmentation"
+          ],
+          [
+            "baisser",
+            "la baisse"
+          ],
+          [
+            "fermer",
+            "la fermeture"
+          ],
+          [
+            "signer",
+            "la signature"
+          ],
+          [
+            "arriver",
+            "l'arrivée"
+          ],
+          [
+            "partir",
+            "le départ"
+          ],
+          [
+            "développer",
+            "le développement"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**La réduction des coûts** est notre priorité.",
+          "en": "Cutting costs is our priority."
+        },
+        {
+          "fr": "**Après la signature** du contrat, les travaux ont commencé.",
+          "en": "After the contract was signed, the work began."
+        },
+        {
+          "fr": "**En raison du retard** du train, la réunion est reportée.",
+          "en": "Because the train is late, the meeting is postponed."
+        }
+      ],
+      "mistake": {
+        "wrong": "En raison que le train était en retard, j'ai manqué la réunion.",
+        "right": "En raison du retard du train, j'ai manqué la réunion.",
+        "why": "*En raison de* is followed by a noun, not by a clause with *que*."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "Réduire les coûts → la _____ des coûts",
+          "en": "To cut costs → the reduction of costs",
+          "answer": "réduction",
+          "explanation": "*Réduire* gives *la réduction*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Après avoir signé le contrat → après _____ du contrat",
+          "en": "After signing the contract → after the signing of the contract",
+          "options": [
+            "la signature",
+            "le signe",
+            "le signal"
+          ],
+          "answer": "la signature",
+          "explanation": "*La signature* is the act of signing."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ des travaux, la rue sera fermée.",
+          "en": "Owing to roadworks, the street will be closed.",
+          "options": [
+            "En raison",
+            "Parce que",
+            "Car"
+          ],
+          "answer": "En raison",
+          "explanation": "Before *des travaux* you need *en raison de*; *parce que* and *car* need a clause."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le gouvernement augmente les impôts. → l'_____ des impôts",
+          "en": "The government is raising taxes. → the rise in taxes",
+          "answer": "augmentation",
+          "explanation": "*Augmenter* gives *l'augmentation*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le musée ferme en août. → _____ du musée en août",
+          "en": "The museum closes in August. → the closure of the museum in August",
+          "options": [
+            "la fermeture",
+            "la ferme",
+            "le fermoir"
+          ],
+          "answer": "la fermeture",
+          "explanation": "*La fermeture* is the closing. *La ferme* is a farm and *le fermoir* a clasp."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les prix baissent. → la _____ des prix (baisser)",
+          "en": "Prices are falling. → the fall in prices",
+          "answer": "baisse",
+          "explanation": "*Baisser* gives *la baisse*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Avant de partir → avant _____",
+          "en": "Before leaving → before departure",
+          "options": [
+            "le départ",
+            "la partie",
+            "la partition"
+          ],
+          "answer": "le départ",
+          "explanation": "The noun for *partir* is *le départ*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Version formelle de *parce que le vol était annulé* :",
+          "en": "Choose the formal version of \"because the flight was cancelled\".",
+          "options": [
+            "en raison de l'annulation du vol",
+            "en raison que le vol était annulé",
+            "à cause que le vol s'annulait"
+          ],
+          "answer": "en raison de l'annulation du vol",
+          "explanation": "*En raison de* + noun. *À cause que* and *en raison que* are not standard."
+        }
+      ]
+    }
+  ]
+}

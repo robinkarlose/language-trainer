@@ -1,0 +1,428 @@
+{
+  "slug": "verb-phrases",
+  "title": "About to, just done, start and stop",
+  "intro": "French often says *when* in an action you are with a verb phrase: about to, just done, starting, stopping or doing it again.",
+  "lessons": [
+    {
+      "slug": "about-to-just-done",
+      "title": "About to, just done, nearly",
+      "answer": "Use *être sur le point de* for \"about to\", *venir de* for \"have just\" and *faillir* for \"nearly did\".",
+      "points": [
+        "*Aller* + infinitive is the near future; in the imparfait it often means \"was about to\": *j'allais partir*.",
+        "*Être sur le point de* + infinitive stresses that something is just about to happen.",
+        "*Venir de* + infinitive means \"have just\" (present) or \"had just\" (imparfait). This meaning is not used in the passé composé.",
+        "*Faillir* + infinitive means \"nearly\": *j'ai failli tomber* (I did not fall). It is mostly used in the passé composé.",
+        "*Être en train de* stresses that an action is in progress right now. It is used mainly in the present and imparfait."
+      ],
+      "table": {
+        "head": [
+          "Phrase",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "aller + inf.",
+            "going to",
+            "Je vais partir."
+          ],
+          [
+            "être sur le point de",
+            "about to",
+            "Il est sur le point de partir."
+          ],
+          [
+            "être en train de",
+            "in the middle of",
+            "Il est en train de manger."
+          ],
+          [
+            "venir de",
+            "have just",
+            "Il vient de manger."
+          ],
+          [
+            "faillir",
+            "nearly did",
+            "Il a failli tomber."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le film **est sur le point de** commencer.",
+          "en": "The film is about to start."
+        },
+        {
+          "fr": "Je **viens de** rentrer.",
+          "en": "I have just got home."
+        },
+        {
+          "fr": "J'**ai failli** rater le train.",
+          "en": "I nearly missed the train."
+        }
+      ],
+      "mistake": {
+        "wrong": "Je suis venu de manger.",
+        "right": "Je viens de manger.",
+        "why": "For \"have just\", *venir de* stays in the present."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Je _____ de finir mes devoirs.",
+          "en": "I have just finished my homework.",
+          "options": [
+            "viens",
+            "vais",
+            "suis"
+          ],
+          "answer": "viens",
+          "explanation": "*Venir de* + infinitive = have just."
+        },
+        {
+          "type": "blank",
+          "prompt": "Quand tu as appelé, je _____ de m'endormir. (venir)",
+          "en": "When you called, I had just fallen asleep.",
+          "answer": "venais",
+          "explanation": "\"Had just\" is *venir de* in the imparfait."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai _____ tomber dans l'escalier.",
+          "en": "I nearly fell on the stairs.",
+          "options": [
+            "failli",
+            "presque",
+            "fallu"
+          ],
+          "answer": "failli",
+          "explanation": "*J'ai failli* + infinitive = I nearly did."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ne me dérange pas, je suis _____ travailler.",
+          "en": "Don't disturb me, I'm busy working.",
+          "options": [
+            "en train de",
+            "en cours de",
+            "en route de"
+          ],
+          "answer": "en train de",
+          "explanation": "*Être en train de* + infinitive = be in the middle of."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les deux entreprises sont sur le point _____ signer un accord.",
+          "en": "The two companies are about to sign an agreement.",
+          "answer": "de",
+          "explanation": "*Être sur le point de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Attention, le bébé _____ pleurer !",
+          "en": "Watch out, the baby is going to cry!",
+          "options": [
+            "va",
+            "vient de",
+            "a failli"
+          ],
+          "answer": "va",
+          "explanation": "*Aller* + infinitive announces what is about to happen."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'_____ partir quand le téléphone a sonné.",
+          "en": "I was about to leave when the phone rang.",
+          "options": [
+            "allais",
+            "suis allé",
+            "irai"
+          ],
+          "answer": "allais",
+          "explanation": "*Aller* in the imparfait + infinitive = was about to."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle a _____ oublier son passeport. (faillir)",
+          "en": "She almost forgot her passport.",
+          "answer": "failli",
+          "explanation": "*Faillir* in the passé composé: *elle a failli*."
+        }
+      ]
+    },
+    {
+      "slug": "start-continue-stop",
+      "title": "Starting, carrying on and finishing",
+      "answer": "Choose by meaning: *se mettre à* (start), *finir de* (finish doing), *finir par* (end up doing), *arrêter de* (stop).",
+      "points": [
+        "*Commencer à* = start to; *commencer par* = start by, the first step in a series.",
+        "*Se mettre à* + infinitive often suggests a sudden start or a new habit: *il s'est mis à pleurer*.",
+        "*Continuer à* and *continuer de* are both correct.",
+        "*Finir de* = finish doing; *finir par* = end up doing, or finally do.",
+        "*Arrêter de* is the everyday \"stop\"; *cesser de* is more formal."
+      ],
+      "table": {
+        "head": [
+          "Phrase",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "se mettre à",
+            "start (often suddenly)"
+          ],
+          [
+            "commencer à",
+            "start to"
+          ],
+          [
+            "commencer par",
+            "start by"
+          ],
+          [
+            "continuer à / de",
+            "go on"
+          ],
+          [
+            "finir de",
+            "finish doing"
+          ],
+          [
+            "finir par",
+            "end up doing"
+          ],
+          [
+            "arrêter de / cesser de",
+            "stop"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Tout à coup, il **s'est mis à** pleuvoir.",
+          "en": "All of a sudden it started to rain."
+        },
+        {
+          "fr": "Après de longues discussions, il **a fini par** accepter.",
+          "en": "After long discussions, he finally accepted."
+        },
+        {
+          "fr": "**Arrête de** faire du bruit !",
+          "en": "Stop making noise!"
+        }
+      ],
+      "mistake": {
+        "wrong": "Au bout d'une heure, j'ai fini de comprendre.",
+        "right": "Au bout d'une heure, j'ai fini par comprendre.",
+        "why": "*Finir de* means to finish an activity. \"Finally managed to understand\" is *finir par*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Pour cette réunion, on commencera _____ faire un tour de table, puis on parlera du budget.",
+          "en": "In this meeting, we will start by going round the table, then we will discuss the budget.",
+          "options": [
+            "par",
+            "à",
+            "en"
+          ],
+          "answer": "par",
+          "explanation": "*Commencer par* = start by, followed here by *puis*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Après des mois d'hésitation, elle a fini _____ dire oui.",
+          "en": "After months of hesitation, she finally said yes.",
+          "options": [
+            "par",
+            "de",
+            "à"
+          ],
+          "answer": "par",
+          "explanation": "*Finir par* = end up doing."
+        },
+        {
+          "type": "choice",
+          "prompt": "As-tu fini _____ manger ? Je voudrais débarrasser.",
+          "en": "Have you finished eating? I would like to clear the table.",
+          "options": [
+            "de",
+            "par",
+            "à"
+          ],
+          "answer": "de",
+          "explanation": "*Finir de* = finish doing."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le bébé s'est mis _____ rire.",
+          "en": "The baby started laughing.",
+          "answer": "à",
+          "explanation": "*Se mettre à* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "D'un seul coup, il s'est _____ à neiger.",
+          "en": "Suddenly it started snowing.",
+          "options": [
+            "mis",
+            "commencé",
+            "débuté"
+          ],
+          "answer": "mis",
+          "explanation": "The pronominal phrase is *se mettre à*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Mon voisin n'arrête pas _____ parler.",
+          "en": "My neighbour never stops talking.",
+          "answer": "de",
+          "explanation": "*Arrêter de* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "(Style formel) La société a décidé de _____ de produire ce modèle.",
+          "en": "(Formal) The company has decided to stop producing this model.",
+          "options": [
+            "cesser",
+            "laisser",
+            "quitter"
+          ],
+          "answer": "cesser",
+          "explanation": "*Cesser de* is the formal \"stop doing\"."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Il a fini par partir.*",
+          "en": "Choose what this sentence means.",
+          "options": [
+            "In the end he left.",
+            "He finished leaving.",
+            "He started by leaving."
+          ],
+          "answer": "In the end he left.",
+          "explanation": "*Finir par* = end up doing something, often after a wait."
+        }
+      ]
+    },
+    {
+      "slug": "habit-and-again",
+      "title": "Being used to, getting used to, doing again",
+      "answer": "*Avoir l'habitude de* and *être habitué à* describe a habit, *s'habituer à* the change, and *re-* or *se remettre à* a fresh start.",
+      "points": [
+        "*Avoir l'habitude de* + infinitive: to be in the habit of, or to be used to. In the imparfait it matches \"used to\", though the imparfait alone often does: *avant, je fumais*.",
+        "*Être habitué à* = be used to (a state); *s'habituer à* = get used to (a change). Both can take a noun or an infinitive.",
+        "The prefix *re-* (*r-* or *ré-* before many vowels) often means \"again\": *refaire*, *revoir*, *relire*, *rouvrir*, *réessayer*. Not every verb in *re-* has this meaning (*regarder*, *recevoir*).",
+        "*Se remettre à* = take something up again, or start doing it again."
+      ],
+      "examples": [
+        {
+          "fr": "J'**ai l'habitude de** me coucher tôt.",
+          "en": "I usually go to bed early."
+        },
+        {
+          "fr": "On **s'habitue** vite **à** la chaleur.",
+          "en": "You soon get used to the heat."
+        },
+        {
+          "fr": "Il **s'est remis à** courir au printemps.",
+          "en": "He took up running again in the spring."
+        }
+      ],
+      "mistake": {
+        "wrong": "J'utilisais me lever à six heures.",
+        "right": "Avant, je me levais à six heures.",
+        "why": "*Utiliser* means to use a thing. \"I used to\" is the imparfait or *j'avais l'habitude de*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "J'ai l'habitude _____ travailler en musique.",
+          "en": "I am used to working with music on.",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "de",
+          "explanation": "*Avoir l'habitude de*."
+        },
+        {
+          "type": "blank",
+          "prompt": "En Angleterre, il faut s'habituer _____ conduire à gauche.",
+          "en": "In England, you have to get used to driving on the left.",
+          "answer": "à",
+          "explanation": "*S'habituer à* + infinitive."
+        },
+        {
+          "type": "choice",
+          "prompt": "Elle est habituée _____ parler en public.",
+          "en": "She is used to speaking in public.",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "answer": "à",
+          "explanation": "*Être habitué à*."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je n'ai pas compris : il faut que je _____ le message. (relire)",
+          "en": "I didn't understand: I need to read the message again.",
+          "answer": "relise",
+          "explanation": "*Il faut que* + subjunctive: *que je relise*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Après deux ans de pause, il s'est remis _____ piano.",
+          "en": "After a two-year break, he took up the piano again.",
+          "options": [
+            "au",
+            "du",
+            "le"
+          ],
+          "answer": "au",
+          "explanation": "*Se remettre à*: *à* + *le* = *au*."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le magasin va _____ lundi.",
+          "en": "The shop will open again on Monday.",
+          "options": [
+            "rouvrir",
+            "retourner ouvrir",
+            "ouvrir de retour"
+          ],
+          "answer": "rouvrir",
+          "explanation": "French uses the prefix: *rouvrir*. The others copy English."
+        },
+        {
+          "type": "choice",
+          "prompt": "*Avant, je jouais au tennis.*",
+          "en": "Choose what this sentence means.",
+          "options": [
+            "I used to play tennis.",
+            "I am used to playing tennis.",
+            "I had just played tennis."
+          ],
+          "answer": "I used to play tennis.",
+          "explanation": "The imparfait with *avant* describes a past habit."
+        },
+        {
+          "type": "choice",
+          "prompt": "Au début, c'était dur, mais maintenant je me _____ à ce rythme.",
+          "en": "It was hard at first, but now I have got used to this pace.",
+          "options": [
+            "suis habitué",
+            "ai habitué",
+            "suis habitude"
+          ],
+          "answer": "suis habitué",
+          "explanation": "*S'habituer* takes *être* in the passé composé."
+        }
+      ]
+    }
+  ]
+}
