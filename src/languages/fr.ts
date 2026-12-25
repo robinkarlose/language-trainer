@@ -78,6 +78,8 @@ export const french: LanguagePack = {
     },
   ],
 
+  loadGrammar: () => import('./fr/grammar/index.ts').then((module) => module.frenchGrammar),
+
   foldSpelling: (text) => text.replace(/œ/g, 'oe').replace(/æ/g, 'ae'),
 
   articleFor,

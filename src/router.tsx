@@ -1,5 +1,6 @@
 import { createHashRouter } from 'react-router'
 import Layout from './components/Layout.tsx'
+import GrammarRoute from './pages/grammar/GrammarRoute.tsx'
 import CreditsPage from './pages/CreditsPage.tsx'
 import GeneralPage from './pages/GeneralPage.tsx'
 import HomePage from './pages/HomePage.tsx'
@@ -32,6 +33,7 @@ export const router = createHashRouter([
       { path: 'review', element: <ReviewPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: 'credits', element: <CreditsPage /> },
+      { path: 'grammar/*', element: <GrammarRoute /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

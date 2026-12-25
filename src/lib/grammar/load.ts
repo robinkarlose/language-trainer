@@ -1,0 +1,32 @@
+/*
+  Loading a language's grammar: the pack (a lazy chunk) and its written topics (a JSON file).
+  Each is fetched once and kept.
+*/
+import type { LanguagePack } from '../../languages/index.ts'
+import type { GrammarPack, GrammarTopic } from './types.ts'
+
+const packs = new Map<string, Promise<GrammarPack>>()
+
+/** The language's grammar pack. The same promise every time, so it can be passed to use(). */
+export function loadGrammarPack(language: LanguagePack & Required<Pick<LanguagePack, 'loadGrammar'>>): Promise<GrammarPack> {
+  let promise = packs.get(language.code)
+  if (!promise) {
+    promise = language.loadGrammar().catch((error: unknown) => {
+      packs.delete(language.code) // try again next time
+      throw error
+    })
+    packs.set(language.code, promise)
+  }
+  return promise
+}
+
+/** public/data/<code>/grammar.json. No file yet (a 404) means no topics are written. */
+export async function fetchTopics(code: string): Promise<GrammarTopic[]> {
+  const response = await fetch(`${import.meta.env.BASE_URL}data/${code}/grammar.json`)
+  if (response.status === 404) return []
+  if (!response.ok) throw new Error(`Could not load the grammar lessons (${response.status} ${response.statusText}).`)
+  // The dev server answers a missing file with the app's HTML page instead of a 404.
+  if (response.headers.get('content-type')?.includes('text/html')) return []
+  const data = (await response.json()) as GrammarTopic[] | { topics: GrammarTopic[] }
+  return Array.isArray(data) ? data : data.topics
+}

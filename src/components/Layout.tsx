@@ -7,6 +7,7 @@ import Loading from './Loading.tsx'
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
+  { to: '/grammar', label: 'Grammar', end: false },
   { to: '/review', label: 'Review', end: false },
   { to: '/settings', label: 'Settings', end: false },
 ]
@@ -15,6 +16,8 @@ export default function Layout() {
   const language = useLanguage()
   const { backgroundsEnabled, backgroundOpacity } = useSettings()
   const photo = photoOfTheDay(useBackgroundPhotos(), store.getToday())
+  const hasGrammar = language.loadGrammar !== undefined
+  const navItems = NAV_ITEMS.filter((item) => item.to !== '/grammar' || hasGrammar)
 
   return (
     <div className="relative isolate flex min-h-dvh flex-col">
@@ -32,8 +35,9 @@ export default function Layout() {
           </Link>
           <nav aria-label="Main">
             <ul className="flex items-center">
-              {NAV_ITEMS.map((item) => (
-                <li key={item.to}>
+              {navItems.map((item) => (
+                // Four links do not fit on a phone: the app name already links Home.
+                <li key={item.to} className={hasGrammar && item.to === '/' ? 'max-sm:hidden' : undefined}>
                   <NavLink
                     to={item.to}
                     end={item.end}

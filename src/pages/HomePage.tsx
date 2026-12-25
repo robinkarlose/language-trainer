@@ -73,6 +73,13 @@ export default function HomePage() {
             <h3 className="mt-2 font-display text-2xl text-fg">A1 to C2</h3>
             <p className="mt-2 text-fg-muted">The same words grouped by CEFR level, from beginner to proficient.</p>
           </Link>
+          {language.loadGrammar && (
+            <Link to="/grammar" className={`${interactiveSurface} p-6 sm:col-span-2`}>
+              <p className="text-xs font-semibold tracking-widest text-accent uppercase">Grammar</p>
+              <h3 className="mt-2 font-display text-2xl text-fg">Tenses, verbs and the rest</h3>
+              <p className="mt-2 text-fg-muted">How to form each tense and when to use it, starting with the four you need most.</p>
+            </Link>
+          )}
         </div>
       </section>
 

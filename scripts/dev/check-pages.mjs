@@ -174,6 +174,24 @@ function expect(condition, message) {
   if (!condition) throw new Error(message)
 }
 
+const MENU_BUTTON = 'button[aria-label="Grammar menu"]'
+
+async function openMenu(page) {
+  await page.waitFor(`!!document.querySelector('${MENU_BUTTON}')`, 'the menu button')
+  await page.eval(`(() => { const button = document.querySelector('${MENU_BUTTON}'); button.focus(); button.click() })()`)
+  await page.waitFor(`!!document.querySelector('dialog[open]')`, 'the menu')
+  await sleep(300) // it slides in
+}
+
+const waitForHeading = (page, heading) =>
+  page.waitFor(`document.querySelector('main h1')?.innerText === ${JSON.stringify(heading)}`, `the heading "${heading}"`)
+
+/** Nothing wider than the screen. */
+async function expectNoSideScroll(page, width, where) {
+  const scrollWidth = await page.eval('document.documentElement.scrollWidth')
+  expect(scrollWidth <= width, `${where} is ${scrollWidth}px wide on a ${width}px screen`)
+}
+
 /** Answers quiz questions until the results show. Gets the first one wrong on purpose. */
 async function finishQuiz(page, { wrongFirst = true } = {}) {
   let answered = 0
@@ -230,7 +248,10 @@ async function main() {
     await page.viewport(1280, 900)
 
     console.log(`Checking ${BASE}`)
-    const routes = ['', 'general', 'general/2', 'levels', 'levels/a1', 'study', 'quiz', 'review', 'review?tricky=1', 'settings', 'credits', 'general/99', 'nope']
+    const routes = ['', 'general', 'general/2', 'levels', 'levels/a1', 'study', 'quiz', 'review', 'review?tricky=1', 'settings', 'credits', 'general/99', 'nope',
+      'grammar', 'grammar/tenses/present', 'grammar/tenses/gerondif', 'grammar/groups/1', 'grammar/groups/2', 'grammar/groups/3',
+      'grammar/verbs', 'grammar/verbs/recevoir', 'grammar/verbs/s-asseoir', 'grammar/guides/etre-ou-avoir', 'grammar/guides/phrases-avec-si',
+      'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice?tense=present', 'grammar/nope']
     await check('every route renders a heading', async () => {
       for (const route of routes) {
         await page.goto(route)
@@ -323,6 +344,85 @@ async function main() {
       await page.click('Start flashcards')
       await page.key(' ')
       await page.shot('flashcard-phone')
+      await page.viewport(1280, 900)
+    })
+
+    await check('grammar menu: choose a tense, Escape, focus returns', async () => {
+      await page.goto('grammar')
+      await waitForHeading(page, 'Grammar')
+      await page.shot('grammar-home')
+      await openMenu(page)
+      await page.shot('grammar-menu')
+      await page.click('Futur simple', 'dialog a')
+      await waitForHeading(page, 'Futur simple')
+      await page.waitFor(`!document.querySelector('dialog')`, 'the menu to close')
+      await openMenu(page)
+      const current = await page.eval(`document.querySelector('dialog [aria-current="page"]')?.innerText`)
+      expect(current?.includes('Futur simple'), 'the current page is highlighted')
+      await page.send('Input.dispatchKeyEvent', { type: 'rawKeyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 })
+      await page.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 })
+      await page.waitFor(`!document.querySelector('dialog')`, 'Escape to close the menu')
+      const focused = await page.eval(`document.activeElement?.getAttribute('aria-label')`)
+      expect(focused === 'Grammar menu', `focus is on "${focused}", not the menu button`)
+    })
+
+    await check('tense and verb pages show conjugation tables', async () => {
+      await page.goto('grammar/tenses/passe-compose')
+      await waitForHeading(page, 'Passé composé')
+      await page.waitFor(`document.querySelectorAll('[data-conjugation] tbody tr').length >= 6`, 'a conjugation table')
+      await page.click('aller', 'button[aria-pressed]')
+      expect((await page.text()).includes('elle est allée'), 'the agreement of aller')
+      await page.shot('grammar-tense')
+      await page.goto('grammar/verbs/recevoir')
+      await waitForHeading(page, 'recevoir')
+      expect((await page.text()).includes('je reçois'), 'recevoir in the présent')
+      await page.shot('grammar-verb')
+    })
+
+    await check('a lesson and its quick practice', async () => {
+      await page.goto('grammar/topics/prepositions')
+      await waitForHeading(page, 'Prepositions')
+      await page.waitFor(`!!document.querySelector('main ol a')`, 'the lessons')
+      await page.eval(`document.querySelector('main ol a').click()`)
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 8')`, 'the quick practice')
+      await page.shot('grammar-lesson')
+      for (let question = 0; question < 8; question++) {
+        if (await page.eval(`!!document.querySelector('[data-lesson-quiz] input')`)) {
+          await page.eval(`document.querySelector('[data-lesson-quiz] input').focus()`)
+          await page.type('zzzz')
+          await page.click('Check')
+        } else {
+          await page.eval(`document.querySelector('[data-lesson-quiz] ul button').click()`)
+          await sleep(120)
+        }
+        await page.click(question === 7 ? 'See your score' : 'Next question')
+      }
+      expect(/You got \d of 8/.test(await page.text()), 'the score')
+    })
+
+    await check('grammar on a phone: no sideways scrolling', async () => {
+      await page.viewport(390, 844, true)
+      const pages = [
+        ['grammar', 'Grammar'],
+        ['grammar/tenses/subjonctif-plus-que-parfait', 'Subjonctif plus-que-parfait'],
+        ['grammar/verbs', 'Top 50 irregular verbs'],
+        ['grammar/verbs/s-asseoir', "s'asseoir"],
+        ['grammar/groups/1', 'Group 1: infinitive in -er'],
+      ]
+      for (const [route, heading] of pages) {
+        await page.goto(route)
+        await waitForHeading(page, heading)
+        await expectNoSideScroll(page, 390, `#/${route}`)
+        await page.shot(`phone-${route.replaceAll('/', '-')}`)
+      }
+      await openMenu(page)
+      await expectNoSideScroll(page, 390, 'the menu')
+      const fits = await page.eval(`(() => {
+        const nav = document.querySelector('dialog nav')
+        return document.querySelector('dialog').getBoundingClientRect().width <= 390 * 0.86 && nav.scrollWidth <= nav.clientWidth
+      })()`)
+      expect(fits, 'the menu is wider than 85% of the screen, or scrolls sideways')
+      await page.shot('phone-grammar-menu')
       await page.viewport(1280, 900)
     })
 

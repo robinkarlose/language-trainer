@@ -2,6 +2,7 @@
   What the app needs to know about one language. Screens and logic stay language-neutral
   and get these from the current language (useLanguage() in src/state/hooks.ts).
 */
+import type { GrammarPack } from '../lib/grammar/types.ts'
 import type { Gender } from '../lib/types.ts'
 import type { LanguageCode } from './codes.ts'
 
@@ -38,6 +39,9 @@ export type LanguagePack = {
   specialLetters: readonly string[]
   /** Where the word data and levels come from, for the Credits page */
   sources: readonly DataSource[]
+
+  /** The grammar section, loaded only when opened. A language without it has no Grammar link. */
+  loadGrammar?: () => Promise<GrammarPack>
 
   /**
    * Spellings that count as the same when checking typed answers, applied after lower-casing.
