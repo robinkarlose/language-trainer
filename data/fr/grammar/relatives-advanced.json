@@ -1,0 +1,591 @@
+{
+  "slug": "relatives-advanced",
+  "title": "Relative pronouns: the hard cases",
+  "intro": "Beyond *qui*, *que* and *dont*: how to point back to an idea rather than a noun, and what to do after a preposition.",
+  "lessons": [
+    {
+      "slug": "ce-qui-ce-dont-ce-a-quoi",
+      "title": "Ce qui, ce que, ce dont, ce à quoi",
+      "answer": "When there is no noun to point back to, add *ce* and choose the relative by the job it does in its own clause.",
+      "points": [
+        "*Ce qui* is a subject, *ce que* a direct object: *fais ce qui te plaît*, *fais ce que tu veux*.",
+        "*Ce dont* goes with *de* (*avoir besoin de*, *se souvenir de*); *ce à quoi* goes with *à* (*s'attendre à*, *penser à*).",
+        "*Tout* can go in front: *tout ce que je sais*, *tout ce dont tu as besoin*. *Tout que* does not exist.",
+        "After a comma, these can sum up a whole idea: *il a refusé, ce qui m'a surpris* (\"which surprised me\").",
+        "In casual speech you hear *ce que j'ai besoin*. Write *ce dont j'ai besoin*."
+      ],
+      "table": {
+        "head": [
+          "In the clause",
+          "Form",
+          "Example"
+        ],
+        "rows": [
+          [
+            "subject",
+            "ce qui",
+            "ce qui compte"
+          ],
+          [
+            "direct object",
+            "ce que, ce qu'",
+            "ce que je dis"
+          ],
+          [
+            "de + …",
+            "ce dont",
+            "ce dont je parle"
+          ],
+          [
+            "à + …",
+            "ce à quoi",
+            "ce à quoi je pense"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Dis-moi **ce dont** tu as besoin.",
+          "en": "Tell me what you need."
+        },
+        {
+          "fr": "La grève continue, **ce qui** complique nos projets.",
+          "en": "The strike is continuing, which complicates our plans."
+        },
+        {
+          "fr": "C'est exactement **ce à quoi** je pensais.",
+          "en": "That's exactly what I was thinking of."
+        }
+      ],
+      "mistake": {
+        "wrong": "Il a encore annulé, que m'énerve.",
+        "right": "Il a encore annulé, ce qui m'énerve.",
+        "why": "\"Which\" refers to the whole event, so French needs *ce*, and *qui* because it is the subject of *énerve*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Prends _____ te fait plaisir.",
+          "en": "Take whatever you like.",
+          "options": [
+            "ce qui",
+            "ce que",
+            "ce dont"
+          ],
+          "answer": "ce qui",
+          "explanation": "It is the subject of fait plaisir."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je n'ai pas compris _____ il a dit.",
+          "en": "I didn't understand what he said.",
+          "options": [
+            "ce qu'",
+            "ce qui",
+            "ce dont"
+          ],
+          "answer": "ce qu'",
+          "explanation": "Il is the subject, so this is the object of a dit."
+        },
+        {
+          "type": "choice",
+          "prompt": "Voilà _____ j'ai envie : une longue promenade.",
+          "en": "Here's what I feel like: a long walk.",
+          "options": [
+            "ce dont",
+            "ce que",
+            "ce à quoi"
+          ],
+          "answer": "ce dont",
+          "explanation": "Avoir envie de gives ce dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce résultat n'est pas du tout _____ je m'attendais.",
+          "en": "This result is not at all what I was expecting.",
+          "options": [
+            "ce à quoi",
+            "ce que",
+            "ce dont"
+          ],
+          "answer": "ce à quoi",
+          "explanation": "S'attendre à gives ce à quoi."
+        },
+        {
+          "type": "blank",
+          "prompt": "Elle a réussi son examen, ce _____ a fait très plaisir à ses parents.",
+          "en": "She passed her exam, which delighted her parents.",
+          "answer": "qui",
+          "explanation": "Subject, summing up the whole first clause."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il a tout _____ qu'il faut pour réussir.",
+          "en": "He has everything it takes to succeed.",
+          "answer": "ce",
+          "explanation": "Tout needs ce before a relative pronoun."
+        },
+        {
+          "type": "choice",
+          "prompt": "Raconte-moi tout ce _____ tu te souviens.",
+          "en": "Tell me everything you remember.",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "answer": "dont",
+          "explanation": "Se souvenir de: ce dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il m'a proposé de m'héberger, _____ je lui suis très reconnaissant.",
+          "en": "He offered to put me up, for which I am very grateful to him.",
+          "options": [
+            "ce dont",
+            "ce que",
+            "ce qui"
+          ],
+          "answer": "ce dont",
+          "explanation": "Être reconnaissant de gives ce dont."
+        }
+      ]
+    },
+    {
+      "slug": "preposition-qui-lequel",
+      "title": "Preposition + qui or lequel",
+      "answer": "After a preposition, use *qui* as the usual choice for a person, and a form of *lequel* for a thing.",
+      "points": [
+        "*La personne avec qui je travaille*, but *le projet sur lequel je travaille*. *Qui* after a preposition cannot refer to a thing.",
+        "*Lequel* can also refer to a person (*les candidats auxquels j'ai parlé*), and it is required after *parmi* and normally after *entre*: *des amis parmi lesquels…*",
+        "*Lequel*, *laquelle*, *lesquels*, *lesquelles* agree with the noun; with *à* they give *auquel*, *à laquelle*, *auxquels*, *auxquelles*.",
+        "The preposition must stay with the pronoun. French cannot leave it at the end, as in \"the person I work with\".",
+        "In casual speech you may hear *la fille que je sors avec*. It is not acceptable in careful French."
+      ],
+      "table": {
+        "head": [
+          "Preposition",
+          "Person",
+          "Thing"
+        ],
+        "rows": [
+          [
+            "avec",
+            "avec qui",
+            "avec lequel / laquelle"
+          ],
+          [
+            "pour",
+            "pour qui",
+            "pour lequel / laquelle"
+          ],
+          [
+            "à",
+            "à qui",
+            "auquel / à laquelle"
+          ],
+          [
+            "parmi",
+            "parmi lesquels",
+            "parmi lesquels"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le voisin **à qui** j'ai prêté mon échelle a déménagé.",
+          "en": "The neighbour I lent my ladder to has moved."
+        },
+        {
+          "fr": "C'est la raison **pour laquelle** j'ai démissionné.",
+          "en": "That is the reason why I resigned."
+        },
+        {
+          "fr": "Voici les critères **auxquels** il faut répondre.",
+          "en": "Here are the criteria that must be met."
+        }
+      ],
+      "mistake": {
+        "wrong": "La chaise sur qui je suis assis",
+        "right": "La chaise sur laquelle je suis assis",
+        "why": "A chair is a thing, so *qui* is impossible after the preposition."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "La personne avec _____ je partage mon bureau est très calme.",
+          "en": "The person I share my office with is very calm.",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "answer": "qui",
+          "explanation": "A person after avec: qui."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le logiciel avec _____ je travaille plante souvent.",
+          "en": "The software I work with often crashes.",
+          "options": [
+            "lequel",
+            "qui",
+            "que"
+          ],
+          "answer": "lequel",
+          "explanation": "A thing after avec: lequel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le concours _____ elle s'est inscrite a lieu en mai.",
+          "en": "The competitive exam she has entered takes place in May.",
+          "options": [
+            "auquel",
+            "à qui",
+            "dont"
+          ],
+          "answer": "auquel",
+          "explanation": "S'inscrire à + le concours: auquel."
+        },
+        {
+          "type": "choice",
+          "prompt": "Toutes les questions _____ j'ai répondu étaient faciles.",
+          "en": "All the questions I answered were easy.",
+          "options": [
+            "auxquelles",
+            "à qui",
+            "que"
+          ],
+          "answer": "auxquelles",
+          "explanation": "Répondre à a thing: à + lesquelles becomes auxquelles."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai invité dix personnes, parmi _____ trois de mes cousins.",
+          "en": "I invited ten people, including three of my cousins.",
+          "options": [
+            "lesquelles",
+            "qui",
+            "que"
+          ],
+          "answer": "lesquelles",
+          "explanation": "After parmi, use a form of lequel, even for people. Personne is a feminine noun."
+        },
+        {
+          "type": "blank",
+          "prompt": "La cause pour _____ ils se battent me semble juste.",
+          "en": "The cause they are fighting for seems fair to me.",
+          "answer": "laquelle",
+          "explanation": "A thing after pour: la cause gives laquelle."
+        },
+        {
+          "type": "blank",
+          "prompt": "L'ami chez _____ je dors ce soir habite près de la gare.",
+          "en": "The friend whose place I'm sleeping at tonight lives near the station.",
+          "answer": "qui",
+          "accept": [
+            "lequel"
+          ],
+          "explanation": "A person after chez: qui."
+        },
+        {
+          "type": "blank",
+          "prompt": "Voici le tiroir dans _____ je range les factures.",
+          "en": "Here is the drawer I keep the bills in.",
+          "answer": "lequel",
+          "explanation": "A thing after dans: le tiroir gives lequel."
+        }
+      ]
+    },
+    {
+      "slug": "dont-duquel-de-qui",
+      "title": "Dont, duquel or de qui?",
+      "answer": "Use *dont* for a plain *de*; after a longer expression ending in *de*, such as *près de* or *à côté de*, use *duquel* or *de qui*.",
+      "points": [
+        "*Dont* replaces *de* + noun after a verb, adjective or noun: *le film dont je parle*, *une maison dont le toit est rouge*.",
+        "*Dont* cannot follow *près de*, *au bord de*, *à côté de*, *au cours de*, *à cause de*: say *le lac au bord duquel…*",
+        "For a person, *de qui* and *duquel* are both possible after these: *la femme à côté de qui* (more usual) or *à côté de laquelle*.",
+        "After *dont*, keep the normal order and the article: *un auteur dont je connais les romans*, not *ses romans*.",
+        "Nor can *dont* be used when the noun it completes follows a preposition: *un ami à la sœur duquel j'ai écrit*. This is very formal."
+      ],
+      "table": {
+        "head": [
+          "Expression",
+          "Thing",
+          "Person"
+        ],
+        "rows": [
+          [
+            "de alone",
+            "dont",
+            "dont"
+          ],
+          [
+            "près de",
+            "près duquel, près de laquelle",
+            "près de qui"
+          ],
+          [
+            "au cours de",
+            "au cours duquel",
+            "(rare)"
+          ],
+          [
+            "à côté de",
+            "à côté duquel",
+            "à côté de qui"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "C'est un quartier **dont** les loyers ont beaucoup augmenté.",
+          "en": "It's an area where rents have gone up a lot."
+        },
+        {
+          "fr": "Ils ont organisé un dîner **au cours duquel** tout s'est réglé.",
+          "en": "They held a dinner during which everything was settled."
+        },
+        {
+          "fr": "Le collègue **à côté de qui** je déjeune est très drôle.",
+          "en": "The colleague I have lunch next to is very funny."
+        }
+      ],
+      "mistake": {
+        "wrong": "La rivière au bord dont nous campons",
+        "right": "La rivière au bord de laquelle nous campons",
+        "why": "*Dont* cannot come after *au bord de*. Use a form of *lequel* after the whole expression."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Le film _____ je t'ai parlé passe ce soir.",
+          "en": "The film I told you about is on tonight.",
+          "options": [
+            "dont",
+            "que",
+            "où"
+          ],
+          "answer": "dont",
+          "explanation": "Parler de, a plain de: dont is the normal choice."
+        },
+        {
+          "type": "choice",
+          "prompt": "La place près _____ j'habite est très animée.",
+          "en": "The square I live near is very lively.",
+          "options": [
+            "de laquelle",
+            "dont",
+            "à laquelle"
+          ],
+          "answer": "de laquelle",
+          "explanation": "Près de + la place: de laquelle."
+        },
+        {
+          "type": "choice",
+          "prompt": "Voici la voisine dont _____ fils est pilote.",
+          "en": "This is the neighbour whose son is a pilot.",
+          "options": [
+            "le",
+            "son",
+            "de"
+          ],
+          "answer": "le",
+          "explanation": "After dont, use the article: dont le fils."
+        },
+        {
+          "type": "blank",
+          "prompt": "C'est un parc au milieu _____ se trouve un étang.",
+          "en": "It's a park with a pond in the middle of it.",
+          "answer": "duquel",
+          "explanation": "Au milieu de + le parc: duquel."
+        },
+        {
+          "type": "choice",
+          "prompt": "La femme à côté de _____ j'étais assis dans l'avion écrivait un roman.",
+          "en": "The woman I was sitting next to on the plane was writing a novel.",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "answer": "qui",
+          "explanation": "A person after à côté de: qui."
+        },
+        {
+          "type": "blank",
+          "prompt": "Le stage au cours _____ j'ai appris ce métier durait six mois.",
+          "en": "The placement during which I learned this job lasted six months.",
+          "answer": "duquel",
+          "explanation": "Au cours de + le stage: duquel."
+        },
+        {
+          "type": "choice",
+          "prompt": "J'ai un ami _____ le frère vit au Japon.",
+          "en": "I have a friend whose brother lives in Japan.",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "answer": "dont",
+          "explanation": "Whose + noun directly: dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le mur en face _____ je travaille est couvert de cartes.",
+          "en": "The wall I work opposite is covered in maps.",
+          "options": [
+            "duquel",
+            "dont",
+            "de qui"
+          ],
+          "answer": "duquel",
+          "explanation": "En face de + a thing: duquel."
+        }
+      ]
+    },
+    {
+      "slug": "quoi-et-ou",
+      "title": "Quoi after a preposition, and où for time",
+      "answer": "*Quoi* follows a preposition when it points to something vague or to a whole idea; *où* links a clause to a noun of time or place.",
+      "points": [
+        "*Quoi* goes with *ce*, *rien*, *quelque chose*, or a whole clause: *il n'y a rien à quoi je tienne davantage*. With a precise noun, use *lequel*.",
+        "*Sans quoi* means \"otherwise\" and *après quoi* \"after which\": *pars maintenant, sans quoi tu seras en retard*.",
+        "*De quoi* + infinitive means \"what it takes to\": *de quoi écrire* (something to write with), *il n'y a pas de quoi rire* (there's nothing to laugh about).",
+        "After a noun of time, French uses *où*, not *quand*: *le jour où*, *au moment où*, *l'année où*.",
+        "With *un jour* or *un soir*, literary and careful French can also use *que*: *un jour qu'il pleuvait*."
+      ],
+      "table": {
+        "head": [
+          "Expression",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "sans quoi",
+            "otherwise"
+          ],
+          [
+            "après quoi",
+            "after which"
+          ],
+          [
+            "grâce à quoi",
+            "thanks to which"
+          ],
+          [
+            "de quoi + infinitive",
+            "something to, enough to"
+          ],
+          [
+            "le jour où",
+            "the day when"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Réserve tôt, **sans quoi** il n'y aura plus de places.",
+          "en": "Book early, otherwise there will be no seats left."
+        },
+        {
+          "fr": "Tu as **de quoi** noter ?",
+          "en": "Have you got something to write this down with?"
+        },
+        {
+          "fr": "Je me souviens du jour **où** nous nous sommes rencontrés.",
+          "en": "I remember the day we met."
+        }
+      ],
+      "mistake": {
+        "wrong": "Le jour quand je suis arrivé, il neigeait.",
+        "right": "Le jour où je suis arrivé, il neigeait.",
+        "why": "*Quand* cannot follow *le jour*. Use *où*, or drop the noun: *quand je suis arrivé*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Au moment _____ je sortais, il s'est mis à neiger.",
+          "en": "Just as I was going out, it started to snow.",
+          "options": [
+            "où",
+            "quand",
+            "dont"
+          ],
+          "answer": "où",
+          "explanation": "After a noun of time: où."
+        },
+        {
+          "type": "blank",
+          "prompt": "L'année _____ elle est née, ses parents vivaient à Dakar.",
+          "en": "The year she was born, her parents were living in Dakar.",
+          "answer": "où",
+          "explanation": "L'année où, not l'année quand."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il faut arroser ces plantes, sans _____ elles vont mourir.",
+          "en": "These plants need watering, otherwise they will die.",
+          "options": [
+            "quoi",
+            "lequel",
+            "que"
+          ],
+          "answer": "quoi",
+          "explanation": "Sans quoi means otherwise."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il n'a même pas de _____ payer son loyer.",
+          "en": "He doesn't even have enough to pay his rent.",
+          "answer": "quoi",
+          "explanation": "De quoi + infinitive: what it takes to."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est quelque chose à _____ je tiens beaucoup.",
+          "en": "It's something I care about a lot.",
+          "options": [
+            "quoi",
+            "qui",
+            "que"
+          ],
+          "answer": "quoi",
+          "explanation": "After a preposition, quelque chose takes quoi."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nous avons visité la cave, après _____ on nous a servi à déjeuner.",
+          "en": "We visited the cellar, after which we were served lunch.",
+          "options": [
+            "quoi",
+            "que",
+            "où"
+          ],
+          "answer": "quoi",
+          "explanation": "Après quoi refers back to the whole first clause."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est le seul détail _____ je n'avais pas pensé.",
+          "en": "It's the only detail I hadn't thought of.",
+          "options": [
+            "auquel",
+            "à quoi",
+            "dont"
+          ],
+          "answer": "auquel",
+          "explanation": "Le détail is a precise noun, so use lequel, not quoi."
+        },
+        {
+          "type": "blank",
+          "prompt": "Merci pour votre aide ! — Il n'y a pas de _____.",
+          "en": "Thanks for your help! — Don't mention it.",
+          "answer": "quoi",
+          "explanation": "Il n'y a pas de quoi is a set reply to thanks."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "subjunctive",
+  "title": "The subjunctive in depth",
+  "intro": "Beyond *il faut que*: what really triggers the subjunctive, where it competes with the indicative, and how good French often avoids it altogether.",
+  "lessons": [
+    {
+      "slug": "wishes-feelings-judgements",
+      "title": "Wanting, feeling and judging",
+      "answer": "When the first clause expresses a wish, a feeling or a judgement about something, the verb after *que* goes in the subjunctive.",
+      "points": [
+        "Wishes and demands: *vouloir que*, *souhaiter que*, *exiger que*, *préférer que*, *il vaut mieux que*. English often uses an infinitive here (\"I want you to come\"); French needs *que* + subjunctive.",
+        "Feelings: *être ravi / content / désolé que*, *regretter que*, *avoir peur que*, *ça m'étonne que*, *ça m'énerve que*. It stays subjunctive even when the fact is certain.",
+        "Judgements: *il est normal / important / dommage que*, *c'est bizarre que*, *je trouve incroyable que*.",
+        "The big exception is hope: *espérer que* takes the indicative, usually the future (*j'espère que tu viendras*), while *souhaiter que* takes the subjunctive.",
+        "After *avoir peur que* and *craindre que*, careful or formal French may add a *ne* that does not negate: *je crains qu'il ne soit trop tard* (I fear it is too late). It is optional."
+      ],
+      "table": {
+        "head": ["Type", "Trigger", "Example"],
+        "rows": [
+          ["wish", "souhaiter que", "Je souhaite qu'il réussisse."],
+          ["feeling", "être ravi que", "Je suis ravi que tu sois là."],
+          ["judgement", "il est normal que", "Il est normal qu'elle ait le trac."],
+          ["hope (exception)", "espérer que", "J'espère qu'il réussira."]
+        ]
+      },
+      "examples": [
+        { "fr": "Mes voisins aimeraient que nous **fassions** moins de bruit.", "en": "My neighbours would like us to make less noise." },
+        { "fr": "Ça m'étonne qu'il **ne soit pas** encore arrivé.", "en": "I'm surprised he hasn't arrived yet." },
+        { "fr": "Il est important que chacun **puisse** donner son avis.", "en": "It is important that everyone can give their opinion." }
+      ],
+      "mistake": {
+        "wrong": "Je veux toi venir avec moi.",
+        "right": "Je veux que tu viennes avec moi.",
+        "why": "When the person wanted to act is not the one wanting, French uses *vouloir que* + subjunctive, not an object + infinitive."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Je veux que tu _____ (venir) avec nous.", "en": "I want you to come with us.", "answer": "viennes", "explanation": "Vouloir que + subjunctive: que tu viennes." },
+        { "type": "blank", "prompt": "Mes parents sont ravis que nous _____ (être) là pour Noël.", "en": "My parents are delighted that we are here for Christmas.", "answer": "soyons", "explanation": "A feeling (être ravi que) takes the subjunctive, even about a certain fact." },
+        { "type": "choice", "prompt": "Il est normal que vous _____ fatigués après un tel voyage.", "en": "It's normal that you are tired after a journey like that.", "options": ["êtes", "soyez", "serez"], "answer": "soyez", "explanation": "A judgement (il est normal que) takes the subjunctive." },
+        { "type": "blank", "prompt": "Ça m'étonne qu'il ne _____ (répondre) pas.", "en": "I'm surprised he isn't answering.", "answer": "réponde", "explanation": "Ça m'étonne que + subjunctive." },
+        { "type": "choice", "prompt": "J'espère qu'elle _____ à la fête samedi.", "en": "I hope she'll come to the party on Saturday.", "options": ["vienne", "viendra", "soit venue"], "answer": "viendra", "explanation": "Espérer que is the exception: it takes the indicative." },
+        { "type": "blank", "prompt": "C'est dommage que tu ne _____ (pouvoir) pas rester.", "en": "It's a pity you can't stay.", "answer": "puisses", "explanation": "C'est dommage que + subjunctive." },
+        { "type": "choice", "prompt": "Je voudrais que tu me _____ la vérité.", "en": "I would like you to tell me the truth.", "options": ["dis", "diras", "dises"], "answer": "dises", "explanation": "Vouloir que, in any tense of vouloir, takes the subjunctive." },
+        { "type": "blank", "prompt": "Elle a peur que son fils ne _____ (prendre) froid.", "en": "She is afraid her son will catch cold.", "answer": "prenne", "explanation": "Avoir peur que + subjunctive. The ne here is optional, formal, and not a negation." }
+      ]
+    },
+    {
+      "slug": "doubt-and-certainty",
+      "title": "Doubt and denial versus certainty",
+      "answer": "Doubt and denial take the subjunctive; certainty, belief and probability take the indicative.",
+      "points": [
+        "Subjunctive after *douter que*, *nier que*, *il est possible / impossible que*, *il n'est pas certain que*, *je ne suis pas sûr que*.",
+        "Indicative after *je suis sûr que*, *il est certain / évident / probable que*, *je pense que*, *je crois que*. Watch *possible* (subjunctive) against *probable* (indicative).",
+        "*Penser* and *croire* in the negative, or in an inverted question, usually take the subjunctive: *penses-tu qu'il vienne ?* The indicative is possible if you treat the fact as real, and is the norm in everyday questions (*tu penses qu'il va venir ?*).",
+        "*Il me semble que* (I have the impression) takes the indicative; *il semble que* (it appears, but who knows) generally takes the subjunctive.",
+        "Do not confuse *douter que* (to doubt, subjunctive) with *se douter que* (to suspect, to guess, indicative): *je me doute qu'il est déçu*."
+      ],
+      "table": {
+        "head": ["Indicative", "Subjunctive"],
+        "rows": [
+          ["je suis sûr que", "je ne suis pas sûr que"],
+          ["il est probable que", "il est possible que"],
+          ["il me semble que", "il semble que"],
+          ["je me doute que", "je doute que"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je doute que cette solution **suffise**.", "en": "I doubt this solution will be enough." },
+        { "fr": "Il est évident que le projet **prendra** du retard.", "en": "It's obvious that the project will fall behind." },
+        { "fr": "Il semble que la réunion **soit** annulée.", "en": "It appears the meeting has been cancelled." }
+      ],
+      "mistake": {
+        "wrong": "Je pense que ce soit une bonne idée.",
+        "right": "Je pense que c'est une bonne idée.",
+        "why": "*Penser que* in a plain affirmative sentence states a belief, so it takes the indicative."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Je doute qu'il _____ (avoir) le temps de tout relire.", "en": "I doubt he has time to reread everything.", "answer": "ait", "explanation": "Douter que + subjunctive." },
+        { "type": "choice", "prompt": "Je suis sûr qu'elle _____ raison.", "en": "I'm sure she is right.", "options": ["a", "ait", "aie"], "answer": "a", "explanation": "Certainty takes the indicative." },
+        { "type": "blank", "prompt": "Il n'est pas certain que le magasin _____ (être) ouvert dimanche.", "en": "It's not certain that the shop is open on Sunday.", "answer": "soit", "explanation": "Negated certainty is doubt: subjunctive." },
+        { "type": "choice", "prompt": "Il est probable qu'il _____ demain.", "en": "It will probably rain tomorrow.", "options": ["pleuvra", "pleuve", "ait plu"], "answer": "pleuvra", "explanation": "Il est probable que takes the indicative (unlike il est possible que)." },
+        { "type": "blank", "prompt": "Le directeur nie que son adjoint _____ (être) au courant.", "en": "The manager denies that his deputy knows about it.", "answer": "soit", "explanation": "Nier que + subjunctive." },
+        { "type": "choice", "prompt": "Je me doute qu'il _____ déçu.", "en": "I can imagine he's disappointed.", "options": ["est", "soit", "soient"], "answer": "est", "explanation": "Se douter que means to suspect or guess: indicative." },
+        { "type": "blank", "prompt": "Il est possible que nous _____ (partir) plus tôt.", "en": "We may leave earlier.", "answer": "partions", "explanation": "Il est possible que + subjunctive." },
+        { "type": "choice", "prompt": "Il me semble que vous vous _____ déjà rencontrés.", "en": "I think you two have already met.", "options": ["êtes", "soyez", "avez"], "answer": "êtes", "explanation": "Il me semble que takes the indicative; pronominal verbs use être." }
+      ]
+    },
+    {
+      "slug": "relative-clauses",
+      "title": "The subjunctive in relative clauses",
+      "answer": "A *qui* or *que* clause can take the subjunctive after a superlative or *le seul*, after a negative, or when what you are looking for may not exist.",
+      "points": [
+        "After a superlative, *le seul*, *l'unique*, *le premier*, *le dernier*: the subjunctive is usual in careful French and marks a personal judgement (*le meilleur film que j'aie vu*).",
+        "The indicative is also used there, especially for a plain, checkable fact: *c'est le seul train qui va à Nice*. This is a choice, not an error.",
+        "Looking for something hypothetical: *je cherche quelqu'un qui puisse m'aider* (does such a person exist?). Talking about someone real: *je connais quelqu'un qui peut m'aider*.",
+        "After a negative antecedent the subjunctive is the rule: *il n'y a personne qui sache*, *je ne vois rien qui puisse l'expliquer*."
+      ],
+      "table": {
+        "head": ["Antecedent", "Mood", "Example"],
+        "rows": [
+          ["known, real", "indicative", "J'ai un collègue qui parle russe."],
+          ["sought, hypothetical", "subjunctive", "Il nous faut un collègue qui sache le russe."],
+          ["denied", "subjunctive", "Il n'y a personne qui soit libre."],
+          ["superlative, le seul", "usually subjunctive", "C'est la seule amie que j'aie ici."]
+        ]
+      },
+      "examples": [
+        { "fr": "C'est le plus beau paysage que j'**aie** jamais **vu**.", "en": "It's the most beautiful landscape I have ever seen." },
+        { "fr": "Nous cherchons une maison qui **ait** un grand jardin.", "en": "We are looking for a house with a big garden." },
+        { "fr": "Il n'y a rien qui **puisse** le faire changer d'avis.", "en": "There is nothing that could make him change his mind." }
+      ],
+      "mistake": {
+        "wrong": "Il n'y a personne qui peut me remplacer.",
+        "right": "Il n'y a personne qui puisse me remplacer.",
+        "why": "The person is said not to exist, so the relative clause takes the subjunctive."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "C'est le meilleur film que j'_____ (voir, subjunctive) de ma vie.", "en": "It's the best film I have seen in my life.", "answer": "aie vu", "explanation": "After a superlative, careful French uses the subjunctive; the film was seen, so it is the past subjunctive." },
+        { "type": "choice", "prompt": "Je connais quelqu'un qui _____ t'aider.", "en": "I know someone who can help you.", "options": ["peut", "puisse", "puissent"], "answer": "peut", "explanation": "A real, known person: indicative." },
+        { "type": "blank", "prompt": "Il n'y a personne ici qui _____ (savoir) réparer ça.", "en": "There's nobody here who knows how to repair that.", "answer": "sache", "explanation": "After personne, the relative clause takes the subjunctive." },
+        { "type": "blank", "prompt": "J'ai un voisin qui _____ (savoir) réparer les vélos.", "en": "I have a neighbour who knows how to repair bikes.", "answer": "sait", "explanation": "The neighbour exists: indicative." },
+        { "type": "choice", "prompt": "C'est la plus belle ville que je _____.", "en": "It's the most beautiful city I know.", "options": ["connaisse", "connaisses", "connaissant"], "answer": "connaisse", "explanation": "Subjunctive after a superlative: que je connaisse." },
+        { "type": "blank", "prompt": "Y a-t-il quelqu'un qui _____ (pouvoir, subjunctive) me renseigner ?", "en": "Is there anyone who could give me some information?", "answer": "puisse", "explanation": "You do not know whether such a person is there: qui puisse." },
+        { "type": "choice", "prompt": "Il nous faut une personne qui _____ disponible le week-end.", "en": "We need someone who is free at weekends (we haven't found anyone yet).", "options": ["soit", "sois", "être"], "answer": "soit", "explanation": "The person is still to be found: subjunctive, third person." },
+        { "type": "blank", "prompt": "Je ne vois rien qui _____ (pouvoir) expliquer cette erreur.", "en": "I can't see anything that could explain this mistake.", "answer": "puisse", "explanation": "A negative antecedent (rien) takes the subjunctive." }
+      ]
+    },
+    {
+      "slug": "past-subjunctive-and-avoiding-it",
+      "title": "Past subjunctive, and how to avoid the subjunctive",
+      "answer": "Use the past subjunctive for something already completed, and use an infinitive or a noun when that says the same thing more simply.",
+      "points": [
+        "Present subjunctive: same time as the main verb, or later (*je suis content que tu viennes*). Past subjunctive: already done (*je suis content que tu sois venu*). It can also mark a deadline: *il faut que j'aie fini avant midi*.",
+        "If both clauses have the same subject, use the infinitive: *je veux partir*, *je suis content d'être là*. Not *je suis content que je sois là*.",
+        "For an earlier action with the same subject, use the past infinitive: *je regrette d'avoir dit ça*, *il est ravi d'être venu*.",
+        "A noun often replaces a whole clause, especially in writing: *avant ton départ* (*avant que tu partes*), *depuis son arrivée*, *malgré son absence*.",
+        "The imperfect and pluperfect subjunctive belong to literature. In speech and ordinary writing, the present and past subjunctive do their job."
+      ],
+      "table": {
+        "head": ["Two subjects", "One subject or a noun"],
+        "rows": [
+          ["Je veux que tu partes.", "Je veux partir."],
+          ["Il est content qu'elle soit là.", "Il est content d'être là."],
+          ["Avant que tu partes, ...", "Avant ton départ, ..."],
+          ["Je regrette qu'il ait dit ça.", "Je regrette d'avoir dit ça."]
+        ]
+      },
+      "examples": [
+        { "fr": "Je suis désolé que vous **ayez attendu** si longtemps.", "en": "I'm sorry you waited so long." },
+        { "fr": "Elle est fière **d'avoir réussi** son concours.", "en": "She is proud to have passed her competitive exam." },
+        { "fr": "Passez nous voir avant **votre départ**.", "en": "Come and see us before you leave." }
+      ],
+      "mistake": {
+        "wrong": "Je suis désolé que je sois en retard.",
+        "right": "Je suis désolé d'être en retard.",
+        "why": "The two verbs have the same subject, so French uses *de* + infinitive."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Je suis content qu'il _____ (venir) hier soir.", "en": "I'm glad he came last night.", "answer": "soit venu", "explanation": "The visit is over: past subjunctive, with être." },
+        { "type": "choice", "prompt": "Je suis heureux _____ parmi vous.", "en": "I'm happy to be with you.", "options": ["d'être", "que je sois", "à être"], "answer": "d'être", "explanation": "Same subject: heureux de + infinitive." },
+        { "type": "blank", "prompt": "C'est dommage que vous _____ (manquer) le concert d'hier.", "en": "It's a shame you missed yesterday's concert.", "answer": "ayez manqué", "explanation": "A completed event: past subjunctive." },
+        { "type": "choice", "prompt": "Range le salon avant _____ des invités.", "en": "Tidy the living room before the guests arrive.", "options": ["l'arrivée", "arriver", "que"], "answer": "l'arrivée", "explanation": "A noun replaces the clause: avant l'arrivée des invités." },
+        { "type": "blank", "prompt": "Il regrette de ne pas _____ (venir) à la réunion d'hier.", "en": "He is sorry he didn't come to yesterday's meeting.", "answer": "être venu", "explanation": "Same subject, earlier action: past infinitive." },
+        { "type": "choice", "prompt": "Elle a peur _____ son train.", "en": "She is afraid of missing her train.", "options": ["de rater", "qu'elle rate", "à rater"], "answer": "de rater", "explanation": "Same subject: avoir peur de + infinitive." },
+        { "type": "blank", "prompt": "Je doute qu'ils _____ (partir) : leur voiture est encore là.", "en": "I doubt they have left: their car is still here.", "answer": "soient partis", "explanation": "Doubt about something completed: past subjunctive." },
+        { "type": "choice", "prompt": "Nous voulons _____ avant la nuit.", "en": "We want to get back before dark.", "options": ["rentrer", "que nous rentrions", "de rentrer"], "answer": "rentrer", "explanation": "Same subject: vouloir + infinitive." }
+      ]
+    }
+  ]
+}

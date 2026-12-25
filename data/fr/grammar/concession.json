@@ -1,0 +1,167 @@
+{
+  "slug": "concession",
+  "title": "Concession and contrast",
+  "intro": "Ways of saying \"although\", \"however\" and \"whatever\", from everyday *même si* to the more formal turns a C1 essay calls for.",
+  "lessons": [
+    {
+      "slug": "bien-que-and-meme-si",
+      "title": "Bien que, quoique and même si",
+      "answer": "*Bien que* and *quoique* (although) take the subjunctive; *même si* (even if, even though) takes the indicative.",
+      "points": [
+        "*Bien que* + subjunctive concedes a real fact: *bien qu'il soit riche, il vit simplement*.",
+        "*Quoique* means the same and is more formal. It also adds an afterthought: *je viendrai, quoique je sois fatigué*.",
+        "*Même si* covers both a real fact and a mere supposition, and follows the *si* rules: present, imparfait or plus-que-parfait, never the future or conditional.",
+        "With the same subject, *bien que* can be followed directly by an adjective or participle: *bien que fatigué, il est resté*.",
+        "You may hear *bien que* with the indicative in speech; in writing and exams, use the subjunctive."
+      ],
+      "table": {
+        "head": ["Connector", "Mood", "Register"],
+        "rows": [
+          ["bien que", "subjunctive", "neutral to formal"],
+          ["quoique", "subjunctive", "formal"],
+          ["même si", "indicative", "everyday and written"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Bien qu'**elle **ait** peu d'expérience, on lui a confié le dossier.", "en": "Although she has little experience, she was given the file." },
+        { "fr": "**Même s'**il **neige**, la course aura lieu.", "en": "Even if it snows, the race will go ahead." },
+        { "fr": "Le bilan est positif, **quoiqu'**il y **ait** encore des progrès à faire.", "en": "The overall result is positive, although there is still room for progress." }
+      ],
+      "mistake": {
+        "wrong": "Bien qu'il est riche, il n'est pas heureux.",
+        "right": "Bien qu'il soit riche, il n'est pas heureux.",
+        "why": "*Bien que* takes the subjunctive, even when the fact is certain."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Bien qu'il _____ (être) tard, elle travaille encore.", "en": "Although it is late, she is still working.", "answer": "soit", "explanation": "Bien que + subjunctive." },
+        { "type": "choice", "prompt": "Même s'il _____ demain, nous irons marcher.", "en": "Even if it rains tomorrow, we'll go for a walk.", "options": ["pleut", "pleuve", "pleuvra"], "answer": "pleut", "explanation": "Même si follows the si rules: present, not future or subjunctive." },
+        { "type": "blank", "prompt": "Quoiqu'il _____ (avoir) beaucoup d'argent, il vit simplement.", "en": "Although he has a lot of money, he lives simply.", "answer": "ait", "explanation": "Quoique + subjunctive." },
+        { "type": "choice", "prompt": "_____ je sois fatigué, je viendrai.", "en": "Although I'm tired, I'll come.", "options": ["Bien que", "Même si", "Malgré"], "answer": "Bien que", "explanation": "The verb sois is subjunctive, so it needs bien que." },
+        { "type": "choice", "prompt": "_____ tu as raison, ce n'est pas la peine de crier.", "en": "Even if you're right, there's no need to shout.", "options": ["Même si", "Bien que", "Quoique"], "answer": "Même si", "explanation": "The verb as is indicative, so it needs même si." },
+        { "type": "blank", "prompt": "Bien que nous _____ (faire, past subjunctive) de notre mieux, le projet a pris du retard.", "en": "Although we did our best, the project fell behind.", "answer": "ayons fait", "explanation": "Past subjunctive for a completed action: bien que nous ayons fait." },
+        { "type": "choice", "prompt": "_____ malade, il est allé travailler.", "en": "Although he was ill, he went to work.", "options": ["Bien que", "Malgré", "En dépit"], "answer": "Bien que", "explanation": "Before an adjective, bien que works; malgré and en dépit de need a noun." },
+        { "type": "blank", "prompt": "Même si j'_____ (avoir) le temps, je n'irais pas.", "en": "Even if I had time, I wouldn't go.", "answer": "avais", "explanation": "A supposition with si: imparfait, then conditional." }
+      ]
+    },
+    {
+      "slug": "avoir-beau-quand-bien-meme",
+      "title": "Avoir beau and quand bien même",
+      "answer": "*Avoir beau* + infinitive means \"however much one does something\", and *quand bien même* + conditional means \"even if\" in a forceful, formal way.",
+      "points": [
+        "*J'ai beau chercher, je ne trouve rien*: however much I look, I find nothing. *Avoir* is conjugated and comes first.",
+        "The second clause follows after a comma, with no *mais* in careful French.",
+        "The tense goes on *avoir*: *j'avais beau crier* (imparfait). For an earlier action, use *avoir beau avoir* + participle: *il a beau avoir révisé*.",
+        "*Quand bien même* takes the conditional, usually in both clauses: *quand bien même il s'excuserait, je ne céderais pas*. It is formal and emphatic; in everyday French, say *même si* + imparfait."
+      ],
+      "table": {
+        "head": ["With avoir beau or quand bien même", "With même si"],
+        "rows": [
+          ["Il a beau essayer, il échoue.", "Même s'il essaie, il échoue."],
+          ["Quand bien même il le voudrait, il ne pourrait pas.", "Même s'il le voulait, il ne pourrait pas."]
+        ]
+      },
+      "examples": [
+        { "fr": "Tu **as beau** insister, c'est non.", "en": "You can insist all you like, the answer is no." },
+        { "fr": "Nous **avions beau** courir, le bus s'éloignait.", "en": "However fast we ran, the bus kept pulling away." },
+        { "fr": "**Quand bien même** on me **paierait** le double, je ne le ferais pas.", "en": "Even if I were paid double, I wouldn't do it." }
+      ],
+      "mistake": {
+        "wrong": "J'ai beau essayer, mais je n'y arrive pas.",
+        "right": "J'ai beau essayer, je n'y arrive pas.",
+        "why": "*Avoir beau* already contains the contrast, so adding *mais* is redundant and avoided in careful French."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Il _____ (avoir) beau crier, personne ne l'entend.", "en": "However much he shouts, nobody hears him.", "answer": "a", "explanation": "Avoir beau: conjugate avoir in the present." },
+        { "type": "choice", "prompt": "J'ai beau _____ cette phrase, je ne la comprends pas.", "en": "However many times I reread this sentence, I don't understand it.", "options": ["relire", "relu", "de relire"], "answer": "relire", "explanation": "Avoir beau + infinitive, with no preposition." },
+        { "type": "blank", "prompt": "Quand bien même vous m'_____ (offrir) une fortune, je refuserais.", "en": "Even if you offered me a fortune, I would refuse.", "answer": "offririez", "explanation": "Quand bien même + conditional." },
+        { "type": "choice", "prompt": "Which sentence means \"However hard she tries, she can't do it\"?", "en": "Choose the correct French.", "options": ["Elle a beau essayer, elle n'y arrive pas.", "Elle a beau d'essayer, elle n'y arrive pas.", "Elle est beau essayer, elle n'y arrive pas."], "answer": "Elle a beau essayer, elle n'y arrive pas.", "explanation": "The pattern is avoir beau + infinitive." },
+        { "type": "blank", "prompt": "Nous _____ (avoir, imparfait) beau chercher, nous ne trouvions rien.", "en": "However much we searched, we found nothing.", "answer": "avions", "explanation": "The tense goes on avoir: nous avions beau." },
+        { "type": "choice", "prompt": "Quand bien même il _____ raison, je ne céderais pas.", "en": "Even if he were right, I wouldn't give in.", "options": ["aurait", "ait", "aura"], "answer": "aurait", "explanation": "Quand bien même + conditional." },
+        { "type": "blank", "prompt": "Tu as _____ dire, il ne changera pas d'avis.", "en": "Say what you like, he won't change his mind.", "answer": "beau", "explanation": "Avoir beau dire means \"whatever one says\"." },
+        { "type": "choice", "prompt": "Il a beau _____ toute la nuit, il a raté l'examen.", "en": "Although he revised all night, he failed the exam.", "options": ["avoir révisé", "révisé", "de réviser"], "answer": "avoir révisé", "explanation": "For an earlier action: avoir beau + past infinitive." }
+      ]
+    },
+    {
+      "slug": "despite-and-however",
+      "title": "Despite, however and yet",
+      "answer": "*Malgré* and *en dépit de* go before a noun; *pourtant*, *cependant*, *néanmoins*, *toutefois* and *cela dit* link two statements.",
+      "points": [
+        "*Malgré* + noun or pronoun: *malgré la pluie*, *malgré tout*. *En dépit de* is its formal twin. Before a clause, use *bien que*; *malgré que* is widely criticised.",
+        "*Pourtant* (and yet) points out something surprising. It often follows the verb or the auxiliary: *il a pourtant essayé*.",
+        "*Cependant*, *néanmoins* and *toutefois* mean \"however, nevertheless\" and are formal; *toutefois* often adds a reservation to what was just said.",
+        "These adverbs can open the sentence, followed by a comma, or slip in after the conjugated verb: *cette solution est néanmoins risquée*.",
+        "*Cela dit* (that said) usually opens the sentence and suits both speech and writing."
+      ],
+      "table": {
+        "head": ["Word", "Followed by or position", "Register"],
+        "rows": [
+          ["malgré", "noun", "all"],
+          ["en dépit de", "noun", "formal"],
+          ["pourtant", "after the verb or at the start", "all"],
+          ["cependant, néanmoins, toutefois", "after the verb or at the start", "formal"],
+          ["cela dit", "at the start", "all"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Malgré** la grève, je suis arrivé à l'heure.", "en": "Despite the strike, I arrived on time." },
+        { "fr": "L'offre est intéressante ; elle reste **néanmoins** insuffisante.", "en": "The offer is interesting; it is nevertheless not enough." },
+        { "fr": "Le quartier est bruyant. **Cela dit**, tout est à deux pas.", "en": "The area is noisy. That said, everything is close by." }
+      ],
+      "mistake": {
+        "wrong": "Malgré il pleut, nous sortons.",
+        "right": "Malgré la pluie, nous sortons.",
+        "why": "*Malgré* goes before a noun, not a clause. With a clause, say *même s'il pleut* or *bien qu'il pleuve*."
+      },
+      "questions": [
+        { "type": "choice", "prompt": "_____ la pluie, le match a eu lieu.", "en": "Despite the rain, the match went ahead.", "options": ["Malgré", "Bien que", "Pourtant"], "answer": "Malgré", "explanation": "Before a noun: malgré." },
+        { "type": "blank", "prompt": "En dépit _____ ses efforts, il n'a pas été élu.", "en": "Despite his efforts, he was not elected.", "answer": "de", "explanation": "The expression is en dépit de." },
+        { "type": "choice", "prompt": "Il n'a rien mangé depuis hier ; _____, il n'a pas faim.", "en": "He hasn't eaten anything since yesterday; and yet he isn't hungry.", "options": ["pourtant", "malgré", "bien que"], "answer": "pourtant", "explanation": "Pourtant links two statements and marks surprise." },
+        { "type": "choice", "prompt": "Le risque était réel ; il a _____ accepté.", "en": "The risk was real; he nevertheless accepted.", "options": ["néanmoins", "malgré", "bien que"], "answer": "néanmoins", "explanation": "Néanmoins sits between the auxiliary and the participle." },
+        { "type": "blank", "prompt": "Le film est très long. Cela _____, je ne me suis pas ennuyé.", "en": "The film is very long. That said, I wasn't bored.", "answer": "dit", "explanation": "Cela dit: that said." },
+        { "type": "choice", "prompt": "Il est arrivé à l'heure _____ les embouteillages.", "en": "He arrived on time despite the traffic jams.", "options": ["malgré", "pourtant", "cependant"], "answer": "malgré", "explanation": "Only malgré can govern a noun." },
+        { "type": "blank", "prompt": "Cette solution est rapide ; elle est, _____ (one word: t...), très coûteuse.", "en": "This solution is quick; it is, however, very expensive.", "answer": "toutefois", "explanation": "Toutefois adds a reservation." },
+        { "type": "choice", "prompt": "Malgré _____, nous sommes sortis.", "en": "Despite the cold, we went out.", "options": ["le froid", "il fait froid", "faire froid"], "answer": "le froid", "explanation": "Malgré is followed by a noun." }
+      ]
+    },
+    {
+      "slug": "whatever-whoever-wherever",
+      "title": "Quel que soit, quoi que, qui que, où que",
+      "answer": "The expressions for whatever, whoever and wherever all take the subjunctive.",
+      "points": [
+        "*Quel que soit* + noun: *quel* agrees with the noun, and so does the verb (*quels que soient les risques*, *quelles que soient vos raisons*).",
+        "*Quoi que* (two words) means \"whatever\": *quoi que tu dises*. *Quoique* (one word) means \"although\".",
+        "*Qui que* means \"whoever\" (*qui que vous soyez*), and *où que* \"wherever\" (*où que tu ailles*).",
+        "Set phrases: *quoi qu'il arrive* (whatever happens), *quoi qu'il en soit* (be that as it may)."
+      ],
+      "table": {
+        "head": ["Meaning", "Expression", "Example"],
+        "rows": [
+          ["whatever (+ être + noun)", "quel que soit", "quel que soit le prix"],
+          ["whatever (+ other verb)", "quoi que", "quoi que tu fasses"],
+          ["whoever", "qui que", "qui que tu sois"],
+          ["wherever", "où que", "où que tu ailles"]
+        ]
+      },
+      "examples": [
+        { "fr": "**Quoi que** vous **décidiez**, je vous soutiendrai.", "en": "Whatever you decide, I will support you." },
+        { "fr": "**Quel que soit** le temps, il fait son footing.", "en": "Whatever the weather, he goes jogging." },
+        { "fr": "**Où qu'**elle **soit**, elle appelle sa mère le dimanche.", "en": "Wherever she is, she calls her mother on Sundays." }
+      ],
+      "mistake": {
+        "wrong": "Quoique tu dises, je partirai.",
+        "right": "Quoi que tu dises, je partirai.",
+        "why": "\"Whatever you say\" needs *quoi que* in two words; *quoique* means \"although\"."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Où que tu _____ (aller), je te suivrai.", "en": "Wherever you go, I will follow you.", "answer": "ailles", "explanation": "Où que + subjunctive." },
+        { "type": "choice", "prompt": "_____ tu fasses, il trouve à redire.", "en": "Whatever you do, he finds fault.", "options": ["Quoi que", "Quoique", "Quel que"], "answer": "Quoi que", "explanation": "Whatever + a verb such as faire: quoi que." },
+        { "type": "choice", "prompt": "_____ la chambre soit petite, elle est confortable.", "en": "Although the room is small, it is comfortable.", "options": ["Quoique", "Quoi que", "Qui que"], "answer": "Quoique", "explanation": "Although: quoique, in one word." },
+        { "type": "blank", "prompt": "Quelles que _____ (être) vos raisons, vous devez prévenir votre chef.", "en": "Whatever your reasons, you must let your boss know.", "answer": "soient", "explanation": "The verb agrees with the plural noun: soient." },
+        { "type": "choice", "prompt": "_____ soit le prix, je l'achète.", "en": "Whatever the price, I'm buying it.", "options": ["Quel que", "Quoi que", "Quoique"], "answer": "Quel que", "explanation": "Before être + noun: quel que soit." },
+        { "type": "blank", "prompt": "Qui que vous _____ (être), veuillez présenter votre billet.", "en": "Whoever you are, please show your ticket.", "answer": "soyez", "explanation": "Qui que + subjunctive." },
+        { "type": "blank", "prompt": "Quoi qu'il _____ (arriver), reste calme.", "en": "Whatever happens, stay calm.", "answer": "arrive", "explanation": "Set phrase: quoi qu'il arrive." },
+        { "type": "choice", "prompt": "Quels que _____ les résultats, je suis fier de toi.", "en": "Whatever the results, I'm proud of you.", "options": ["soient", "soit", "sont"], "answer": "soient", "explanation": "Plural noun, subjunctive: soient." }
+      ]
+    }
+  ]
+}

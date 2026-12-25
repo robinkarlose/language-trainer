@@ -1,0 +1,579 @@
+{
+  "slug": "emphasis",
+  "title": "Emphasis and word order",
+  "intro": "French rarely stresses a word just by saying it louder. It moves it: into a *c'est* frame, to the edge of the sentence, or in front of an inverted verb.",
+  "lessons": [
+    {
+      "slug": "cest-qui-cest-que",
+      "title": "C'est … qui and c'est … que",
+      "answer": "To single out one element, frame it with *c'est … qui* if it is the subject, and *c'est … que* if it is anything else.",
+      "points": [
+        "*C'est Julie qui a appelé* (subject); *c'est demain que je pars* (time); *c'est à Lyon qu'il travaille* (place).",
+        "A preposition stays with the element you single out: *c'est à Paul que j'ai parlé*, *c'est pour toi que je le fais*.",
+        "After *qui*, the verb agrees with the word before it: *c'est moi qui ai*, *c'est toi qui as*, *c'est nous qui sommes*. *C'est moi qui a* is heard, but it is wrong in standard French.",
+        "With a verb that takes *de*, say either *c'est ce film dont je parle* or *c'est de ce film que je parle*, never both *de* and *dont*.",
+        "With a plural, *ce sont eux qui* is the careful form; *c'est eux qui* is usual in speech. Before *nous* and *vous*, it is always *c'est*."
+      ],
+      "table": {
+        "head": [
+          "What you stress",
+          "Frame",
+          "Example"
+        ],
+        "rows": [
+          [
+            "the subject",
+            "c'est … qui",
+            "C'est Marc qui conduit."
+          ],
+          [
+            "the direct object",
+            "c'est … que",
+            "C'est ce modèle que je veux."
+          ],
+          [
+            "a group with a preposition",
+            "c'est à / avec … que",
+            "C'est avec elle que je travaille."
+          ],
+          [
+            "a noun after de",
+            "c'est … dont",
+            "C'est ce dossier dont j'ai besoin."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**C'est** mon frère **qui** a réparé le vélo.",
+          "en": "It was my brother who fixed the bike."
+        },
+        {
+          "fr": "**C'est** en septembre **que** les cours reprennent.",
+          "en": "It's in September that classes start again."
+        },
+        {
+          "fr": "**C'est** toi **qui as** les billets ?",
+          "en": "Are you the one who has the tickets?"
+        }
+      ],
+      "mistake": {
+        "wrong": "C'est de ce problème dont je voulais parler.",
+        "right": "C'est de ce problème que je voulais parler.",
+        "why": "*De* is already there, so *dont* would say it a second time. *C'est ce problème dont je voulais parler* is also right."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "C'est moi qui _____ raison.",
+          "en": "I'm the one who is right.",
+          "options": [
+            "ai",
+            "a",
+            "as"
+          ],
+          "answer": "ai",
+          "explanation": "Qui stands for moi, so the verb is in the je form."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est toi qui _____ choisi le restaurant.",
+          "en": "You're the one who chose the restaurant.",
+          "options": [
+            "as",
+            "a",
+            "ai"
+          ],
+          "answer": "as",
+          "explanation": "Qui stands for toi: tu as."
+        },
+        {
+          "type": "blank",
+          "prompt": "C'est à Nadia _____ j'ai prêté ma voiture.",
+          "en": "It's Nadia I lent my car to.",
+          "answer": "que",
+          "explanation": "The preposition à is already in front, so only que follows."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est le bruit _____ me dérange, pas la lumière.",
+          "en": "It's the noise that bothers me, not the light.",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "answer": "qui",
+          "explanation": "The noise is the subject of dérange."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est ce livre _____ tout le monde parle.",
+          "en": "This is the book everyone is talking about.",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "answer": "dont",
+          "explanation": "Parler de, with no de before ce livre: dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est de ce livre _____ tout le monde parle.",
+          "en": "It's this book that everyone is talking about.",
+          "options": [
+            "que",
+            "dont",
+            "qui"
+          ],
+          "answer": "que",
+          "explanation": "De is already there, so use que."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce sont les voisins qui _____ (avoir) nos clés.",
+          "en": "It's the neighbours who have our keys.",
+          "answer": "ont",
+          "explanation": "The verb agrees with les voisins: third person plural."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est nous qui _____ responsables de l'organisation.",
+          "en": "We're the ones responsible for organising it.",
+          "options": [
+            "sommes",
+            "est",
+            "sont"
+          ],
+          "answer": "sommes",
+          "explanation": "Qui stands for nous: nous sommes."
+        }
+      ]
+    },
+    {
+      "slug": "ce-qui-cest",
+      "title": "Ce qui …, c'est … / ce que …, c'est …",
+      "answer": "To announce something before naming it, open with *ce qui*, *ce que* or *ce dont* and complete the sentence with *c'est*.",
+      "points": [
+        "*Ce qui* is the subject of the first verb: *ce qui m'énerve, c'est le bruit*.",
+        "*Ce que* is its direct object: *ce que je préfère, c'est la montagne*.",
+        "*Ce dont* goes with a verb or expression with *de*, and *de* usually comes back after *c'est*: *ce dont j'ai besoin, c'est de vacances*.",
+        "Before an infinitive you will meet both *c'est* and *c'est de*: *ce qui compte, c'est de participer*.",
+        "Before a plural noun, formal French writes *ce sont*: *ce qui me plaît, ce sont les couleurs*. In speech, *c'est* is common."
+      ],
+      "table": {
+        "head": [
+          "Opening",
+          "Role",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ce qui",
+            "subject",
+            "Ce qui me surprend, c'est son calme."
+          ],
+          [
+            "ce que / ce qu'",
+            "direct object",
+            "Ce qu'il veut, c'est un chien."
+          ],
+          [
+            "ce dont",
+            "with de",
+            "Ce dont je rêve, c'est d'une maison."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Ce qui** me fatigue, **c'est** le trajet.",
+          "en": "What tires me out is the journey."
+        },
+        {
+          "fr": "**Ce que** j'aime ici, **c'est** le silence.",
+          "en": "What I like here is the silence."
+        },
+        {
+          "fr": "**Ce dont** j'ai envie, **c'est** d'un bon bain chaud.",
+          "en": "What I feel like is a nice hot bath."
+        }
+      ],
+      "mistake": {
+        "wrong": "Qu'est-ce que j'aime, c'est le silence.",
+        "right": "Ce que j'aime, c'est le silence.",
+        "why": "*Qu'est-ce que* asks a question. To say \"what I like\" inside a statement, use *ce que*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "_____ me plaît dans ce quartier, c'est le marché.",
+          "en": "What I like about this area is the market.",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Ce dont"
+          ],
+          "answer": "Ce qui",
+          "explanation": "It is the subject of plaît."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ je voudrais, c'est une semaine sans réunions.",
+          "en": "What I would like is a week without meetings.",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont"
+          ],
+          "answer": "Ce que",
+          "explanation": "It is the object of voudrais."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ j'ai besoin, c'est d'un peu de calme.",
+          "en": "What I need is a bit of peace and quiet.",
+          "options": [
+            "Ce dont",
+            "Ce que",
+            "Ce qui"
+          ],
+          "answer": "Ce dont",
+          "explanation": "Avoir besoin de gives ce dont."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce _____ m'inquiète, c'est son silence.",
+          "en": "What worries me is their silence.",
+          "answer": "qui",
+          "explanation": "The first part has no other subject: ce qui."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce _____ il a peur, c'est de perdre son emploi.",
+          "en": "What he's afraid of is losing his job.",
+          "answer": "dont",
+          "explanation": "Avoir peur de gives ce dont."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce que je ne comprends pas, _____ sa réaction.",
+          "en": "What I don't understand is her reaction.",
+          "options": [
+            "c'est",
+            "il est",
+            "qui est"
+          ],
+          "answer": "c'est",
+          "explanation": "The second half of this structure is introduced by c'est."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ce qui m'a marqué, _____ les paysages.",
+          "en": "What struck me was the landscapes. (formal writing)",
+          "options": [
+            "ce sont",
+            "il y a",
+            "ils sont"
+          ],
+          "answer": "ce sont",
+          "explanation": "Before a plural noun, formal French uses ce sont."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ce _____ nous cherchons, c'est un appartement plus grand.",
+          "en": "What we're looking for is a bigger flat.",
+          "answer": "que",
+          "explanation": "Nous is the subject, so this is the object form: ce que."
+        }
+      ]
+    },
+    {
+      "slug": "dislocation",
+      "title": "Moi, je… : dislocation in speech",
+      "answer": "Everyday spoken French often puts a word first or last, separated by a comma, and repeats it with a pronoun.",
+      "points": [
+        "A stressed pronoun doubles the subject to contrast people: *moi, je reste ; lui, il part*.",
+        "The topic can come first (*ce film, je l'ai adoré*) or last (*je l'aime bien, ce film*). Last, it sounds like an afterthought or a reminder.",
+        "The pronoun must match the job of the word: *le*, *la*, *les* for a direct object, *lui* for *à* + person, *y* for a place, *en* for *de* or a quantity.",
+        "At the end, the preposition stays (*j'y vais souvent, à Nice*). At the start, it is often dropped in casual speech (*Nice, j'y vais souvent*).",
+        "This is normal in conversation and informal messages. In an essay or report, write the plain sentence, or use *quant à* or a *c'est … que* frame."
+      ],
+      "table": {
+        "head": [
+          "Plain sentence",
+          "Dislocated (spoken)"
+        ],
+        "rows": [
+          [
+            "J'ai adoré ce film.",
+            "Ce film, je l'ai adoré."
+          ],
+          [
+            "Je vais souvent à Nice.",
+            "J'y vais souvent, à Nice."
+          ],
+          [
+            "J'ai deux chats.",
+            "Des chats, j'en ai deux."
+          ],
+          [
+            "Mes parents sont partis.",
+            "Ils sont partis, mes parents."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Moi, je** préfère rester à la maison.",
+          "en": "Me, I'd rather stay at home."
+        },
+        {
+          "fr": "**Cette chanson**, je **la** connais par cœur.",
+          "en": "That song, I know it by heart."
+        },
+        {
+          "fr": "Tu **en** veux, **du café** ?",
+          "en": "Do you want some coffee?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Ce restaurant, je connais bien.",
+        "right": "Ce restaurant, je le connais bien.",
+        "why": "In careful French, a direct object moved to the front is picked up by a pronoun. Casual speech sometimes leaves it out."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Ce musée, je _____ ai visité l'été dernier.",
+          "en": "That museum, I visited it last summer.",
+          "options": [
+            "l'",
+            "lui",
+            "y"
+          ],
+          "answer": "l'",
+          "explanation": "Ce musée is the direct object: le, shortened to l'."
+        },
+        {
+          "type": "choice",
+          "prompt": "Des frères, j'_____ ai trois.",
+          "en": "Brothers? I've got three.",
+          "options": [
+            "en",
+            "les",
+            "y"
+          ],
+          "answer": "en",
+          "explanation": "With a number, the noun is picked up by en."
+        },
+        {
+          "type": "blank",
+          "prompt": "_____, je n'aime pas le café, mais ma sœur en boit toute la journée.",
+          "en": "Me, I don't like coffee, but my sister drinks it all day.",
+          "answer": "Moi",
+          "explanation": "The stressed pronoun doubles je."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ta sœur, je _____ ai envoyé un message hier.",
+          "en": "Your sister, I sent her a message yesterday.",
+          "options": [
+            "lui",
+            "la",
+            "y"
+          ],
+          "answer": "lui",
+          "explanation": "Envoyer un message à quelqu'un: lui."
+        },
+        {
+          "type": "choice",
+          "prompt": "La Bretagne, on _____ va tous les ans.",
+          "en": "Brittany, we go there every year.",
+          "options": [
+            "y",
+            "en",
+            "la"
+          ],
+          "answer": "y",
+          "explanation": "A place you go to: y."
+        },
+        {
+          "type": "blank",
+          "prompt": "Je lui ai déjà parlé, _____ Karim.",
+          "en": "I've already spoken to him, to Karim.",
+          "answer": "à",
+          "explanation": "At the end of the sentence, the preposition stays: parler à."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence belongs in a formal report?",
+          "en": "Choose the neutral written version.",
+          "options": [
+            "Le budget a été approuvé en mars.",
+            "Le budget, il a été approuvé en mars.",
+            "Il a été approuvé en mars, le budget."
+          ],
+          "answer": "Le budget a été approuvé en mars.",
+          "explanation": "Dislocation is a feature of speech."
+        },
+        {
+          "type": "choice",
+          "prompt": "Je m'_____ occupe demain, de ta valise.",
+          "en": "I'll see to it tomorrow, your suitcase.",
+          "options": [
+            "en",
+            "y",
+            "le"
+          ],
+          "answer": "en",
+          "explanation": "S'occuper de: de + thing becomes en."
+        }
+      ]
+    },
+    {
+      "slug": "inversion-after-adverbs",
+      "title": "Inversion after peut-être, à peine, sans doute, ainsi, aussi",
+      "answer": "In formal writing, when *peut-être*, *à peine*, *sans doute*, *ainsi* or *aussi* (therefore) opens a clause, the subject pronoun usually follows the verb.",
+      "points": [
+        "A pronoun subject simply moves: *peut-être viendra-t-il*. A noun stays in front and a pronoun is added: *sans doute la direction a-t-elle raison*.",
+        "Everyday speech uses *peut-être que* or *sans doute que* with normal order: *peut-être qu'il viendra*. Or put the adverb after the verb: *il viendra peut-être*.",
+        "*À peine … que* means \"hardly … when\": *à peine était-il parti que le téléphone a sonné*.",
+        "At the start of a clause, *aussi* means \"and so\", not \"also\": *il pleuvait, aussi sommes-nous restés*.",
+        "*Ainsi* means \"thus\". When it only introduces an example, as in *ainsi, en 2020, les ventes ont baissé*, there is no inversion. *Sans doute* means \"probably\"; \"without any doubt\" is *sans aucun doute*."
+      ],
+      "table": {
+        "head": [
+          "Everyday",
+          "Formal"
+        ],
+        "rows": [
+          [
+            "Peut-être qu'elle sait.",
+            "Peut-être sait-elle."
+          ],
+          [
+            "Il venait juste d'arriver quand…",
+            "À peine était-il arrivé que…"
+          ],
+          [
+            "Sans doute que vous avez raison.",
+            "Sans doute avez-vous raison."
+          ],
+          [
+            "Il était tard, donc nous sommes partis.",
+            "Il était tard, aussi sommes-nous partis."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Peut-être avons-nous** sous-estimé le problème.",
+          "en": "Perhaps we have underestimated the problem."
+        },
+        {
+          "fr": "**À peine était-elle** assise **que** son téléphone a sonné.",
+          "en": "She had hardly sat down when her phone rang."
+        },
+        {
+          "fr": "Les prix ont augmenté ; **aussi les clients se font-ils** plus rares.",
+          "en": "Prices have gone up, so customers are becoming scarcer."
+        }
+      ],
+      "mistake": {
+        "wrong": "Peut-être que viendra-t-il.",
+        "right": "Peut-être viendra-t-il.",
+        "why": "Choose one: *peut-être* + inversion, or *peut-être que* + normal order (*peut-être qu'il viendra*)."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Peut-être _____ raison. (formal)",
+          "en": "Perhaps you are right.",
+          "options": [
+            "avez-vous",
+            "vous-avez",
+            "avez vous"
+          ],
+          "answer": "avez-vous",
+          "explanation": "Inversion with a hyphen after peut-être."
+        },
+        {
+          "type": "blank",
+          "prompt": "Peut-être _____ nous partirons plus tôt.",
+          "en": "Maybe we'll leave earlier.",
+          "answer": "que",
+          "explanation": "Normal word order after peut-être needs que in standard French."
+        },
+        {
+          "type": "choice",
+          "prompt": "À peine _____ sorti qu'il s'est mis à pleuvoir.",
+          "en": "I had hardly gone out when it started to rain.",
+          "options": [
+            "étais-je",
+            "j'étais-je",
+            "étais je"
+          ],
+          "answer": "étais-je",
+          "explanation": "À peine at the start: verb, hyphen, pronoun."
+        },
+        {
+          "type": "blank",
+          "prompt": "À peine avait-il fini de parler _____ les questions ont commencé.",
+          "en": "He had hardly finished speaking when the questions began.",
+          "answer": "que",
+          "explanation": "À peine … que links the two events."
+        },
+        {
+          "type": "choice",
+          "prompt": "Sans doute le ministre _____ ses raisons. (formal)",
+          "en": "The minister probably has his reasons.",
+          "options": [
+            "a-t-il",
+            "a-il",
+            "il a-t"
+          ],
+          "answer": "a-t-il",
+          "explanation": "The noun stays; a pronoun follows the verb, with -t-."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le musée était fermé ; aussi _____ rentrés. (formal)",
+          "en": "The museum was closed, so we went home.",
+          "options": [
+            "sommes-nous",
+            "nous-sommes",
+            "sommes nous"
+          ],
+          "answer": "sommes-nous",
+          "explanation": "Aussi meaning \"and so\" triggers inversion."
+        },
+        {
+          "type": "choice",
+          "prompt": "Il est en retard. Peut-être _____ raté son train.",
+          "en": "He's late. Maybe he's missed his train.",
+          "options": [
+            "qu'il a",
+            "qu'a-t-il",
+            "que a-t-il"
+          ],
+          "answer": "qu'il a",
+          "explanation": "After peut-être que, keep the normal order."
+        },
+        {
+          "type": "choice",
+          "prompt": "In the sentence \"Le loyer est élevé, aussi cherche-t-elle un autre logement\", what does aussi mean?",
+          "en": "The rent is high, ___ she is looking for another place.",
+          "options": [
+            "therefore",
+            "also",
+            "as much"
+          ],
+          "answer": "therefore",
+          "explanation": "At the start of a clause with inversion, aussi means \"and so\"."
+        }
+      ]
+    }
+  ]
+}

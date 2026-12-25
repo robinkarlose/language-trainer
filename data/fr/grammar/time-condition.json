@@ -1,0 +1,168 @@
+{
+  "slug": "time-condition",
+  "title": "Time and condition",
+  "intro": "Saying when and on what condition: the future after *quand*, the mood after *avant que* and *après que*, and the conditional for news that is not confirmed.",
+  "lessons": [
+    {
+      "slug": "future-after-quand",
+      "title": "The future after quand, dès que and once",
+      "answer": "When *quand*, *lorsque*, *dès que*, *aussitôt que* or *une fois que* point to the future, the verb after them is in the future, where English uses the present.",
+      "points": [
+        "Both halves take the future: *quand il arrivera, nous mangerons*. The main clause can also be an imperative: *appelle-moi quand tu arriveras*.",
+        "Use the *futur antérieur* (*j'aurai fini*) for the action that must be completed first: *dès que j'aurai fini, je t'appellerai*.",
+        "*Lorsque* is a slightly more formal *quand*; *aussitôt que* is a slightly more formal *dès que*.",
+        "For a habit, there is no future: *quand j'ai fini, je sors* (whenever I finish, I go out); in the past, *quand il faisait beau, nous sortions*.",
+        "*Si* (if) is different: it never takes the future. *Si tu as le temps, tu viendras*, but *quand tu auras le temps, tu viendras*."
+      ],
+      "table": {
+        "head": ["Order of events", "Time clause", "Main clause"],
+        "rows": [
+          ["together", "Quand tu viendras,", "nous en parlerons."],
+          ["one first", "Quand tu auras fini,", "nous partirons."],
+          ["habit", "Quand j'ai fini,", "je pars."]
+        ]
+      },
+      "examples": [
+        { "fr": "Je vous préviendrai **dès que** les billets **seront** en vente.", "en": "I'll let you know as soon as the tickets are on sale." },
+        { "fr": "**Une fois que** tu **auras essayé**, tu ne pourras plus t'en passer.", "en": "Once you've tried it, you won't be able to do without it." },
+        { "fr": "**Lorsque** les travaux **seront terminés**, la bibliothèque rouvrira.", "en": "When the work is finished, the library will reopen." }
+      ],
+      "mistake": {
+        "wrong": "Je t'appellerai quand j'arrive à la gare.",
+        "right": "Je t'appellerai quand j'arriverai à la gare.",
+        "why": "English says \"when I arrive\", but standard French keeps the future after *quand* for a future event."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Quand tu _____ (être) à Paris, viens nous voir.", "en": "When you are in Paris, come and see us.", "answer": "seras", "explanation": "A future event after quand: futur simple." },
+        { "type": "blank", "prompt": "Dès que j'_____ (finir, futur antérieur) ce chapitre, je viendrai dîner.", "en": "As soon as I've finished this chapter, I'll come and have dinner.", "answer": "aurai fini", "explanation": "The chapter must be finished first: futur antérieur." },
+        { "type": "choice", "prompt": "Je vous écrirai lorsque j'_____ des nouvelles.", "en": "I will write to you when I have some news.", "options": ["aurai", "aie", "aurais"], "answer": "aurai", "explanation": "Lorsque pointing to the future takes the future." },
+        { "type": "choice", "prompt": "Une fois que vous _____ le formulaire, nous étudierons votre dossier.", "en": "Once you have filled in the form, we will look at your file.", "options": ["aurez rempli", "auriez rempli", "remplissiez"], "answer": "aurez rempli", "explanation": "Completed first, in the future: futur antérieur." },
+        { "type": "blank", "prompt": "Quand il _____ (faire) beau, nous mangions toujours dehors.", "en": "Whenever the weather was nice, we always ate outside.", "answer": "faisait", "explanation": "A past habit: imparfait in both halves." },
+        { "type": "choice", "prompt": "Si tu _____ le temps ce soir, appelle-moi.", "en": "If you have time tonight, call me.", "options": ["as", "auras", "aurais"], "answer": "as", "explanation": "No future after si meaning \"if\": use the present." },
+        { "type": "blank", "prompt": "Aussitôt que nous _____ (recevoir, futur antérieur) votre paiement, nous expédierons le colis.", "en": "As soon as we have received your payment, we will send the parcel.", "answer": "aurons reçu", "explanation": "The payment comes first: futur antérieur." },
+        { "type": "choice", "prompt": "Préviens-moi quand le colis _____.", "en": "Let me know when the parcel gets here.", "options": ["arrivera", "arriverait", "arrivant"], "answer": "arrivera", "explanation": "Quand + future event, even after an imperative." }
+      ]
+    },
+    {
+      "slug": "before-after-until",
+      "title": "Before, after and until",
+      "answer": "*Avant que* and *jusqu'à ce que* take the subjunctive, *après que* takes the indicative, and with a single subject you usually switch to an infinitive.",
+      "points": [
+        "*Avant que* + subjunctive. In careful writing an extra *ne* may appear (*avant qu'il ne parte*); it is optional and not negative.",
+        "*Après que* + indicative in standard French: *après qu'il est parti*. You will often hear and read the subjunctive, but exams expect the indicative.",
+        "Same subject: *avant de* + infinitive (*avant de partir*) and *après* + past infinitive (*après avoir mangé*, *après être sorti*).",
+        "*Jusqu'à ce que* (until) and *en attendant que* (until, while waiting for) take the subjunctive. With one subject, use *en attendant de* + infinitive."
+      ],
+      "table": {
+        "head": ["Two subjects", "Mood", "One subject"],
+        "rows": [
+          ["avant que", "subjunctive", "avant de + infinitive"],
+          ["après que", "indicative", "après + past infinitive"],
+          ["en attendant que", "subjunctive", "en attendant de + infinitive"],
+          ["jusqu'à ce que", "subjunctive", "(often) jusqu'à + noun"]
+        ]
+      },
+      "examples": [
+        { "fr": "Rangeons tout **avant que** les parents **rentrent**.", "en": "Let's tidy everything before our parents get home." },
+        { "fr": "**Après avoir signé** le bail, ils ont fêté ça au restaurant.", "en": "After signing the lease, they celebrated at a restaurant." },
+        { "fr": "Il a insisté **jusqu'à ce qu'**elle **dise** oui.", "en": "He kept on until she said yes." }
+      ],
+      "mistake": {
+        "wrong": "Je voudrais te parler avant que tu pars.",
+        "right": "Je voudrais te parler avant que tu partes.",
+        "why": "*Avant que* takes the subjunctive, even though the departure is certain."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Partons avant qu'il ne _____ (être) trop tard.", "en": "Let's leave before it is too late.", "answer": "soit", "explanation": "Avant que + subjunctive. The ne is optional and not a negation." },
+        { "type": "choice", "prompt": "Lave-toi les mains avant _____ à table.", "en": "Wash your hands before sitting down to eat.", "options": ["de passer", "à passer", "passer"], "answer": "de passer", "explanation": "Same subject: avant de + infinitive." },
+        { "type": "blank", "prompt": "Après _____ (manger), nous avons fait une promenade.", "en": "After eating, we went for a walk.", "answer": "avoir mangé", "explanation": "Après + past infinitive." },
+        { "type": "choice", "prompt": "Nous dînerons après que les enfants _____ couchés.", "en": "We'll have dinner after the children have been put to bed.", "options": ["seront", "soient", "seraient"], "answer": "seront", "explanation": "Après que + indicative; here the future." },
+        { "type": "blank", "prompt": "Reste ici jusqu'à ce que je _____ (revenir).", "en": "Stay here until I come back.", "answer": "revienne", "explanation": "Jusqu'à ce que + subjunctive." },
+        { "type": "choice", "prompt": "En attendant que le gâteau _____, mettons la table.", "en": "While the cake is baking, let's set the table.", "options": ["cuise", "cuit", "cuira"], "answer": "cuise", "explanation": "En attendant que + subjunctive." },
+        { "type": "blank", "prompt": "Il a claqué la porte après _____ (se disputer) avec son frère.", "en": "He slammed the door after arguing with his brother.", "answer": "s'être disputé", "explanation": "Past infinitive of a pronominal verb: après s'être disputé." },
+        { "type": "choice", "prompt": "Elle travaille dans un café en attendant _____ un meilleur emploi.", "en": "She is working in a café until she finds a better job.", "options": ["de trouver", "à trouver", "trouver"], "answer": "de trouver", "explanation": "Same subject: en attendant de + infinitive." }
+      ]
+    },
+    {
+      "slug": "conditions",
+      "title": "Conditions beyond si",
+      "answer": "*À condition que*, *pourvu que* and *à moins que* take the subjunctive, *au cas où* takes the conditional, and *si jamais* takes the indicative.",
+      "points": [
+        "*À condition que* and *pourvu que* mean \"provided that\". *Pourvu que* also opens a wish on its own: *pourvu qu'il fasse beau !* (let's hope it's fine).",
+        "*À moins que* means \"unless\". An extra, optional *ne* is common in careful French: *à moins qu'il ne pleuve*.",
+        "With one subject, prefer *à condition de* and *à moins de* + infinitive: *tu réussiras à condition de travailler*.",
+        "*Au cas où* (in case) takes the conditional, not the indicative or subjunctive: *au cas où tu aurais faim*.",
+        "*Si jamais* means \"if ever, if by chance\" and follows the rules of *si*: present or imparfait, no future."
+      ],
+      "table": {
+        "head": ["Expression", "Followed by", "Meaning"],
+        "rows": [
+          ["à condition que, pourvu que", "subjunctive", "provided that"],
+          ["à moins que", "subjunctive", "unless"],
+          ["au cas où", "conditional", "in case"],
+          ["si jamais", "indicative", "if by any chance"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je viendrai **à condition que** tu me **raccompagnes**.", "en": "I'll come provided you take me home." },
+        { "fr": "Garde ce numéro **au cas où** il **faudrait** appeler un plombier.", "en": "Keep this number in case you need to call a plumber." },
+        { "fr": "**Si jamais** tu **changes** d'avis, fais-moi signe.", "en": "If you ever change your mind, let me know." }
+      ],
+      "mistake": {
+        "wrong": "Prends un sandwich au cas où tu as faim.",
+        "right": "Prends un sandwich au cas où tu aurais faim.",
+        "why": "*Au cas où* is followed by the conditional, although English \"in case\" takes the present."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Je te prête ma voiture à condition que tu _____ (faire) le plein.", "en": "I'll lend you my car provided you fill the tank.", "answer": "fasses", "explanation": "À condition que + subjunctive." },
+        { "type": "choice", "prompt": "Prends un parapluie au cas où il _____.", "en": "Take an umbrella in case it rains.", "options": ["pleuvrait", "pleuve", "pleuvoir"], "answer": "pleuvrait", "explanation": "Au cas où + conditional." },
+        { "type": "blank", "prompt": "Nous irons à la plage à moins qu'il ne _____ (faire) froid.", "en": "We'll go to the beach unless it's cold.", "answer": "fasse", "explanation": "À moins que + subjunctive; ne is not a negation here." },
+        { "type": "choice", "prompt": "Si jamais tu _____ Léa, dis-lui bonjour de ma part.", "en": "If you happen to see Léa, say hello from me.", "options": ["vois", "voies", "verras"], "answer": "vois", "explanation": "Si jamais takes the present, not the future or subjunctive." },
+        { "type": "blank", "prompt": "Pourvu qu'il n'y _____ (avoir) pas de grève demain !", "en": "Let's hope there's no strike tomorrow!", "answer": "ait", "explanation": "Pourvu que expressing a wish takes the subjunctive." },
+        { "type": "choice", "prompt": "Tu peux sortir à condition _____ avant minuit.", "en": "You can go out as long as you're back before midnight.", "options": ["de rentrer", "à rentrer", "rentrer"], "answer": "de rentrer", "explanation": "À condition de + infinitive." },
+        { "type": "blank", "prompt": "Au cas où vous _____ (avoir) un problème, voici mon numéro.", "en": "In case you have a problem, here is my number.", "answer": "auriez", "explanation": "Au cas où + conditional." },
+        { "type": "choice", "prompt": "Il acceptera le poste, pourvu qu'on lui _____ un bon salaire.", "en": "He will take the job, provided he is offered a good salary.", "options": ["propose", "proposera", "proposerait"], "answer": "propose", "explanation": "Pourvu que + subjunctive, even with a future meaning." }
+      ]
+    },
+    {
+      "slug": "conditional-news-and-future-in-past",
+      "title": "Unconfirmed news and the future in the past",
+      "answer": "The conditional reports information that is not confirmed, and it also replaces the future after a past verb such as *il a dit que*.",
+      "points": [
+        "News French: *le ministre aurait démissionné* (the minister has reportedly resigned). Past conditional for past events, present conditional for the present: *le bilan serait lourd*.",
+        "The writer is not vouching for the fact. You will often see it with *selon*, *d'après* or *à en croire*.",
+        "After a past reporting verb, the future becomes the present conditional: « Je viendrai » gives *il a dit qu'il viendrait*.",
+        "The futur antérieur becomes the past conditional: « J'aurai fini » gives *il a dit qu'il aurait fini*.",
+        "In speech, *allait* + infinitive often does the same job (*il a dit qu'il allait venir*), and the future may be kept when the event is still to come."
+      ],
+      "table": {
+        "head": ["Direct words", "Reported in the past"],
+        "rows": [
+          ["« Je viendrai. »", "Il a dit qu'il viendrait."],
+          ["« J'aurai fini. »", "Il a dit qu'il aurait fini."],
+          ["« Ce sera prêt. »", "Il pensait que ce serait prêt."]
+        ]
+      },
+      "examples": [
+        { "fr": "Selon la presse, l'entreprise **supprimerait** deux cents postes.", "en": "According to the press, the company is reportedly cutting two hundred jobs." },
+        { "fr": "Les voleurs **seraient entrés** par le toit.", "en": "The thieves are believed to have got in through the roof." },
+        { "fr": "Elle m'avait promis qu'elle **écrirait** chaque semaine.", "en": "She had promised me she would write every week." }
+      ],
+      "mistake": {
+        "wrong": "La veille, il m'avait dit qu'il viendra.",
+        "right": "La veille, il m'avait dit qu'il viendrait.",
+        "why": "After a past reporting verb, a future seen from that past moment goes into the conditional."
+      },
+      "questions": [
+        { "type": "blank", "prompt": "Selon des sources non confirmées, le ministre _____ (démissionner) hier soir.", "en": "According to unconfirmed sources, the minister resigned last night.", "answer": "aurait démissionné", "explanation": "An unconfirmed past event: past conditional." },
+        { "type": "blank", "prompt": "Il m'a promis qu'il _____ (venir) le lendemain.", "en": "He promised me he would come the next day.", "answer": "viendrait", "explanation": "Future in the past: present conditional." },
+        { "type": "choice", "prompt": "D'après les premières informations, l'incendie _____ plusieurs blessés.", "en": "According to early reports, the fire has injured several people.", "options": ["aurait fait", "ait fait", "fasse"], "answer": "aurait fait", "explanation": "Unconfirmed news about something that has happened: past conditional." },
+        { "type": "blank", "prompt": "Il a dit qu'il nous appellerait quand il _____ (finir).", "en": "He said he would call us when he had finished.", "answer": "aurait fini", "explanation": "His words were \"quand j'aurai fini\": the futur antérieur becomes the past conditional." },
+        { "type": "choice", "prompt": "Selon la radio, le président _____ actuellement à Bruxelles.", "en": "According to the radio, the president is reportedly in Brussels at the moment.", "options": ["serait", "soit", "fût"], "answer": "serait", "explanation": "Unconfirmed present: present conditional." },
+        { "type": "choice", "prompt": "Nous savions que le magasin _____ fermé le lundi suivant.", "en": "We knew that the shop would be closed the following Monday.", "options": ["serait", "soit", "ait été"], "answer": "serait", "explanation": "Future seen from the past: conditional." },
+        { "type": "blank", "prompt": "Selon un magazine, les deux acteurs _____ (se marier) en secret l'été dernier.", "en": "According to a magazine, the two actors secretly got married last summer.", "answer": "se seraient mariés", "explanation": "Unconfirmed past event: past conditional, with être." },
+        { "type": "choice", "prompt": "Which sentence presents the news as unconfirmed?", "en": "You are not sure it is true.", "options": ["Le directeur a quitté l'entreprise.", "Le directeur aurait quitté l'entreprise.", "Le directeur quittera l'entreprise."], "answer": "Le directeur aurait quitté l'entreprise.", "explanation": "The past conditional marks information the speaker does not guarantee." }
+      ]
+    }
+  ]
+}

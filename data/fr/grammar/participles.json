@@ -1,0 +1,574 @@
+{
+  "slug": "participles",
+  "title": "Participles and the gérondif",
+  "intro": "The *-ant* forms and the past participle let you pack two ideas into one sentence, as written French often does. The hard part is knowing who does what, and what agrees.",
+  "lessons": [
+    {
+      "slug": "participe-present-ou-gerondif",
+      "title": "Participe présent or gérondif?",
+      "answer": "*En* + *-ant* (gérondif) says when or how the subject does something; the bare *-ant* form (participe présent) describes a noun or gives a reason.",
+      "points": [
+        "In careful French, the gérondif has the same subject as the main verb: *j'ai croisé Léo en sortant* means that I was going out.",
+        "Without *en*, the participle usually goes with the nearest noun: *j'ai croisé Léo sortant de la banque* means that Léo was coming out.",
+        "The participe présent can replace *qui* + verb (*un billet permettant d'entrer*) or give a reason (*ne sachant que faire, il est parti*). Both uses are mostly written.",
+        "The gérondif can also give a condition: *en partant maintenant, tu arriveras à l'heure*. *Tout en* stresses that two things go on together, often with a contrast.",
+        "Some old sayings break the same-subject rule (*l'appétit vient en mangeant*), but do not copy that in an exam."
+      ],
+      "table": {
+        "head": [
+          "Form",
+          "Tells",
+          "Example"
+        ],
+        "rows": [
+          [
+            "en + -ant",
+            "at the same time",
+            "Il chante en conduisant."
+          ],
+          [
+            "en + -ant",
+            "how, or on what condition",
+            "Il a réussi en travaillant dur."
+          ],
+          [
+            "-ant after a noun",
+            "which one (= qui …)",
+            "les personnes habitant ici"
+          ],
+          [
+            "-ant at the start",
+            "why",
+            "Étant malade, il a annulé."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Elle s'est coupée **en préparant** le dîner.",
+          "en": "She cut herself while making dinner."
+        },
+        {
+          "fr": "Les passagers **voyageant** avec un animal doivent le signaler.",
+          "en": "Passengers travelling with a pet must say so."
+        },
+        {
+          "fr": "**Tout en comprenant** votre position, je ne peux pas l'accepter.",
+          "en": "While I understand your position, I cannot accept it."
+        }
+      ],
+      "mistake": {
+        "wrong": "En rentrant à la maison, le téléphone a sonné.",
+        "right": "Au moment où je rentrais à la maison, le téléphone a sonné.",
+        "why": "The phone was not the one coming home. With two different subjects, use a full clause."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "J'écoute des podcasts _____ le ménage.",
+          "en": "I listen to podcasts while doing the housework.",
+          "options": [
+            "en faisant",
+            "faisant",
+            "fait"
+          ],
+          "answer": "en faisant",
+          "explanation": "Same subject, at the same time: en + -ant."
+        },
+        {
+          "type": "choice",
+          "prompt": "Nous recherchons une personne _____ couramment l'arabe.",
+          "en": "We are looking for a person who speaks fluent Arabic.",
+          "options": [
+            "parlant",
+            "en parlant",
+            "parlante"
+          ],
+          "answer": "parlant",
+          "explanation": "It means qui parle, so the participle has no en and does not agree."
+        },
+        {
+          "type": "blank",
+          "prompt": "Il s'est foulé la cheville en _____ (descendre) l'escalier.",
+          "en": "He sprained his ankle going down the stairs.",
+          "answer": "descendant",
+          "explanation": "Nous descendons gives descendant."
+        },
+        {
+          "type": "blank",
+          "prompt": "_____ (savoir) qu'il serait en retard, il a prévenu tout le monde.",
+          "en": "Knowing he would be late, he let everyone know.",
+          "answer": "Sachant",
+          "explanation": "Savoir has an irregular participle: sachant."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence means that the neighbour was the one jogging?",
+          "en": "I saw my neighbour, who was out jogging.",
+          "options": [
+            "J'ai vu mon voisin faisant son jogging.",
+            "J'ai vu mon voisin en faisant mon jogging.",
+            "En faisant mon jogging, j'ai vu mon voisin."
+          ],
+          "answer": "J'ai vu mon voisin faisant son jogging.",
+          "explanation": "Without en, the participle goes with mon voisin; with en, it goes with je."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ la règle, vous éviterez cette erreur.",
+          "en": "If you learn the rule, you will avoid this mistake.",
+          "options": [
+            "En apprenant",
+            "Apprise",
+            "En appris"
+          ],
+          "answer": "En apprenant",
+          "explanation": "The gérondif can express a condition."
+        },
+        {
+          "type": "blank",
+          "prompt": "_____ en comprenant sa colère, je trouve qu'il exagère.",
+          "en": "While I do understand his anger, I think he's going too far.",
+          "answer": "Tout",
+          "explanation": "Tout en + -ant marks a contrast between two things that are both true."
+        },
+        {
+          "type": "choice",
+          "prompt": "Le dossier contient une lettre _____ son absence.",
+          "en": "The file contains a letter explaining her absence.",
+          "options": [
+            "expliquant",
+            "en expliquant",
+            "expliquante"
+          ],
+          "answer": "expliquant",
+          "explanation": "It stands for qui explique: no en, no agreement."
+        }
+      ]
+    },
+    {
+      "slug": "participe-ou-adjectif-verbal",
+      "title": "Participe présent or adjectif verbal?",
+      "answer": "The participle describes an action and never changes; the verbal adjective describes a quality, agrees like any adjective and is sometimes spelled differently.",
+      "points": [
+        "A participle often keeps the verb's complements: *des enfants obéissant à leurs parents* (who obey).",
+        "An adjective can follow *être* or take *très*: *des enfants très obéissants*, *la route est glissante*.",
+        "Several verbs have two spellings: participle *fatiguant*, adjective *fatigant*.",
+        "A *ne … pas* around the *-ant* word shows that it is a participle: *une eau ne bouillant pas*."
+      ],
+      "table": {
+        "head": [
+          "Verb",
+          "Participle (invariable)",
+          "Adjective (agrees)"
+        ],
+        "rows": [
+          [
+            "fatiguer",
+            "fatiguant",
+            "fatigant"
+          ],
+          [
+            "convaincre",
+            "convainquant",
+            "convaincant"
+          ],
+          [
+            "provoquer",
+            "provoquant",
+            "provocant"
+          ],
+          [
+            "négliger",
+            "négligeant",
+            "négligent"
+          ],
+          [
+            "précéder",
+            "précédant",
+            "précédent"
+          ],
+          [
+            "différer",
+            "différant",
+            "différent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Cette semaine a été vraiment **fatigante**.",
+          "en": "This week has been really tiring."
+        },
+        {
+          "fr": "Les travaux, **fatiguant** tout le monde, dureront jusqu'en juin.",
+          "en": "The building work, which is wearing everyone out, will last until June."
+        },
+        {
+          "fr": "Le jour **précédant** l'examen, je ne révise plus.",
+          "en": "The day before the exam, I stop revising."
+        }
+      ],
+      "mistake": {
+        "wrong": "Des arguments convainquants",
+        "right": "Des arguments convaincants",
+        "why": "Here the word is an adjective, so it is spelled with *c* and agrees. *Convainquant* is the participle: *en les convainquant*."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "Ce voyage de nuit était très _____.",
+          "en": "This night journey was very tiring.",
+          "options": [
+            "fatigant",
+            "fatiguant",
+            "fatigants"
+          ],
+          "answer": "fatigant",
+          "explanation": "An adjective after être très: no u."
+        },
+        {
+          "type": "choice",
+          "prompt": "En _____ ses collègues, il a perdu leur soutien.",
+          "en": "By tiring his colleagues out, he lost their support.",
+          "options": [
+            "fatiguant",
+            "fatigant",
+            "fatigante"
+          ],
+          "answer": "fatiguant",
+          "explanation": "A gérondif is a verb form, so it keeps the u of fatiguer."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ses explications ne sont pas très _____.",
+          "en": "His explanations are not very convincing.",
+          "options": [
+            "convaincantes",
+            "convainquant",
+            "convainquantes"
+          ],
+          "answer": "convaincantes",
+          "explanation": "An adjective: spelled with c and agreeing with des explications."
+        },
+        {
+          "type": "choice",
+          "prompt": "La semaine _____, nous étions à Lille.",
+          "en": "The previous week, we were in Lille.",
+          "options": [
+            "précédente",
+            "précédant",
+            "précédante"
+          ],
+          "answer": "précédente",
+          "explanation": "The adjective is précédent, here agreeing with la semaine."
+        },
+        {
+          "type": "choice",
+          "prompt": "C'est une employée _____, qui oublie souvent ses rendez-vous.",
+          "en": "She is a careless employee who often forgets her appointments.",
+          "options": [
+            "négligente",
+            "négligeant",
+            "négligeante"
+          ],
+          "answer": "négligente",
+          "explanation": "The adjective is spelled négligent, and it agrees with une employée."
+        },
+        {
+          "type": "choice",
+          "prompt": "Voici des consignes _____ des précédentes sur deux points.",
+          "en": "Here are instructions which differ from the previous ones on two points.",
+          "options": [
+            "différant",
+            "différentes",
+            "différants"
+          ],
+          "answer": "différant",
+          "explanation": "It means qui diffèrent de, a verb: invariable, spelled with a."
+        },
+        {
+          "type": "blank",
+          "prompt": "Les élèves _____ (obéir) au règlement n'ont rien à craindre.",
+          "en": "Pupils who obey the rules have nothing to fear.",
+          "answer": "obéissant",
+          "explanation": "It has a complement (au règlement): a participle, with no s."
+        },
+        {
+          "type": "blank",
+          "prompt": "La route est très _____ (glisser) ce matin.",
+          "en": "The road is very slippery this morning.",
+          "answer": "glissante",
+          "explanation": "An adjective after être: it agrees with la route."
+        }
+      ]
+    },
+    {
+      "slug": "participe-compose",
+      "title": "Ayant fini, étant arrivé: compound participles and absolute clauses",
+      "answer": "*Ayant* or *étant* + past participle says that one action was complete before the other; a noun + participle can form a clause of its own.",
+      "points": [
+        "Use the same auxiliary as in the passé composé: *ayant terminé*, *étant partie*, *s'étant levés*.",
+        "After *étant*, the participle agrees as it would after *être*; after *ayant*, it follows the *avoir* rules.",
+        "Normally its subject is the subject of the main verb: *ayant fini mon travail, je suis sorti*.",
+        "An absolute clause has its own noun, and the participle agrees with it: *la décision prise, tout s'est accéléré*. *Une fois* makes the order of events clearer.",
+        "These structures belong mainly to writing. In conversation, say *comme j'avais fini* or *après avoir fini*."
+      ],
+      "table": {
+        "head": [
+          "Written",
+          "Everyday"
+        ],
+        "rows": [
+          [
+            "Ayant raté le bus, elle a marché.",
+            "Comme elle avait raté le bus, elle a marché."
+          ],
+          [
+            "Étant arrivés tôt, nous avons attendu.",
+            "Comme on est arrivés tôt, on a attendu."
+          ],
+          [
+            "Le repas terminé, ils sont sortis.",
+            "Après le repas, ils sont sortis."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "**Ayant** déjà **visité** le château, nous sommes restés au village.",
+          "en": "Having already visited the castle, we stayed in the village."
+        },
+        {
+          "fr": "**Étant née** à Québec, elle parle français depuis toujours.",
+          "en": "Having been born in Quebec City, she has always spoken French."
+        },
+        {
+          "fr": "**Une fois la réunion terminée**, tout le monde est parti.",
+          "en": "Once the meeting was over, everyone left."
+        }
+      ],
+      "mistake": {
+        "wrong": "Ayant fini le travail, le bureau a fermé.",
+        "right": "Le travail fini, le bureau a fermé.",
+        "why": "*Ayant fini* would mean that the office did the work. An absolute clause can have its own subject."
+      },
+      "questions": [
+        {
+          "type": "choice",
+          "prompt": "_____ oublié mes clés, j'ai attendu dehors.",
+          "en": "Having forgotten my keys, I waited outside.",
+          "options": [
+            "Ayant",
+            "Étant",
+            "En ayant été"
+          ],
+          "answer": "Ayant",
+          "explanation": "Oublier takes avoir: ayant oublié."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ rentrées tard, elles se sont couchées tout de suite.",
+          "en": "Having got home late, they went straight to bed.",
+          "options": [
+            "Étant",
+            "Ayant",
+            "En"
+          ],
+          "answer": "Étant",
+          "explanation": "Rentrer without an object takes être: étant rentrées."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ma mère, étant _____ (partir) avant l'aube, n'a rien su.",
+          "en": "My mother, having left before dawn, knew nothing about it.",
+          "answer": "partie",
+          "explanation": "After étant, the participle agrees with ma mère."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ayant _____ (lire) la notice, ils ont monté le meuble sans problème.",
+          "en": "Having read the instructions, they put the furniture together easily.",
+          "answer": "lu",
+          "explanation": "After ayant, with the object following, there is no agreement."
+        },
+        {
+          "type": "blank",
+          "prompt": "Une fois la décision _____ (prendre), il n'a plus hésité.",
+          "en": "Once the decision was made, he no longer hesitated.",
+          "answer": "prise",
+          "explanation": "The participle agrees with the noun of its own clause, la décision."
+        },
+        {
+          "type": "blank",
+          "prompt": "Tous les examens _____ (finir), les étudiants sont partis en vacances.",
+          "en": "With all the exams over, the students went on holiday.",
+          "answer": "finis",
+          "explanation": "Absolute clause: the participle agrees with tous les examens."
+        },
+        {
+          "type": "choice",
+          "prompt": "_____ levé très tôt, il était épuisé le soir.",
+          "en": "Having got up very early, he was exhausted by the evening.",
+          "options": [
+            "S'étant",
+            "S'ayant",
+            "Ayant"
+          ],
+          "answer": "S'étant",
+          "explanation": "Reflexive verbs take être: s'étant levé."
+        },
+        {
+          "type": "choice",
+          "prompt": "Which sentence is correct?",
+          "en": "Because the train had been cancelled, we took the bus.",
+          "options": [
+            "Le train ayant été annulé, nous avons pris le car.",
+            "Ayant été annulé, nous avons pris le car.",
+            "Le train étant annulant, nous avons pris le car."
+          ],
+          "answer": "Le train ayant été annulé, nous avons pris le car.",
+          "explanation": "The clause needs its own noun, because the train and we are different subjects."
+        }
+      ]
+    },
+    {
+      "slug": "accord-avec-avoir",
+      "title": "Agreement traps with avoir",
+      "answer": "With *avoir*, the past participle agrees only with a direct object placed before it, and normally not with *en*; *fait* before an infinitive and impersonal verbs never agree.",
+      "points": [
+        "No agreement when the object comes after: *j'ai écrit deux lettres*. Agreement when it comes before: *les lettres que j'ai écrites*, *je les ai écrites*.",
+        "With *en*, the usual rule is no agreement: *des cerises ? j'en ai mangé*.",
+        "*Fait* followed by an infinitive never agrees: *la maison qu'ils ont fait construire*.",
+        "Impersonal verbs never agree: *les efforts qu'il a fallu*, *la chaleur qu'il a fait*.",
+        "An indirect object never causes agreement (*les amies à qui j'ai écrit*). In speech the agreement is often not heard or not made, but it is expected in writing."
+      ],
+      "table": {
+        "head": [
+          "Sentence",
+          "Agrees?",
+          "Why"
+        ],
+        "rows": [
+          [
+            "La lettre que j'ai écrite",
+            "yes",
+            "direct object before"
+          ],
+          [
+            "J'ai écrit la lettre",
+            "no",
+            "object after"
+          ],
+          [
+            "Des lettres, j'en ai écrit",
+            "no",
+            "en"
+          ],
+          [
+            "La lettre que j'ai fait suivre",
+            "no",
+            "fait + infinitive"
+          ],
+          [
+            "La patience qu'il a fallu",
+            "no",
+            "impersonal verb"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Les photos que tu m'as **envoyées** sont superbes.",
+          "en": "The photos you sent me are superb."
+        },
+        {
+          "fr": "Mes sœurs ? Je les ai **vues** dimanche.",
+          "en": "My sisters? I saw them on Sunday."
+        },
+        {
+          "fr": "La robe qu'elle s'est **fait** faire lui va très bien.",
+          "en": "The dress she had made really suits her."
+        }
+      ],
+      "mistake": {
+        "wrong": "Les erreurs que j'ai faits",
+        "right": "Les erreurs que j'ai faites",
+        "why": "*Que* stands for *les erreurs*, a feminine plural direct object placed before the verb."
+      },
+      "questions": [
+        {
+          "type": "blank",
+          "prompt": "La carte que j'ai _____ (écrire) à Paul n'est jamais arrivée.",
+          "en": "The card I wrote to Paul never arrived.",
+          "answer": "écrite",
+          "explanation": "Que stands for la carte, a direct object placed before."
+        },
+        {
+          "type": "blank",
+          "prompt": "Nous avons _____ (visiter) trois villes en une semaine.",
+          "en": "We visited three towns in a week.",
+          "answer": "visité",
+          "explanation": "The object comes after the verb: no agreement."
+        },
+        {
+          "type": "blank",
+          "prompt": "Ces séries, je les ai toutes _____ (voir).",
+          "en": "Those series, I've seen them all.",
+          "answer": "vues",
+          "explanation": "Les stands for ces séries (toutes), placed before."
+        },
+        {
+          "type": "blank",
+          "prompt": "Des fraises ? Oui, j'en ai _____ (acheter) ce matin.",
+          "en": "Strawberries? Yes, I bought some this morning.",
+          "answer": "acheté",
+          "explanation": "With en, the participle normally stays unchanged."
+        },
+        {
+          "type": "choice",
+          "prompt": "La voiture que j'ai _____ réparer roule très bien.",
+          "en": "The car I had repaired runs very well.",
+          "options": [
+            "fait",
+            "faite",
+            "faits"
+          ],
+          "answer": "fait",
+          "explanation": "Fait before an infinitive never agrees."
+        },
+        {
+          "type": "choice",
+          "prompt": "Vous n'imaginez pas la patience qu'il a _____.",
+          "en": "You can't imagine the patience it took.",
+          "options": [
+            "fallu",
+            "fallue",
+            "falloir"
+          ],
+          "answer": "fallu",
+          "explanation": "Falloir is impersonal: its participle is invariable."
+        },
+        {
+          "type": "choice",
+          "prompt": "Les collègues à qui j'ai _____ ne m'ont pas répondu.",
+          "en": "The colleagues I wrote to haven't answered me.",
+          "options": [
+            "écrit",
+            "écrits",
+            "écrites"
+          ],
+          "answer": "écrit",
+          "explanation": "Écrire à quelqu'un: an indirect object, so no agreement."
+        },
+        {
+          "type": "blank",
+          "prompt": "Quelle belle chanson tu as _____ (choisir) !",
+          "en": "What a lovely song you chose!",
+          "answer": "choisie",
+          "explanation": "Quelle belle chanson is the direct object, placed before the verb."
+        }
+      ]
+    }
+  ]
+}
