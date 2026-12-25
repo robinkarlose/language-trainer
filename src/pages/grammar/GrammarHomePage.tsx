@@ -5,13 +5,14 @@ import PageHeader from '../../components/PageHeader.tsx'
 import { buttonPrimary, interactiveSurface } from '../../components/ui.ts'
 import type { Recipe, TenseInfo } from '../../lib/grammar/types.ts'
 import { useGrammar } from '../../lib/grammar/useGrammar.ts'
-import { useLanguage } from '../../state/index.ts'
+import { useDueCount, useLanguage } from '../../state/index.ts'
 
 const recipeLine = (recipe: Recipe) => `${recipe.parts.join(' + ')} ${recipe.sign ?? '='} ${recipe.result}`
 
 export default function GrammarHomePage() {
   const pack = useGrammar()
   const language = useLanguage()
+  const due = useDueCount(undefined, 'conjugation')
   const others = pack.moods
     .map((mood) => ({ mood, tenses: pack.tenses.filter((tense) => tense.mood === mood.id && !tense.top4) }))
     .filter((entry) => entry.tenses.length > 0)
@@ -58,6 +59,7 @@ export default function GrammarHomePage() {
         </ul>
         <Link to="/grammar/practice" className={`${buttonPrimary} mt-5`}>
           Practise
+          {due > 0 && <span className="rounded-full bg-accent-fg/15 px-2 py-0.5 text-xs font-semibold tabular-nums">{due} due</span>}
         </Link>
       </div>
 

@@ -1,6 +1,9 @@
 /*
-  The ten grammar topics of GRAMMAR SPEC.md section 7, in order. Their lessons are JSON files in
-  data/fr/grammar/, merged into public/data/fr/grammar.json.
+  The grammar topics, in order. Their lessons are JSON files in data/fr/grammar/, merged into
+  public/data/fr/grammar.json.
+
+  The first ten are the topics of GRAMMAR SPEC.md section 7. The ten after them were added on the
+  learner's request, to take a strong B2 to C1 (subjunctive in depth, concession, emphasis, register...).
 */
 import type { TopicOutline } from '../../../lib/grammar/types.ts'
 
@@ -15,4 +18,15 @@ export const TOPIC_OUTLINE: readonly TopicOutline[] = [
   { slug: 'reflexive-verbs', title: 'Reflexive verbs' },
   { slug: 'passive-faire', title: 'Passive, on and faire' },
   { slug: 'reported-speech', title: 'Reported speech' },
+  // Toward C1
+  { slug: 'subjunctive', title: 'The subjunctive in depth' },
+  { slug: 'time-condition', title: 'Time and condition' },
+  { slug: 'concession', title: 'Concession and contrast' },
+  { slug: 'emphasis', title: 'Emphasis and word order' },
+  { slug: 'participles', title: 'Participles and the gérondif' },
+  { slug: 'relatives-advanced', title: 'Relative pronouns: the hard cases' },
+  { slug: 'register', title: 'Formal and everyday French' },
+  { slug: 'verb-constructions', title: 'Verbs with tricky constructions' },
+  { slug: 'adjective-noun-prepositions', title: 'Prepositions after adjectives and nouns' },
+  { slug: 'verb-phrases', title: 'About to, just done, start and stop' },
 ]

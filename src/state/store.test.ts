@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
-import { createMemoryBackend, createStorage } from '../lib/storage.ts'
+import { isConjugationId, languageOfItem } from '../languages/codes.ts'
+import { DEFAULT_SETTINGS, countDueItems, createMemoryBackend, createStorage, selectDueItems, selectStats, selectTrickyItems } from '../lib/storage.ts'
 import { createStore } from './store.ts'
 
 function makeStore(today = { value: '2025-03-10' }) {
@@ -73,5 +74,76 @@ describe('store', () => {
     const result = other.importProgress('garbage')
     expect(result.ok).toBe(false)
     expect(other.getSnapshot()).toBe(before)
+  })
+})
+
+/* Conjugations beside words (GRAMMAR SPEC.md 8.4 and 9.4). */
+describe('store: conjugations', () => {
+  const conj = (verb: string) => `fr:conj:${verb}:present`
+  const verbs = ['a', 'b', 'c', 'd']
+
+  /** 3 words and 4 conjugations, all due on the 11th. */
+  function dueBoth() {
+    const made = makeStore()
+    for (const id of ['fr:w1', 'fr:w2', 'fr:w3']) made.store.gradeQuizAnswer(id, true)
+    for (const verb of verbs) made.store.gradeConjugationAnswer(conj(verb), true)
+    made.today.value = '2025-03-11'
+    return made
+  }
+
+  it('tells the ids apart', () => {
+    expect(isConjugationId('fr:conj:recevoir:passe-compose')).toBe(true)
+    expect(isConjugationId('fr:conjuguer-v')).toBe(false)
+    expect(languageOfItem('fr:conj:recevoir:passe-compose')).toBe('fr')
+  })
+
+  it('filters by kind before the cap, so conjugations never take a word’s place', () => {
+    const { store, today } = dueBoth()
+    store.updateSettings({ reviewCap: 3, conjugationReviewCap: 2 })
+    const data = store.getSnapshot()
+    expect(selectDueItems(data, today.value, { language: 'fr' })).toEqual(['fr:w1', 'fr:w2', 'fr:w3'])
+    expect(selectDueItems(data, today.value, { language: 'fr', kind: 'conjugation' })).toEqual([conj('a'), conj('b')])
+    expect(countDueItems(data, today.value, { language: 'fr' })).toBe(3)
+    expect(countDueItems(data, today.value, { language: 'fr', kind: 'conjugation' })).toBe(4)
+  })
+
+  it('keeps tricky items and the word numbers to words', () => {
+    const { store, today } = dueBoth()
+    for (let day = 0; day < 2; day++) {
+      today.value = day === 0 ? '2025-03-11' : '2025-03-20'
+      store.gradeItem('fr:w1', 'easy')
+      store.gradeItem(conj('a'), 'easy')
+    }
+    today.value = '2025-04-30'
+    store.gradeItem('fr:w1', 'again')
+    store.gradeItem(conj('a'), 'again')
+    const data = store.getSnapshot()
+    expect(data.progress[conj('a')]?.lapses).toBeGreaterThan(0)
+    expect(selectTrickyItems(data, { limit: 1 })).toEqual(['fr:w1'])
+    const stats = selectStats(data, today.value, 'fr')
+    expect(stats.wordsLearned).toBe(3)
+    expect(stats.mastered).toBe(0)
+    // Conjugations count for today's reviews and the streak, not for new words.
+    expect(stats.reviewsToday).toBe(2)
+    expect(stats.streak).toBe(1)
+    expect(stats.newWordsToday).toBe(0)
+  })
+
+  it('schedules a right answer on a new conjugation, and leaves a started one that is not due', () => {
+    const { store } = makeStore()
+    store.gradeConjugationAnswer(conj('a'), true)
+    expect(store.getSnapshot().progress[conj('a')]?.interval).toBe(1)
+    const before = store.getSnapshot()
+    store.gradeConjugationAnswer(conj('a'), true) // due tomorrow
+    expect(store.getSnapshot()).toBe(before)
+  })
+
+  it('gives older saves and backups the default conjugation cap', () => {
+    const { store } = makeStore()
+    const old = JSON.parse(store.exportProgress()) as { settings: Record<string, unknown> }
+    delete old.settings.conjugationReviewCap
+    expect(store.importProgress(JSON.stringify(old)).ok).toBe(true)
+    expect(store.getSnapshot().settings.conjugationReviewCap).toBe(DEFAULT_SETTINGS.conjugationReviewCap)
+    expect(DEFAULT_SETTINGS.conjugationReviewCap).toBe(15)
   })
 })

@@ -1,11 +1,15 @@
 /*
   The end of a quiz (spec section 5, step 4): the first-try score and the words that were missed,
-  each of which opens to be studied again. The caller passes the buttons (Next 10, Back...).
+  each of which opens to be studied again, then the missed conjugations. The caller passes the
+  buttons (Next 10, Back...).
 */
 import { useState, type ReactNode } from 'react'
+import { Link } from 'react-router'
+import type { MissedConjugation } from '../../lib/grammar/types.ts'
 import { firstTryScore, missedWordIds, type QuizSession } from '../../lib/quiz/session.ts'
 import type { Word } from '../../lib/types.ts'
 import { spokenText } from '../../lib/words.ts'
+import { useLanguage } from '../../state/index.ts'
 import SpeakButton from '../SpeakButton.tsx'
 import { surface } from '../ui.ts'
 import WordDetails from '../WordDetails.tsx'
@@ -14,6 +18,8 @@ import WordName from '../WordName.tsx'
 type QuizResultsProps = {
   session: QuizSession
   wordsById: ReadonlyMap<string, Word>
+  /** The quiz's conjugations by item id, to list the missed ones. */
+  conjugations?: ReadonlyMap<string, MissedConjugation>
   children: ReactNode
 }
 
@@ -24,11 +30,17 @@ function verdict(share: number): string {
   return 'These will come back soon, so you can try again.'
 }
 
-export default function QuizResults({ session, wordsById, children }: QuizResultsProps) {
+export default function QuizResults({ session, wordsById, conjugations, children }: QuizResultsProps) {
+  const language = useLanguage()
   const [openId, setOpenId] = useState<string | null>(null)
   const score = firstTryScore(session)
   const total = session.total
-  const missed = missedWordIds(session).flatMap((id) => wordsById.get(id) ?? [])
+  const missedIds = missedWordIds(session)
+  const missed = missedIds.flatMap((id) => wordsById.get(id) ?? [])
+  const missedForms = missedIds.flatMap((id) => {
+    const entry = conjugations?.get(id)
+    return entry ? [{ id, ...entry }] : []
+  })
 
   return (
     <div className="mx-auto max-w-2xl space-y-8">
@@ -70,6 +82,29 @@ export default function QuizResults({ session, wordsById, children }: QuizResult
                 </li>
               )
             })}
+          </ul>
+        </section>
+      )}
+
+      {missedForms.length > 0 && (
+        <section aria-labelledby="missed-conjugations-heading">
+          <h2 id="missed-conjugations-heading" className="text-sm font-semibold tracking-widest text-fg-muted uppercase">
+            Conjugations to look at again ({missedForms.length})
+          </h2>
+          <ul className="mt-3 divide-y divide-line/70 overflow-hidden rounded-2xl border border-line bg-panel/70">
+            {missedForms.map((entry) => (
+              <li key={entry.id} className="flex items-center gap-1 pr-1 pl-4">
+                <Link to={entry.to} className="min-w-0 flex-1 py-3">
+                  <span lang={language.code} className="block text-lg text-fg">
+                    {entry.form}
+                  </span>
+                  <span lang={language.code} className="block text-sm text-fg-muted">
+                    {entry.verb} · {entry.tense}
+                  </span>
+                </Link>
+                <SpeakButton text={entry.form} />
+              </li>
+            ))}
           </ul>
         </section>
       )}

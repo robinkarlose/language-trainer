@@ -57,6 +57,7 @@ describe('settings', () => {
       audioAutoplay: true,
       dailyNewGoal: 10,
       reviewCap: 50,
+      conjugationReviewCap: 15,
       backgroundOpacity: 10,
       backgroundsEnabled: true,
       flashcardDirection: 'word-first',

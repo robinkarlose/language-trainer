@@ -2,7 +2,7 @@
   Drives the running app in headless Chrome through the DevTools protocol (no extra packages):
   every screen must render without console errors, and a study round must work end to end
   (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these",
-  a review and the settings page.
+  a review and the settings page, and a conjugation practice quiz.
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
@@ -218,7 +218,9 @@ async function finishQuiz(page, { wrongFirst = true } = {}) {
       const wrong = wrongFirst && answered === 0
       const options = await page.eval(`[...document.querySelectorAll('ul button')].map((b) => b.innerText.replace(/^\\d\\s*/, '').trim())`)
       const pick = wrong ? options.find((option) => option !== state.answer) : state.answer
-      await page.click(pick, 'ul button')
+      // By position: "ai reçu" is also part of "aurai reçu".
+      await page.eval(`document.querySelectorAll('ul button')[${options.indexOf(pick)}].click()`)
+      await sleep(120)
       answered++
     }
     await sleep(60)
@@ -251,7 +253,7 @@ async function main() {
     const routes = ['', 'general', 'general/2', 'levels', 'levels/a1', 'study', 'quiz', 'review', 'review?tricky=1', 'settings', 'credits', 'general/99', 'nope',
       'grammar', 'grammar/tenses/present', 'grammar/tenses/gerondif', 'grammar/groups/1', 'grammar/groups/2', 'grammar/groups/3',
       'grammar/verbs', 'grammar/verbs/recevoir', 'grammar/verbs/s-asseoir', 'grammar/guides/etre-ou-avoir', 'grammar/guides/phrases-avec-si',
-      'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice?tense=present', 'grammar/nope']
+      'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice', 'grammar/practice?tense=present', 'grammar/nope']
     await check('every route renders a heading', async () => {
       for (const route of routes) {
         await page.goto(route)
@@ -400,6 +402,40 @@ async function main() {
       expect(/You got \d of 8/.test(await page.text()), 'the score')
     })
 
+    await check('finish one practice quiz', async () => {
+      await page.goto('grammar/practice')
+      await waitForHeading(page, 'Conjugation practice')
+      await page.shot('practice-choices')
+      await page.click('Start')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 15')`, 'the quiz')
+      await page.shot('practice-question')
+      const answered = await finishQuiz(page)
+      expect(answered >= 15, `only ${answered} answers`)
+      expect(/conjugations to look at again \(1\)/i.test(await page.text()), 'the missed conjugation')
+      await page.shot('practice-results')
+      const saved = await page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).filter((id) => id.startsWith('fr:conj:')).length`)
+      expect(saved === 10, `${saved} conjugations scheduled, not 10`)
+    })
+
+    await check('daily review asks due conjugations', async () => {
+      await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        for (const [id, item] of Object.entries(data.progress)) {
+          if (id.startsWith('fr:conj:')) Object.assign(item, { due: '2020-01-01', lastReviewed: '2019-12-31' })
+        }
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+      })()`)
+      await page.send('Page.reload')
+      await sleep(500)
+      await page.goto('review')
+      await waitForHeading(page, 'Daily review')
+      const summary = await page.text()
+      expect(summary.includes('10 conjugations are due'), `the count of due conjugations: ${summary.slice(0, 300)}`)
+      await page.click('Start the review')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the review')
+      await finishQuiz(page, { wrongFirst: false })
+    })
+
     await check('grammar on a phone: no sideways scrolling', async () => {
       await page.viewport(390, 844, true)
       const pages = [
@@ -408,12 +444,13 @@ async function main() {
         ['grammar/verbs', 'Top 50 irregular verbs'],
         ['grammar/verbs/s-asseoir', "s'asseoir"],
         ['grammar/groups/1', 'Group 1: infinitive in -er'],
+        ['grammar/practice?tenses=present,subjonctif-plus-que-parfait', 'Conjugation practice'],
       ]
       for (const [route, heading] of pages) {
         await page.goto(route)
         await waitForHeading(page, heading)
         await expectNoSideScroll(page, 390, `#/${route}`)
-        await page.shot(`phone-${route.replaceAll('/', '-')}`)
+        await page.shot(`phone-${route.replace(/\?.*/, '').replaceAll('/', '-')}`)
       }
       await openMenu(page)
       await expectNoSideScroll(page, 390, 'the menu')

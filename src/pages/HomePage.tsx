@@ -11,7 +11,10 @@ export default function HomePage() {
   useDocumentTitle()
   const language = useLanguage()
   const stats = useStats()
-  const due = useDueCount()
+  const dueWords = useDueCount()
+  const dueConjugations = useDueCount(undefined, 'conjugation')
+  // A language without grammar has no conjugations to review.
+  const due = dueWords + (language.loadGrammar ? dueConjugations : 0)
   const trickyCount = useTrickyItems().length
   const wordCount = language.wordCount.toLocaleString('en')
   const sectionCount = rankSections(language.wordCount).length

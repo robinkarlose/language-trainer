@@ -28,6 +28,19 @@ export function itemId(language: LanguageCode, localId: string): string {
   return `${language}:${localId}`
 }
 
+/*
+  A conjugation item is one verb in one tense: "fr:conj:recevoir:passe-compose".
+  Every other id is a word.
+*/
+
+export function conjugationId(language: LanguageCode, verbId: string, tense: string): string {
+  return itemId(language, `conj:${verbId}:${tense}`)
+}
+
+export function isConjugationId(id: string): boolean {
+  return languageOfItem(id) !== undefined && id.slice(id.indexOf(':') + 1).startsWith('conj:')
+}
+
 /** The language an item id belongs to: "fr" for "fr:prendre-v". Undefined if it has no known code. */
 export function languageOfItem(id: string): LanguageCode | undefined {
   const colon = id.indexOf(':')

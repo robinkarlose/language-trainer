@@ -77,6 +77,16 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
       return grade(id, gradeForQuizAnswer(correct))
     },
 
+    /**
+     * A conjugation answer. A new conjugation is scheduled by either answer (it is never
+     * due, so the practice rule would otherwise drop a right one); a started one that is
+     * not due yet is practice.
+     */
+    gradeConjugationAnswer(id: string, correct: boolean): GradeResult {
+      const isNew = (data.progress[id]?.status ?? 'new') === 'new'
+      return this.gradeQuizAnswer(id, correct, !isNew)
+    },
+
     /** "I already know these": they skip learning and are never due. */
     markKnown(ids: readonly string[]) {
       const progress = { ...data.progress }
@@ -134,6 +144,7 @@ export const store: Store = createStore(createStorage(getDefaultBackend()))
 /* Actions bound to the app's store, so screens can simply import and call them. */
 export const gradeItem = store.gradeItem
 export const gradeQuizAnswer = store.gradeQuizAnswer
+export const gradeConjugationAnswer = (id: string, correct: boolean) => store.gradeConjugationAnswer(id, correct)
 export const markKnown = store.markKnown
 export const unmarkKnown = store.unmarkKnown
 export const updateSettings = store.updateSettings

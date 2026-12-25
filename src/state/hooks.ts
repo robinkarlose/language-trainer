@@ -19,7 +19,7 @@ import {
   selectStats,
   selectTrickyItems,
 } from '../lib/storage.ts'
-import type { AppData, Settings, Stats, StatusCounts } from '../lib/storage.ts'
+import type { AppData, ItemKind, Settings, Stats, StatusCounts } from '../lib/storage.ts'
 import { loadWordList, type WordList } from '../lib/wordList.ts'
 import { store } from './store.ts'
 
@@ -63,18 +63,21 @@ export function useStats(): Stats {
   return useMemo(() => selectStats(data, today, data.settings.language), [data, today])
 }
 
-/** How many items of the current language are due today. Pass the ids of one section to count only that section. */
-export function useDueCount(ids?: readonly string[]): number {
+/**
+ * How many words (or conjugations) of the current language are due today. Pass the ids of
+ * one section to count only that section.
+ */
+export function useDueCount(ids?: readonly string[], kind: ItemKind = 'word'): number {
   const data = useAppData()
   const today = store.getToday()
-  return useMemo(() => countDueItems(data, today, { ids, language: data.settings.language }), [data, today, ids])
+  return useMemo(() => countDueItems(data, today, { ids, kind, language: data.settings.language }), [data, today, ids, kind])
 }
 
-/** Ids due today in the current language, oldest first, capped by the review cap. Pass ids to limit to one section. */
-export function useDueItems(ids?: readonly string[]): string[] {
+/** Ids due today in the current language, oldest first, capped by that kind's review cap. Pass ids to limit to one section. */
+export function useDueItems(ids?: readonly string[], kind: ItemKind = 'word'): string[] {
   const data = useAppData()
   const today = store.getToday()
-  return useMemo(() => selectDueItems(data, today, { ids, language: data.settings.language }), [data, today, ids])
+  return useMemo(() => selectDueItems(data, today, { ids, kind, language: data.settings.language }), [data, today, ids, kind])
 }
 
 /** Ids of the current language's items forgotten most often, most lapses first. */

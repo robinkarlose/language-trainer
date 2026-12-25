@@ -48,6 +48,16 @@ export default function SettingsPage() {
             max={500}
             onChange={(reviewCap) => updateSettings({ reviewCap })}
           />
+          {language.loadGrammar && (
+            <NumberSetting
+              label="Conjugation reviews per day"
+              description="Asked after the words. 0 leaves them out."
+              value={settings.conjugationReviewCap}
+              min={0}
+              max={500}
+              onChange={(conjugationReviewCap) => updateSettings({ conjugationReviewCap })}
+            />
+          )}
           <fieldset>
             <legend className="text-fg">Flashcards show first</legend>
             <div className="mt-2 flex flex-wrap gap-2">
@@ -241,7 +251,7 @@ function Backup() {
     const result = importProgress(await file.text())
     setMessage(
       result.ok
-        ? { ok: true, text: `Progress restored: ${result.itemCount} words.` }
+        ? { ok: true, text: `Progress restored: ${result.itemCount} items.` }
         : { ok: false, text: result.error },
     )
     if (fileInput.current) fileInput.current.value = ''

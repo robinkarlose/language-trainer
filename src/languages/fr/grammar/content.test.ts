@@ -83,9 +83,11 @@ describe('guides, groups and topics', () => {
     }
   })
 
-  it('lists the 10 topics', () => {
-    expect(TOPIC_OUTLINE).toHaveLength(10)
-    expect(new Set(TOPIC_OUTLINE.map((topic) => topic.slug)).size).toBe(10)
+  it('lists the 10 topics of the spec, then 10 more toward C1', () => {
+    expect(TOPIC_OUTLINE).toHaveLength(20)
+    expect(new Set(TOPIC_OUTLINE.map((topic) => topic.slug)).size).toBe(20)
+    expect(TOPIC_OUTLINE[0]?.slug).toBe('prepositions')
+    expect(TOPIC_OUTLINE[9]?.slug).toBe('reported-speech')
   })
 
   it('has balanced marks everywhere', () => {

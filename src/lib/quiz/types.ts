@@ -31,7 +31,10 @@ export type Question = {
   id: string
   /** Question type name, e.g. "cloze". */
   type: string
-  /** The word this question practises (its schedule is updated from the answer). */
+  /**
+   * The item this question practises (its schedule is updated from the answer): a word id,
+   * or a conjugation id such as "fr:conj:recevoir:passe-compose".
+   */
   wordId: string
   prompt: QuestionPrompt
   /** "choice": tap one of `options`. "text": type the answer. */

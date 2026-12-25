@@ -7,7 +7,53 @@
   verb form in an example) and *italic* (words quoted in the explanation, e.g. *avoir*).
 */
 
+import type { Rng } from '../quiz/random.ts'
+import type { Question } from '../quiz/types.ts'
+
 export type RichText = string
+
+/** A conjugation item: one verb in one tense. */
+export type ConjugationItem = { verbId: string; tense: string }
+
+/** A choice of verbs on the practice page. */
+export type PracticeVerbSet = { id: string; label: string; verbIds: readonly string[] }
+
+/** A conjugation as the results screen lists it when it was missed. */
+export type MissedConjugation = {
+  /** The verb and the tense, as written */
+  verb: string
+  tense: string
+  /** The right form, with its pronoun: "nous avons reçu" (for "which tense" questions, the form asked about) */
+  form: string
+  /** The verb page */
+  to: string
+}
+
+/** 'choice': pick the form; 'type': type it; 'tense': name the tense of a form. */
+export type PracticeKind = 'choice' | 'type' | 'tense'
+
+export type PracticeQuestion = {
+  question: Question
+  missed: MissedConjugation
+}
+
+/** What the practice and review screens need from a language's conjugations. */
+export type PracticeInfo = {
+  /** The tenses selected to begin with */
+  defaultTenses: readonly string[]
+  /** Top 50 first (the default), then the groups */
+  verbSets: readonly PracticeVerbSet[]
+  /** The id a verb in a tense is scheduled under */
+  itemId(verbId: string, tense: string): string
+  /** Undefined for a word id, or a verb or tense this language does not have */
+  parseItem(id: string): ConjugationItem | undefined
+  /** False for tenses that are only recognised: they are asked as 'tense' questions and never scheduled */
+  isScheduled(tense: string): boolean
+  /** Does the verb have any form in this tense? */
+  exists(item: ConjugationItem): boolean
+  /** A question about the item, the person picked at random. Undefined when there is no form. */
+  question(item: ConjugationItem, kind: PracticeKind, rng: Rng): PracticeQuestion | undefined
+}
 
 /** Everyday: learn to say it. Formal: mostly written. Literary: learn to recognise it. */
 export type TenseTag = 'everyday' | 'formal' | 'literary'
@@ -195,6 +241,8 @@ export type TopicOutline = {
 }
 
 export type GrammarPack = {
+  /** Conjugation practice */
+  practice: PracticeInfo
   /** All tense pages in menu order: the top 4, the other 17 by mood, then the four constructions */
   tenses: readonly TenseInfo[]
   /** The moods in menu order, "construction" last */

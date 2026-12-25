@@ -7,6 +7,7 @@ import type { ConjugationRow, ConjugationTable, GrammarPack } from '../../../lib
 import { conjugate, isIrregular, isTenseSlug, withPronoun, type Person, type TenseSlug } from './conjugate.ts'
 import { GROUPS } from './groups.ts'
 import { GUIDES } from './guides.ts'
+import { practice } from './practice.ts'
 import { COUNT_NOTE, MOODS, TENSES } from './tenses.ts'
 import { TOPIC_OUTLINE } from './topics.ts'
 import { MORE_VERBS, TOP_50, VERBS, findVerb, type VerbData } from './verbs.ts'
@@ -113,4 +114,5 @@ export const frenchGrammar: GrammarPack = {
   guides: GUIDES,
   topicOutline: TOPIC_OUTLINE,
   loadTopics: () => fetchTopics('fr'),
+  practice,
 }
