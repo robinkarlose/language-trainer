@@ -91,15 +91,15 @@
         },
         {
           "type": "choice",
-          "prompt": "Vous voulez encore _____ riz ?",
-          "en": "Would you like some more rice?",
+          "prompt": "Dans ce plat, il y a _____ riz, du poulet et des poivrons.",
+          "en": "This dish has rice, chicken and peppers in it.",
           "options": [
             "du",
             "le",
             "un"
           ],
           "answer": "du",
-          "explanation": "More of an unmeasured amount: du."
+          "explanation": "An unmeasured amount of rice: du."
         },
         {
           "type": "choice",

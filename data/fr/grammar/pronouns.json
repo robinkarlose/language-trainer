@@ -567,7 +567,10 @@
           "prompt": "C'est l'année _____ nous avons déménagé.",
           "en": "That's the year we moved.",
           "answer": "où",
-          "explanation": "Time expressions use où, where English says \"when\"."
+          "explanation": "Time expressions use où, where English says \"when\".",
+          "accept": [
+            "pendant laquelle"
+          ]
         },
         {
           "type": "blank",
@@ -998,7 +1001,7 @@
           "options": [
             "les tiens",
             "tes",
-            "le tien",
+            "les tes",
             "tiens"
           ],
           "answer": "les tiens",
@@ -1019,7 +1022,7 @@
             "le sien",
             "la leur",
             "son",
-            "le tien"
+            "le son"
           ],
           "answer": "le sien",
           "explanation": "The form follows the ticket (le billet), not Emma."

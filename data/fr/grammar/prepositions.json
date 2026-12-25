@@ -468,8 +468,8 @@
         },
         {
           "type": "blank",
-          "prompt": "Ça va beaucoup mieux _____ la semaine dernière.",
-          "en": "Things have been much better since last week.",
+          "prompt": "Il pleut sans arrêt _____ la semaine dernière.",
+          "en": "It has been raining non-stop since last week.",
           "answer": "depuis",
           "explanation": "Since a point in the past, and still true: depuis with the présent."
         }
