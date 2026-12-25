@@ -10,7 +10,7 @@
   Every language's progress lives in the same object: item ids start with the language
   code ("fr:prendre-v"), and the selectors take a `language` to look at one language only.
 */
-import { DEFAULT_LANGUAGE, isConjugationId, isLanguageCode, languageOfItem } from '../languages/codes.ts'
+import { DEFAULT_LANGUAGE, isConjugationId, isGrammarItemId, isLanguageCode, languageOfItem } from '../languages/codes.ts'
 import type { LanguageCode } from '../languages/codes.ts'
 import { addDays, isDateString } from './date.ts'
 import type { DateString } from './date.ts'
@@ -37,6 +37,8 @@ export type Settings = {
   reviewCap: number
   /** Most conjugations in one Daily Review, on top of the words. 0 leaves them out. */
   conjugationReviewCap: number
+  /** Most lesson questions and drill sentences in one Daily Review. 0 leaves them out. */
+  grammarReviewCap: number
   /** Background photo opacity in percent, 0 to 30. */
   backgroundOpacity: number
   backgroundsEnabled: boolean
@@ -49,6 +51,7 @@ export const DEFAULT_SETTINGS: Settings = {
   dailyNewGoal: 10,
   reviewCap: 50,
   conjugationReviewCap: 15,
+  grammarReviewCap: 10,
   backgroundOpacity: 10,
   backgroundsEnabled: true,
   flashcardDirection: 'word-first',
@@ -182,6 +185,7 @@ export function sanitizeSettings(value: unknown): Settings {
     dailyNewGoal: clampInt(input.dailyNewGoal, 0, 200, d.dailyNewGoal),
     reviewCap: clampInt(input.reviewCap, 1, 500, d.reviewCap),
     conjugationReviewCap: clampInt(input.conjugationReviewCap, 0, 500, d.conjugationReviewCap),
+    grammarReviewCap: clampInt(input.grammarReviewCap, 0, 500, d.grammarReviewCap),
     backgroundOpacity: clampInt(input.backgroundOpacity, 0, 30, d.backgroundOpacity),
     backgroundsEnabled:
       typeof input.backgroundsEnabled === 'boolean' ? input.backgroundsEnabled : d.backgroundsEnabled,
@@ -267,12 +271,15 @@ function savedEntries(data: AppData, language?: LanguageCode): [string, ItemProg
   return language === undefined ? entries : entries.filter(([id]) => languageOfItem(id) === language)
 }
 
-/** Words and conjugations are reviewed, capped and counted apart. */
-export type ItemKind = 'word' | 'conjugation'
+/** Words, conjugations and grammar items are reviewed, capped and counted apart. */
+export type ItemKind = 'word' | 'conjugation' | 'grammar'
 
 export function kindOfItem(id: string): ItemKind {
-  return isConjugationId(id) ? 'conjugation' : 'word'
+  if (isConjugationId(id)) return 'conjugation'
+  return isGrammarItemId(id) ? 'grammar' : 'word'
 }
+
+const CAP_SETTING = { word: 'reviewCap', conjugation: 'conjugationReviewCap', grammar: 'grammarReviewCap' } as const
 
 export type DueOptions = {
   /** Which kind of item (default words). */
@@ -285,11 +292,11 @@ export type DueOptions = {
 
 /**
  * Items of one kind due on `today`, oldest due date first (ties by id). Capped at `cap`
- * (default: that kind's review cap), after the other kind is left out.
+ * (default: that kind's review cap), after the other kinds are left out.
  */
 export function selectDueItems(data: AppData, today: DateString, options: DueOptions & { cap?: number } = {}): string[] {
   const kind = options.kind ?? 'word'
-  const cap = options.cap ?? (kind === 'word' ? data.settings.reviewCap : data.settings.conjugationReviewCap)
+  const cap = options.cap ?? data.settings[CAP_SETTING[kind]]
   const candidates = options.ids ?? savedEntries(data, options.language).map(([id]) => id)
   const due: { id: string; due: DateString }[] = []
   for (const id of candidates) {
@@ -310,7 +317,7 @@ export function countDueItems(data: AppData, today: DateString, options: DueOpti
 export function selectTrickyItems(data: AppData, options: { limit?: number; language?: LanguageCode } = {}): string[] {
   const { limit = 20, language } = options
   return savedEntries(data, language)
-    .filter(([id, p]) => !isConjugationId(id) && p.lapses > 0 && p.status !== 'known')
+    .filter(([id, p]) => kindOfItem(id) === 'word' && p.lapses > 0 && p.status !== 'known')
     .sort(([idA, a], [idB, b]) => b.lapses - a.lapses || (idA < idB ? -1 : idA > idB ? 1 : 0))
     .slice(0, limit)
     .map(([id]) => id)
@@ -371,7 +378,7 @@ export function selectStats(data: AppData, today: DateString, language?: Languag
   let mastered = 0
   let known = 0
   for (const [id, progress] of savedEntries(data, language)) {
-    if (isConjugationId(id)) continue
+    if (kindOfItem(id) !== 'word') continue
     if (progress.status === 'known') known++
     else if (progress.status !== 'new') wordsLearned++
     if (progress.status === 'mastered') mastered++

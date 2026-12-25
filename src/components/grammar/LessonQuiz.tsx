@@ -1,24 +1,27 @@
 /*
   A lesson's quick practice (GRAMMAR SPEC.md 7.1): one question at a time, multiple choice or
-  a typed blank, an explanation after each, a score at the end. Not scheduled for review.
+  a typed blank, an explanation after each, a score at the end. Each answer is scheduled, so
+  the question comes back in the Daily Review.
 */
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { plainText, sameAnswer } from '../../lib/grammar/text.ts'
 import type { LessonQuestion } from '../../lib/grammar/types.ts'
 import { shuffle } from '../../lib/quiz/random.ts'
-import { useLanguage } from '../../state/index.ts'
+import { gradeGrammarAnswer, useLanguage } from '../../state/index.ts'
 import AccentBar from '../AccentBar.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../ui.ts'
 import RichText from './RichText.tsx'
 
 type LessonQuizProps = {
   questions: readonly LessonQuestion[]
+  /** The id a question is scheduled under */
+  itemId: (question: LessonQuestion) => string
   /** The lesson to offer after the last question */
   next?: { to: string; title: string }
 }
 
-export default function LessonQuiz({ questions, next }: LessonQuizProps) {
+export default function LessonQuiz({ questions, itemId, next }: LessonQuizProps) {
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState(0)
   const [round, setRound] = useState(0)
@@ -62,7 +65,10 @@ export default function LessonQuiz({ questions, next }: LessonQuizProps) {
         question={question}
         focus={index > 0 || round > 0}
         last={index === questions.length - 1}
-        onAnswer={(correct) => correct && setScore((value) => value + 1)}
+        onAnswer={(correct) => {
+          gradeGrammarAnswer(itemId(question), correct)
+          if (correct) setScore((value) => value + 1)
+        }}
         onContinue={() => setIndex(index + 1)}
       />
     </div>

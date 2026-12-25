@@ -2,15 +2,17 @@ import { Link, useParams } from 'react-router'
 import GrammarTableView from '../../components/grammar/GrammarTableView.tsx'
 import RichText from '../../components/grammar/RichText.tsx'
 import PageHeader from '../../components/PageHeader.tsx'
-import { buttonPrimary } from '../../components/ui.ts'
-import { useGrammar } from '../../lib/grammar/useGrammar.ts'
+import { buttonPrimary, buttonSecondary } from '../../components/ui.ts'
+import { useDrills, useGrammar } from '../../lib/grammar/useGrammar.ts'
 import NotFoundPage from '../NotFoundPage.tsx'
 
 export default function GuidePage() {
   const { slug } = useParams()
   const pack = useGrammar()
+  const { sets } = useDrills(pack)
   const guide = pack.guides.find((entry) => entry.slug === slug)
   if (!guide) return <NotFoundPage />
+  const drill = sets?.find((set) => set.guide === guide.slug)
 
   return (
     <article className="max-w-3xl space-y-6">
@@ -28,9 +30,16 @@ export default function GuidePage() {
           </ul>
         ),
       )}
-      <Link to={`/grammar/practice?tenses=${guide.tryTenses.join(',')}`} className={buttonPrimary}>
-        Try it
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link to={`/grammar/practice?tenses=${guide.tryTenses.join(',')}`} className={buttonPrimary}>
+          Try it
+        </Link>
+        {drill && (
+          <Link to={`/grammar/drills/${drill.slug}`} className={buttonSecondary}>
+            Practise in context
+          </Link>
+        )}
+      </div>
     </article>
   )
 }

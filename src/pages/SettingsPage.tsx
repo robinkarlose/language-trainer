@@ -58,6 +58,16 @@ export default function SettingsPage() {
               onChange={(conjugationReviewCap) => updateSettings({ conjugationReviewCap })}
             />
           )}
+          {language.loadGrammar && (
+            <NumberSetting
+              label="Grammar questions per review"
+              description="Lesson questions and tense-in-context sentences, asked last. 0 leaves them out."
+              value={settings.grammarReviewCap}
+              min={0}
+              max={500}
+              onChange={(grammarReviewCap) => updateSettings({ grammarReviewCap })}
+            />
+          )}
           <fieldset>
             <legend className="text-fg">Flashcards show first</legend>
             <div className="mt-2 flex flex-wrap gap-2">

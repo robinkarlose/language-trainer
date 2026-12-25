@@ -64,7 +64,7 @@ export function useStats(): Stats {
 }
 
 /**
- * How many words (or conjugations) of the current language are due today. Pass the ids of
+ * How many words (or conjugations, or grammar items) of the current language are due today. Pass the ids of
  * one section to count only that section.
  */
 export function useDueCount(ids?: readonly string[], kind: ItemKind = 'word'): number {
@@ -78,6 +78,13 @@ export function useDueItems(ids?: readonly string[], kind: ItemKind = 'word'): s
   const data = useAppData()
   const today = store.getToday()
   return useMemo(() => selectDueItems(data, today, { ids, kind, language: data.settings.language }), [data, today, ids, kind])
+}
+
+/** Every id of one kind due today in the current language, not capped. */
+export function useAllDueItems(kind: ItemKind): string[] {
+  const data = useAppData()
+  const today = store.getToday()
+  return useMemo(() => selectDueItems(data, today, { kind, language: data.settings.language, cap: Infinity }), [data, today, kind])
 }
 
 /** Ids of the current language's items forgotten most often, most lapses first. */

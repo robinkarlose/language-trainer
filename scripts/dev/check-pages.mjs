@@ -2,7 +2,8 @@
   Drives the running app in headless Chrome through the DevTools protocol (no extra packages):
   every screen must render without console errors, and a study round must work end to end
   (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these",
-  a review and the settings page, and a conjugation practice quiz.
+  a review and the settings page, a conjugation practice quiz, a "tense in context" session, and
+  lesson questions coming back in the review.
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
@@ -253,7 +254,8 @@ async function main() {
     const routes = ['', 'general', 'general/2', 'levels', 'levels/a1', 'study', 'quiz', 'review', 'review?tricky=1', 'settings', 'credits', 'general/99', 'nope',
       'grammar', 'grammar/tenses/present', 'grammar/tenses/gerondif', 'grammar/groups/1', 'grammar/groups/2', 'grammar/groups/3',
       'grammar/verbs', 'grammar/verbs/recevoir', 'grammar/verbs/s-asseoir', 'grammar/guides/etre-ou-avoir', 'grammar/guides/phrases-avec-si',
-      'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice', 'grammar/practice?tense=present', 'grammar/nope']
+      'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice', 'grammar/practice?tense=present', 'grammar/nope',
+      'grammar/drills', 'grammar/drills/passe-compose-imparfait', 'grammar/drills/mixed-c1']
     await check('every route renders a heading', async () => {
       for (const route of routes) {
         await page.goto(route)
@@ -400,6 +402,8 @@ async function main() {
         await page.click(question === 7 ? 'See your score' : 'Next question')
       }
       expect(/You got \d of 8/.test(await page.text()), 'the score')
+      const saved = await page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).filter((id) => id.startsWith('fr:lesson:')).length`)
+      expect(saved === 8, `${saved} lesson questions scheduled, not 8`)
     })
 
     await check('finish one practice quiz', async () => {
@@ -436,6 +440,45 @@ async function main() {
       await finishQuiz(page, { wrongFirst: false })
     })
 
+    await check('a "tense in context" session to the end', async () => {
+      await page.goto('grammar/guides/passe-compose-ou-imparfait')
+      await page.waitFor(`document.body.innerText.includes('Practise in context')`, 'the link on the guide')
+      await page.click('Practise in context')
+      await waitForHeading(page, 'Passé composé or imparfait?')
+      await page.waitFor(`document.body.innerText.includes('20 new')`, 'the set')
+      await page.click('Start', 'main button')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the session')
+      await page.shot('drill-question')
+      const answered = await finishQuiz(page)
+      expect(answered >= 10, `only ${answered} answers`)
+      expect(/grammar to look at again \(1\)/i.test(await page.text()), 'the missed sentence')
+      await page.shot('drill-results')
+      const saved = await page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).filter((id) => id.startsWith('fr:drill:')).length`)
+      expect(saved === 10, `${saved} sentences scheduled, not 10`)
+    })
+
+    await check('daily review counts and asks due lesson questions and sentences', async () => {
+      await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        for (const [id, item] of Object.entries(data.progress)) {
+          const grammar = id.startsWith('fr:lesson:') || id.startsWith('fr:drill:')
+          Object.assign(item, grammar ? { due: '2020-01-01', lastReviewed: '2019-12-31' } : item.due && { due: '2099-01-01' })
+        }
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+      })()`)
+      await page.send('Page.reload')
+      await sleep(500)
+      await page.goto('grammar')
+      await page.waitFor(`/Review grammar\\s*18 due/.test(document.body.innerText)`, 'the grammar items due on the Grammar home')
+      await page.goto('review')
+      await page.waitFor(`document.body.innerText.includes('10 grammar questions are due')`, 'the count of grammar questions')
+      expect((await page.text()).includes('8 grammar questions more wait'), 'the cap message')
+      await page.click('Start the review')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the review')
+      await page.shot('review-grammar')
+      await finishQuiz(page, { wrongFirst: false })
+    })
+
     await check('grammar on a phone: no sideways scrolling', async () => {
       await page.viewport(390, 844, true)
       const pages = [
@@ -445,6 +488,7 @@ async function main() {
         ['grammar/verbs/s-asseoir', "s'asseoir"],
         ['grammar/groups/1', 'Group 1: infinitive in -er'],
         ['grammar/practice?tenses=present,subjonctif-plus-que-parfait', 'Conjugation practice'],
+        ['grammar/drills', 'Tense in context'],
       ]
       for (const [route, heading] of pages) {
         await page.goto(route)

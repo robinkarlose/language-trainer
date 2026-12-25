@@ -7,6 +7,7 @@ import Section from '../../components/grammar/Section.tsx'
 import Loading from '../../components/Loading.tsx'
 import PageHeader from '../../components/PageHeader.tsx'
 import { buttonSecondary, surface } from '../../components/ui.ts'
+import { lessonItemId } from '../../languages/codes.ts'
 import { useGrammar, useTopics } from '../../lib/grammar/useGrammar.ts'
 import { useLanguage } from '../../state/index.ts'
 import NotFoundPage from '../NotFoundPage.tsx'
@@ -83,7 +84,11 @@ export default function LessonPage() {
       </Section>
 
       <Section title="Quick practice">
-        <LessonQuiz questions={lesson.questions} next={next} />
+        <LessonQuiz
+          questions={lesson.questions}
+          itemId={(question) => lessonItemId(language.code, topic.slug, lesson.slug, question.prompt)}
+          next={next}
+        />
       </Section>
 
       {next && (

@@ -13,8 +13,9 @@ export default function HomePage() {
   const stats = useStats()
   const dueWords = useDueCount()
   const dueConjugations = useDueCount(undefined, 'conjugation')
-  // A language without grammar has no conjugations to review.
-  const due = dueWords + (language.loadGrammar ? dueConjugations : 0)
+  const dueGrammar = useDueCount(undefined, 'grammar')
+  // A language without grammar has no conjugations or grammar questions to review.
+  const due = dueWords + (language.loadGrammar ? dueConjugations + dueGrammar : 0)
   const trickyCount = useTrickyItems().length
   const wordCount = language.wordCount.toLocaleString('en')
   const sectionCount = rankSections(language.wordCount).length

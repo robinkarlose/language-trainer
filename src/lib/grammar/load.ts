@@ -3,7 +3,7 @@
   Each is fetched once and kept.
 */
 import type { LanguagePack } from '../../languages/index.ts'
-import type { GrammarPack, GrammarTopic } from './types.ts'
+import type { DrillSet, GrammarPack, GrammarTopic } from './types.ts'
 
 const packs = new Map<string, Promise<GrammarPack>>()
 
@@ -21,12 +21,17 @@ export function loadGrammarPack(language: LanguagePack & Required<Pick<LanguageP
 }
 
 /** public/data/<code>/grammar.json. No file yet (a 404) means no topics are written. */
-export async function fetchTopics(code: string): Promise<GrammarTopic[]> {
-  const response = await fetch(`${import.meta.env.BASE_URL}data/${code}/grammar.json`)
+export const fetchTopics = (code: string) => fetchList<GrammarTopic>(`${code}/grammar.json`, 'topics')
+
+/** public/data/<code>/drills.json, in the same way. */
+export const fetchDrills = (code: string) => fetchList<DrillSet>(`${code}/drills.json`, 'sets')
+
+async function fetchList<T>(path: string, key: string): Promise<T[]> {
+  const response = await fetch(`${import.meta.env.BASE_URL}data/${path}`)
   if (response.status === 404) return []
   if (!response.ok) throw new Error(`Could not load the grammar lessons (${response.status} ${response.statusText}).`)
   // The dev server answers a missing file with the app's HTML page instead of a 404.
   if (response.headers.get('content-type')?.includes('text/html')) return []
-  const data = (await response.json()) as GrammarTopic[] | { topics: GrammarTopic[] }
-  return Array.isArray(data) ? data : data.topics
+  const data = (await response.json()) as T[] | Record<string, T[]>
+  return Array.isArray(data) ? data : data[key]
 }

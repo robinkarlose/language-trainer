@@ -144,8 +144,16 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
             {item('/grammar/verbs', 'Top 50 irregular verbs')}
           </Group>
           <Group title="When to use what">{pack.guides.map((guide) => item(`/grammar/guides/${guide.slug}`, guide.title))}</Group>
-          <Group title="Grammar topics">
-            {pack.topicOutline.map((outline) => {
+          <Group title="Tense in context">
+            {item('/grammar/drills', 'All sets')}
+            {pack.drillOutline.map((set) => item(`/grammar/drills/${set.slug}`, set.title))}
+          </Group>
+          {[
+            { title: 'Grammar topics', outlines: pack.topicOutline.filter((outline) => !outline.level) },
+            { title: 'Toward C1', outlines: pack.topicOutline.filter((outline) => outline.level === 'c1') },
+          ].map(({ title, outlines }) => (
+          <Group key={title} title={title}>
+            {outlines.map((outline) => {
               const lessons = topics?.find((topic) => topic.slug === outline.slug)?.lessons ?? []
               const base = `/grammar/topics/${outline.slug}`
               if (lessons.length === 0) return item(base, outline.title)
@@ -164,6 +172,7 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
               )
             })}
           </Group>
+          ))}
           <Group title="Practice">{item('/grammar/practice', 'Conjugation practice')}</Group>
         </nav>
       </div>

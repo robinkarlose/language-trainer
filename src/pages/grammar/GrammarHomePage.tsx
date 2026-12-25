@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import Section from '../../components/grammar/Section.tsx'
 import TagPill from '../../components/grammar/TagPill.tsx'
 import PageHeader from '../../components/PageHeader.tsx'
-import { buttonPrimary, interactiveSurface } from '../../components/ui.ts'
+import { buttonPrimary, buttonSecondary, interactiveSurface } from '../../components/ui.ts'
 import type { Recipe, TenseInfo } from '../../lib/grammar/types.ts'
 import { useGrammar } from '../../lib/grammar/useGrammar.ts'
 import { useDueCount, useLanguage } from '../../state/index.ts'
@@ -13,6 +13,7 @@ export default function GrammarHomePage() {
   const pack = useGrammar()
   const language = useLanguage()
   const due = useDueCount(undefined, 'conjugation')
+  const grammarDue = useDueCount(undefined, 'grammar')
   const others = pack.moods
     .map((mood) => ({ mood, tenses: pack.tenses.filter((tense) => tense.mood === mood.id && !tense.top4) }))
     .filter((entry) => entry.tenses.length > 0)
@@ -57,10 +58,18 @@ export default function GrammarHomePage() {
               </li>
             ))}
         </ul>
-        <Link to="/grammar/practice" className={`${buttonPrimary} mt-5`}>
-          Practise
-          {due > 0 && <span className="rounded-full bg-accent-fg/15 px-2 py-0.5 text-xs font-semibold tabular-nums">{due} due</span>}
-        </Link>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <Link to="/grammar/practice" className={buttonPrimary}>
+            Practise
+            {due > 0 && <span className="rounded-full bg-accent-fg/15 px-2 py-0.5 text-xs font-semibold tabular-nums">{due} due</span>}
+          </Link>
+          {grammarDue > 0 && (
+            <Link to="/review" className={buttonSecondary}>
+              Review grammar
+              <span className="text-sm text-fg-muted tabular-nums">{grammarDue} due</span>
+            </Link>
+          )}
+        </div>
       </div>
 
       {others.map(({ mood, tenses }) => (
@@ -82,9 +91,21 @@ export default function GrammarHomePage() {
         </ul>
       </Section>
 
+      <Section title="Tense in context">
+        <ul className="grid gap-3">
+          {card('/grammar/drills', 'Choose the tense', 'Whole sentences: decide which tense fits, then give the form.')}
+        </ul>
+      </Section>
+
       <Section title="Grammar topics">
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {pack.topicOutline.map((topic) => card(`/grammar/topics/${topic.slug}`, topic.title))}
+          {pack.topicOutline.filter((topic) => !topic.level).map((topic) => card(`/grammar/topics/${topic.slug}`, topic.title))}
+        </ul>
+      </Section>
+
+      <Section title="Toward C1">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {pack.topicOutline.filter((topic) => topic.level === 'c1').map((topic) => card(`/grammar/topics/${topic.slug}`, topic.title))}
         </ul>
       </Section>
 

@@ -7,7 +7,7 @@
 */
 import type { TopicOutline } from '../../../lib/grammar/types.ts'
 
-export const TOPIC_OUTLINE: readonly TopicOutline[] = [
+const OUTLINE: readonly TopicOutline[] = [
   { slug: 'prepositions', title: 'Prepositions' },
   { slug: 'pronouns', title: 'Pronouns' },
   { slug: 'connectors', title: 'Connectors' },
@@ -30,3 +30,6 @@ export const TOPIC_OUTLINE: readonly TopicOutline[] = [
   { slug: 'adjective-noun-prepositions', title: 'Prepositions after adjectives and nouns' },
   { slug: 'verb-phrases', title: 'About to, just done, start and stop' },
 ]
+
+/** The topics after the tenth are the C1 ones. */
+export const TOPIC_OUTLINE: readonly TopicOutline[] = OUTLINE.map((topic, index) => (index < 10 ? topic : { ...topic, level: 'c1' }))

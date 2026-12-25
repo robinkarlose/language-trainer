@@ -22,6 +22,10 @@ export type QuestionPrompt = {
   hint?: string
   /** Text to read aloud with the language's voice (speechSynthesis). Missing when there is no audio. */
   speak?: string
+  /** True to set the text as a sentence even without a blank. */
+  sentence?: boolean
+  /** An English translation hidden until the learner asks for it. */
+  reveal?: string
   /** True when the audio is the question: hide the text and auto-play. */
   audioOnly?: boolean
 }
@@ -43,6 +47,14 @@ export type Question = {
   options: string[]
   /** The right answer as it should be shown to the learner. */
   answer: string
+  /** What to show after the answer. Without it, the prompt's sentence is shown filled in. */
+  feedback?: {
+    /** The full sentence, the answer in **bold** */
+    sentence?: string
+    translation?: string
+    /** Why this is the answer */
+    note?: string
+  }
   /** Checks what the learner chose or typed. For choices, pass the option text. */
   check(response: string): AnswerResult
 }

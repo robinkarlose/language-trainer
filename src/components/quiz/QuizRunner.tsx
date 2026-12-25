@@ -14,8 +14,10 @@ import type { Question } from '../../lib/quiz/types.ts'
 import { speak } from '../../lib/speech.ts'
 import type { Word } from '../../lib/types.ts'
 import { spokenText } from '../../lib/words.ts'
+import { plainText } from '../../lib/grammar/text.ts'
 import { useLanguage, useSettings } from '../../state/index.ts'
 import AccentBar from '../AccentBar.tsx'
+import RichText from '../grammar/RichText.tsx'
 import SpeakButton from '../SpeakButton.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../ui.ts'
 import WordName from '../WordName.tsx'
@@ -144,7 +146,7 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
 
   const promptIsEnglish = ENGLISH_PROMPTS.has(question.type)
   const promptText = prompt.text ?? ''
-  const isSentence = promptText.includes(BLANK)
+  const isSentence = prompt.sentence || promptText.includes(BLANK)
 
   return (
     <div className={`${surface} p-5 sm:p-8`}>
@@ -167,6 +169,12 @@ function QuestionCard({ question, word, retry, onVerdict, onContinue }: Question
           )}
           {prompt.translation && <p className="mt-2 text-fg-muted">{prompt.translation}</p>}
           {prompt.hint && <p className="mt-2 text-sm text-fg-muted">{prompt.hint}</p>}
+          {prompt.reveal && !result && (
+            <details className="mt-1 text-fg-muted">
+              <summary className="flex min-h-11 cursor-pointer items-center text-sm">Show the English</summary>
+              <p>{prompt.reveal}</p>
+            </details>
+          )}
         </div>
         {prompt.speak && <SpeakButton text={prompt.speak} size="lg" className="-mt-2" />}
       </div>
@@ -273,7 +281,8 @@ const stickyBar =
 
 function Feedback({ result, question, word, verdict, onDecide, onContinue, continueRef }: FeedbackProps) {
   const language = useLanguage()
-  const filled = question.prompt.text?.includes(BLANK) ? question.prompt.text.replace(BLANK, question.answer) : null
+  const { feedback } = question
+  const filled = !feedback && question.prompt.text?.includes(BLANK) ? question.prompt.text.replace(BLANK, question.answer) : null
 
   let headline: { text: string; tone: string }
   switch (result.kind) {
@@ -303,6 +312,16 @@ function Feedback({ result, question, word, verdict, onDecide, onContinue, conti
           {filled}
         </p>
       )}
+      {feedback?.sentence && (
+        <div className="mt-2 flex items-start gap-2">
+          <p lang={language.code} className="min-w-0 flex-1 text-lg text-fg">
+            <RichText text={feedback.sentence} />
+          </p>
+          <SpeakButton text={plainText(feedback.sentence)} />
+        </div>
+      )}
+      {feedback?.translation && <p className="mt-1 text-fg-muted">{feedback.translation}</p>}
+      {feedback?.note && <p className="mt-2 text-fg-muted">{feedback.note}</p>}
       {word && (
         <p className="mt-2 flex flex-wrap items-center gap-x-2 text-fg-muted">
           <WordName word={word} className="text-fg" />

@@ -4,6 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "check:drills": "node scripts/fr/grammar-drills.ts check",
+    "build:drills": "node scripts/fr/grammar-drills.ts merge",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",

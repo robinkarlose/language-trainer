@@ -4,13 +4,14 @@
                                capped by the review cap setting
     /review?section=general-3  only the due words of one section
     /review?tricky=1           the tricky words (forgotten most often), with a "drill these" button
-  The Daily Review then asks the due conjugations, with their own cap. The grammar pack is
-  loaded only when some are due.
+  The Daily Review then asks the due conjugations, then the due grammar items (lesson
+  questions and "tense in context" sentences), each with their own cap. The grammar files are
+  loaded only when something of theirs is due.
   A review is a quiz with one question per item; phrase questions are mixed in so words are
   practised in context. Answers update the schedule: wrong = Again, right = Good. The tricky
   drill is practice: right answers on words that are not due yet change nothing.
 */
-import { Suspense, use, useState } from 'react'
+import { Suspense, use, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { FlameIcon } from '../components/icons.tsx'
 import Loading from '../components/Loading.tsx'
@@ -20,16 +21,22 @@ import QuizRunner from '../components/quiz/QuizRunner.tsx'
 import SpeakButton from '../components/SpeakButton.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../components/ui.ts'
 import WordName from '../components/WordName.tsx'
-import { isConjugationId, type LanguagePack } from '../languages/index.ts'
+import { isConjugationId, isGrammarItemId } from '../languages/codes.ts'
+import type { LanguagePack } from '../languages/index.ts'
+import { grammarReview, indexGrammarItems, orphanedIds } from '../lib/grammar/items.ts'
 import { loadGrammarPack } from '../lib/grammar/load.ts'
 import { conjugationReview } from '../lib/grammar/practice.ts'
+import { useGrammarContent, type GrammarContent } from '../lib/grammar/useGrammar.ts'
 import { generateReviewQuiz } from '../lib/quiz/generate.ts'
 import type { QuizSession } from '../lib/quiz/session.ts'
 import { parseSectionKey, sectionKey, sectionPath, sectionTitle } from '../lib/sections.ts'
 import { spokenText } from '../lib/words.ts'
 import {
+  forgetItems,
   gradeConjugationAnswer,
+  gradeGrammarAnswer,
   gradeQuizAnswer,
+  useAllDueItems,
   useDueCount,
   useDueItems,
   useLanguage,
@@ -40,14 +47,14 @@ import {
   useWordList,
 } from '../state/index.ts'
 
-type Run = { ids: readonly string[]; conjugationIds: readonly string[]; practice: boolean; number: number }
+type Extra = { conjugationIds: readonly string[]; grammarIds: readonly string[]; content?: GrammarContent }
+type Run = Extra & { ids: readonly string[]; practice: boolean; number: number }
 
-/** "32 words and 12 conjugations", "1 word", "3 conjugations". */
-function countLabel(words: number, conjugations: number): string {
-  const label = (count: number, noun: string) => `${count} ${noun}${count === 1 ? '' : 's'}`
-  return [words > 0 && label(words, 'word'), conjugations > 0 && label(conjugations, 'conjugation')]
-    .filter(Boolean)
-    .join(' and ')
+/** "32 words, 12 conjugations and 8 grammar questions", "1 word", "3 conjugations". */
+function countLabel(words: number, conjugations: number, grammar = 0): string {
+  const label = (count: number, noun: string) => count > 0 && `${count} ${noun}${count === 1 ? '' : 's'}`
+  const parts = [label(words, 'word'), label(conjugations, 'conjugation'), label(grammar, 'grammar question')].filter(Boolean)
+  return parts.length > 2 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts.join(' and ')
 }
 
 export default function ReviewPage() {
@@ -65,18 +72,19 @@ export default function ReviewPage() {
   const dueConjugations = useDueItems(undefined, 'conjugation')
   const conjugationTotal = useDueCount(undefined, 'conjugation')
   const conjugationIds = withConjugations ? dueConjugations : []
+  const { grammar, grammarLoading, grammarFailed } = useDueGrammar(!tricky && !sectionRef && loadGrammar !== undefined)
   const trickyIds = useTrickyItems(20).filter((id) => list.byId.has(id))
   const [run, setRun] = useState<Run | null>(null)
 
   const title = tricky ? 'Tricky words' : sectionRef ? `Review: ${sectionTitle(sectionRef)}` : 'Daily review'
   const back = sectionRef ? { to: sectionPath(sectionRef), label: sectionTitle(sectionRef) } : { to: '/', label: 'Home' }
-  const start = (ids: readonly string[], practice: boolean, conjugations: readonly string[] = []) =>
-    setRun((current) => ({ ids, conjugationIds: conjugations, practice, number: (current?.number ?? 0) + 1 }))
+  const start = (ids: readonly string[], practice: boolean, extra: Extra = { conjugationIds: [], grammarIds: [] }) =>
+    setRun((current) => ({ ids, ...extra, practice, number: (current?.number ?? 0) + 1 }))
 
   if (run) {
     return (
       <>
-        <PageHeader title={title} subtitle={run.practice ? 'Drill · practice' : countLabel(run.ids.length, run.conjugationIds.length)} back={back} compact />
+        <PageHeader title={title} subtitle={run.practice ? 'Drill · practice' : countLabel(run.ids.length, run.conjugationIds.length, run.grammarIds.length)} back={back} compact />
         <Suspense fallback={<Loading label="Loading the grammar…" />}>
           <ReviewRun key={run.number} run={run} onBack={() => setRun(null)} />
         </Suspense>
@@ -89,15 +97,24 @@ export default function ReviewPage() {
       <PageHeader title={title} back={back} />
       {tricky ? (
         <TrickyWords ids={trickyIds} onDrill={() => start(trickyIds, true)} />
+      ) : grammarLoading ? (
+        <Loading label="Loading the grammar…" />
       ) : (
         <div className="space-y-8">
+          {grammarFailed && (
+            <p role="alert" className="text-bad">
+              The grammar questions could not be loaded, so they are left out. Reload the page to try again.
+            </p>
+          )}
           <DueSummary
             dueNow={dueIds.length}
             dueTotal={dueTotal}
             conjugationsNow={conjugationIds.length}
             conjugationsTotal={withConjugations ? conjugationTotal : 0}
+            grammarNow={grammar.ids.length}
+            grammarTotal={grammar.total}
             inSection={sectionRef !== undefined}
-            onStart={() => start(dueIds, false, conjugationIds)}
+            onStart={() => start(dueIds, false, { conjugationIds, grammarIds: grammar.ids, content: grammar.content })}
             learnLink={sectionRef ? `/study?section=${sectionKey(sectionRef)}` : '/general'}
             quizLink={sectionRef ? `/quiz?section=${sectionKey(sectionRef)}` : undefined}
           />
@@ -108,7 +125,36 @@ export default function ReviewPage() {
   )
 }
 
+/**
+ * The due grammar items that still exist, capped. Ids whose question has been reworded or
+ * removed are dropped from the progress.
+ */
+function useDueGrammar(wanted: boolean) {
+  const language = useLanguage()
+  const { grammarReviewCap } = useSettings()
+  const due = useAllDueItems('grammar')
+  const needed = wanted && grammarReviewCap > 0 && due.length > 0
+  const { content, failed } = useGrammarContent(needed)
+  const index = useMemo(() => content && indexGrammarItems(language.code, content.topics, content.sets), [content, language])
+  const orphans = useMemo(
+    () => (content && index ? orphanedIds(due, index, content.topics, content.sets) : []),
+    [due, content, index],
+  )
+  useEffect(() => {
+    if (orphans.length > 0) forgetItems(orphans)
+  }, [orphans])
+
+  const known = needed && index ? due.filter((id) => index.has(id)) : []
+  return {
+    grammar: { ids: known.slice(0, grammarReviewCap), total: known.length, content },
+    grammarLoading: needed && !content && !failed,
+    grammarFailed: needed && failed,
+  }
+}
+
 type DueSummaryProps = {
+  grammarNow: number
+  grammarTotal: number
   dueNow: number
   dueTotal: number
   conjugationsNow: number
@@ -119,20 +165,23 @@ type DueSummaryProps = {
   quizLink?: string
 }
 
-function DueSummary({ dueNow, dueTotal, conjugationsNow, conjugationsTotal, inSection, onStart, learnLink, quizLink }: DueSummaryProps) {
+function DueSummary(props: DueSummaryProps) {
+  const { dueNow, dueTotal, conjugationsNow, conjugationsTotal, grammarNow, grammarTotal, inSection, onStart, learnLink, quizLink } = props
   const stats = useStats()
-  const { reviewCap, conjugationReviewCap } = useSettings()
-  const now = dueNow + conjugationsNow
+  const { reviewCap, conjugationReviewCap, grammarReviewCap } = useSettings()
+  const now = dueNow + conjugationsNow + grammarNow
   return (
     <div className={`${surface} p-6 sm:p-8`}>
       {now > 0 ? (
         <>
           <p className="font-display text-5xl text-fg tabular-nums">{now}</p>
           <p className="mt-1 text-fg-muted">
-            {countLabel(dueNow, conjugationsNow)} {now === 1 ? 'is' : 'are'} due for review{inSection ? ' in this section' : ''}.
+            {countLabel(dueNow, conjugationsNow, grammarNow)} {now === 1 ? 'is' : 'are'} due for review{inSection ? ' in this section' : ''}.
             {dueTotal > dueNow && ` ${countLabel(dueTotal - dueNow, 0)} more wait for tomorrow (the review cap is ${reviewCap}).`}
             {conjugationsTotal > conjugationsNow &&
               ` ${countLabel(0, conjugationsTotal - conjugationsNow)} more wait for tomorrow (the conjugation cap is ${conjugationReviewCap}).`}
+            {grammarTotal > grammarNow &&
+              ` ${countLabel(0, 0, grammarTotal - grammarNow)} more wait for tomorrow (the grammar cap is ${grammarReviewCap}).`}
           </p>
           <button type="button" onClick={onStart} className={`${buttonPrimary} mt-6`}>
             Start the review
@@ -218,19 +267,24 @@ function ReviewRun({ run, onBack }: { run: Run; onBack: () => void }) {
   const grammar = useGrammarFor(language, run.conjugationIds.length > 0)
   const progress = useProgress()
   const [quiz] = useState(() => {
+    const { content } = run
+    const questions =
+      content &&
+      grammarReview(content.pack, indexGrammarItems(language.code, content.topics, content.sets), run.grammarIds, progress, Math.random)
     const words = run.ids.flatMap((id) => list.byId.get(id) ?? [])
     const forms = grammar && conjugationReview(grammar.practice, run.conjugationIds, progress, Math.random)
     return {
-      // Words first, then conjugations.
-      questions: [...generateReviewQuiz(words, list.words, language), ...(forms?.questions ?? [])],
+      // Words first, then conjugations, then grammar.
+      questions: [...generateReviewQuiz(words, list.words, language), ...(forms?.questions ?? []), ...(questions?.questions ?? [])],
       conjugations: forms?.missed,
+      grammar: questions?.missed,
     }
   })
   const [session, setSession] = useState<QuizSession | null>(null)
 
   if (session) {
     return (
-      <QuizResults session={session} wordsById={list.byId} conjugations={quiz.conjugations}>
+      <QuizResults session={session} wordsById={list.byId} conjugations={quiz.conjugations} grammar={quiz.grammar}>
         <button type="button" onClick={onBack} className={buttonPrimary}>
           Done
         </button>
@@ -246,6 +300,7 @@ function ReviewRun({ run, onBack }: { run: Run; onBack: () => void }) {
       wordsById={list.byId}
       onFirstAnswer={(question, correct) => {
         if (isConjugationId(question.wordId)) gradeConjugationAnswer(question.wordId, correct)
+        else if (isGrammarItemId(question.wordId)) gradeGrammarAnswer(question.wordId, correct)
         else gradeQuizAnswer(question.wordId, correct, run.practice)
       }}
       onFinish={setSession}

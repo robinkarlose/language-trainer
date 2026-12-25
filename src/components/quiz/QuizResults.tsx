@@ -1,11 +1,11 @@
 /*
   The end of a quiz (spec section 5, step 4): the first-try score and the words that were missed,
-  each of which opens to be studied again, then the missed conjugations. The caller passes the
-  buttons (Next 10, Back...).
+  each of which opens to be studied again, then the missed conjugations and grammar items.
+  The caller passes the buttons (Next 10, Back...).
 */
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { MissedConjugation } from '../../lib/grammar/types.ts'
+import type { MissedConjugation, MissedGrammar } from '../../lib/grammar/types.ts'
 import { firstTryScore, missedWordIds, type QuizSession } from '../../lib/quiz/session.ts'
 import type { Word } from '../../lib/types.ts'
 import { spokenText } from '../../lib/words.ts'
@@ -20,6 +20,8 @@ type QuizResultsProps = {
   wordsById: ReadonlyMap<string, Word>
   /** The quiz's conjugations by item id, to list the missed ones. */
   conjugations?: ReadonlyMap<string, MissedConjugation>
+  /** The quiz's lesson questions and drill sentences by item id. */
+  grammar?: ReadonlyMap<string, MissedGrammar>
   children: ReactNode
 }
 
@@ -30,7 +32,7 @@ function verdict(share: number): string {
   return 'These will come back soon, so you can try again.'
 }
 
-export default function QuizResults({ session, wordsById, conjugations, children }: QuizResultsProps) {
+export default function QuizResults({ session, wordsById, conjugations, grammar, children }: QuizResultsProps) {
   const language = useLanguage()
   const [openId, setOpenId] = useState<string | null>(null)
   const score = firstTryScore(session)
@@ -39,6 +41,11 @@ export default function QuizResults({ session, wordsById, conjugations, children
   const missed = missedIds.flatMap((id) => wordsById.get(id) ?? [])
   const missedForms = missedIds.flatMap((id) => {
     const entry = conjugations?.get(id)
+    return entry ? [{ id, ...entry }] : []
+  })
+
+  const missedGrammar = missedIds.flatMap((id) => {
+    const entry = grammar?.get(id)
     return entry ? [{ id, ...entry }] : []
   })
 
@@ -103,6 +110,26 @@ export default function QuizResults({ session, wordsById, conjugations, children
                   </span>
                 </Link>
                 <SpeakButton text={entry.form} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {missedGrammar.length > 0 && (
+        <section aria-labelledby="missed-grammar-heading">
+          <h2 id="missed-grammar-heading" className="text-sm font-semibold tracking-widest text-fg-muted uppercase">
+            Grammar to look at again ({missedGrammar.length})
+          </h2>
+          <ul className="mt-3 divide-y divide-line/70 overflow-hidden rounded-2xl border border-line bg-panel/70">
+            {missedGrammar.map((entry) => (
+              <li key={entry.id}>
+                <Link to={entry.to} className="block px-4 py-3">
+                  <span lang={language.code} className="block text-lg text-fg">
+                    {entry.text}
+                  </span>
+                  <span className="block text-sm text-fg-muted">{entry.detail}</span>
+                </Link>
               </li>
             ))}
           </ul>

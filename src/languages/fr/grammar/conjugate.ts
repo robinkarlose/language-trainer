@@ -293,6 +293,9 @@ function resolve(verb: string | VerbData): VerbData {
   return typeof verb === 'string' ? (findVerb(verb) ?? unknownVerb(verb)) : verb
 }
 
+/** A verb's data, listed or not (an unlisted verb is taken as regular for its ending). */
+export const verbData = resolve
+
 /* ---------- Pronouns and agreement ---------- */
 
 /** haïr and a few others start with an aspirated h: nothing is elided before them. */

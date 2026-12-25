@@ -4,7 +4,7 @@
 import { use, useEffect, useState } from 'react'
 import { useLanguage } from '../../state/index.ts'
 import { loadGrammarPack } from './load.ts'
-import type { GrammarPack, GrammarTopic } from './types.ts'
+import type { DrillSet, GrammarPack, GrammarTopic } from './types.ts'
 
 /**
  * The current language's grammar. Suspends while it loads. Only call it below GrammarSection,
@@ -17,7 +17,42 @@ export function useGrammar(): GrammarPack {
   return use(loadGrammarPack({ ...language, loadGrammar }))
 }
 
-const topicLoads = new WeakMap<GrammarPack, Promise<GrammarTopic[]>>()
+/** One written file per pack: loaded once, kept, and tried again after a failure. */
+function loader<T>(load: (pack: GrammarPack) => Promise<T>) {
+  const loads = new WeakMap<GrammarPack, Promise<T>>()
+  return (pack: GrammarPack): Promise<T> => {
+    let promise = loads.get(pack)
+    if (!promise) {
+      promise = load(pack).catch((error: unknown) => {
+        loads.delete(pack)
+        throw error
+      })
+      loads.set(pack, promise)
+    }
+    return promise
+  }
+}
+
+const topicsOf = loader((pack) => pack.loadTopics())
+const drillsOf = loader((pack) => pack.loadDrills())
+
+type Loaded<T> = { value: T | undefined; failed: boolean }
+
+/** A written file of the pack. It does not suspend, so the menu and pages show at once. */
+function useLoaded<T>(pack: GrammarPack, load: (pack: GrammarPack) => Promise<T>): Loaded<T> {
+  const [state, setState] = useState<Loaded<T>>({ value: undefined, failed: false })
+  useEffect(() => {
+    let current = true
+    load(pack).then(
+      (value) => current && setState({ value, failed: false }),
+      () => current && setState({ value: undefined, failed: true }),
+    )
+    return () => {
+      current = false
+    }
+  }, [pack, load])
+  return state
+}
 
 export type TopicsState = {
   /** Undefined while loading */
@@ -25,26 +60,43 @@ export type TopicsState = {
   failed: boolean
 }
 
-/** The written topics. It does not suspend, so the menu and pages show at once. */
+/** The written topics. */
 export function useTopics(pack: GrammarPack): TopicsState {
-  const [state, setState] = useState<TopicsState>({ topics: undefined, failed: false })
+  const { value, failed } = useLoaded(pack, topicsOf)
+  return { topics: value, failed }
+}
+
+/** The written "tense in context" sets. */
+export function useDrills(pack: GrammarPack): { sets: DrillSet[] | undefined; failed: boolean } {
+  const { value, failed } = useLoaded(pack, drillsOf)
+  return { sets: value, failed }
+}
+
+export type GrammarContent = { pack: GrammarPack; topics: GrammarTopic[]; sets: DrillSet[] }
+
+/**
+ * Everything grammar items are made from, for the Daily Review (which is outside the grammar
+ * pages). Loaded only when `needed`.
+ */
+export function useGrammarContent(needed: boolean): { content: GrammarContent | undefined; failed: boolean } {
+  const language = useLanguage()
+  const [state, setState] = useState<{ content: GrammarContent | undefined; failed: boolean }>({
+    content: undefined,
+    failed: false,
+  })
   useEffect(() => {
+    const { loadGrammar } = language
+    if (!needed || !loadGrammar) return
     let current = true
-    let load = topicLoads.get(pack)
-    if (!load) {
-      load = pack.loadTopics()
-      topicLoads.set(pack, load)
-    }
-    load.then(
-      (topics) => current && setState({ topics, failed: false }),
-      () => {
-        topicLoads.delete(pack)
-        if (current) setState({ topics: undefined, failed: true })
-      },
-    )
+    loadGrammarPack({ ...language, loadGrammar })
+      .then(async (pack) => ({ pack, topics: await topicsOf(pack), sets: await drillsOf(pack) }))
+      .then(
+        (content) => current && setState({ content, failed: false }),
+        () => current && setState({ content: undefined, failed: true }),
+      )
     return () => {
       current = false
     }
-  }, [pack])
+  }, [language, needed])
   return state
 }

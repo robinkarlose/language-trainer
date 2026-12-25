@@ -5,6 +5,8 @@ export {
   gradeItem,
   gradeQuizAnswer,
   gradeConjugationAnswer,
+  gradeGrammarAnswer,
+  forgetItems,
   markKnown,
   unmarkKnown,
   updateSettings,

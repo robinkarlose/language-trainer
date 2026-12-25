@@ -8,6 +8,8 @@ import Loading from '../../components/Loading.tsx'
 import { useGrammar } from '../../lib/grammar/useGrammar.ts'
 import { useLanguage } from '../../state/index.ts'
 import NotFoundPage from '../NotFoundPage.tsx'
+import DrillPage from './DrillPage.tsx'
+import DrillsPage from './DrillsPage.tsx'
 import GrammarHomePage from './GrammarHomePage.tsx'
 import GroupPage from './GroupPage.tsx'
 import GuidePage from './GuidePage.tsx'
@@ -44,6 +46,8 @@ function GrammarPages() {
         <Route path="guides/:slug" element={<GuidePage />} />
         <Route path="topics/:topic" element={<TopicPage />} />
         <Route path="topics/:topic/:lesson" element={<LessonPage />} />
+        <Route path="drills" element={<DrillsPage />} />
+        <Route path="drills/:set" element={<DrillPage />} />
         <Route path="practice" element={<PracticePage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

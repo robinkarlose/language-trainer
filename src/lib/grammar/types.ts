@@ -234,10 +234,63 @@ export type GrammarTopic = {
   lessons: GrammarLesson[]
 }
 
-/** The ten topics as outlined in the spec, before their lessons are written. */
+/** The topics in order, before their lessons are written. */
 export type TopicOutline = {
   slug: string
   title: string
+  /** 'c1' for the topics past the spec's ten: shown under "Toward C1" */
+  level?: 'c1'
+}
+
+/** A "tense in context" sentence: one gap, the learner chooses or types the verb form. */
+export type DrillItem = {
+  /** Unique in the set and never changed (progress is saved under it): "pci-01" */
+  id: string
+  /** Exactly one _____ followed by the infinitive in brackets: "Hier, il _____ (pleuvoir)." */
+  sentence: string
+  /** The infinitive, as in the brackets */
+  verb: string
+  /** The subject of the gap: je, tu, il, elle, nous, vous, ils or elles */
+  person: string
+  /** The right tense's slug */
+  tense: string
+  /** 1 to 3 wrong tenses offered as choices */
+  others: string[]
+  en: string
+  /** One line: why this tense */
+  why: string
+}
+
+export type DrillSet = {
+  slug: string
+  title: string
+  /** One or two sentences for the drill page */
+  intro: string
+  /** The guide this set practises, if any */
+  guide?: string
+  items: DrillItem[]
+}
+
+/** The drill sets in order, before they are written. */
+export type DrillOutline = {
+  slug: string
+  title: string
+  guide?: string
+}
+
+/** A lesson question or drill sentence as the results screen lists it when it was missed. */
+export type MissedGrammar = {
+  /** The sentence or question, with the answer filled in */
+  text: string
+  /** Where it comes from: the lesson or the set */
+  detail: string
+  /** The lesson or set page */
+  to: string
+}
+
+export type DrillQuestion = {
+  question: Question
+  missed: MissedGrammar
 }
 
 export type GrammarPack = {
@@ -261,8 +314,14 @@ export type GrammarPack = {
   table(verbId: string, tenseSlug: string): ConjugationTable
   groups: readonly VerbGroupInfo[]
   guides: readonly GuideInfo[]
-  /** The ten topics in order, for the menu before the lessons have loaded */
+  /** The topics in order, for the menu before the lessons have loaded */
   topicOutline: readonly TopicOutline[]
   /** Loads the written topics (public/data/<code>/grammar.json) */
   loadTopics(): Promise<GrammarTopic[]>
+  /** The "tense in context" sets in order */
+  drillOutline: readonly DrillOutline[]
+  /** Loads the written sets (public/data/<code>/drills.json) */
+  loadDrills(): Promise<DrillSet[]>
+  /** 'choice': pick the form; 'type': type it. Undefined when the item has no form. */
+  drillQuestion(set: DrillSet, item: DrillItem, kind: 'choice' | 'type', rng: Rng): DrillQuestion | undefined
 }

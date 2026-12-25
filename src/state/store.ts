@@ -49,6 +49,13 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
     return result
   }
 
+  /** See gradeConjugationAnswer and gradeGrammarAnswer below. */
+  function gradeScheduledAnswer(id: string, correct: boolean): GradeResult {
+    const current = data.progress[id] ?? newProgress()
+    if (correct && current.status !== 'new' && !isDue(current, getToday())) return { progress: current, requeue: false }
+    return grade(id, gradeForQuizAnswer(correct))
+  }
+
   return {
     /** For useSyncExternalStore: the current data (same object until something changes). */
     getSnapshot: (): AppData => data,
@@ -82,9 +89,18 @@ export function createStore(storage: ProgressStorage, getToday: () => DateString
      * due, so the practice rule would otherwise drop a right one); a started one that is
      * not due yet is practice.
      */
-    gradeConjugationAnswer(id: string, correct: boolean): GradeResult {
-      const isNew = (data.progress[id]?.status ?? 'new') === 'new'
-      return this.gradeQuizAnswer(id, correct, !isNew)
+    gradeConjugationAnswer: gradeScheduledAnswer,
+
+    /** A lesson question or drill sentence: scheduled exactly like a conjugation. */
+    gradeGrammarAnswer: gradeScheduledAnswer,
+
+    /** Drops the progress of items that no longer exist (a reworded lesson question). */
+    forgetItems(ids: readonly string[]) {
+      const gone = ids.filter((id) => id in data.progress)
+      if (gone.length === 0) return
+      const progress = { ...data.progress }
+      for (const id of gone) delete progress[id]
+      commit({ ...data, progress })
     },
 
     /** "I already know these": they skip learning and are never due. */
@@ -144,7 +160,9 @@ export const store: Store = createStore(createStorage(getDefaultBackend()))
 /* Actions bound to the app's store, so screens can simply import and call them. */
 export const gradeItem = store.gradeItem
 export const gradeQuizAnswer = store.gradeQuizAnswer
-export const gradeConjugationAnswer = (id: string, correct: boolean) => store.gradeConjugationAnswer(id, correct)
+export const gradeConjugationAnswer = store.gradeConjugationAnswer
+export const gradeGrammarAnswer = store.gradeGrammarAnswer
+export const forgetItems = store.forgetItems
 export const markKnown = store.markKnown
 export const unmarkKnown = store.unmarkKnown
 export const updateSettings = store.updateSettings

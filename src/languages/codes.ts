@@ -30,7 +30,7 @@ export function itemId(language: LanguageCode, localId: string): string {
 
 /*
   A conjugation item is one verb in one tense: "fr:conj:recevoir:passe-compose".
-  Every other id is a word.
+  Ids that are neither conjugations nor grammar items (below) are words.
 */
 
 export function conjugationId(language: LanguageCode, verbId: string, tense: string): string {
@@ -39,6 +39,38 @@ export function conjugationId(language: LanguageCode, verbId: string, tense: str
 
 export function isConjugationId(id: string): boolean {
   return languageOfItem(id) !== undefined && id.slice(id.indexOf(':') + 1).startsWith('conj:')
+}
+
+/*
+  Grammar items are a lesson's question, "fr:lesson:<topic>:<lesson>:<key>", or a drill
+  sentence, "fr:drill:<set>:<item id>".
+*/
+
+/**
+ * A short stable key for a question prompt (FNV-1a), so that fixing a question's answer or
+ * explanation does not reset its progress.
+ */
+export function promptKey(prompt: string): string {
+  let hash = 0x811c9dc5
+  for (const char of prompt.normalize('NFC')) {
+    hash ^= char.codePointAt(0)!
+    hash = Math.imul(hash, 0x01000193) >>> 0
+  }
+  return hash.toString(36)
+}
+
+export function lessonItemId(language: LanguageCode, topic: string, lesson: string, prompt: string): string {
+  return itemId(language, `lesson:${topic}:${lesson}:${promptKey(prompt)}`)
+}
+
+export function drillItemId(language: LanguageCode, set: string, id: string): string {
+  return itemId(language, `drill:${set}:${id}`)
+}
+
+export function isGrammarItemId(id: string): boolean {
+  if (languageOfItem(id) === undefined) return false
+  const rest = id.slice(id.indexOf(':') + 1)
+  return rest.startsWith('lesson:') || rest.startsWith('drill:')
 }
 
 /** The language an item id belongs to: "fr" for "fr:prendre-v". Undefined if it has no known code. */

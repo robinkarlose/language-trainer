@@ -58,6 +58,7 @@ describe('settings', () => {
       dailyNewGoal: 10,
       reviewCap: 50,
       conjugationReviewCap: 15,
+      grammarReviewCap: 10,
       backgroundOpacity: 10,
       backgroundsEnabled: true,
       flashcardDirection: 'word-first',
