@@ -12,6 +12,8 @@
     "test:watch": "vitest",
     "build:wordlist:fr": "node scripts/fr/build-wordlist.ts",
     "validate:words": "node scripts/validate-words.ts",
+    "check:grammar": "node scripts/fr/grammar-topics.ts check",
+    "build:grammar": "node scripts/fr/grammar-topics.ts merge",
     "fetch:backgrounds": "node scripts/fetch-backgrounds.ts",
     "check:pages": "node scripts/dev/check-pages.mjs",
     "typecheck:scripts": "tsc -p tsconfig.scripts.json"
@@ -27,6 +29,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "french-verbs-lefff": "^3.4.0",
     "oxlint": "^1.97.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",

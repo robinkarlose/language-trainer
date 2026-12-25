@@ -1,0 +1,220 @@
+/*
+  The grammar section as the language-neutral screens see it (GRAMMAR SPEC.md).
+  A language with grammar gives a GrammarPack through LanguagePack.loadGrammar, which is
+  lazy-loaded, so the vocabulary pages do not get slower to open.
+
+  Text marked RichText uses two inline marks: **bold** (shown in the accent colour, e.g. the
+  verb form in an example) and *italic* (words quoted in the explanation, e.g. *avoir*).
+*/
+
+export type RichText = string
+
+/** Everyday: learn to say it. Formal: mostly written. Literary: learn to recognise it. */
+export type TenseTag = 'everyday' | 'formal' | 'literary'
+
+/** A recipe line, shown as tiles: `j'ai` + `reçu` = `j'ai reçu`. */
+export type Recipe = {
+  /** The building blocks: ["j'ai", "reçu"]. One part is fine: ["recevoir"]. */
+  parts: string[]
+  /** What they make: "j'ai reçu" */
+  result: string
+  /** The sign before the result. Default "=". "recevoir → reçu" uses "→". */
+  sign?: '=' | '→'
+}
+
+/** A French example with its English. The forms to highlight are in **bold** in `fr`. */
+export type GrammarExample = {
+  fr: RichText
+  en: string
+}
+
+export type MoodInfo = {
+  /** "indicatif", "subjonctif", "conditionnel", "imperatif", "infinitif", "participe", "construction" */
+  id: string
+  /** As shown: "Indicatif", ..., and "Also useful" for the constructions */
+  name: string
+}
+
+export type TenseInfo = {
+  /** Used in addresses: "passe-compose" */
+  slug: string
+  /** French name: "Passé composé" */
+  name: string
+  /** English name: "past (completed)" */
+  english: string
+  tag: TenseTag
+  /** A MoodInfo id. The top 4 are "indicatif"; the four everyday constructions are "construction". */
+  mood: string
+  /** présent, passé composé, imparfait, futur simple */
+  top4: boolean
+  /** False for the tenses with one form instead of persons: infinitives, participles, gérondif */
+  hasPersons: boolean
+  recipe: Recipe
+  when: RichText
+  how: RichText
+  /** Exactly 2 */
+  examples: GrammarExample[]
+  watchOut?: RichText
+}
+
+export type VerbInfo = {
+  /** Used in addresses and item ids: "recevoir", "s-asseoir", "se-taire" */
+  id: string
+  /** As written: "s'asseoir" */
+  infinitive: string
+  meaning: string
+  group: 1 | 2 | 3
+  auxiliary: 'avoir' | 'être'
+  /** For example: "avoir when it has a direct object" (descendre, monter, passer, rentrer, retourner, sortir) */
+  auxiliaryNote?: string
+  pastParticiple: string
+  /** 1 to 50 for the top 50, 51 to 60 for the ten B2/C1 verbs, absent for the others */
+  rank?: number
+  /** For a "Same pattern" verb: the id of the verb it conjugates like (comprendre: "prendre") */
+  familyOf?: string
+  /** For a top-50 verb: the ids of its "Same pattern" verbs */
+  family: string[]
+  /** A difference from its model, e.g. "but vous interdisez" */
+  note?: string
+}
+
+/** One row of a conjugation table. */
+export type ConjugationRow = {
+  /** Who the row is for, for screen readers: "il, elle" */
+  label: string
+  /** Shown before the form: "je ", "j'", "que tu ", "qu'il ", "" for the imperative */
+  prefix: string
+  /** The form to show: "reçois", "ai reçu", "m'assieds" */
+  form: string
+  /** Other accepted spellings of the form, shown small: ["paye"], ["assois"] */
+  alternatives: string[]
+  /** Not what the group's regular pattern would give: shown in the accent colour on verb pages */
+  irregular: boolean
+}
+
+/**
+ * What a tense looks like for one verb. Persons that do not exist are left out
+ * (falloir has only "il"; the imperative only tu, nous, vous). A tense marked "no imp."
+ * gives rows: [] and the screens show a dash.
+ */
+export type ConjugationTable =
+  | { kind: 'persons'; rows: ConjugationRow[] }
+  | { kind: 'single'; form: string | null; alternatives: string[]; irregular: boolean }
+
+/** A table in a group page or a guide. */
+export type GrammarTable = {
+  head: string[]
+  rows: RichText[][]
+}
+
+export type VerbGroupInfo = {
+  number: 1 | 2 | 3
+  /** "Group 1: infinitive in -er" */
+  title: string
+  /** How to recognise the group, as written in the spec */
+  intro: RichText[]
+  /** Verb id of the model shown in the top 4 tenses: parler, finir, attendre */
+  model: string
+  /** The common verbs listed for the group (ids) */
+  verbs: string[]
+  /** Group 1: the spelling changes. Group 3: the small patterns. */
+  table?: GrammarTable
+  /** Notes under the table, e.g. the footnote on protéger */
+  notes?: RichText[]
+}
+
+export type GuideBlock =
+  | { type: 'points'; items: RichText[] }
+  | { type: 'table'; table: GrammarTable }
+
+export type GuideInfo = {
+  /** "etre-ou-avoir" */
+  slug: string
+  /** "Être or avoir?" */
+  title: string
+  blocks: GuideBlock[]
+  /** The tenses the "Try it" link opens in practice */
+  tryTenses: string[]
+}
+
+/** A question in a lesson's quick practice (not scheduled for review). */
+export type LessonQuestion =
+  | {
+      type: 'choice'
+      /** The question, often a sentence with _____ for the gap */
+      prompt: RichText
+      /** Its English, if it helps */
+      en?: string
+      options: string[]
+      /** Exactly one of the options */
+      answer: string
+      /** One line, shown after answering */
+      explanation: string
+    }
+  | {
+      type: 'blank'
+      /** A sentence with _____ for the gap */
+      prompt: RichText
+      en?: string
+      /** The right answer, shown first */
+      answer: string
+      /** Other spellings that also count */
+      accept?: string[]
+      explanation: string
+    }
+
+export type GrammarLesson = {
+  /** Used in addresses: "verbs-with-a-de" */
+  slug: string
+  title: string
+  /** The rule in one sentence */
+  answer: RichText
+  /** 2 to 5 short points, with a table when there are forms to compare */
+  points: RichText[]
+  table?: GrammarTable
+  /** Exactly 3 */
+  examples: GrammarExample[]
+  mistake: { wrong: string; right: string; why: string }
+  /** Exactly 8 */
+  questions: LessonQuestion[]
+}
+
+export type GrammarTopic = {
+  /** Used in addresses: "prepositions" */
+  slug: string
+  title: string
+  /** One or two sentences for the topic page */
+  intro: string
+  lessons: GrammarLesson[]
+}
+
+/** The ten topics as outlined in the spec, before their lessons are written. */
+export type TopicOutline = {
+  slug: string
+  title: string
+}
+
+export type GrammarPack = {
+  /** All tense pages in menu order: the top 4, the other 17 by mood, then the four constructions */
+  tenses: readonly TenseInfo[]
+  /** The moods in menu order, "construction" last */
+  moods: readonly MoodInfo[]
+  /** The small print about counting 21 tenses, for the Grammar home */
+  countNote: string
+  /** Every verb the screens can show: sections 4 and 5 of the spec, "Same pattern" verbs included */
+  verbs: readonly VerbInfo[]
+  /** The top 50 verb ids in frequency order, then the ten optional ones */
+  top50: readonly string[]
+  moreVerbs: readonly string[]
+  /** The tense page's quick choices (parler, finir, attendre, être, avoir, aller, faire, recevoir) and default */
+  quickVerbs: readonly string[]
+  defaultVerb: string
+  /** A conjugation table, ready to show. Unknown verb or tense: kind "persons" with no rows. */
+  table(verbId: string, tenseSlug: string): ConjugationTable
+  groups: readonly VerbGroupInfo[]
+  guides: readonly GuideInfo[]
+  /** The ten topics in order, for the menu before the lessons have loaded */
+  topicOutline: readonly TopicOutline[]
+  /** Loads the written topics (public/data/<code>/grammar.json) */
+  loadTopics(): Promise<GrammarTopic[]>
+}
