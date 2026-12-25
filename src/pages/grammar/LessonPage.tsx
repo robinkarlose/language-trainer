@@ -84,6 +84,7 @@ export default function LessonPage() {
       </Section>
 
       <Section title="Quick practice">
+        <p className="-mt-1 mb-3 text-sm text-fg-muted">Questions you answer come back in your Daily Review.</p>
         <LessonQuiz
           questions={lesson.questions}
           itemId={(question) => lessonItemId(language.code, topic.slug, lesson.slug, question.prompt)}

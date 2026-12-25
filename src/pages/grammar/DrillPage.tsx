@@ -82,6 +82,7 @@ function Drill({ set }: { set: DrillSet }) {
         <p className="text-fg-muted tabular-nums">
           {set.items.length} sentences · {due} due · {fresh} new
         </p>
+        <p className="mt-1 text-sm text-fg-muted">New sentences are multiple choice; once answered, they come back in your Daily Review and you type the form.</p>
         <div className="mt-4 flex flex-wrap gap-3">
           <button type="button" onClick={start} className={buttonPrimary}>
             Start
