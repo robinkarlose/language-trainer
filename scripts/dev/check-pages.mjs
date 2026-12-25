@@ -1,9 +1,9 @@
 /*
   Drives the running app in headless Chrome through the DevTools protocol (no extra packages):
   every screen must render without console errors, and a study round must work end to end
-  (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these",
-  a review and the settings page, a conjugation practice quiz, a "tense in context" session, and
-  lesson questions coming back in the review.
+  (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these", the
+  "Learnt / Not known" toggle, a review and the settings page, a conjugation practice quiz, a
+  "tense in context" session, and lesson questions coming back in the review.
 
     npm run dev                      (in another terminal)
     npm run check:pages              [base URL, default http://localhost:5173/]
@@ -305,7 +305,7 @@ async function main() {
       expect(text.includes('10 of 10 new words'), 'expected the daily goal to be met')
     })
 
-    await check('quick sort and "I already know these"', async () => {
+    await check('quick sort, "I already know these" and the Learnt toggle', async () => {
       await page.goto(`general/${section}`)
       await page.click('Quick sort')
       await page.key('ArrowRight')
@@ -321,6 +321,15 @@ async function main() {
       await page.click('Done')
       text = await page.text()
       expect(/Already known\s*2\b/.test(text), 'expected 2 known words')
+      // The "Learnt / Not known" toggle on one row: green when learnt, and back.
+      await page.eval(`document.querySelector('button[aria-label^="Not known"]').click()`)
+      await sleep(150)
+      text = await page.text()
+      expect(/Already known\s*3\b/.test(text), 'expected 3 known words after the Learnt toggle')
+      expect(await page.eval(`document.querySelectorAll('li.bg-good\\\\/15').length >= 3`), 'expected the learnt rows to be green')
+      await page.eval(`document.querySelector('button[aria-label^="Learnt"]').click()`)
+      await sleep(150)
+      expect(/Already known\s*2\b/.test(await page.text()), 'expected 2 known words after toggling back')
       await page.click('Phrases')
       expect((await page.text()).includes('Search phrases'), 'the Phrases tab')
     })

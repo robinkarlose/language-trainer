@@ -1,12 +1,14 @@
 /*
   The word list of a section (spec section 4.5): searchable, each row with the word, its main
-  meaning, its status and audio. A row opens to show the whole word.
+  meaning, its status, a "Learnt / Not known" toggle and audio. A row opens to show the whole word.
+  A learnt word (marked as known, or mastered in study) has a green row.
   "I already know these" mode adds checkboxes to mark words as known in bulk.
 */
 import { useMemo, useState } from 'react'
-import type { Word } from '../../lib/types.ts'
+import type { ItemStatus, Word } from '../../lib/types.ts'
 import { spokenText, statusOf, wordMatches } from '../../lib/words.ts'
-import { markKnown, unmarkKnown, useProgress } from '../../state/index.ts'
+import { forgetItems, markKnown, unmarkKnown, useProgress } from '../../state/index.ts'
+import { CheckIcon } from '../icons.tsx'
 import { StatusPill } from '../ProgressBar.tsx'
 import SpeakButton from '../SpeakButton.tsx'
 import { buttonPrimary, buttonSecondary } from '../ui.ts'
@@ -25,6 +27,39 @@ type WordTableProps = {
 const smallButton = 'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium transition-colors'
 /** Rows drawn at first; long lists (a level can have 1,500 words) show more on request, so phones stay quick. */
 const PAGE_SIZE = 300
+
+/** Learnt: marked as known (it skips learning and reviews), or mastered in study. */
+const isLearnt = (status: ItemStatus) => status === 'known' || status === 'mastered'
+
+/** Not known becomes known; learnt becomes new again (a mastered word starts over). */
+function toggleLearnt(id: string, status: ItemStatus) {
+  if (status === 'known') unmarkKnown([id])
+  else if (status === 'mastered') forgetItems([id])
+  else markKnown([id])
+}
+
+function LearntToggle({ word, status }: { word: Word; status: ItemStatus }) {
+  const learnt = isLearnt(status)
+  const name = spokenText(word)
+  return (
+    <button
+      type="button"
+      onClick={() => toggleLearnt(word.id, status)}
+      aria-label={learnt ? `Learnt: mark ${name} as not known` : `Not known: mark ${name} as learnt`}
+      title={learnt ? 'Mark as not known: it goes back to the new words' : 'Mark as learnt: it skips learning and never comes up for review'}
+      className={`group inline-flex min-h-11 shrink-0 items-center px-1 text-xs font-medium ${learnt ? 'text-good' : 'text-fg-muted hover:text-fg'}`}
+    >
+      <span
+        className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 transition-colors ${
+          learnt ? 'border-good/60 bg-good/20' : 'border-line group-hover:border-good/60'
+        }`}
+      >
+        {learnt && <CheckIcon className="h-3.5 w-3.5" />}
+        {learnt ? 'Learnt' : 'Not known'}
+      </span>
+    </button>
+  )
+}
 
 export default function WordTable({ words, selecting, onSelectingChange, onQuickSort }: WordTableProps) {
   const progress = useProgress()
@@ -119,8 +154,9 @@ export default function WordTable({ words, selecting, onSelectingChange, onQuick
           {shown.slice(0, limit).map((word) => {
             const isOpen = openId === word.id && !selecting
             const isTicked = selected.has(word.id)
+            const status = statusOfId(word.id)
             return (
-              <li key={word.id} className={isTicked ? 'bg-accent/10' : undefined}>
+              <li key={word.id} className={`transition-colors ${isTicked ? 'bg-accent/10' : isLearnt(status) ? 'bg-good/15' : ''}`}>
                 <div className="flex items-center gap-1 pr-1 pl-3 sm:pl-4">
                   {selecting && (
                     <input
@@ -140,10 +176,14 @@ export default function WordTable({ words, selecting, onSelectingChange, onQuick
                     <span className="flex items-center gap-3">
                       <span className="w-10 shrink-0 text-xs text-fg-muted tabular-nums">{word.rank}</span>
                       <WordName word={word} className="min-w-0 text-lg text-fg" />
-                      <StatusPill status={statusOfId(word.id)} className="ml-auto shrink-0 pl-2" />
+                      {/* New and Known say the same as the toggle; Learning and Mastered add something. */}
+                      {(status === 'learning' || status === 'review' || status === 'mastered') && (
+                        <StatusPill status={status} className="ml-auto shrink-0 pl-2" />
+                      )}
                     </span>
                     <span className="mt-0.5 block truncate pl-13 text-sm text-fg-muted">{word.meanings[0]}</span>
                   </button>
+                  {!selecting && <LearntToggle word={word} status={status} />}
                   <SpeakButton text={spokenText(word)} />
                 </div>
                 {isOpen && (
