@@ -17,10 +17,11 @@ npm run dev   # then open http://localhost:5173
 - `npm run preview`: serve the built site locally
 - `npm run lint`: check the code with oxlint
 - `npm test`: run the unit tests
-- `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, a review, the grammar menu, conjugation tables, a lesson's quick practice, a conjugation practice quiz and the phone layout, with no console errors allowed. Screenshots go to your temp folder.
+- `npm run check:pages`: with `npm run dev` running, drives the app in headless Chrome: every screen, a whole study round (list, flashcards, quiz, results), quick sort, the Learnt toggle, a review, the grammar menu, conjugation tables, a lesson's quick practice, a conjugation practice quiz, a "tense in context" session, grammar questions in the daily review and the phone layout, with no console errors allowed. Screenshots go to your temp folder.
 - `npm run validate:words`: checks the finished word files (spec section 3.3)
 - `npm run fetch:backgrounds`: downloads the background photos from Wikimedia Commons and writes their credits
 - `npm run check:grammar` / `npm run build:grammar`: check the grammar topic files, then merge them into the file the app loads
+- `npm run check:drills` / `npm run build:drills`: the same for the "tense in context" sets
 
 ## The word data
 
@@ -32,12 +33,13 @@ If you change the cleaning rules in `scripts/fr/rules.ts` (for example to drop a
 
 ## The grammar section
 
-The plan is in [GRAMMAR SPEC.md](GRAMMAR%20SPEC.md). It adds, under `/#/grammar`, the 21 tenses and four everyday constructions, the three verb groups, the top 50 irregular verbs (and ten more for B2/C1), six "when to use what" guides, ten grammar topics with short lessons, and conjugation practice that feeds the daily review.
+The plan is in [GRAMMAR SPEC.md](GRAMMAR%20SPEC.md). It adds, under `/#/grammar`, the 21 tenses and four everyday constructions, the three verb groups, the top 50 irregular verbs (and ten more for B2/C1), six "when to use what" guides, twenty grammar topics with short lessons (the spec's ten, then ten more toward C1), "tense in context" sentence drills, and conjugation practice. Conjugations, lesson questions and drill sentences all come back in the daily review.
 
 - **Conjugation engine:** `src/languages/fr/grammar/verbs.ts` holds only what cannot be worked out by rule (présent, futur stem, participle, passé simple and the odd extra form); `conjugate.ts` builds everything else. `conjugate.test.ts` compares every simple form of every verb with the `french-verbs-lefff` data (a dev dependency, never loaded by the app) and explains each difference.
 - **Page content:** `tenses.ts`, `groups.ts` and `guides.ts` are copied from sections 3, 4 and 6 of the spec.
 - **Topics:** one JSON file per topic in `data/fr/grammar/`, in the format of `src/lib/grammar/types.ts`. `npm run check:grammar` checks them (every lesson has 3 examples, a common mistake and 8 questions, and each answer is among its options); `npm run build:grammar` merges them into `public/data/fr/grammar.json`, which the app loads. No question may depend on a noun's gender: where something agrees, the gender is visible in the sentence.
-- **Practice:** a practised item is one verb in one tense, `fr:conj:recevoir:passe-compose`. Daily Review asks due words first, then due conjugations, with their own daily cap in Settings.
+- **Tense in context:** one JSON file per set in `data/fr/drills/` (the format is described at the top of `scripts/fr/grammar-drills.ts`). Each sentence has one gap; the engine conjugates the answer from the verb, person and tense, so the checker can make sure every choice is a different form and fits the gap. New sentences are multiple choice, started ones are typed; an optional `also` list names a second tense that is just as right when typed.
+- **Practice and review:** a practised item is one verb in one tense (`fr:conj:recevoir:passe-compose`), a lesson question (`fr:lesson:<topic>:<lesson>:<key>`, the key made from the question's wording, so fixing an answer keeps its progress) or a drill sentence (`fr:drill:<set>:<id>`). Daily Review asks due words first, then due conjugations, then due grammar questions, each with its own cap in Settings.
 - Grammar pages and data load only when a grammar page is opened, so the vocabulary pages stay as fast as before.
 
 ## Where things are
@@ -45,15 +47,15 @@ The plan is in [GRAMMAR SPEC.md](GRAMMAR%20SPEC.md). It adds, under `/#/grammar`
 - `src/pages/`: one file per screen
 - `src/components/`: the page layout and shared pieces
 - `src/languages/`: one file per language (`fr.ts`): its articles, special letters, voice and word sources. Everything else is language-neutral.
-- `src/languages/fr/grammar/`: the French grammar: verbs, conjugation rules, tense, group and guide content, the topic outline, and `index.ts`, which hands it to the screens as a `GrammarPack`
+- `src/languages/fr/grammar/`: the French grammar: verbs, conjugation rules, tense, group and guide content, the topic and drill outlines, the answer and drill checkers, and `index.ts`, which hands it to the screens as a `GrammarPack`
 - `src/pages/grammar/`, `src/components/grammar/`, `src/lib/grammar/`: the grammar screens and their language-neutral logic (`types.ts` is the contract between them and a language's grammar)
 - `src/lib/`: app logic: sections and levels, spaced repetition, saved progress, answer checking and the quiz engine
 - `src/state/`: the progress store and the React hooks that read it
 - `src/index.css`: the dark theme's colours and fonts
 - `scripts/fr/`: the French word-list builder and the batch tools for meanings and examples
 - `scripts/lib/`: the checks shared by the word scripts
-- `data/fr/`: the French word list, its sources, the report for checking it, and the written batches
-- `public/data/`: the word lists the app loads; `public/images/backgrounds/`: the background photos and their credits
+- `data/fr/`: the French word list, its sources, the report for checking it, the written batches, and the grammar topics and drill sets (`grammar/`, `drills/`)
+- `public/data/`: the word lists and grammar files the app loads; `public/images/backgrounds/`: the background photos and their credits
 
 Page addresses use `#` (for example `/#/levels/b1`), so the built site works on any static host without extra setup.
 
