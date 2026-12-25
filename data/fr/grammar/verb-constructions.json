@@ -283,11 +283,16 @@
           "explanation": "With *promettre*, the one who promises does the action."
         },
         {
-          "type": "blank",
+          "type": "choice",
           "prompt": "Elle m'a remercié _____ l'avoir aidée.",
           "en": "She thanked me for helping her.",
+          "options": [
+            "de",
+            "à",
+            "(nothing)"
+          ],
           "answer": "de",
-          "explanation": "*Remercier quelqu'un de* + infinitive is the standard form."
+          "explanation": "*Remercier quelqu'un de* + infinitive. You will also hear *pour*, but *de* is the standard choice before an infinitive."
         }
       ]
     },
@@ -297,8 +302,8 @@
       "answer": "With verbs such as *servir*, *penser*, *tenir* and *jouer*, changing the preposition changes the meaning.",
       "points": [
         "*Servir à* = to be used for; *servir de* = to act as; *se servir de* = to use: *je me sers d'un dictionnaire*.",
-        "*Penser à* = to have in mind; *penser de* = to have an opinion about, mostly in questions: *que penses-tu de ce film ?*",
-        "*Tenir à* = to care about, or be keen to; *tenir de* = to take after. *Profiter de* = to make the most of, or take advantage of.",
+        "*Penser à* = to have in mind (+ infinitive: to remember to); *penser de* = to have an opinion about, mostly in questions: *que penses-tu de ce film ?*",
+        "*Tenir à* = to care about, or be keen to; *tenir de* = to take after. *Profiter de* = to make the most of, or take advantage of; *profiter à* = to benefit someone: *ça profite à tous*.",
         "*Jouer à* + a sport or game; *jouer de* + a musical instrument.",
         "With a thing, *à* + noun becomes *y* and *de* + noun becomes *en*: *j'y pense*, *je m'en sers*. With a person after *penser à*, say *je pense à elle*."
       ],
@@ -462,7 +467,7 @@
     {
       "slug": "impersonal-verbs",
       "title": "Impersonal constructions with il",
-      "answer": "In *il s'agit de*, *il vaut mieux* or *il suffit de*, *il* stands for nobody, and no noun can replace it.",
+      "answer": "In *il s'agit de*, *il vaut mieux* or *il suffit de*, *il* stands for nobody: it is an empty subject, like the *il* of *il pleut*.",
       "points": [
         "*Il s'agit de* = it is about, it is a matter of. A book or a film cannot be its subject: say *dans ce livre, il s'agit de...* or *ce livre parle de...*",
         "*Il est question de* = there is talk of, or the subject is. *Il paraît que* + indicative reports what you have heard (\"apparently\").",
@@ -547,8 +552,8 @@
         },
         {
           "type": "blank",
-          "prompt": "Pour avoir un reçu, il suffit _____ demander.",
-          "en": "To get a receipt, you only have to ask.",
+          "prompt": "Pour avoir un reçu, il suffit _____ le demander.",
+          "en": "To get a receipt, you only have to ask for it.",
           "answer": "de",
           "explanation": "*Il suffit de* + infinitive."
         },

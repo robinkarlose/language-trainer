@@ -33,7 +33,7 @@
             "par conséquent, c'est pourquoi"
           ],
           [
-            "mais",
+            "mais (fine in any style)",
             "cependant, toutefois"
           ],
           [
@@ -119,12 +119,12 @@
             "Il"
           ],
           "answer": "Cela",
-          "explanation": "*Cela* is the written form of *ça*."
+          "explanation": "*Cela* is the written form of *ça*. *Il* cannot sum up a whole idea like \"building cycle lanes\"."
         },
         {
           "type": "choice",
           "prompt": "(Courriel à un client) Nous avons reçu _____ demandes cette semaine.",
-          "en": "(Email to a client) We have received a great many requests this week.",
+          "en": "(Formal email to a client) We have received a great many requests this week.",
           "options": [
             "plein de",
             "de nombreuses",
@@ -159,15 +159,15 @@
       "title": "Ne on its own in formal French",
       "answer": "In formal French, *ne* can make a sentence negative without *pas* after a few verbs, and an optional *ne* can appear where nothing is negative at all.",
       "points": [
-        "With *cesser*, *oser* and *pouvoir* followed by an infinitive, formal writing may drop *pas*: *il ne cesse de pleuvoir*. The meaning stays negative.",
+        "Mainly with *cesser*, *oser* and *pouvoir* + infinitive, formal French may leave out *pas*: *il ne cesse de pleuvoir*. The meaning stays negative, and *ne... pas* is never wrong there. *Savoir* and a few set phrases (*si je ne me trompe*) can do the same.",
         "*Je ne saurais* + infinitive is a polite, formal \"I cannot\": *je ne saurais vous dire*. Here *savoir* in the conditional means \"be able to\".",
-        "The *ne explétif* may follow *avant que*, *à moins que*, *craindre que*, *avoir peur que* and comparisons with *plus... que* or *moins... que*. It adds no negation and can always be left out.",
+        "In careful French, the *ne explétif* may follow words such as *avant que*, *à moins que*, *craindre que*, *avoir peur que* and comparisons with *plus... que* or *moins... que*. It adds no negation, it can always be left out, and in speech it usually is.",
         "With a verb of fearing, *ne... pas* is a real negative: *je crains qu'il ne vienne* (that he will come) but *je crains qu'il ne vienne pas* (that he will not come)."
       ],
       "table": {
         "head": [
           "Formal",
-          "Everyday equivalent",
+          "Everyday speech",
           "Meaning"
         ],
         "rows": [
@@ -270,10 +270,10 @@
         },
         {
           "type": "blank",
-          "prompt": "(Style soigné) À moins qu'il _____ pleuve, nous dînerons dehors.",
+          "prompt": "(Style soigné) À moins qu'il ne _____, nous dînerons dehors. (pleuvoir)",
           "en": "(Careful style) Unless it rains, we will have dinner outside.",
-          "answer": "ne",
-          "explanation": "*À moins que* + subjunctive often takes the *ne explétif* in careful writing."
+          "answer": "pleuve",
+          "explanation": "*À moins que* takes the subjunctive, and its *ne* is explétif: no *pas*, since the meaning is \"unless it rains\"."
         },
         {
           "type": "choice",
@@ -297,7 +297,7 @@
             "ne pas"
           ],
           "answer": "ne le",
-          "explanation": "Comparisons can take the *ne explétif*, often with *le*: *que je ne le pensais*."
+          "explanation": "Comparisons can take the *ne explétif*, often with *le*: *que je ne le pensais*. Both are optional: *que je pensais* is also correct."
         }
       ]
     },
@@ -374,7 +374,7 @@
       "mistake": {
         "wrong": "Il fallait qu'il fut là.",
         "right": "Il fallait qu'il fût là.",
-        "why": "After *il fallait que* the verb is subjunctive, spelt *fût*. *Fut* without the accent is the passé simple."
+        "why": "After *il fallait que* the verb is subjunctive, spelt *fût*. *Fut* without the accent is the passé simple. Today you would write *qu'il soit là*."
       },
       "questions": [
         {
@@ -398,7 +398,7 @@
         },
         {
           "type": "choice",
-          "prompt": "*La reine fit construire un château.* Aujourd'hui : La reine _____ construire un château.",
+          "prompt": "*La reine fit construire un château.* Aujourd'hui, on dirait : La reine _____ construire un château.",
           "en": "The queen had a castle built.",
           "options": [
             "a fait",
@@ -444,7 +444,7 @@
         },
         {
           "type": "choice",
-          "prompt": "*Bien qu'il fût malade, il sortit.* Aujourd'hui : Bien qu'il _____ malade, il est sorti.",
+          "prompt": "*Bien qu'il fût malade, il sortit.* Aujourd'hui, on dirait : Bien qu'il _____ malade, il est sorti.",
           "en": "Although he was ill, he went out.",
           "options": [
             "soit",

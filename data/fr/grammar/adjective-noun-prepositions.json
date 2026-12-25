@@ -6,12 +6,12 @@
     {
       "slug": "il-est-or-cest-difficile",
       "title": "Difficile de or difficile à",
-      "answer": "With adjectives like *facile* or *difficile*, use *de* when the object comes after the infinitive and *à* when it has been named before the adjective.",
+      "answer": "With adjectives like *facile* or *difficile*, use *de* after an impersonal *il est*, with any object after the infinitive, and *à* when what the verb acts on has been named before the adjective.",
       "points": [
-        "*Il est* + adjective + *de* + infinitive: here *il* is impersonal and the object follows the verb: *il est difficile de comprendre ce texte*.",
-        "Noun or pronoun + *être* + *facile*, *difficile*, *impossible*... + *à* + infinitive: the noun is what the verb acts on: *ce texte est difficile à comprendre*. Nothing follows the infinitive.",
+        "*Il est* + adjective + *de* + infinitive: here *il* is impersonal, and any object follows the verb: *il est difficile de comprendre ce texte*.",
+        "Noun or pronoun + *être* + *facile*, *difficile*, *impossible*... + *à* + infinitive: the noun is what the verb acts on: *ce texte est difficile à comprendre*. No object follows the infinitive.",
         "*C'est* + adjective + *à* + infinitive refers back to something just mentioned: *ce mot, c'est difficile à prononcer*.",
-        "In speech, *c'est difficile de comprendre ce texte* is very common. In formal writing, use *il est* for this pattern."
+        "In speech and everyday writing, *c'est difficile de comprendre ce texte* is very common and correct. In formal writing, use *il est* for this pattern."
       ],
       "table": {
         "head": [
@@ -37,7 +37,7 @@
           ],
           [
             "c'est + adj. + de",
-            "spoken: the object comes after",
+            "everyday: the object comes after",
             "C'est facile de résoudre ça."
           ]
         ]
@@ -76,15 +76,15 @@
         },
         {
           "type": "choice",
-          "prompt": "Cette question est facile _____ résoudre.",
-          "en": "This question is easy to solve.",
+          "prompt": "Ton mot de passe est trop facile _____ deviner.",
+          "en": "Your password is too easy to guess.",
           "options": [
             "à",
             "de",
             "(nothing)"
           ],
           "answer": "à",
-          "explanation": "*Cette question* is what gets solved, and it comes first: *à*."
+          "explanation": "*Ton mot de passe* is what gets guessed, and it comes first: *à*."
         },
         {
           "type": "blank",
@@ -351,7 +351,7 @@
       "mistake": {
         "wrong": "J'ai hâte à te voir.",
         "right": "J'ai hâte de te voir.",
-        "why": "In standard French, *avoir hâte* takes *de* before an infinitive."
+        "why": "In standard French, *avoir hâte* takes *de* before an infinitive. *Hâte à* is a Quebec usage, heard mostly before a noun: *j'ai hâte à Noël*."
       },
       "questions": [
         {
@@ -428,7 +428,7 @@
             "You have the right to leave now."
           ],
           "answer": "You had better leave now.",
-          "explanation": "*Avoir intérêt à* is advice or a warning, not interest. \"Have the right to\" is *être en droit de*."
+          "explanation": "*Avoir intérêt à* means it is in your interest to, hence \"had better\". \"Interested in\" is *être intéressé par*, and \"have the right to\" is *être en droit de*."
         }
       ]
     }
