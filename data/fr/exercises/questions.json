@@ -1,0 +1,1487 @@
+{
+  "topic": "questions",
+  "lessons": [
+    {
+      "lesson": "three-ways",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Do you speak English?",
+          "hint": "vous · inversion",
+          "fr": "Parlez-vous anglais ?",
+          "also": [
+            "Parlez-vous l'anglais ?"
+          ],
+          "note": "Inversion: verb, hyphen, subject pronoun."
+        },
+        {
+          "id": "t02",
+          "en": "Does she work on Saturdays?",
+          "hint": "inversion",
+          "fr": "Travaille-t-elle le samedi ?",
+          "note": "A verb ending in a vowel before *elle* takes **-t-**."
+        },
+        {
+          "id": "t03",
+          "en": "Where do your parents live?",
+          "hint": "tu · est-ce que",
+          "fr": "Où est-ce que tes parents habitent ?",
+          "also": [
+            "Où est-ce que tes parents vivent ?"
+          ],
+          "note": "Question word + **est-ce que** + normal order."
+        },
+        {
+          "id": "t04",
+          "en": "Have you finished?",
+          "hint": "tu · inversion",
+          "fr": "As-tu fini ?",
+          "also": [
+            "As-tu terminé ?"
+          ],
+          "note": "In a compound tense, the auxiliary is inverted: **as-tu fini**."
+        },
+        {
+          "id": "t05",
+          "en": "Is Paul coming tonight?",
+          "hint": "inversion",
+          "fr": "Paul vient-il ce soir ?",
+          "note": "A noun subject stays in front; a pronoun follows the verb: **Paul vient-il**."
+        },
+        {
+          "id": "t06",
+          "en": "What time does the film start?",
+          "hint": "est-ce que",
+          "fr": "À quelle heure est-ce que le film commence ?",
+          "note": "Question word + **est-ce que** + normal order."
+        },
+        {
+          "id": "t07",
+          "en": "Did he call you?",
+          "hint": "tu · inversion",
+          "fr": "T'a-t-il appelé ?",
+          "also": [
+            "T'a-t-il appelée ?",
+            "T'a-t-il téléphoné ?"
+          ],
+          "note": "The object pronoun stays before the verb: **t'a-t-il**."
+        },
+        {
+          "id": "t08",
+          "en": "Are you hungry?",
+          "hint": "tu · everyday speech",
+          "fr": "Tu as faim ?",
+          "also": [
+            "T'as faim ?"
+          ],
+          "note": "Everyday speech: statement order with a rising tone."
+        },
+        {
+          "id": "t09",
+          "en": "Why are you laughing?",
+          "hint": "tu · inversion",
+          "fr": "Pourquoi ris-tu ?",
+          "note": "Question word + verb + pronoun."
+        },
+        {
+          "id": "t10",
+          "en": "How much does this jacket cost?",
+          "hint": "formal",
+          "fr": "Combien coûte cette veste ?",
+          "also": [
+            "Combien cette veste coûte-t-elle ?"
+          ],
+          "note": "After a question word, a noun subject can simply follow the verb."
+        },
+        {
+          "id": "t11",
+          "en": "Is there a chemist's nearby?",
+          "hint": "inversion",
+          "fr": "Y a-t-il une pharmacie près d'ici ?",
+          "also": [
+            "Y a-t-il une pharmacie à proximité ?",
+            "Y a-t-il une pharmacie dans le quartier ?"
+          ],
+          "note": "*Il y a* becomes **y a-t-il**."
+        },
+        {
+          "id": "t12",
+          "en": "Where are you going on holiday?",
+          "hint": "tu · everyday speech",
+          "fr": "Tu pars où en vacances ?",
+          "also": [
+            "Tu vas où en vacances ?",
+            "Tu pars en vacances où ?"
+          ],
+          "note": "Everyday speech often puts the question word at the end."
+        },
+        {
+          "id": "t13",
+          "en": "Does your brother still live in London?",
+          "hint": "tu · inversion",
+          "fr": "Ton frère habite-t-il toujours à Londres ?",
+          "also": [
+            "Ton frère vit-il toujours à Londres ?",
+            "Ton frère habite-t-il encore à Londres ?",
+            "Ton frère vit-il encore à Londres ?"
+          ],
+          "note": "Noun subject first, then **habite-t-il**."
+        },
+        {
+          "id": "t14",
+          "en": "When does the shop open?",
+          "hint": "est-ce que",
+          "fr": "Quand est-ce que le magasin ouvre ?",
+          "also": [
+            "Quand est-ce que la boutique ouvre ?"
+          ],
+          "note": "**Quand est-ce que** + normal order."
+        },
+        {
+          "id": "t15",
+          "en": "Did your friends like the film?",
+          "hint": "tu · inversion",
+          "fr": "Tes amis ont-ils aimé le film ?",
+          "also": [
+            "Tes amis ont-ils apprécié le film ?",
+            "Le film a-t-il plu à tes amis ?"
+          ],
+          "note": "Noun subject first, then **ont-ils**."
+        },
+        {
+          "id": "t16",
+          "en": "Can I help you?",
+          "hint": "vous · inversion",
+          "fr": "Puis-je vous aider ?",
+          "note": "With *je*, *pouvoir* inverts as **puis-je**."
+        },
+        {
+          "id": "t17",
+          "en": "Where does Marie work?",
+          "hint": "formal",
+          "fr": "Où travaille Marie ?",
+          "also": [
+            "Où Marie travaille-t-elle ?"
+          ],
+          "note": "After *où*, the noun can follow the verb: **où travaille Marie**."
+        },
+        {
+          "id": "t18",
+          "en": "Have you ever been to Canada?",
+          "hint": "vous · est-ce que",
+          "fr": "Est-ce que vous êtes déjà allé au Canada ?",
+          "also": [
+            "Est-ce que vous êtes déjà allée au Canada ?",
+            "Est-ce que vous êtes déjà allés au Canada ?",
+            "Est-ce que vous êtes déjà allées au Canada ?",
+            "Est-ce que vous avez déjà été au Canada ?"
+          ],
+          "note": "**Est-ce que** + normal order."
+        },
+        {
+          "id": "t19",
+          "en": "Will she be there tomorrow?",
+          "hint": "inversion",
+          "fr": "Sera-t-elle là demain ?",
+          "also": [
+            "Sera-t-elle présente demain ?",
+            "Va-t-elle être là demain ?"
+          ],
+          "note": "A verb ending in a vowel before *elle* takes **-t-**."
+        },
+        {
+          "id": "t20",
+          "en": "How did you find out?",
+          "hint": "tu · inversion",
+          "fr": "Comment l'as-tu appris ?",
+          "also": [
+            "Comment l'as-tu su ?",
+            "Comment l'as-tu découvert ?"
+          ],
+          "note": "The object pronoun stays before the auxiliary: **l'as-tu**."
+        },
+        {
+          "id": "t21",
+          "en": "Does this train go to Lyon?",
+          "hint": "est-ce que",
+          "fr": "Est-ce que ce train va à Lyon ?",
+          "also": [
+            "Est-ce que ce train s'arrête à Lyon ?"
+          ],
+          "note": "**Est-ce que** + normal order."
+        },
+        {
+          "id": "t22",
+          "en": "Did you sleep well?",
+          "hint": "tu · everyday speech",
+          "fr": "Tu as bien dormi ?",
+          "also": [
+            "T'as bien dormi ?"
+          ],
+          "note": "Everyday speech: statement order with a rising tone."
+        },
+        {
+          "id": "t23",
+          "en": "Does he speak Spanish?",
+          "hint": "inversion",
+          "fr": "Parle-t-il espagnol ?",
+          "also": [
+            "Parle-t-il l'espagnol ?"
+          ],
+          "note": "**Parle-t-il**: *-t-* between two vowels."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Est-ce que vas-tu au marché ?",
+          "right": "Est-ce que tu vas au marché ?",
+          "why": "After **est-ce que**, keep the normal order."
+        },
+        {
+          "id": "f02",
+          "wrong": "Parle-il français ?",
+          "right": "Parle-t-il français ?",
+          "why": "A verb ending in a vowel before *il* takes **-t-**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Où est-ce tu vas ?",
+          "right": "Où est-ce que tu vas ?",
+          "why": "**Est-ce que** cannot lose its *que*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ton frère vient-t-il ce soir ?",
+          "right": "Ton frère vient-il ce soir ?",
+          "why": "*-t-* is only added between two vowels; *vient* ends in *t* already."
+        },
+        {
+          "id": "f05",
+          "wrong": "Est-ce que Paul vient-il ce soir ?",
+          "right": "Est-ce que Paul vient ce soir ?",
+          "also": [
+            "Paul vient-il ce soir ?"
+          ],
+          "why": "Use **est-ce que** or inversion, not both."
+        },
+        {
+          "id": "f06",
+          "wrong": "Peux-je vous poser une question ?",
+          "right": "Puis-je vous poser une question ?",
+          "also": [
+            "Est-ce que je peux vous poser une question ?"
+          ],
+          "why": "With *je*, *pouvoir* inverts as **puis-je**, never *peux-je*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Vient Marie ce soir ?",
+          "right": "Marie vient-elle ce soir ?",
+          "also": [
+            "Est-ce que Marie vient ce soir ?"
+          ],
+          "why": "In a yes-or-no question, a noun subject stays in front and a pronoun follows the verb."
+        },
+        {
+          "id": "f08",
+          "wrong": "Comment il s'appelle-t-il ?",
+          "right": "Comment s'appelle-t-il ?",
+          "also": [
+            "Comment il s'appelle ?"
+          ],
+          "why": "With inversion, the pronoun comes only after the verb, not before it as well."
+        },
+        {
+          "id": "f09",
+          "wrong": "Tu aimes-tu le chocolat ?",
+          "right": "Aimes-tu le chocolat ?",
+          "also": [
+            "Tu aimes le chocolat ?"
+          ],
+          "why": "With inversion, the subject pronoun only appears after the verb."
+        },
+        {
+          "id": "f10",
+          "wrong": "Quelle heure il est-il ?",
+          "right": "Quelle heure est-il ?",
+          "also": [
+            "Il est quelle heure ?"
+          ],
+          "why": "The set question is **quelle heure est-il ?**, with one *il*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Pourquoi est-ce que pleure-t-il ?",
+          "right": "Pourquoi est-ce qu'il pleure ?",
+          "also": [
+            "Pourquoi pleure-t-il ?"
+          ],
+          "why": "After **est-ce que**, keep the normal order (*que* elides before *il*)."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite the question with inversion.",
+          "from": "Est-ce que tu viens demain ?",
+          "fr": "Viens-tu demain ?",
+          "note": "Drop *est-ce que* and invert: **viens-tu**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite the question with inversion.",
+          "from": "Est-ce qu'il a fini ses devoirs ?",
+          "fr": "A-t-il fini ses devoirs ?",
+          "note": "**A-t-il**: *-t-* between two vowels."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite the question with inversion.",
+          "from": "Où est-ce que vous habitez ?",
+          "fr": "Où habitez-vous ?",
+          "note": "Question word + verb + pronoun."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite the question with inversion.",
+          "from": "Est-ce que ta sœur aime le théâtre ?",
+          "fr": "Ta sœur aime-t-elle le théâtre ?",
+          "note": "Noun subject first, then **aime-t-elle**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite the question with « est-ce que ».",
+          "from": "Pourquoi pars-tu si tôt ?",
+          "fr": "Pourquoi est-ce que tu pars si tôt ?",
+          "note": "**Est-ce que** + normal order."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite the question with inversion.",
+          "from": "Elle parle allemand ?",
+          "fr": "Parle-t-elle allemand ?",
+          "note": "**Parle-t-elle**: *-t-* between two vowels."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite the question with « est-ce que ».",
+          "from": "Quand arrivez-vous ?",
+          "fr": "Quand est-ce que vous arrivez ?",
+          "note": "**Quand est-ce que** + normal order."
+        }
+      ]
+    },
+    {
+      "lesson": "quel-lequel",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "What's your favourite film?",
+          "hint": "tu",
+          "fr": "Quel est ton film préféré ?",
+          "also": [
+            "C'est quoi, ton film préféré ?"
+          ],
+          "note": "\"What is\" + noun: **quel est**."
+        },
+        {
+          "id": "t02",
+          "en": "Which bus goes to the station?",
+          "fr": "Quel bus va à la gare ?",
+          "note": "**Quel** + noun."
+        },
+        {
+          "id": "t03",
+          "en": "What time does the meeting start?",
+          "fr": "À quelle heure commence la réunion ?",
+          "also": [
+            "À quelle heure la réunion commence-t-elle ?",
+            "À quelle heure est-ce que la réunion commence ?",
+            "La réunion commence à quelle heure ?"
+          ],
+          "note": "**Quelle** + *heure*."
+        },
+        {
+          "id": "t04",
+          "en": "There are three routes: which one do you want to take?",
+          "hint": "tu",
+          "fr": "Il y a trois itinéraires : lequel veux-tu prendre ?",
+          "also": [
+            "Il y a trois itinéraires : lequel tu veux prendre ?",
+            "Il y a trois itinéraires : tu veux prendre lequel ?",
+            "Il y a trois itinéraires : lequel est-ce que tu veux prendre ?",
+            "Il y a trois chemins : lequel veux-tu prendre ?",
+            "Il y a trois chemins : lequel tu veux prendre ?"
+          ],
+          "note": "\"Which one\" replaces the noun: **lequel**."
+        },
+        {
+          "id": "t05",
+          "en": "What a mess!",
+          "fr": "Quel désordre !",
+          "also": [
+            "Quel bazar !",
+            "Quel fouillis !"
+          ],
+          "note": "Exclamation: **quel** + noun, with no article."
+        },
+        {
+          "id": "t06",
+          "en": "Which of these two hotels is the cheapest?",
+          "fr": "Lequel de ces deux hôtels est le moins cher ?",
+          "also": [
+            "Lequel de ces deux hôtels est le meilleur marché ?"
+          ],
+          "note": "**Lequel de** + noun phrase."
+        },
+        {
+          "id": "t07",
+          "en": "What are your plans for the summer?",
+          "hint": "tu",
+          "fr": "Quels sont tes projets pour l'été ?",
+          "also": [
+            "Quels sont tes projets pour cet été ?",
+            "Tu as quels projets pour l'été ?",
+            "Tu as quels projets pour cet été ?"
+          ],
+          "note": "**Quels sont** + plural noun."
+        },
+        {
+          "id": "t08",
+          "en": "I've tried on lots of jumpers: which ones do you like best?",
+          "hint": "tu",
+          "fr": "J'ai essayé plein de pulls : lesquels tu préfères ?",
+          "also": [
+            "J'ai essayé plein de pulls : lesquels préfères-tu ?",
+            "J'ai essayé beaucoup de pulls : lesquels préfères-tu ?",
+            "J'ai essayé beaucoup de pulls : lesquels tu préfères ?",
+            "J'ai essayé plein de pulls : tu préfères lesquels ?",
+            "J'ai essayé plein de pulls : lesquels est-ce que tu préfères ?"
+          ],
+          "note": "\"Which ones\": **lesquels** (for *les pulls*)."
+        },
+        {
+          "id": "t09",
+          "en": "What sports do you play?",
+          "hint": "vous",
+          "fr": "Quels sports pratiquez-vous ?",
+          "also": [
+            "Quels sports faites-vous ?",
+            "Vous faites quels sports ?",
+            "Vous pratiquez quels sports ?",
+            "Quels sports est-ce que vous faites ?",
+            "Quels sports est-ce que vous pratiquez ?"
+          ],
+          "note": "**Quels** + plural noun."
+        },
+        {
+          "id": "t10",
+          "en": "Which of your friends did you invite?",
+          "hint": "tu",
+          "fr": "Lesquels de tes amis as-tu invités ?",
+          "also": [
+            "Lesquels de tes amis tu as invités ?",
+            "Lesquels de tes amis est-ce que tu as invités ?",
+            "Quels amis as-tu invités ?",
+            "Quels amis est-ce que tu as invités ?",
+            "Quelles amies as-tu invitées ?",
+            "Lesquelles de tes amies as-tu invitées ?"
+          ],
+          "note": "**Lesquels de** + noun; the participle agrees with *lesquels*, placed before it."
+        },
+        {
+          "id": "t11",
+          "en": "What's the capital of Canada?",
+          "fr": "Quelle est la capitale du Canada ?",
+          "note": "\"What is\" + noun: **quelle est**."
+        },
+        {
+          "id": "t12",
+          "en": "What a shame!",
+          "fr": "Quel dommage !",
+          "note": "Exclamation: **quel** + noun."
+        },
+        {
+          "id": "t13",
+          "en": "Which floor do you live on?",
+          "hint": "tu",
+          "fr": "Tu habites à quel étage ?",
+          "also": [
+            "À quel étage habites-tu ?",
+            "À quel étage est-ce que tu habites ?",
+            "À quel étage tu habites ?"
+          ],
+          "note": "The preposition comes first: **à quel étage**."
+        },
+        {
+          "id": "t14",
+          "en": "Which of these films have you seen?",
+          "hint": "tu",
+          "fr": "Lesquels de ces films as-tu vus ?",
+          "also": [
+            "Lesquels de ces films tu as vus ?",
+            "Lesquels de ces films est-ce que tu as vus ?",
+            "Lequel de ces films as-tu vu ?",
+            "Lequel de ces films tu as vu ?",
+            "Quels films as-tu vus ?"
+          ],
+          "note": "**Lesquels de** (or *lequel de*) + noun; the participle agrees with the pronoun placed before it."
+        },
+        {
+          "id": "t15",
+          "en": "There are two Pauls in my class: which one are you talking about?",
+          "hint": "tu",
+          "fr": "Il y a deux Paul dans ma classe : duquel tu parles ?",
+          "also": [
+            "Il y a deux Paul dans ma classe : duquel parles-tu ?",
+            "Il y a deux Paul dans ma classe : tu parles duquel ?",
+            "Il y a deux Paul dans ma classe : duquel est-ce que tu parles ?"
+          ],
+          "note": "**Parler de**: *de* + *lequel* = **duquel**."
+        },
+        {
+          "id": "t16",
+          "en": "What's the best way to learn French?",
+          "fr": "Quelle est la meilleure façon d'apprendre le français ?",
+          "also": [
+            "Quelle est la meilleure manière d'apprendre le français ?",
+            "Quel est le meilleur moyen d'apprendre le français ?"
+          ],
+          "note": "\"What is\" + noun: **quelle est**."
+        },
+        {
+          "id": "t17",
+          "en": "Which knife did you cut the bread with?",
+          "hint": "tu",
+          "fr": "Avec quel couteau as-tu coupé le pain ?",
+          "also": [
+            "Tu as coupé le pain avec quel couteau ?",
+            "Avec quel couteau est-ce que tu as coupé le pain ?",
+            "Avec quel couteau tu as coupé le pain ?"
+          ],
+          "note": "The preposition comes first: **avec quel couteau**."
+        },
+        {
+          "id": "t18",
+          "en": "Which of these two jobs did you apply for?",
+          "hint": "tu",
+          "fr": "Auquel de ces deux postes as-tu postulé ?",
+          "also": [
+            "Auquel de ces deux postes tu as postulé ?",
+            "Auquel de ces deux postes est-ce que tu as postulé ?",
+            "Tu as postulé auquel de ces deux postes ?",
+            "À quel poste as-tu postulé ?"
+          ],
+          "note": "**Postuler à**: *à* + *lequel* = **auquel**."
+        },
+        {
+          "id": "t19",
+          "en": "What lovely weather!",
+          "fr": "Quel beau temps !",
+          "also": [
+            "Qu'il fait beau !",
+            "Quel temps magnifique !"
+          ],
+          "note": "Exclamation: **quel** + noun."
+        },
+        {
+          "id": "t20",
+          "en": "What were the results?",
+          "fr": "Quels ont été les résultats ?",
+          "also": [
+            "Quels étaient les résultats ?"
+          ],
+          "note": "**Quels** + *être* + plural noun."
+        },
+        {
+          "id": "t21",
+          "en": "Which museum would you recommend?",
+          "hint": "vous",
+          "fr": "Quel musée recommanderiez-vous ?",
+          "also": [
+            "Quel musée me recommanderiez-vous ?",
+            "Quel musée nous recommanderiez-vous ?",
+            "Quel musée me conseilleriez-vous ?",
+            "Quel musée nous conseilleriez-vous ?",
+            "Quel musée vous recommanderiez ?",
+            "Quel musée est-ce que vous recommanderiez ?"
+          ],
+          "note": "**Quel** + noun."
+        },
+        {
+          "id": "t22",
+          "en": "Of all your teachers, which one helped you the most?",
+          "hint": "tu",
+          "fr": "De tous tes professeurs, lequel t'a le plus aidé ?",
+          "also": [
+            "De tous tes professeurs, lequel t'a le plus aidée ?",
+            "Parmi tous tes professeurs, lequel t'a le plus aidé ?",
+            "Parmi tous tes professeurs, lequel t'a le plus aidée ?",
+            "De tous tes profs, lequel t'a le plus aidé ?",
+            "De tous tes profs, lequel t'a le plus aidée ?"
+          ],
+          "note": "\"Which one\" as the subject: **lequel**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Qu'est le prix de ce billet ?",
+          "right": "Quel est le prix de ce billet ?",
+          "why": "\"What is\" + noun is **quel est**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Tu as vu ses deux films ? Quel as-tu préféré ?",
+          "right": "Tu as vu ses deux films ? Lequel as-tu préféré ?",
+          "also": [
+            "Tu as vu ses deux films ? Lequel tu as préféré ?"
+          ],
+          "why": "Without a noun after it, \"which one\" is **lequel**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Lequel livre lis-tu en ce moment ?",
+          "right": "Quel livre lis-tu en ce moment ?",
+          "why": "Before a noun, use **quel**; *lequel* replaces the noun."
+        },
+        {
+          "id": "f04",
+          "wrong": "Tu as deux rendez-vous : à lequel vas-tu aller ?",
+          "right": "Tu as deux rendez-vous : auquel vas-tu aller ?",
+          "why": "*À* + *lequel* combines into **auquel**."
+        },
+        {
+          "id": "f05",
+          "wrong": "De lequel de ces films parles-tu ?",
+          "right": "Duquel de ces films parles-tu ?",
+          "why": "*De* + *lequel* combines into **duquel**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Quoi est le problème ?",
+          "right": "Quel est le problème ?",
+          "why": "\"What is\" + noun is **quel est**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Quels de ces livres as-tu lus ?",
+          "right": "Lesquels de ces livres as-tu lus ?",
+          "why": "\"Which of\" is **lesquels de**; *quel* must be followed by its noun."
+        },
+        {
+          "id": "f08",
+          "wrong": "Quel un beau cadeau !",
+          "right": "Quel beau cadeau !",
+          "why": "In an exclamation, **quel** replaces the article."
+        },
+        {
+          "id": "f09",
+          "wrong": "Lequel est le nom de ton dentiste ?",
+          "right": "Quel est le nom de ton dentiste ?",
+          "why": "Asking for information (\"what is\" + noun), use **quel est**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Quel des deux est le plus rapide ?",
+          "right": "Lequel des deux est le plus rapide ?",
+          "why": "\"Which of the two\" is **lequel des deux**."
+        },
+        {
+          "id": "f11",
+          "wrong": "De quoi film parles-tu ?",
+          "right": "De quel film parles-tu ?",
+          "why": "Before a noun, \"what, which\" is **quel**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Ask the question again without repeating the noun: use a form of « lequel ».",
+          "from": "Il y a deux gâteaux. Quel gâteau veux-tu ?",
+          "fr": "Il y a deux gâteaux. Lequel veux-tu ?",
+          "note": "*Quel gâteau* becomes **lequel**."
+        },
+        {
+          "id": "r02",
+          "task": "Ask the question again without repeating the noun: use a form of « lequel ».",
+          "from": "Voici trois robes. Quelle robe préfères-tu ?",
+          "fr": "Voici trois robes. Laquelle préfères-tu ?",
+          "note": "*Quelle robe* becomes **laquelle**."
+        },
+        {
+          "id": "r03",
+          "task": "Ask the question again without repeating the noun: use a form of « lequel ».",
+          "from": "J'ai plusieurs livres de cuisine. Quels livres veux-tu emprunter ?",
+          "fr": "J'ai plusieurs livres de cuisine. Lesquels veux-tu emprunter ?",
+          "note": "*Quels livres* becomes **lesquels**."
+        },
+        {
+          "id": "r04",
+          "task": "Ask the question again without repeating the noun: use a form of « lequel ».",
+          "from": "Il y a deux réunions demain. À quelle réunion vas-tu ?",
+          "fr": "Il y a deux réunions demain. À laquelle vas-tu ?",
+          "note": "*À quelle réunion* becomes **à laquelle** (two words)."
+        },
+        {
+          "id": "r05",
+          "task": "Ask the question again without repeating the noun: use a form of « lequel ».",
+          "from": "Tu as deux frères. De quel frère parles-tu ?",
+          "fr": "Tu as deux frères. Duquel parles-tu ?",
+          "note": "*De quel frère* becomes **duquel**."
+        }
+      ]
+    },
+    {
+      "lesson": "quest-ce-qui-que",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "What happened?",
+          "fr": "Qu'est-ce qui s'est passé ?",
+          "also": [
+            "Que s'est-il passé ?",
+            "Qu'est-ce qui est arrivé ?",
+            "Qu'est-il arrivé ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t02",
+          "en": "What do you want for your birthday?",
+          "hint": "tu",
+          "fr": "Qu'est-ce que tu veux pour ton anniversaire ?",
+          "also": [
+            "Que veux-tu pour ton anniversaire ?",
+            "Tu veux quoi pour ton anniversaire ?",
+            "Qu'est-ce que tu voudrais pour ton anniversaire ?",
+            "Que voudrais-tu pour ton anniversaire ?"
+          ],
+          "note": "\"What\" is the object: **qu'est-ce que** + subject."
+        },
+        {
+          "id": "t03",
+          "en": "What's bothering you?",
+          "hint": "tu",
+          "fr": "Qu'est-ce qui te dérange ?",
+          "also": [
+            "Qu'est-ce qui t'embête ?",
+            "Qu'est-ce qui te gêne ?",
+            "Qu'est-ce qui te tracasse ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui** + pronoun + verb."
+        },
+        {
+          "id": "t04",
+          "en": "What are you thinking about?",
+          "hint": "tu",
+          "fr": "À quoi tu penses ?",
+          "also": [
+            "À quoi penses-tu ?",
+            "À quoi est-ce que tu penses ?",
+            "Tu penses à quoi ?"
+          ],
+          "note": "After a preposition, \"what\" is **quoi**."
+        },
+        {
+          "id": "t05",
+          "en": "Who called?",
+          "fr": "Qui a appelé ?",
+          "also": [
+            "Qui est-ce qui a appelé ?",
+            "Qui a téléphoné ?",
+            "Qui est-ce qui a téléphoné ?"
+          ],
+          "note": "A person as subject: **qui** (or *qui est-ce qui*)."
+        },
+        {
+          "id": "t06",
+          "en": "Who are you waiting for?",
+          "hint": "tu",
+          "fr": "Qui attends-tu ?",
+          "also": [
+            "Qui est-ce que tu attends ?",
+            "Tu attends qui ?"
+          ],
+          "note": "A person as object: **qui** + inversion, or *qui est-ce que*."
+        },
+        {
+          "id": "t07",
+          "en": "What did your parents say?",
+          "hint": "tu",
+          "fr": "Qu'est-ce que tes parents ont dit ?",
+          "also": [
+            "Qu'ont dit tes parents ?",
+            "Tes parents ont dit quoi ?",
+            "Qu'est-ce qu'ils ont dit, tes parents ?"
+          ],
+          "note": "\"What\" is the object: **qu'est-ce que** + subject."
+        },
+        {
+          "id": "t08",
+          "en": "What interests you about this job?",
+          "hint": "vous",
+          "fr": "Qu'est-ce qui vous intéresse dans ce poste ?",
+          "also": [
+            "Qu'est-ce qui vous intéresse dans ce travail ?",
+            "Qu'est-ce qui vous intéresse dans ce métier ?",
+            "Qu'est-ce qui vous attire dans ce poste ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t09",
+          "en": "What's that?",
+          "fr": "Qu'est-ce que c'est ?",
+          "also": [
+            "C'est quoi ?",
+            "C'est quoi, ça ?",
+            "Qu'est-ce que c'est que ça ?"
+          ],
+          "note": "**Qu'est-ce que c'est ?** (casual: *c'est quoi ?*)."
+        },
+        {
+          "id": "t10",
+          "en": "What is he talking about?",
+          "fr": "De quoi parle-t-il ?",
+          "also": [
+            "De quoi est-ce qu'il parle ?",
+            "Il parle de quoi ?",
+            "De quoi il parle ?"
+          ],
+          "note": "After a preposition, \"what\" is **quoi**."
+        },
+        {
+          "id": "t11",
+          "en": "What made you change your mind?",
+          "hint": "tu",
+          "fr": "Qu'est-ce qui t'a fait changer d'avis ?",
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t12",
+          "en": "What should I bring?",
+          "fr": "Qu'est-ce que je dois apporter ?",
+          "also": [
+            "Que dois-je apporter ?",
+            "Qu'est-ce que j'apporte ?",
+            "J'apporte quoi ?",
+            "Je dois apporter quoi ?"
+          ],
+          "note": "\"What\" is the object: **qu'est-ce que** + subject."
+        },
+        {
+          "id": "t13",
+          "en": "What's wrong?",
+          "fr": "Qu'est-ce qui ne va pas ?",
+          "also": [
+            "Qu'est-ce qui va pas ?",
+            "Qu'est-ce qu'il y a ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t14",
+          "en": "What did you have for lunch?",
+          "hint": "tu",
+          "fr": "Qu'est-ce que tu as mangé à midi ?",
+          "also": [
+            "Qu'as-tu mangé à midi ?",
+            "Tu as mangé quoi à midi ?",
+            "Qu'est-ce que tu as mangé ce midi ?",
+            "Qu'est-ce que tu as mangé au déjeuner ?",
+            "Qu'as-tu mangé au déjeuner ?"
+          ],
+          "note": "\"What\" is the object: **qu'est-ce que** + subject."
+        },
+        {
+          "id": "t15",
+          "en": "What smells so good?",
+          "fr": "Qu'est-ce qui sent si bon ?",
+          "also": [
+            "Qu'est-ce qui sent aussi bon ?",
+            "Qu'est-ce qui sent bon comme ça ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t16",
+          "en": "Who did you see at the party?",
+          "hint": "tu",
+          "fr": "Qui as-tu vu à la fête ?",
+          "also": [
+            "Qui est-ce que tu as vu à la fête ?",
+            "Tu as vu qui à la fête ?"
+          ],
+          "note": "A person as object: **qui** + inversion, or *qui est-ce que*."
+        },
+        {
+          "id": "t17",
+          "en": "What are you afraid of?",
+          "hint": "tu",
+          "fr": "De quoi as-tu peur ?",
+          "also": [
+            "De quoi est-ce que tu as peur ?",
+            "Tu as peur de quoi ?",
+            "De quoi tu as peur ?"
+          ],
+          "note": "**Avoir peur de**: \"what\" after a preposition is **quoi**."
+        },
+        {
+          "id": "t18",
+          "en": "What surprised you the most?",
+          "hint": "tu",
+          "fr": "Qu'est-ce qui t'a le plus surpris ?",
+          "also": [
+            "Qu'est-ce qui t'a le plus surprise ?"
+          ],
+          "note": "\"What\" is the subject: **qu'est-ce qui**."
+        },
+        {
+          "id": "t19",
+          "en": "Who wants more cake?",
+          "fr": "Qui veut encore du gâteau ?",
+          "also": [
+            "Qui est-ce qui veut encore du gâteau ?",
+            "Qui reprend du gâteau ?"
+          ],
+          "note": "A person as subject: **qui**."
+        },
+        {
+          "id": "t20",
+          "en": "What are you going to do with all that money?",
+          "hint": "tu",
+          "fr": "Qu'est-ce que tu vas faire de tout cet argent ?",
+          "also": [
+            "Que vas-tu faire de tout cet argent ?",
+            "Tu vas faire quoi de tout cet argent ?",
+            "Qu'est-ce que tu vas faire avec tout cet argent ?"
+          ],
+          "note": "\"What\" is the object: **qu'est-ce que** + subject."
+        },
+        {
+          "id": "t21",
+          "en": "What's on TV tonight?",
+          "fr": "Qu'est-ce qu'il y a à la télé ce soir ?",
+          "also": [
+            "Qu'y a-t-il à la télé ce soir ?",
+            "Il y a quoi à la télé ce soir ?"
+          ],
+          "note": "With *il y a*: **qu'est-ce qu'il y a**."
+        },
+        {
+          "id": "t22",
+          "en": "What's this for?",
+          "fr": "À quoi ça sert ?",
+          "also": [
+            "Ça sert à quoi ?",
+            "À quoi est-ce que ça sert ?",
+            "À quoi sert ce truc ?",
+            "À quoi sert cette chose ?"
+          ],
+          "note": "**Servir à**: \"what\" after a preposition is **quoi**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Qu'est-ce que t'arrive ?",
+          "right": "Qu'est-ce qui t'arrive ?",
+          "why": "\"What\" is the subject of *arrive*: **qu'est-ce qui**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Qu'est-ce qui il cherche dans le placard ?",
+          "right": "Qu'est-ce qu'il cherche dans le placard ?",
+          "why": "*Il* is the subject; \"what\" is the object: **qu'est-ce que** (*qu'* before *il*)."
+        },
+        {
+          "id": "f03",
+          "wrong": "Qu'est-ce que te fait peur ?",
+          "right": "Qu'est-ce qui te fait peur ?",
+          "why": "\"What\" is the subject of *fait*: **qu'est-ce qui**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Qu'est-ce qui vous avez acheté ?",
+          "right": "Qu'est-ce que vous avez acheté ?",
+          "why": "*Vous* is the subject; \"what\" is the object: **qu'est-ce que**."
+        },
+        {
+          "id": "f05",
+          "wrong": "De qu'est-ce que tu parles ?",
+          "right": "De quoi tu parles ?",
+          "also": [
+            "De quoi parles-tu ?",
+            "De quoi est-ce que tu parles ?"
+          ],
+          "why": "After a preposition, \"what\" is **quoi**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Quoi tu veux boire ?",
+          "right": "Qu'est-ce que tu veux boire ?",
+          "also": [
+            "Que veux-tu boire ?",
+            "Tu veux boire quoi ?"
+          ],
+          "why": "*Quoi* cannot open an object question: use **qu'est-ce que** (or *quoi* at the end)."
+        },
+        {
+          "id": "f07",
+          "wrong": "Qui est-ce que a pris mon stylo ?",
+          "right": "Qui est-ce qui a pris mon stylo ?",
+          "also": [
+            "Qui a pris mon stylo ?"
+          ],
+          "why": "The person is the subject: **qui est-ce qui**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Qu'est-ce qui a-t-il causé l'accident ?",
+          "right": "Qu'est-ce qui a causé l'accident ?",
+          "also": [
+            "Qu'est-ce qui a provoqué l'accident ?"
+          ],
+          "why": "After **qu'est-ce qui**, no inversion: the verb follows directly."
+        },
+        {
+          "id": "f09",
+          "wrong": "À que penses-tu ?",
+          "right": "À quoi penses-tu ?",
+          "why": "After a preposition, \"what\" is **quoi**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Qu'est-ce que tu as besoin ?",
+          "right": "De quoi est-ce que tu as besoin ?",
+          "also": [
+            "De quoi as-tu besoin ?",
+            "Tu as besoin de quoi ?",
+            "De quoi tu as besoin ?"
+          ],
+          "why": "**Avoir besoin de**: the preposition needs **quoi**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Qui est-ce qui tu cherches ?",
+          "right": "Qui est-ce que tu cherches ?",
+          "also": [
+            "Qui cherches-tu ?"
+          ],
+          "why": "The person is the object: **qui est-ce que**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite in formal style, with « que » and inversion.",
+          "from": "Qu'est-ce que vous voulez boire ?",
+          "fr": "Que voulez-vous boire ?",
+          "note": "**Que** + inversion is the formal *qu'est-ce que*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « qu'est-ce que ».",
+          "from": "Tu fais quoi demain ?",
+          "fr": "Qu'est-ce que tu fais demain ?",
+          "note": "**Qu'est-ce que** + normal order."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « qu'est-ce qui ».",
+          "from": "Que reste-t-il dans le frigo ?",
+          "fr": "Qu'est-ce qui reste dans le frigo ?",
+          "note": "\"What\" is the subject of *reste*: **qu'est-ce qui**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal style, with inversion.",
+          "from": "Tu parles de quoi ?",
+          "fr": "De quoi parles-tu ?",
+          "note": "Preposition + **quoi** first, then inversion."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in formal style, with « que » and inversion.",
+          "from": "Qu'est-ce qu'il a répondu ?",
+          "fr": "Qu'a-t-il répondu ?",
+          "note": "**Qu'a-t-il**: *que* + inverted auxiliary."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « qui est-ce que ».",
+          "from": "Qui as-tu invité ?",
+          "fr": "Qui est-ce que tu as invité ?",
+          "note": "A person as object: **qui est-ce que** + normal order."
+        }
+      ]
+    },
+    {
+      "lesson": "indirect-questions",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I don't know if he's coming.",
+          "fr": "Je ne sais pas s'il vient.",
+          "also": [
+            "Je ne sais pas s'il viendra.",
+            "Je ne sais pas s'il va venir."
+          ],
+          "note": "A yes-or-no question inside a sentence: **si** (*s'il*)."
+        },
+        {
+          "id": "t02",
+          "en": "Can you tell me where the station is?",
+          "hint": "vous",
+          "fr": "Pouvez-vous me dire où est la gare ?",
+          "also": [
+            "Vous pouvez me dire où est la gare ?",
+            "Pouvez-vous me dire où se trouve la gare ?",
+            "Vous pouvez me dire où se trouve la gare ?",
+            "Pouvez-vous me dire où la gare se trouve ?",
+            "Pourriez-vous me dire où est la gare ?",
+            "Pourriez-vous me dire où se trouve la gare ?",
+            "Est-ce que vous pouvez me dire où est la gare ?",
+            "Est-ce que vous pourriez me dire où se trouve la gare ?"
+          ],
+          "note": "**Où** stays; no *est-ce que* inside the sentence."
+        },
+        {
+          "id": "t03",
+          "en": "Tell me what you think.",
+          "hint": "tu",
+          "fr": "Dis-moi ce que tu penses.",
+          "also": [
+            "Dis-moi ce que tu en penses."
+          ],
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "t04",
+          "en": "I wonder what's going on.",
+          "fr": "Je me demande ce qui se passe.",
+          "note": "*Qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "t05",
+          "en": "Do you know where the nearest bank is?",
+          "hint": "tu",
+          "fr": "Tu sais où est la banque la plus proche ?",
+          "also": [
+            "Sais-tu où est la banque la plus proche ?",
+            "Tu sais où se trouve la banque la plus proche ?",
+            "Sais-tu où se trouve la banque la plus proche ?",
+            "Est-ce que tu sais où est la banque la plus proche ?"
+          ],
+          "note": "**Où** + the rest in normal order (a noun subject can follow the verb)."
+        },
+        {
+          "id": "t06",
+          "en": "I don't understand what you're saying.",
+          "hint": "tu",
+          "fr": "Je ne comprends pas ce que tu dis.",
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "t07",
+          "en": "Do you know what time it is?",
+          "hint": "tu",
+          "fr": "Tu sais quelle heure il est ?",
+          "also": [
+            "Sais-tu quelle heure il est ?",
+            "Est-ce que tu sais quelle heure il est ?"
+          ],
+          "note": "Inside the sentence, no inversion: **quelle heure il est**."
+        },
+        {
+          "id": "t08",
+          "en": "I'd like to know why you didn't call me.",
+          "hint": "tu",
+          "fr": "J'aimerais savoir pourquoi tu ne m'as pas appelé.",
+          "also": [
+            "J'aimerais savoir pourquoi tu ne m'as pas appelée.",
+            "Je voudrais savoir pourquoi tu ne m'as pas appelé.",
+            "Je voudrais savoir pourquoi tu ne m'as pas appelée."
+          ],
+          "note": "**Pourquoi** + normal order."
+        },
+        {
+          "id": "t09",
+          "en": "Ask him how much it costs.",
+          "hint": "tu",
+          "fr": "Demande-lui combien ça coûte.",
+          "also": [
+            "Demande-lui combien c'est.",
+            "Demande-lui le prix."
+          ],
+          "note": "**Combien** + normal order."
+        },
+        {
+          "id": "t10",
+          "en": "We don't know when the results will be published.",
+          "fr": "Nous ne savons pas quand les résultats seront publiés.",
+          "also": [
+            "On ne sait pas quand les résultats seront publiés.",
+            "Nous ne savons pas quand seront publiés les résultats.",
+            "On ne sait pas quand seront publiés les résultats.",
+            "On ne sait pas quand les résultats vont être publiés."
+          ],
+          "note": "**Quand** + normal order."
+        },
+        {
+          "id": "t11",
+          "en": "Tell me what's worrying you.",
+          "hint": "tu",
+          "fr": "Dis-moi ce qui t'inquiète.",
+          "also": [
+            "Dis-moi ce qui te tracasse.",
+            "Dis-moi ce qui te préoccupe."
+          ],
+          "note": "*Qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "t12",
+          "en": "I wonder whether they're still together.",
+          "fr": "Je me demande s'ils sont toujours ensemble.",
+          "also": [
+            "Je me demande s'ils sont encore ensemble.",
+            "Je me demande si elles sont toujours ensemble.",
+            "Je me demande si elles sont encore ensemble."
+          ],
+          "note": "**Si** becomes *s'* before *ils*."
+        },
+        {
+          "id": "t13",
+          "en": "He didn't tell me who was coming.",
+          "fr": "Il ne m'a pas dit qui venait.",
+          "also": [
+            "Il ne m'a pas dit qui allait venir.",
+            "Il ne m'a pas dit qui viendrait."
+          ],
+          "note": "**Qui** stays inside the sentence."
+        },
+        {
+          "id": "t14",
+          "en": "Do you know where Marc works?",
+          "hint": "tu",
+          "fr": "Tu sais où travaille Marc ?",
+          "also": [
+            "Tu sais où Marc travaille ?",
+            "Sais-tu où travaille Marc ?",
+            "Sais-tu où Marc travaille ?",
+            "Est-ce que tu sais où Marc travaille ?",
+            "Est-ce que tu sais où travaille Marc ?"
+          ],
+          "note": "With a noun subject, the verb can come first: *où travaille Marc*."
+        },
+        {
+          "id": "t15",
+          "en": "I can't remember what I did with my keys.",
+          "fr": "Je ne sais plus ce que j'ai fait de mes clés.",
+          "also": [
+            "Je ne me souviens pas de ce que j'ai fait de mes clés.",
+            "Je ne me rappelle pas ce que j'ai fait de mes clés.",
+            "Je ne me souviens plus de ce que j'ai fait de mes clés."
+          ],
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "t16",
+          "en": "Let me know if you need anything.",
+          "hint": "tu",
+          "fr": "Dis-moi si tu as besoin de quelque chose.",
+          "also": [
+            "Préviens-moi si tu as besoin de quelque chose.",
+            "Fais-moi signe si tu as besoin de quelque chose.",
+            "Dis-moi si tu as besoin de quoi que ce soit."
+          ],
+          "note": "**Si** + normal order."
+        },
+        {
+          "id": "t17",
+          "en": "I wonder if it's a good idea.",
+          "fr": "Je me demande si c'est une bonne idée.",
+          "note": "**Si** (no elision before *c'est*)."
+        },
+        {
+          "id": "t18",
+          "en": "Explain to me how it works.",
+          "hint": "tu",
+          "fr": "Explique-moi comment ça marche.",
+          "also": [
+            "Explique-moi comment ça fonctionne.",
+            "Explique-moi comment cela fonctionne."
+          ],
+          "note": "**Comment** + normal order."
+        },
+        {
+          "id": "t19",
+          "en": "I have no idea what she wants.",
+          "fr": "Je n'ai aucune idée de ce qu'elle veut.",
+          "also": [
+            "Je ne sais pas du tout ce qu'elle veut."
+          ],
+          "note": "*Qu'est-ce que* becomes **ce que**; *idée de* + *ce que*."
+        },
+        {
+          "id": "t20",
+          "en": "Nobody knows what happened.",
+          "fr": "Personne ne sait ce qui s'est passé.",
+          "also": [
+            "Personne ne sait ce qui est arrivé."
+          ],
+          "note": "*Qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "t21",
+          "en": "Check whether the museum is open on Mondays.",
+          "hint": "tu",
+          "fr": "Vérifie si le musée est ouvert le lundi.",
+          "also": [
+            "Regarde si le musée est ouvert le lundi."
+          ],
+          "note": "A yes-or-no question inside a sentence: **si**."
+        },
+        {
+          "id": "t22",
+          "en": "I asked them what they wanted to drink.",
+          "fr": "Je leur ai demandé ce qu'ils voulaient boire.",
+          "also": [
+            "Je leur ai demandé ce qu'elles voulaient boire."
+          ],
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je ne sais pas qu'est-ce que tu veux dire.",
+          "right": "Je ne sais pas ce que tu veux dire.",
+          "why": "Inside a sentence, *qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Dis-moi qu'est-ce qui ne va pas.",
+          "right": "Dis-moi ce qui ne va pas.",
+          "why": "Inside a sentence, *qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je voudrais savoir est-ce que le musée est ouvert.",
+          "right": "Je voudrais savoir si le musée est ouvert.",
+          "why": "A yes-or-no question inside a sentence starts with **si**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je ne sais pas comment s'appelle-t-elle.",
+          "right": "Je ne sais pas comment elle s'appelle.",
+          "why": "No inversion of a subject pronoun inside a sentence."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle m'a demandé si il était là.",
+          "right": "Elle m'a demandé s'il était là.",
+          "why": "**Si** becomes *s'* before *il*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je me demande s'elle viendra.",
+          "right": "Je me demande si elle viendra.",
+          "why": "**Si** only shortens before *il* and *ils*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Tu sais quand est-ce que le magasin ferme ?",
+          "right": "Tu sais quand le magasin ferme ?",
+          "why": "No *est-ce que* inside a sentence."
+        },
+        {
+          "id": "f08",
+          "wrong": "Dis-moi pourquoi es-tu en retard.",
+          "right": "Dis-moi pourquoi tu es en retard.",
+          "why": "No inversion of a subject pronoun inside a sentence."
+        },
+        {
+          "id": "f09",
+          "wrong": "Explique-moi que tu veux faire.",
+          "right": "Explique-moi ce que tu veux faire.",
+          "why": "\"What\" as object inside a sentence is **ce que**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il m'a demandé quoi je voulais.",
+          "right": "Il m'a demandé ce que je voulais.",
+          "why": "\"What\" as object inside a sentence is **ce que**, not *quoi*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Personne ne m'a expliqué ce que s'était passé.",
+          "right": "Personne ne m'a expliqué ce qui s'était passé.",
+          "why": "\"What\" is the subject of *s'était passé*: **ce qui**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Je me demande où est-ce qu'elle est partie.",
+          "right": "Je me demande où elle est partie.",
+          "why": "No *est-ce que* inside a sentence."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Turn into an indirect question, starting with « Je me demande ».",
+          "from": "Est-ce qu'il va venir ?",
+          "fr": "Je me demande s'il va venir.",
+          "note": "*Est-ce que* becomes **si** (*s'il*)."
+        },
+        {
+          "id": "r02",
+          "task": "Turn into an indirect question, starting with « Je ne sais pas ».",
+          "from": "Où habite-t-elle ?",
+          "fr": "Je ne sais pas où elle habite.",
+          "note": "No inversion: **où elle habite**."
+        },
+        {
+          "id": "r03",
+          "task": "Turn into an indirect question, starting with « Dis-moi ».",
+          "from": "Qu'est-ce que tu cherches ?",
+          "fr": "Dis-moi ce que tu cherches.",
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "r04",
+          "task": "Turn into an indirect question, starting with « Je voudrais savoir ».",
+          "from": "Qu'est-ce qui se passe ici ?",
+          "fr": "Je voudrais savoir ce qui se passe ici.",
+          "note": "*Qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "r05",
+          "task": "Turn into an indirect question, starting with « Je me demande ».",
+          "from": "Pourquoi est-ce qu'ils sont partis ?",
+          "fr": "Je me demande pourquoi ils sont partis.",
+          "note": "*Est-ce que* disappears: **pourquoi ils sont partis**."
+        },
+        {
+          "id": "r06",
+          "task": "Turn into an indirect question, starting with « Savez-vous ».",
+          "from": "À quelle heure ouvre la pharmacie ?",
+          "fr": "Savez-vous à quelle heure ouvre la pharmacie ?",
+          "also": [
+            "Savez-vous à quelle heure la pharmacie ouvre ?"
+          ],
+          "note": "The question words stay; the whole sentence is a question, so it keeps its question mark."
+        },
+        {
+          "id": "r07",
+          "task": "Turn into an indirect question, starting with « Je voudrais savoir ».",
+          "from": "Est-ce que vous acceptez les cartes bancaires ?",
+          "fr": "Je voudrais savoir si vous acceptez les cartes bancaires.",
+          "note": "*Est-ce que* becomes **si**."
+        }
+      ]
+    }
+  ]
+}

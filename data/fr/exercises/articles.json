@@ -1,0 +1,980 @@
+{
+  "topic": "articles",
+  "lessons": [
+    {
+      "lesson": "le-un-du",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I love cats, but I'm allergic to them.",
+          "fr": "J'adore les chats, mais j'y suis allergique.",
+          "also": [
+            "J'aime les chats, mais j'y suis allergique.",
+            "J'adore les chats, mais je suis allergique.",
+            "J'aime les chats, mais je suis allergique."
+          ],
+          "note": "Tastes are about cats in general: **les**."
+        },
+        {
+          "id": "t02",
+          "en": "Would you like some tea?",
+          "hint": "vous",
+          "fr": "Vous voulez du thé ?",
+          "also": [
+            "Voulez-vous du thé ?",
+            "Vous voulez un thé ?",
+            "Voulez-vous un thé ?",
+            "Vous prendrez du thé ?",
+            "Vous prendrez un thé ?",
+            "Est-ce que vous voulez du thé ?"
+          ],
+          "note": "Some tea: **du** (or *un thé*, a cup of tea)."
+        },
+        {
+          "id": "t03",
+          "en": "We need eggs, milk and flour.",
+          "fr": "Il nous faut des œufs, du lait et de la farine.",
+          "also": [
+            "Il faut des œufs, du lait et de la farine.",
+            "Nous avons besoin d'œufs, de lait et de farine.",
+            "On a besoin d'œufs, de lait et de farine."
+          ],
+          "note": "Countable things take **des**, amounts take **du** / **de la** (after *besoin de*, only *de* is left)."
+        },
+        {
+          "id": "t04",
+          "en": "Rice is the staple food in many countries.",
+          "fr": "Le riz est l'aliment de base dans beaucoup de pays.",
+          "also": [
+            "Le riz est l'aliment de base dans de nombreux pays.",
+            "Le riz est la nourriture de base dans beaucoup de pays."
+          ],
+          "note": "Rice in general: **le riz**."
+        },
+        {
+          "id": "t05",
+          "en": "There's water on the floor.",
+          "fr": "Il y a de l'eau par terre.",
+          "also": [
+            "Il y a de l'eau sur le sol."
+          ],
+          "note": "An unmeasured amount before a vowel: **de l'**."
+        },
+        {
+          "id": "t06",
+          "en": "My neighbours have a garden and some hens.",
+          "fr": "Mes voisins ont un jardin et des poules.",
+          "note": "One garden: **un**; several hens: **des**."
+        },
+        {
+          "id": "t07",
+          "en": "Can I have a coffee, please?",
+          "fr": "Je pourrais avoir un café, s'il vous plaît ?",
+          "also": [
+            "Je peux avoir un café, s'il vous plaît ?",
+            "Est-ce que je pourrais avoir un café, s'il vous plaît ?",
+            "Est-ce que je peux avoir un café, s'il vous plaît ?",
+            "Pourrais-je avoir un café, s'il vous plaît ?",
+            "Je voudrais un café, s'il vous plaît."
+          ],
+          "note": "**Un café** = one cup of coffee."
+        },
+        {
+          "id": "t08",
+          "en": "She has talent, but she doesn't work hard enough.",
+          "fr": "Elle a du talent, mais elle ne travaille pas assez.",
+          "also": [
+            "Elle a du talent, mais elle ne travaille pas assez dur."
+          ],
+          "note": "An amount of something you cannot count: **du talent**."
+        },
+        {
+          "id": "t09",
+          "en": "Life is too short.",
+          "fr": "La vie est trop courte.",
+          "note": "Life in general: **la vie**."
+        },
+        {
+          "id": "t10",
+          "en": "I'm making soup for dinner.",
+          "fr": "Je fais de la soupe pour le dîner.",
+          "also": [
+            "Je prépare de la soupe pour le dîner.",
+            "Je fais une soupe pour le dîner.",
+            "Je prépare une soupe pour le dîner."
+          ],
+          "note": "Some soup: **de la soupe** (or *une soupe*)."
+        },
+        {
+          "id": "t11",
+          "en": "Do you eat meat?",
+          "hint": "tu",
+          "fr": "Tu manges de la viande ?",
+          "also": [
+            "Est-ce que tu manges de la viande ?",
+            "Manges-tu de la viande ?"
+          ],
+          "note": "Eating meat is an amount: **de la viande**."
+        },
+        {
+          "id": "t12",
+          "en": "Vegetables are good for your health.",
+          "fr": "Les légumes sont bons pour la santé.",
+          "note": "A general statement: **les légumes**, and **la santé**."
+        },
+        {
+          "id": "t13",
+          "en": "He has a temperature and a sore throat.",
+          "fr": "Il a de la fièvre et mal à la gorge.",
+          "also": [
+            "Il a de la fièvre et il a mal à la gorge."
+          ],
+          "note": "Some fever: **de la fièvre**."
+        },
+        {
+          "id": "t14",
+          "en": "There are mice in the attic!",
+          "fr": "Il y a des souris dans le grenier !",
+          "also": [
+            "Il y a des souris au grenier !"
+          ],
+          "note": "Plural \"some\", where English says nothing: **des**."
+        },
+        {
+          "id": "t15",
+          "en": "I prefer tea to coffee.",
+          "fr": "Je préfère le thé au café.",
+          "note": "Preferences are general: **le thé**, **au café** (*à* + *le*)."
+        },
+        {
+          "id": "t16",
+          "en": "Put some salt in the water.",
+          "hint": "tu",
+          "fr": "Mets du sel dans l'eau.",
+          "also": [
+            "Ajoute du sel dans l'eau.",
+            "Mets un peu de sel dans l'eau."
+          ],
+          "note": "Some salt: **du sel**."
+        },
+        {
+          "id": "t17",
+          "en": "Patience isn't his strong point.",
+          "fr": "La patience n'est pas son point fort.",
+          "also": [
+            "La patience n'est pas son fort."
+          ],
+          "note": "A quality in general: **la patience**."
+        },
+        {
+          "id": "t18",
+          "en": "I bought bread, cheese and a bottle of wine.",
+          "fr": "J'ai acheté du pain, du fromage et une bouteille de vin.",
+          "note": "Amounts: **du pain**, **du fromage**; one item: **une bouteille**."
+        },
+        {
+          "id": "t19",
+          "en": "We were lucky.",
+          "fr": "On a eu de la chance.",
+          "also": [
+            "Nous avons eu de la chance."
+          ],
+          "note": "**Avoir de la chance**: luck is an amount."
+        },
+        {
+          "id": "t20",
+          "en": "Politics bores me.",
+          "fr": "La politique m'ennuie.",
+          "note": "A subject in general: **la politique**."
+        },
+        {
+          "id": "t21",
+          "en": "Do you have friends in Paris?",
+          "hint": "tu",
+          "fr": "Tu as des amis à Paris ?",
+          "also": [
+            "As-tu des amis à Paris ?",
+            "Est-ce que tu as des amis à Paris ?"
+          ],
+          "note": "Plural \"some\", where English says nothing: **des amis**."
+        },
+        {
+          "id": "t22",
+          "en": "Is there any sugar in this cake?",
+          "fr": "Il y a du sucre dans ce gâteau ?",
+          "also": [
+            "Est-ce qu'il y a du sucre dans ce gâteau ?",
+            "Y a-t-il du sucre dans ce gâteau ?"
+          ],
+          "note": "Any sugar: **du sucre**."
+        },
+        {
+          "id": "t23",
+          "en": "Dogs aren't allowed in the park.",
+          "fr": "Les chiens ne sont pas admis dans le parc.",
+          "also": [
+            "Les chiens sont interdits dans le parc.",
+            "Les chiens ne sont pas autorisés dans le parc.",
+            "Les chiens ne sont pas acceptés dans le parc."
+          ],
+          "note": "Dogs in general: **les chiens**."
+        },
+        {
+          "id": "t24",
+          "en": "We listened to music all evening.",
+          "fr": "On a écouté de la musique toute la soirée.",
+          "also": [
+            "Nous avons écouté de la musique toute la soirée."
+          ],
+          "note": "Some music: **de la musique**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je bois le café tous les matins.",
+          "right": "Je bois du café tous les matins.",
+          "why": "Drinking coffee is an amount: **du**, not *le*."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'adore de la musique classique.",
+          "right": "J'adore la musique classique.",
+          "why": "Tastes are general: **la**, not *de la*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il y a le lait dans le frigo, si tu veux.",
+          "right": "Il y a du lait dans le frigo, si tu veux.",
+          "why": "Some milk, an amount: **du**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je déteste des araignées.",
+          "right": "Je déteste les araignées.",
+          "why": "Tastes are general: **les**, not *des*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle a les amis partout dans le monde.",
+          "right": "Elle a des amis partout dans le monde.",
+          "why": "Some friends, not known ones: **des**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je mange souvent poisson le vendredi.",
+          "right": "Je mange souvent du poisson le vendredi.",
+          "why": "French needs an article where English has none: **du poisson**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Enfants adorent les vacances.",
+          "right": "Les enfants adorent les vacances.",
+          "why": "A general statement still needs the article: **les enfants**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il préfère du vin rouge au blanc.",
+          "right": "Il préfère le vin rouge au blanc.",
+          "why": "Preferences are general: **le**, not *du*."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai acheté pommes au marché.",
+          "right": "J'ai acheté des pommes au marché.",
+          "why": "French needs **des** where English says nothing."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il y a les nuages aujourd'hui.",
+          "right": "Il y a des nuages aujourd'hui.",
+          "why": "Some clouds, not known ones: **des**."
+        },
+        {
+          "id": "f11",
+          "wrong": "J'aime beaucoup de la cuisine italienne.",
+          "right": "J'aime beaucoup la cuisine italienne.",
+          "why": "*Beaucoup* goes with *aimer* here, and tastes are general: **la cuisine**."
+        }
+      ],
+      "rewrite": []
+    },
+    {
+      "lesson": "de-negative-quantity",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I haven't got any time this week.",
+          "fr": "Je n'ai pas de temps cette semaine.",
+          "also": [
+            "Je n'ai pas le temps cette semaine."
+          ],
+          "note": "After *pas*, *du* becomes **de** (*avoir le temps* is also a set phrase)."
+        },
+        {
+          "id": "t02",
+          "en": "There's no milk left.",
+          "fr": "Il n'y a plus de lait.",
+          "also": [
+            "Il ne reste plus de lait."
+          ],
+          "note": "After *plus*, *du* becomes **de**."
+        },
+        {
+          "id": "t03",
+          "en": "We don't have children.",
+          "fr": "Nous n'avons pas d'enfants.",
+          "also": [
+            "On n'a pas d'enfants."
+          ],
+          "note": "After *pas*, *des* becomes **d'** before a vowel."
+        },
+        {
+          "id": "t04",
+          "en": "I don't like mushrooms.",
+          "fr": "Je n'aime pas les champignons.",
+          "note": "**Le**, **la**, **les** do not change after a negative."
+        },
+        {
+          "id": "t05",
+          "en": "It's not wine, it's grape juice.",
+          "fr": "Ce n'est pas du vin, c'est du jus de raisin.",
+          "note": "After *être*, the article stays: **ce n'est pas du vin**."
+        },
+        {
+          "id": "t06",
+          "en": "He drinks too much coffee.",
+          "fr": "Il boit trop de café.",
+          "note": "After *trop*: **de** alone."
+        },
+        {
+          "id": "t07",
+          "en": "In my village, most shops are closed on Mondays.",
+          "fr": "Dans mon village, la plupart des magasins sont fermés le lundi.",
+          "also": [
+            "Dans mon village, la plupart des commerces sont fermés le lundi.",
+            "Dans mon village, la plupart des boutiques sont fermées le lundi."
+          ],
+          "note": "Exception: **la plupart des**."
+        },
+        {
+          "id": "t08",
+          "en": "Can you buy a packet of biscuits?",
+          "hint": "tu",
+          "fr": "Tu peux acheter un paquet de biscuits ?",
+          "also": [
+            "Peux-tu acheter un paquet de biscuits ?",
+            "Est-ce que tu peux acheter un paquet de biscuits ?",
+            "Tu peux prendre un paquet de biscuits ?",
+            "Tu pourrais acheter un paquet de biscuits ?"
+          ],
+          "note": "After a container or measure: **de** alone."
+        },
+        {
+          "id": "t09",
+          "en": "My father never drinks alcohol.",
+          "fr": "Mon père ne boit jamais d'alcool.",
+          "note": "After *jamais*, *de l'* becomes **d'**."
+        },
+        {
+          "id": "t10",
+          "en": "There weren't many people at the concert.",
+          "fr": "Il n'y avait pas beaucoup de monde au concert.",
+          "also": [
+            "Il n'y avait pas beaucoup de gens au concert."
+          ],
+          "note": "After *beaucoup*: **de** alone."
+        },
+        {
+          "id": "t11",
+          "en": "I don't have a car, but I have a bike.",
+          "fr": "Je n'ai pas de voiture, mais j'ai un vélo.",
+          "note": "After *pas*, *une* becomes **de**; the positive keeps **un**."
+        },
+        {
+          "id": "t12",
+          "en": "She has a lot of patience with children.",
+          "fr": "Elle a beaucoup de patience avec les enfants.",
+          "note": "After *beaucoup*: **de** alone."
+        },
+        {
+          "id": "t13",
+          "en": "We have enough chairs for everyone.",
+          "fr": "Nous avons assez de chaises pour tout le monde.",
+          "also": [
+            "On a assez de chaises pour tout le monde."
+          ],
+          "note": "After *assez*: **de** alone."
+        },
+        {
+          "id": "t14",
+          "en": "I didn't buy any bread.",
+          "fr": "Je n'ai pas acheté de pain.",
+          "note": "After *pas*, *du* becomes **de**, also in the passé composé."
+        },
+        {
+          "id": "t15",
+          "en": "It's not a mistake, it's a choice.",
+          "fr": "Ce n'est pas une erreur, c'est un choix.",
+          "note": "After *être*, the article stays: **pas une erreur**."
+        },
+        {
+          "id": "t16",
+          "en": "Would you like a glass of juice?",
+          "hint": "tu",
+          "fr": "Tu veux un verre de jus ?",
+          "also": [
+            "Tu veux un verre de jus de fruits ?",
+            "Veux-tu un verre de jus ?",
+            "Tu voudrais un verre de jus ?",
+            "Est-ce que tu veux un verre de jus ?"
+          ],
+          "note": "After a measure (*un verre*): **de** alone."
+        },
+        {
+          "id": "t17",
+          "en": "There are fewer tourists this year.",
+          "fr": "Il y a moins de touristes cette année.",
+          "note": "After *moins*: **de** alone."
+        },
+        {
+          "id": "t18",
+          "en": "He doesn't have any friends here any more.",
+          "fr": "Il n'a plus d'amis ici.",
+          "note": "After *plus*, *des* becomes **d'**."
+        },
+        {
+          "id": "t19",
+          "en": "I don't have one brother, I have three!",
+          "fr": "Je n'ai pas un frère, j'en ai trois !",
+          "also": [
+            "Je n'ai pas un frère, mais trois !",
+            "Je n'ai pas un seul frère, j'en ai trois !"
+          ],
+          "note": "To correct a number, the article stays: **pas un frère, mais trois**."
+        },
+        {
+          "id": "t20",
+          "en": "Many of Paul's colleagues are on strike.",
+          "fr": "Beaucoup des collègues de Paul sont en grève.",
+          "note": "A precise group (Paul's colleagues): **beaucoup des**."
+        },
+        {
+          "id": "t21",
+          "en": "So many people came to the party!",
+          "fr": "Tant de gens sont venus à la fête !",
+          "also": [
+            "Tellement de gens sont venus à la fête !",
+            "Tant de monde est venu à la fête !",
+            "Tellement de monde est venu à la fête !"
+          ],
+          "note": "After *tant* or *tellement*: **de** alone."
+        },
+        {
+          "id": "t22",
+          "en": "We haven't had any news from him.",
+          "fr": "Nous n'avons pas eu de nouvelles de lui.",
+          "also": [
+            "On n'a pas eu de nouvelles de lui.",
+            "Nous n'avons pas eu de ses nouvelles.",
+            "On n'a pas eu de ses nouvelles.",
+            "Nous n'avons pas de nouvelles de lui.",
+            "On n'a pas de nouvelles de lui."
+          ],
+          "note": "After *pas*, *des* becomes **de**."
+        },
+        {
+          "id": "t23",
+          "en": "A little sugar, please.",
+          "fr": "Un peu de sucre, s'il vous plaît.",
+          "also": [
+            "Un peu de sucre, s'il te plaît."
+          ],
+          "note": "After *un peu*: **de** alone."
+        },
+        {
+          "id": "t24",
+          "en": "There isn't any water left in the bottle.",
+          "fr": "Il ne reste plus d'eau dans la bouteille.",
+          "also": [
+            "Il n'y a plus d'eau dans la bouteille."
+          ],
+          "note": "After *plus*, *de l'* becomes **d'**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je n'ai pas des frères.",
+          "right": "Je n'ai pas de frères.",
+          "why": "After *pas*, *des* becomes **de**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il y a trop des voitures en ville.",
+          "right": "Il y a trop de voitures en ville.",
+          "why": "After *trop*, use **de** alone."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je n'aime pas de poisson.",
+          "right": "Je n'aime pas le poisson.",
+          "why": "Tastes take *le*, and **le** does not change after a negative."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ce n'est pas de sucre, c'est du sel.",
+          "right": "Ce n'est pas du sucre, c'est du sel.",
+          "why": "After *être*, the article stays: **pas du sucre**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle n'a plus du travail.",
+          "right": "Elle n'a plus de travail.",
+          "why": "After *plus*, *du* becomes **de**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Nous avons assez des œufs pour le gâteau.",
+          "right": "Nous avons assez d'œufs pour le gâteau.",
+          "why": "After *assez*, use **de** alone (*d'* before a vowel)."
+        },
+        {
+          "id": "f07",
+          "wrong": "La plupart de gens sont d'accord.",
+          "right": "La plupart des gens sont d'accord.",
+          "why": "**La plupart** is the exception: it takes **des**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je voudrais une bouteille du vin rouge.",
+          "right": "Je voudrais une bouteille de vin rouge.",
+          "why": "After a container like *une bouteille*, use **de** alone."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il ne boit jamais du café le soir.",
+          "right": "Il ne boit jamais de café le soir.",
+          "why": "After *jamais*, *du* becomes **de**."
+        },
+        {
+          "id": "f10",
+          "wrong": "On n'a pas eu des problèmes.",
+          "right": "On n'a pas eu de problèmes.",
+          "why": "After *pas*, *des* becomes **de**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il y a peu des places libres.",
+          "right": "Il y a peu de places libres.",
+          "why": "After *peu*, use **de** alone."
+        },
+        {
+          "id": "f12",
+          "wrong": "Il n'y a pas de la neige cette année.",
+          "right": "Il n'y a pas de neige cette année.",
+          "why": "After *pas*, *de la* becomes **de**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Make the sentence negative with « ne … pas ».",
+          "from": "Il y a du pain dans le placard.",
+          "fr": "Il n'y a pas de pain dans le placard.",
+          "note": "*Du* becomes **de** after *pas*."
+        },
+        {
+          "id": "r02",
+          "task": "Make the sentence negative with « ne … plus ».",
+          "from": "Nous avons des questions.",
+          "fr": "Nous n'avons plus de questions.",
+          "note": "*Des* becomes **de** after *plus*."
+        },
+        {
+          "id": "r03",
+          "task": "Make the sentence negative with « ne … jamais ».",
+          "from": "Il met du sucre dans son café.",
+          "fr": "Il ne met jamais de sucre dans son café.",
+          "note": "*Du* becomes **de** after *jamais*."
+        },
+        {
+          "id": "r04",
+          "task": "Make the sentence negative with « ne … pas ».",
+          "from": "J'aime les films d'horreur.",
+          "fr": "Je n'aime pas les films d'horreur.",
+          "note": "**Les** does not change."
+        },
+        {
+          "id": "r05",
+          "task": "Make the sentence negative with « ne … pas ».",
+          "from": "C'est du cuir.",
+          "fr": "Ce n'est pas du cuir.",
+          "note": "After *être*, the article stays."
+        },
+        {
+          "id": "r06",
+          "task": "Add « beaucoup » before the noun.",
+          "from": "Il y a des touristes en août.",
+          "fr": "Il y a beaucoup de touristes en août.",
+          "note": "After *beaucoup*: **de** alone."
+        },
+        {
+          "id": "r07",
+          "task": "Make the sentence negative with « ne … pas ».",
+          "from": "Elle a une voiture.",
+          "fr": "Elle n'a pas de voiture.",
+          "note": "*Une* becomes **de** after *pas*."
+        }
+      ]
+    },
+    {
+      "lesson": "cest-or-il-est",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "This is my brother Thomas. He's a lawyer.",
+          "fr": "Voici mon frère Thomas. Il est avocat.",
+          "also": [
+            "C'est mon frère Thomas. Il est avocat.",
+            "Je te présente mon frère Thomas. Il est avocat.",
+            "Je vous présente mon frère Thomas. Il est avocat."
+          ],
+          "note": "A job with no article: **il est avocat**."
+        },
+        {
+          "id": "t02",
+          "en": "She's a really talented singer.",
+          "fr": "C'est une chanteuse vraiment talentueuse.",
+          "also": [
+            "C'est une chanteuse très talentueuse.",
+            "C'est une chanteuse vraiment douée.",
+            "C'est une chanteuse très douée."
+          ],
+          "note": "Article + noun: **c'est une**, even for a woman (not *elle est une*)."
+        },
+        {
+          "id": "t03",
+          "en": "Who's that? — It's my neighbour.",
+          "fr": "Qui est-ce ? — C'est mon voisin.",
+          "also": [
+            "Qui est-ce ? — C'est ma voisine.",
+            "C'est qui ? — C'est mon voisin.",
+            "C'est qui ? — C'est ma voisine."
+          ],
+          "note": "Possessive + noun: **c'est mon voisin**."
+        },
+        {
+          "id": "t04",
+          "en": "Your idea? It's brilliant!",
+          "hint": "tu",
+          "fr": "Ton idée ? C'est génial !",
+          "also": [
+            "Ton idée ? Elle est géniale !",
+            "Ton idée ? C'est excellent !",
+            "Ton idée ? Elle est excellente !",
+            "Ton idée ? C'est brillant !",
+            "Ton idée ? Elle est brillante !"
+          ],
+          "note": "**C'est** + masculine adjective sums up the whole idea (*elle est géniale* is also right)."
+        },
+        {
+          "id": "t05",
+          "en": "It's ten o'clock already!",
+          "fr": "Il est déjà dix heures !",
+          "note": "The time: **il est**."
+        },
+        {
+          "id": "t06",
+          "en": "My neighbours are Spanish. They're very friendly.",
+          "fr": "Mes voisins sont espagnols. Ils sont très sympathiques.",
+          "also": [
+            "Mes voisins sont espagnols. Ils sont très sympas.",
+            "Mes voisins sont espagnols. Ils sont très gentils."
+          ],
+          "note": "Adjective about people: **ils sont**."
+        },
+        {
+          "id": "t07",
+          "en": "Those are my parents.",
+          "fr": "Ce sont mes parents.",
+          "note": "Plural noun with a possessive: **ce sont**."
+        },
+        {
+          "id": "t08",
+          "en": "Learning a language is hard.",
+          "fr": "C'est difficile d'apprendre une langue.",
+          "also": [
+            "Il est difficile d'apprendre une langue.",
+            "Apprendre une langue, c'est difficile.",
+            "Apprendre une langue est difficile."
+          ],
+          "note": "Speech says **c'est difficile de**; writing prefers *il est difficile de*."
+        },
+        {
+          "id": "t09",
+          "en": "Marie is an engineer; she's very talented.",
+          "fr": "Marie est ingénieure ; elle est très douée.",
+          "also": [
+            "Marie est ingénieur ; elle est très douée.",
+            "Marie est ingénieure ; elle est très talentueuse.",
+            "Marie est ingénieur ; elle est très talentueuse."
+          ],
+          "note": "Adjective about a person: **elle est**."
+        },
+        {
+          "id": "t10",
+          "en": "That's great news!",
+          "fr": "C'est une super nouvelle !",
+          "also": [
+            "C'est une excellente nouvelle !",
+            "C'est une très bonne nouvelle !",
+            "C'est une bonne nouvelle !",
+            "C'est une super bonne nouvelle !"
+          ],
+          "note": "Article + noun: **c'est une**."
+        },
+        {
+          "id": "t11",
+          "en": "Is that you, Julie?",
+          "fr": "C'est toi, Julie ?",
+          "also": [
+            "Julie, c'est toi ?",
+            "Est-ce que c'est toi, Julie ?"
+          ],
+          "note": "Before a pronoun: **c'est toi**."
+        },
+        {
+          "id": "t12",
+          "en": "He's Canadian, but he lives in Belgium.",
+          "fr": "Il est canadien, mais il habite en Belgique.",
+          "also": [
+            "Il est canadien, mais il vit en Belgique."
+          ],
+          "note": "Nationality as an adjective: **il est canadien** (small c)."
+        },
+        {
+          "id": "t13",
+          "en": "He's a Canadian who lives in Belgium.",
+          "fr": "C'est un Canadien qui habite en Belgique.",
+          "also": [
+            "C'est un Canadien qui vit en Belgique."
+          ],
+          "note": "With *un*, *Canadien* is a noun (capital C): **c'est un**."
+        },
+        {
+          "id": "t14",
+          "en": "Don't worry, it's normal.",
+          "hint": "tu",
+          "fr": "Ne t'inquiète pas, c'est normal.",
+          "also": [
+            "Ne t'en fais pas, c'est normal."
+          ],
+          "note": "A whole situation: **c'est** + adjective."
+        },
+        {
+          "id": "t15",
+          "en": "Look at that woman: she's the owner of the restaurant.",
+          "fr": "Regarde cette femme : c'est la propriétaire du restaurant.",
+          "note": "Article + noun: **c'est la**.",
+          "also": [
+            "Regardez cette femme : c'est la propriétaire du restaurant."
+          ]
+        },
+        {
+          "id": "t16",
+          "en": "It is important to drink enough water.",
+          "fr": "Il est important de boire suffisamment d'eau.",
+          "also": [
+            "Il est important de boire assez d'eau.",
+            "C'est important de boire suffisamment d'eau.",
+            "C'est important de boire assez d'eau."
+          ],
+          "note": "Before *de* + a new idea, writing prefers **il est**; speech says *c'est*."
+        },
+        {
+          "id": "t17",
+          "en": "Your grandmother? She's adorable!",
+          "hint": "tu",
+          "fr": "Ta grand-mère ? Elle est adorable !",
+          "note": "Adjective about a person: **elle est**."
+        },
+        {
+          "id": "t18",
+          "en": "I'm the one who did the washing-up.",
+          "fr": "C'est moi qui ai fait la vaisselle.",
+          "note": "**C'est moi qui** + verb agreeing with *moi* (*ai*)."
+        },
+        {
+          "id": "t19",
+          "en": "He's the best player on the team.",
+          "fr": "C'est le meilleur joueur de l'équipe.",
+          "note": "Article + noun: **c'est le**."
+        },
+        {
+          "id": "t20",
+          "en": "It's nearly midnight; I'm going to bed.",
+          "fr": "Il est presque minuit ; je vais me coucher.",
+          "also": [
+            "Il est bientôt minuit ; je vais me coucher.",
+            "Il est presque minuit, je vais me coucher.",
+            "Il est presque minuit ; je vais au lit."
+          ],
+          "note": "The time: **il est**."
+        },
+        {
+          "id": "t21",
+          "en": "Léo? He's a friend from university.",
+          "fr": "Léo ? C'est un ami de la fac.",
+          "also": [
+            "Léo ? C'est un ami de l'université.",
+            "Léo ? C'est un copain de la fac.",
+            "Léo ? C'est un ami de fac.",
+            "Léo ? C'est un copain de fac."
+          ],
+          "note": "Article + noun: **c'est un ami**."
+        },
+        {
+          "id": "t22",
+          "en": "This dish is delicious; it's my mother's recipe.",
+          "fr": "Ce plat est délicieux ; c'est la recette de ma mère.",
+          "also": [
+            "Ce plat est délicieux, c'est la recette de ma mère."
+          ],
+          "note": "Article + noun: **c'est la recette**."
+        },
+        {
+          "id": "t23",
+          "en": "Her husband is a doctor; he's very busy.",
+          "fr": "Son mari est médecin ; il est très occupé.",
+          "also": [
+            "Son mari est médecin, il est très occupé.",
+            "Son mari est médecin ; il est très pris."
+          ],
+          "note": "Job without article (*est médecin*), adjective with **il est**."
+        },
+        {
+          "id": "t24",
+          "en": "They're students from Lyon.",
+          "fr": "Ce sont des étudiants de Lyon.",
+          "also": [
+            "Ce sont des étudiantes de Lyon."
+          ],
+          "note": "Plural article + noun: **ce sont des**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il est un acteur célèbre.",
+          "right": "C'est un acteur célèbre.",
+          "why": "Before *un* + noun, use **c'est**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ma sœur ? C'est très gentille.",
+          "right": "Ma sœur ? Elle est très gentille.",
+          "why": "An adjective describing a person takes **elle est**."
+        },
+        {
+          "id": "f03",
+          "wrong": "C'est huit heures, on y va ?",
+          "right": "Il est huit heures, on y va ?",
+          "why": "The time always takes **il est**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Elle est une amie de ma mère.",
+          "right": "C'est une amie de ma mère.",
+          "why": "Before *une* + noun, use **c'est**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Mon père ? C'est pilote de ligne.",
+          "right": "Mon père ? Il est pilote de ligne.",
+          "why": "A job with no article takes **il est**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ils sont mes cousins.",
+          "right": "Ce sont mes cousins.",
+          "why": "Before a possessive + noun, use **ce sont**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Tu as gagné ? Il est génial !",
+          "right": "Tu as gagné ? C'est génial !",
+          "why": "A reaction to a whole situation takes **c'est**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Qui est là ? — Il est Paul.",
+          "right": "Qui est là ? — C'est Paul.",
+          "why": "Before a name, use **c'est**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il est le directeur de l'hôtel.",
+          "right": "C'est le directeur de l'hôtel.",
+          "why": "Before *le* + noun, use **c'est**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Tu pars déjà ? Il est vraiment dommage !",
+          "right": "Tu pars déjà ? C'est vraiment dommage !",
+          "why": "A comment on a situation takes **c'est**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ton nouveau collègue ? Il est quelqu'un de très sympa.",
+          "right": "Ton nouveau collègue ? C'est quelqu'un de très sympa.",
+          "why": "Before a pronoun like *quelqu'un*, use **c'est**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Add « grand » before the job and change the beginning to fit.",
+          "from": "Il est photographe.",
+          "fr": "C'est un grand photographe.",
+          "note": "Once there is an article and an adjective, it becomes **c'est un**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in formal written style, starting with « Il ».",
+          "from": "C'est essentiel de lire les conditions.",
+          "fr": "Il est essentiel de lire les conditions.",
+          "note": "Writing prefers **il est** + adjective + **de**."
+        },
+        {
+          "id": "r03",
+          "task": "Add « excellente » before the job and change the beginning to fit.",
+          "from": "Elle est avocate.",
+          "fr": "C'est une excellente avocate.",
+          "note": "With an article: **c'est une**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal written style, starting with « Il ».",
+          "from": "C'est interdit de fumer dans le bâtiment.",
+          "fr": "Il est interdit de fumer dans le bâtiment.",
+          "note": "Writing prefers **il est** + adjective + **de**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in the plural.",
+          "from": "C'est un ami de Paul.",
+          "fr": "Ce sont des amis de Paul.",
+          "note": "**C'est un** becomes **ce sont des**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in the plural.",
+          "from": "Il est étudiant en médecine.",
+          "fr": "Ils sont étudiants en médecine.",
+          "note": "A bare job stays with **ils sont**."
+        }
+      ]
+    }
+  ]
+}

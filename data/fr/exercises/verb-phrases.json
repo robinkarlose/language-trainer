@@ -1,0 +1,1132 @@
+{
+  "topic": "verb-phrases",
+  "lessons": [
+    {
+      "lesson": "about-to-just-done",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The minister has just announced his resignation.",
+          "fr": "Le ministre vient d'annoncer sa démission.",
+          "note": "**Venir de** + infinitive, in the present = have just."
+        },
+        {
+          "id": "t02",
+          "en": "We had just sat down to eat when the doorbell rang.",
+          "fr": "Nous venions de nous mettre à table quand on a sonné à la porte.",
+          "also": [
+            "Nous venions de nous mettre à table quand on a sonné.",
+            "Nous venions de nous mettre à table lorsqu'on a sonné à la porte.",
+            "Nous venions de nous mettre à table quand la sonnette a retenti.",
+            "Nous venions de passer à table quand on a sonné à la porte.",
+            "On venait de se mettre à table quand on a sonné à la porte."
+          ],
+          "note": "**Venir de** in the imparfait = had just."
+        },
+        {
+          "id": "t03",
+          "en": "The club is about to be sold.",
+          "fr": "Le club est sur le point d'être vendu.",
+          "also": [
+            "Le club va être vendu."
+          ],
+          "note": "**Être sur le point de** + infinitive (here the passive *être vendu*)."
+        },
+        {
+          "id": "t04",
+          "en": "The cyclist nearly got run over by a bus.",
+          "fr": "Le cycliste a failli se faire renverser par un bus.",
+          "also": [
+            "Le cycliste a failli être renversé par un bus.",
+            "Le cycliste a failli se faire écraser par un bus.",
+            "Le cycliste a failli se faire renverser par un autobus."
+          ],
+          "note": "**Faillir** + infinitive: he was *not* run over."
+        },
+        {
+          "id": "t05",
+          "en": "Can I call you back? I'm driving.",
+          "hint": "tu",
+          "fr": "Je peux te rappeler ? Je suis en train de conduire.",
+          "also": [
+            "Est-ce que je peux te rappeler ? Je suis en train de conduire.",
+            "Je te rappelle ? Je suis en train de conduire.",
+            "Je peux te rappeler ? Je conduis."
+          ],
+          "note": "**Être en train de** stresses that the action is going on right now."
+        },
+        {
+          "id": "t06",
+          "en": "I was about to call you!",
+          "hint": "tu",
+          "fr": "J'allais t'appeler !",
+          "also": [
+            "J'allais justement t'appeler !",
+            "J'étais sur le point de t'appeler !"
+          ],
+          "note": "*Aller* in the imparfait often means \"was about to\": **j'allais**."
+        },
+        {
+          "id": "t07",
+          "en": "The negotiations are about to collapse.",
+          "fr": "Les négociations sont sur le point d'échouer.",
+          "also": [
+            "Les négociations sont sur le point de capoter.",
+            "Les négociations sont sur le point d'avorter.",
+            "Les négociations sont sur le point de s'effondrer."
+          ],
+          "note": "**Être sur le point de** + infinitive."
+        },
+        {
+          "id": "t08",
+          "en": "She had just left when you arrived.",
+          "hint": "tu, a man",
+          "fr": "Elle venait de partir quand tu es arrivé.",
+          "also": [
+            "Elle venait de partir lorsque tu es arrivé."
+          ],
+          "note": "**Venait de** = had just; the next event is in the passé composé."
+        },
+        {
+          "id": "t09",
+          "en": "We nearly gave up.",
+          "fr": "Nous avons failli abandonner.",
+          "also": [
+            "On a failli abandonner.",
+            "Nous avons failli renoncer.",
+            "On a failli renoncer."
+          ],
+          "note": "**Faillir** + infinitive = nearly did (but didn't)."
+        },
+        {
+          "id": "t10",
+          "en": "The results have just been published.",
+          "fr": "Les résultats viennent d'être publiés.",
+          "note": "**Venir de** + passive infinitive: *viennent d'être publiés*."
+        },
+        {
+          "id": "t11",
+          "en": "It's going to rain, take an umbrella.",
+          "hint": "tu",
+          "fr": "Il va pleuvoir, prends un parapluie.",
+          "also": [
+            "Il va pleuvoir, prends ton parapluie."
+          ],
+          "note": "**Aller** + infinitive for the near future."
+        },
+        {
+          "id": "t12",
+          "en": "When I got there, they were in the middle of an argument.",
+          "hint": "« ils »",
+          "fr": "Quand je suis arrivé, ils étaient en train de se disputer.",
+          "also": [
+            "Quand je suis arrivée, ils étaient en train de se disputer.",
+            "Lorsque je suis arrivé, ils étaient en train de se disputer.",
+            "Lorsque je suis arrivée, ils étaient en train de se disputer."
+          ],
+          "note": "**Être en train de** in the imparfait: an action in progress when something else happened."
+        },
+        {
+          "id": "t13",
+          "en": "I've just received your message.",
+          "hint": "tu",
+          "fr": "Je viens de recevoir ton message.",
+          "also": [
+            "Je viens d'avoir ton message."
+          ],
+          "note": "**Je viens de** + infinitive."
+        },
+        {
+          "id": "t14",
+          "en": "The plane is about to take off.",
+          "fr": "L'avion est sur le point de décoller.",
+          "also": [
+            "L'avion va décoller."
+          ],
+          "note": "**Être sur le point de** stresses that it is very close."
+        },
+        {
+          "id": "t15",
+          "en": "He nearly lost his job.",
+          "fr": "Il a failli perdre son emploi.",
+          "also": [
+            "Il a failli perdre son travail.",
+            "Il a failli perdre son poste.",
+            "Il a failli perdre son boulot."
+          ],
+          "note": "**Il a failli perdre**: in fact he kept it."
+        },
+        {
+          "id": "t16",
+          "en": "I had just paid when I noticed the mistake.",
+          "fr": "Je venais de payer quand j'ai remarqué l'erreur.",
+          "also": [
+            "Je venais de payer lorsque j'ai remarqué l'erreur.",
+            "Je venais de payer quand je me suis aperçu de l'erreur.",
+            "Je venais de payer quand je me suis aperçue de l'erreur.",
+            "Je venais de payer quand j'ai vu l'erreur."
+          ],
+          "note": "**Je venais de** (imparfait), then the passé composé for the next event."
+        },
+        {
+          "id": "t17",
+          "en": "They're about to get married.",
+          "fr": "Ils sont sur le point de se marier.",
+          "also": [
+            "Ils vont se marier.",
+            "Elles sont sur le point de se marier."
+          ],
+          "note": "**Être sur le point de** + infinitive."
+        },
+        {
+          "id": "t18",
+          "en": "The match nearly got cancelled.",
+          "fr": "Le match a failli être annulé.",
+          "also": [
+            "Le match a bien failli être annulé."
+          ],
+          "note": "**Faillir** + passive infinitive: in the end it went ahead."
+        },
+        {
+          "id": "t19",
+          "en": "Shh, the baby has just fallen asleep.",
+          "fr": "Chut, le bébé vient de s'endormir.",
+          "also": [
+            "Chut ! Le bébé vient de s'endormir."
+          ],
+          "note": "**Vient de** + pronominal infinitive: *de s'endormir*."
+        },
+        {
+          "id": "t20",
+          "en": "We are currently reviewing your application.",
+          "hint": "formal email, with « en train de »",
+          "fr": "Nous sommes en train d'examiner votre candidature.",
+          "also": [
+            "Nous sommes en train d'étudier votre candidature."
+          ],
+          "note": "**Être en train de** = to be in the process of, also in business emails."
+        },
+        {
+          "id": "t21",
+          "en": "Hurry up, the shop is about to close!",
+          "hint": "tu",
+          "fr": "Dépêche-toi, le magasin est sur le point de fermer !",
+          "also": [
+            "Dépêche-toi, le magasin va fermer !"
+          ],
+          "note": "**Être sur le point de** + infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "She has just turned thirty.",
+          "fr": "Elle vient d'avoir trente ans.",
+          "also": [
+            "Elle vient d'avoir 30 ans.",
+            "Elle vient de fêter ses trente ans.",
+            "Elle vient de fêter ses 30 ans."
+          ],
+          "note": "**Venir d'avoir** + age = has just turned."
+        },
+        {
+          "id": "t23",
+          "en": "I almost said yes.",
+          "fr": "J'ai failli dire oui.",
+          "also": [
+            "J'ai presque dit oui."
+          ],
+          "note": "**J'ai failli dire oui** = I nearly said yes (but didn't)."
+        },
+        {
+          "id": "t24",
+          "en": "The meeting had just started when the fire alarm went off.",
+          "fr": "La réunion venait de commencer quand l'alarme incendie s'est déclenchée.",
+          "also": [
+            "La réunion venait de commencer lorsque l'alarme incendie s'est déclenchée.",
+            "La réunion venait de commencer quand l'alarme incendie a sonné.",
+            "La réunion venait de commencer quand l'alarme a retenti."
+          ],
+          "note": "**Venait de commencer** = had just started."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai venu de recevoir sa lettre.",
+          "right": "Je viens de recevoir sa lettre.",
+          "why": "\"Have just\" is **venir de** in the present: *je viens de*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle a failli de se noyer.",
+          "right": "Elle a failli se noyer.",
+          "why": "*Faillir* + infinitive, with no **de**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le train est sur le point à partir.",
+          "right": "Le train est sur le point de partir.",
+          "why": "*Sur le point* **de**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je venais de rentrer quand le téléphone sonnait.",
+          "right": "Je venais de rentrer quand le téléphone a sonné.",
+          "why": "After *je venais de*, the event that follows is a single action: passé composé, **a sonné**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Quand tu as appelé, je viens de rentrer.",
+          "right": "Quand tu as appelé, je venais de rentrer.",
+          "why": "In the past, *venir de* goes into the imparfait: **je venais de**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il est failli partir sans nous.",
+          "right": "Il a failli partir sans nous.",
+          "why": "*Faillir* always takes **avoir**, even before a verb like *partir*: *il a failli partir*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le spectacle va de commencer.",
+          "right": "Le spectacle va commencer.",
+          "also": [
+            "Le spectacle vient de commencer."
+          ],
+          "why": "*Aller* + infinitive, with no *de*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Elle vient à partir.",
+          "right": "Elle vient de partir.",
+          "why": "\"Has just\" is **venir de**."
+        },
+        {
+          "id": "f09",
+          "wrong": "On est en train à manger.",
+          "right": "On est en train de manger.",
+          "why": "*En train* **de**."
+        },
+        {
+          "id": "f10",
+          "wrong": "J'allais de dire la même chose !",
+          "right": "J'allais dire la même chose !",
+          "why": "*Aller* + infinitive directly."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « venir de ».",
+          "from": "Le bus est passé il y a une minute.",
+          "fr": "Le bus vient de passer.",
+          "note": "**Venir de** + infinitive = has just."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « être sur le point de ».",
+          "from": "Le gouvernement va très bientôt annoncer de nouvelles mesures.",
+          "fr": "Le gouvernement est sur le point d'annoncer de nouvelles mesures.",
+          "note": "**Être sur le point de** = about to."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « faillir ».",
+          "from": "J'ai presque perdu mon portefeuille.",
+          "fr": "J'ai failli perdre mon portefeuille.",
+          "note": "**Faillir** + infinitive = nearly did."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « être en train de ».",
+          "from": "Ne fais pas de bruit, il étudie en ce moment.",
+          "fr": "Ne fais pas de bruit, il est en train d'étudier.",
+          "also": [
+            "Ne fais pas de bruit, il est en train d'étudier en ce moment."
+          ],
+          "note": "**Être en train de** = in the middle of doing."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « venir de » in the imparfait.",
+          "from": "Elle avait juste fini son discours quand les applaudissements ont éclaté.",
+          "fr": "Elle venait de finir son discours quand les applaudissements ont éclaté.",
+          "note": "**Venait de** = had just."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « faillir ».",
+          "from": "La voiture a presque glissé dans le fossé.",
+          "fr": "La voiture a failli glisser dans le fossé.",
+          "note": "**A failli glisser**: it didn't slide in."
+        }
+      ]
+    },
+    {
+      "lesson": "start-continue-stop",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "She started learning Japanese last year.",
+          "fr": "Elle a commencé à apprendre le japonais l'année dernière.",
+          "also": [
+            "Elle a commencé à apprendre le japonais l'an dernier.",
+            "Elle s'est mise à apprendre le japonais l'année dernière.",
+            "Elle s'est mise à apprendre le japonais l'an dernier.",
+            "Elle s'est mise au japonais l'année dernière.",
+            "Elle s'est mise au japonais l'an dernier."
+          ],
+          "note": "**Commencer à**, or *se mettre à* for a new habit, + infinitive."
+        },
+        {
+          "id": "t02",
+          "en": "Start by peeling the potatoes.",
+          "hint": "vous",
+          "fr": "Commencez par éplucher les pommes de terre.",
+          "also": [
+            "Commencez par peler les pommes de terre."
+          ],
+          "note": "**Commencer par** = start by (the first step)."
+        },
+        {
+          "id": "t03",
+          "en": "The dog started barking in the middle of the night.",
+          "fr": "Le chien s'est mis à aboyer en pleine nuit.",
+          "also": [
+            "Le chien s'est mis à aboyer au milieu de la nuit.",
+            "Le chien a commencé à aboyer en pleine nuit.",
+            "Le chien a commencé à aboyer au milieu de la nuit."
+          ],
+          "note": "**Se mettre à** often suggests a sudden start."
+        },
+        {
+          "id": "t04",
+          "en": "In the end, they sold the house.",
+          "hint": "with « finir »",
+          "fr": "Ils ont fini par vendre la maison.",
+          "also": [
+            "Elles ont fini par vendre la maison."
+          ],
+          "note": "**Finir par** = to end up doing."
+        },
+        {
+          "id": "t05",
+          "en": "Have you finished reading the newspaper?",
+          "hint": "tu",
+          "fr": "Tu as fini de lire le journal ?",
+          "also": [
+            "Est-ce que tu as fini de lire le journal ?",
+            "As-tu fini de lire le journal ?",
+            "Tu as terminé de lire le journal ?"
+          ],
+          "note": "**Finir de** = to finish doing."
+        },
+        {
+          "id": "t06",
+          "en": "He stopped smoking five years ago.",
+          "fr": "Il a arrêté de fumer il y a cinq ans.",
+          "also": [
+            "Il a cessé de fumer il y a cinq ans."
+          ],
+          "note": "**Arrêter de** (everyday) or *cesser de* (formal) + infinitive."
+        },
+        {
+          "id": "t07",
+          "en": "Prices continued to rise in March.",
+          "fr": "Les prix ont continué à augmenter en mars.",
+          "also": [
+            "Les prix ont continué d'augmenter en mars.",
+            "Les prix ont continué à monter en mars.",
+            "Les prix ont continué de monter en mars."
+          ],
+          "note": "**Continuer à** and *continuer de* are both correct."
+        },
+        {
+          "id": "t08",
+          "en": "The newspaper ceased publication last year.",
+          "hint": "formal",
+          "fr": "Le journal a cessé de paraître l'année dernière.",
+          "also": [
+            "Le journal a cessé de paraître l'an dernier."
+          ],
+          "note": "Formal: **cesser de** + infinitive; *paraître* = to be published."
+        },
+        {
+          "id": "t09",
+          "en": "Stop complaining!",
+          "hint": "tu",
+          "fr": "Arrête de te plaindre !",
+          "also": [
+            "Arrête de râler !"
+          ],
+          "note": "**Arrête de** + infinitive: the everyday imperative."
+        },
+        {
+          "id": "t10",
+          "en": "We ended up agreeing.",
+          "fr": "Nous avons fini par nous mettre d'accord.",
+          "also": [
+            "On a fini par se mettre d'accord.",
+            "Nous avons fini par tomber d'accord.",
+            "On a fini par tomber d'accord.",
+            "Nous avons fini par nous entendre.",
+            "On a fini par s'entendre."
+          ],
+          "note": "**Finir par** = to end up doing, finally manage."
+        },
+        {
+          "id": "t11",
+          "en": "She went on working until she was seventy.",
+          "fr": "Elle a continué à travailler jusqu'à soixante-dix ans.",
+          "also": [
+            "Elle a continué de travailler jusqu'à soixante-dix ans.",
+            "Elle a continué à travailler jusqu'à 70 ans.",
+            "Elle a continué de travailler jusqu'à 70 ans.",
+            "Elle a continué à travailler jusqu'à l'âge de soixante-dix ans.",
+            "Elle a continué de travailler jusqu'à l'âge de soixante-dix ans."
+          ],
+          "note": "**Continuer à / de** + infinitive."
+        },
+        {
+          "id": "t12",
+          "en": "He began by thanking the organisers.",
+          "fr": "Il a commencé par remercier les organisateurs.",
+          "note": "**Commencer par** + infinitive = to begin by."
+        },
+        {
+          "id": "t13",
+          "en": "She took up painting after she retired.",
+          "fr": "Elle s'est mise à la peinture après sa retraite.",
+          "also": [
+            "Elle s'est mise à peindre après sa retraite.",
+            "Elle s'est mise à la peinture après avoir pris sa retraite.",
+            "Elle s'est mise à peindre après avoir pris sa retraite."
+          ],
+          "note": "**Se mettre à** + noun or infinitive: a new activity."
+        },
+        {
+          "id": "t14",
+          "en": "Let me finish speaking!",
+          "hint": "vous",
+          "fr": "Laissez-moi finir de parler !",
+          "also": [
+            "Laissez-moi finir !"
+          ],
+          "note": "**Finir de parler** = to finish speaking."
+        },
+        {
+          "id": "t15",
+          "en": "The government finally gave in.",
+          "hint": "with « finir »",
+          "fr": "Le gouvernement a fini par céder.",
+          "also": [
+            "Le gouvernement a fini par reculer."
+          ],
+          "note": "**Finir par** = finally do, after resisting."
+        },
+        {
+          "id": "t16",
+          "en": "It has stopped raining.",
+          "fr": "Il a arrêté de pleuvoir.",
+          "also": [
+            "Il a cessé de pleuvoir.",
+            "La pluie a cessé.",
+            "Il ne pleut plus."
+          ],
+          "note": "**Arrêter de** / *cesser de* + infinitive, here with impersonal *il*."
+        },
+        {
+          "id": "t17",
+          "en": "Don't stop believing in yourself.",
+          "hint": "tu",
+          "fr": "N'arrête pas de croire en toi.",
+          "also": [
+            "Ne cesse pas de croire en toi."
+          ],
+          "note": "**Ne pas arrêter de** = not to stop."
+        },
+        {
+          "id": "t18",
+          "en": "They started the tour with the cathedral.",
+          "hint": "« ils »",
+          "fr": "Ils ont commencé la visite par la cathédrale.",
+          "note": "**Commencer** something **par** + noun = to start with."
+        },
+        {
+          "id": "t19",
+          "en": "I'll go on looking.",
+          "fr": "Je vais continuer à chercher.",
+          "also": [
+            "Je vais continuer de chercher.",
+            "Je continuerai à chercher.",
+            "Je continuerai de chercher."
+          ],
+          "note": "**Continuer à / de** + infinitive."
+        },
+        {
+          "id": "t20",
+          "en": "He finally admitted he was wrong.",
+          "hint": "with « finir »",
+          "fr": "Il a fini par admettre qu'il avait tort.",
+          "also": [
+            "Il a fini par reconnaître qu'il avait tort.",
+            "Il a fini par admettre qu'il s'était trompé.",
+            "Il a fini par reconnaître qu'il s'était trompé."
+          ],
+          "note": "**Finir par** + infinitive = finally do."
+        },
+        {
+          "id": "t21",
+          "en": "The two countries have stopped negotiating.",
+          "hint": "formal",
+          "fr": "Les deux pays ont cessé de négocier.",
+          "also": [
+            "Les deux pays ont cessé les négociations."
+          ],
+          "note": "Formal: **cesser de** + infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "When will you finish painting the kitchen?",
+          "hint": "tu",
+          "fr": "Quand est-ce que tu vas finir de peindre la cuisine ?",
+          "also": [
+            "Quand vas-tu finir de peindre la cuisine ?",
+            "Tu vas finir de peindre la cuisine quand ?",
+            "Quand finiras-tu de peindre la cuisine ?",
+            "Quand est-ce que tu finiras de peindre la cuisine ?"
+          ],
+          "note": "**Finir de** + infinitive = to finish doing."
+        },
+        {
+          "id": "t23",
+          "en": "My son has taken up the drums.",
+          "fr": "Mon fils s'est mis à la batterie.",
+          "also": [
+            "Mon fils s'est mis à jouer de la batterie.",
+            "Mon fils a commencé la batterie.",
+            "Mon fils a commencé à jouer de la batterie."
+          ],
+          "note": "**Se mettre à** + noun or infinitive."
+        },
+        {
+          "id": "t24",
+          "en": "Stop interrupting me!",
+          "hint": "vous",
+          "fr": "Arrêtez de m'interrompre !",
+          "also": [
+            "Cessez de m'interrompre !"
+          ],
+          "note": "**Arrêtez de** (everyday) or *cessez de* (formal)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Après trois tentatives, il a fini de réussir.",
+          "right": "Après trois tentatives, il a fini par réussir.",
+          "why": "\"Finally managed\" is **finir par**; *finir de* means to finish an activity."
+        },
+        {
+          "id": "f02",
+          "wrong": "Attends, je n'ai pas fini par manger !",
+          "right": "Attends, je n'ai pas fini de manger !",
+          "why": "Finishing an activity is **finir de**; *finir par* means to end up doing."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle s'est mise de courir.",
+          "right": "Elle s'est mise à courir.",
+          "why": "*Se mettre* **à**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Arrête à te ronger les ongles !",
+          "right": "Arrête de te ronger les ongles !",
+          "why": "*Arrêter* **de**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle hésitait, mais elle a fini à accepter notre offre.",
+          "right": "Elle hésitait, mais elle a fini par accepter notre offre.",
+          "why": "To end up doing is **finir par**; there is no *finir à* + infinitive."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle a cessé à travailler.",
+          "right": "Elle a cessé de travailler.",
+          "why": "*Cesser* **de**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il continue pleuvoir.",
+          "right": "Il continue à pleuvoir.",
+          "also": [
+            "Il continue de pleuvoir."
+          ],
+          "why": "*Continuer* needs **à** or **de** before an infinitive."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'ai arrêté fumer.",
+          "right": "J'ai arrêté de fumer.",
+          "why": "*Arrêter* **de** + infinitive."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ils ont mis à chanter.",
+          "right": "Ils se sont mis à chanter.",
+          "why": "The verb is pronominal: **se mettre à**, with *être*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Vous avez fini à remplir le questionnaire ?",
+          "right": "Vous avez fini de remplir le questionnaire ?",
+          "why": "*Finir* **de** + infinitive."
+        },
+        {
+          "id": "f11",
+          "wrong": "On a commencé la journée à une réunion.",
+          "right": "On a commencé la journée par une réunion.",
+          "also": [
+            "On a commencé la journée avec une réunion."
+          ],
+          "why": "To start something with: **commencer par**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « finir par ».",
+          "from": "Finalement, elle a trouvé un appartement.",
+          "fr": "Elle a fini par trouver un appartement.",
+          "note": "**Finir par** + infinitive = finally do."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « se mettre à ».",
+          "from": "Soudain, les spectateurs ont commencé à applaudir.",
+          "fr": "Soudain, les spectateurs se sont mis à applaudir.",
+          "note": "**Se mettre à** stresses the sudden start."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite in formal style with « cesser ».",
+          "from": "Le bruit s'est arrêté vers minuit.",
+          "fr": "Le bruit a cessé vers minuit.",
+          "note": "Formal: **cesser** can stand alone: *le bruit a cessé*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « commencer par ».",
+          "from": "D'abord, lisez les consignes. Ensuite, répondez aux questions.",
+          "fr": "Commencez par lire les consignes, puis répondez aux questions.",
+          "also": [
+            "Commencez par lire les consignes. Ensuite, répondez aux questions.",
+            "Commencez par lire les consignes, ensuite répondez aux questions.",
+            "Commencez par lire les consignes. Puis répondez aux questions."
+          ],
+          "note": "**Commencer par** = start by (the first step)."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « finir de ».",
+          "from": "Attends, je n'ai pas terminé mon explication.",
+          "fr": "Attends, je n'ai pas fini d'expliquer.",
+          "note": "**Finir de** + infinitive = finish doing."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « continuer à ».",
+          "from": "Elle chante toujours dans une chorale.",
+          "fr": "Elle continue à chanter dans une chorale.",
+          "also": [
+            "Elle continue de chanter dans une chorale."
+          ],
+          "note": "**Continuer à** = to go on doing."
+        }
+      ]
+    },
+    {
+      "lesson": "habit-and-again",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I usually walk to work.",
+          "hint": "with « avoir l'habitude »",
+          "fr": "J'ai l'habitude d'aller au travail à pied.",
+          "also": [
+            "J'ai l'habitude d'aller travailler à pied."
+          ],
+          "note": "**Avoir l'habitude de** + infinitive = to usually do."
+        },
+        {
+          "id": "t02",
+          "en": "He used to live in Marseille.",
+          "fr": "Avant, il habitait à Marseille.",
+          "also": [
+            "Avant, il habitait Marseille.",
+            "Avant, il vivait à Marseille.",
+            "Il habitait à Marseille avant.",
+            "Il vivait à Marseille avant.",
+            "Autrefois, il habitait à Marseille.",
+            "Il habitait autrefois à Marseille."
+          ],
+          "note": "\"Used to\" is often just the imparfait (*habitait*), with *avant* or *autrefois*."
+        },
+        {
+          "id": "t03",
+          "en": "You'll get used to it.",
+          "hint": "tu",
+          "fr": "Tu vas t'y habituer.",
+          "also": [
+            "Tu t'y habitueras."
+          ],
+          "note": "**S'habituer à** + thing → *s'y habituer* = to get used to it."
+        },
+        {
+          "id": "t04",
+          "en": "I'm not used to this climate.",
+          "fr": "Je ne suis pas habitué à ce climat.",
+          "also": [
+            "Je ne suis pas habituée à ce climat.",
+            "Je n'ai pas l'habitude de ce climat."
+          ],
+          "note": "**Être habitué à** + noun = to be used to (a state)."
+        },
+        {
+          "id": "t05",
+          "en": "She's taken up swimming again.",
+          "fr": "Elle s'est remise à la natation.",
+          "also": [
+            "Elle s'est remise à nager."
+          ],
+          "note": "**Se remettre à** + noun or infinitive = to take up again."
+        },
+        {
+          "id": "t06",
+          "en": "Could you send me the file again?",
+          "hint": "vous",
+          "fr": "Pourriez-vous me renvoyer le fichier ?",
+          "also": [
+            "Pouvez-vous me renvoyer le fichier ?",
+            "Vous pourriez me renvoyer le fichier ?",
+            "Vous pouvez me renvoyer le fichier ?"
+          ],
+          "note": "**Re-** = again: *renvoyer* = to send again."
+        },
+        {
+          "id": "t07",
+          "en": "I had to redo the whole exercise.",
+          "fr": "J'ai dû refaire tout l'exercice.",
+          "also": [
+            "J'ai dû refaire l'exercice en entier.",
+            "J'ai dû refaire l'exercice entier."
+          ],
+          "note": "**Refaire** = to do again."
+        },
+        {
+          "id": "t08",
+          "en": "It took me months to get used to the noise.",
+          "fr": "Il m'a fallu des mois pour m'habituer au bruit.",
+          "also": [
+            "J'ai mis des mois à m'habituer au bruit."
+          ],
+          "note": "**S'habituer à** + noun: *au bruit* (*à* + *le*)."
+        },
+        {
+          "id": "t09",
+          "en": "We used to go to the seaside every summer.",
+          "fr": "Nous allions à la mer tous les étés.",
+          "also": [
+            "On allait à la mer tous les étés.",
+            "Nous allions au bord de la mer tous les étés.",
+            "On allait au bord de la mer tous les étés.",
+            "Chaque été, nous allions à la mer.",
+            "Chaque été, on allait à la mer.",
+            "Nous avions l'habitude d'aller à la mer tous les étés.",
+            "On avait l'habitude d'aller à la mer tous les étés."
+          ],
+          "note": "The imparfait (*allions*), or **avoir l'habitude de** in the imparfait, for \"used to\"."
+        },
+        {
+          "id": "t10",
+          "en": "Try again!",
+          "hint": "tu",
+          "fr": "Réessaie !",
+          "also": [
+            "Réessaye !",
+            "Essaie encore !",
+            "Essaye encore !",
+            "Essaie de nouveau !",
+            "Essaye de nouveau !"
+          ],
+          "note": "**Ré-** + verb: *réessayer* = to try again."
+        },
+        {
+          "id": "t11",
+          "en": "I'd like to see that film again.",
+          "fr": "J'aimerais revoir ce film.",
+          "also": [
+            "J'aimerais bien revoir ce film.",
+            "Je voudrais revoir ce film."
+          ],
+          "note": "**Revoir** = to see again."
+        },
+        {
+          "id": "t12",
+          "en": "He never got used to living in the city.",
+          "fr": "Il ne s'est jamais habitué à vivre en ville.",
+          "note": "**S'habituer à** + infinitive; *ne... jamais* goes around the auxiliary."
+        },
+        {
+          "id": "t13",
+          "en": "They're used to the cold.",
+          "hint": "« ils »",
+          "fr": "Ils sont habitués au froid.",
+          "also": [
+            "Ils ont l'habitude du froid."
+          ],
+          "note": "**Être habitué à** + noun: *au froid*."
+        },
+        {
+          "id": "t14",
+          "en": "I need to reread my notes before the exam.",
+          "fr": "Je dois relire mes notes avant l'examen.",
+          "also": [
+            "Il faut que je relise mes notes avant l'examen.",
+            "J'ai besoin de relire mes notes avant l'examen."
+          ],
+          "note": "**Relire** = to read again."
+        },
+        {
+          "id": "t15",
+          "en": "After his injury, he started training again.",
+          "fr": "Après sa blessure, il s'est remis à s'entraîner.",
+          "also": [
+            "Après sa blessure, il a recommencé à s'entraîner."
+          ],
+          "note": "**Se remettre à** + infinitive = to start doing again."
+        },
+        {
+          "id": "t16",
+          "en": "In the past, people didn't travel so much.",
+          "fr": "Autrefois, les gens ne voyageaient pas autant.",
+          "also": [
+            "Autrefois, les gens ne voyageaient pas tant.",
+            "Avant, les gens ne voyageaient pas autant.",
+            "Autrefois, on ne voyageait pas autant.",
+            "Avant, on ne voyageait pas autant."
+          ],
+          "note": "The imparfait alone gives \"used to\": *ne voyageaient pas*."
+        },
+        {
+          "id": "t17",
+          "en": "It's hard to get used to the time difference.",
+          "fr": "C'est difficile de s'habituer au décalage horaire.",
+          "also": [
+            "Il est difficile de s'habituer au décalage horaire.",
+            "C'est dur de s'habituer au décalage horaire."
+          ],
+          "note": "**S'habituer à** + noun."
+        },
+        {
+          "id": "t18",
+          "en": "Can you ask the question again?",
+          "hint": "tu",
+          "fr": "Tu peux reposer la question ?",
+          "also": [
+            "Est-ce que tu peux reposer la question ?",
+            "Peux-tu reposer la question ?",
+            "Tu pourrais reposer la question ?",
+            "Tu peux répéter la question ?"
+          ],
+          "note": "**Reposer** une question = to ask it again (*re-* + *poser*)."
+        },
+        {
+          "id": "t19",
+          "en": "She's not in the habit of complaining.",
+          "fr": "Elle n'a pas l'habitude de se plaindre.",
+          "note": "**Ne pas avoir l'habitude de** = not to be in the habit of."
+        },
+        {
+          "id": "t20",
+          "en": "We'll have to start all over again.",
+          "fr": "Il va falloir tout recommencer.",
+          "also": [
+            "Il faudra tout recommencer.",
+            "Nous allons devoir tout recommencer.",
+            "On va devoir tout recommencer.",
+            "Il va falloir tout reprendre à zéro.",
+            "Il faudra tout reprendre à zéro."
+          ],
+          "note": "**Recommencer** = to start again."
+        },
+        {
+          "id": "t21",
+          "en": "Get used to waiting, the service is slow here.",
+          "hint": "tu",
+          "fr": "Habitue-toi à attendre, le service est lent ici.",
+          "note": "Imperative of **s'habituer à**: *habitue-toi à*."
+        },
+        {
+          "id": "t22",
+          "en": "I've gone back to reading novels.",
+          "fr": "Je me suis remis à lire des romans.",
+          "also": [
+            "Je me suis remise à lire des romans."
+          ],
+          "note": "**Se remettre à** + infinitive."
+        },
+        {
+          "id": "t23",
+          "en": "He opened the window again.",
+          "fr": "Il a rouvert la fenêtre.",
+          "also": [
+            "Il a de nouveau ouvert la fenêtre.",
+            "Il a encore ouvert la fenêtre."
+          ],
+          "note": "**Rouvrir** (*r-* before a vowel) = to open again."
+        },
+        {
+          "id": "t24",
+          "en": "My grandparents used to tell us stories.",
+          "fr": "Mes grands-parents nous racontaient des histoires.",
+          "also": [
+            "Mes grands-parents avaient l'habitude de nous raconter des histoires."
+          ],
+          "note": "The imparfait (*racontaient*) for a past habit."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je m'habitue à le bruit.",
+          "right": "Je m'habitue au bruit.",
+          "why": "*À* + *le* = **au**."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'ai l'habitude à travailler tard.",
+          "right": "J'ai l'habitude de travailler tard.",
+          "why": "*Avoir l'habitude* **de**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je suis habitué de cette ville.",
+          "right": "Je suis habitué à cette ville.",
+          "also": [
+            "Je suis habituée à cette ville."
+          ],
+          "why": "*Être habitué* **à**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il s'est habitué de vivre seul.",
+          "right": "Il s'est habitué à vivre seul.",
+          "why": "*S'habituer* **à**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le bruit ? Je m'en suis habitué.",
+          "right": "Le bruit ? Je m'y suis habitué.",
+          "also": [
+            "Le bruit ? Je m'y suis habituée."
+          ],
+          "why": "*S'habituer à* + thing → **y**: *je m'y suis habitué*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je me suis remis de courir.",
+          "right": "Je me suis remis à courir.",
+          "also": [
+            "Je me suis remise à courir."
+          ],
+          "why": "*Se remettre* **à** + infinitive (*se remettre de* = to recover from)."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il faut réouvrir le dossier.",
+          "right": "Il faut rouvrir le dossier.",
+          "why": "Before *ouvrir*, the prefix is **r-**: *rouvrir*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je ne suis pas habitué à qu'on me parle ainsi.",
+          "right": "Je ne suis pas habitué à ce qu'on me parle ainsi.",
+          "also": [
+            "Je ne suis pas habituée à ce qu'on me parle ainsi."
+          ],
+          "why": "Before a clause: **à ce que** + subjunctive."
+        },
+        {
+          "id": "f09",
+          "wrong": "Au bout d'un mois, j'ai habitué au décalage horaire.",
+          "right": "Au bout d'un mois, je me suis habitué au décalage horaire.",
+          "also": [
+            "Au bout d'un mois, je me suis habituée au décalage horaire."
+          ],
+          "why": "*S'habituer* is pronominal, so it takes *être*: **je me suis habitué**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Avant, je suis allé au cinéma chaque semaine.",
+          "right": "Avant, j'allais au cinéma chaque semaine.",
+          "why": "A past habit takes the imparfait: **j'allais**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « avoir l'habitude de ».",
+          "from": "En général, je lis avant de dormir.",
+          "fr": "J'ai l'habitude de lire avant de dormir.",
+          "note": "**Avoir l'habitude de** + infinitive."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « se remettre à ».",
+          "from": "Après dix ans de pause, elle a recommencé à peindre.",
+          "fr": "Après dix ans de pause, elle s'est remise à peindre.",
+          "also": [
+            "Après dix ans de pause, elle s'est remise à la peinture."
+          ],
+          "note": "**Se remettre à** = to take up again."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with a verb starting with « ré- ».",
+          "from": "Il faut écrire cette lettre une deuxième fois.",
+          "fr": "Il faut réécrire cette lettre.",
+          "also": [
+            "Il faut récrire cette lettre."
+          ],
+          "note": "**Réécrire** = to write again."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « s'habituer à » in the passé composé.",
+          "from": "Maintenant, le froid ne me dérange plus.",
+          "fr": "Je me suis habitué au froid.",
+          "also": [
+            "Je me suis habituée au froid."
+          ],
+          "note": "**Je me suis habitué à** = I have got used to."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in the imparfait for a past habit.",
+          "from": "Le dimanche, nous avons déjeuné chez mes grands-parents.",
+          "fr": "Le dimanche, nous déjeunions chez mes grands-parents.",
+          "note": "A past habit: imparfait **déjeunions**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with a verb starting with « re- ».",
+          "from": "Nous allons voir nos amis une nouvelle fois cet été.",
+          "fr": "Nous allons revoir nos amis cet été.",
+          "note": "**Revoir** = to see again."
+        }
+      ]
+    }
+  ]
+}

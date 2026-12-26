@@ -1,0 +1,1875 @@
+{
+  "topic": "subjunctive",
+  "lessons": [
+    {
+      "lesson": "wishes-feelings-judgements",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I'd like you to call me back tomorrow morning.",
+          "hint": "tu",
+          "fr": "J'aimerais que tu me rappelles demain matin.",
+          "also": [
+            "Je voudrais que tu me rappelles demain matin.",
+            "J'aimerais bien que tu me rappelles demain matin.",
+            "Je voudrais bien que tu me rappelles demain matin."
+          ],
+          "note": "English says \"you to call\"; French needs **que** + subjunctive after *aimer* or *vouloir*: *que tu me rappelles*."
+        },
+        {
+          "id": "t02",
+          "en": "I don't want you to worry.",
+          "hint": "tu",
+          "fr": "Je ne veux pas que tu t'inquiètes.",
+          "also": [
+            "Je ne veux pas que tu te fasses du souci.",
+            "Je ne voudrais pas que tu t'inquiètes.",
+            "Je ne veux pas que tu te fasses de souci."
+          ],
+          "note": "**Vouloir que**, negative or not, takes the subjunctive: *que tu t'inquiètes*."
+        },
+        {
+          "id": "t03",
+          "en": "It's a shame the museum is closed on Mondays.",
+          "fr": "C'est dommage que le musée soit fermé le lundi.",
+          "also": [
+            "Dommage que le musée soit fermé le lundi.",
+            "Il est dommage que le musée soit fermé le lundi.",
+            "C'est dommage que le musée ferme le lundi."
+          ],
+          "note": "A judgement (**c'est dommage que**) takes the subjunctive: *soit fermé*."
+        },
+        {
+          "id": "t04",
+          "en": "I'm afraid it'll rain during the picnic.",
+          "fr": "J'ai peur qu'il pleuve pendant le pique-nique.",
+          "also": [
+            "J'ai peur qu'il ne pleuve pendant le pique-nique.",
+            "Je crains qu'il pleuve pendant le pique-nique.",
+            "Je crains qu'il ne pleuve pendant le pique-nique."
+          ],
+          "note": "**Avoir peur que** + subjunctive (*pleuve*). The *ne* is optional, formal, and does not negate."
+        },
+        {
+          "id": "t05",
+          "en": "I hope the train won't be late.",
+          "fr": "J'espère que le train ne sera pas en retard.",
+          "also": [
+            "J'espère que le train n'aura pas de retard.",
+            "J'espère que le train ne va pas être en retard.",
+            "J'espère que le train ne va pas avoir de retard."
+          ],
+          "note": "**Espérer que** is the exception: indicative, here the future (*ne sera pas*)."
+        },
+        {
+          "id": "t06",
+          "en": "Her parents would prefer her to study law.",
+          "fr": "Ses parents préféreraient qu'elle fasse du droit.",
+          "also": [
+            "Ses parents préféreraient qu'elle étudie le droit.",
+            "Ses parents aimeraient mieux qu'elle fasse du droit.",
+            "Ses parents aimeraient mieux qu'elle étudie le droit.",
+            "Ses parents préféreraient qu'elle fasse des études de droit.",
+            "Ses parents aimeraient mieux qu'elle fasse des études de droit."
+          ],
+          "note": "**Préférer que** + subjunctive: *qu'elle fasse*, never an object + infinitive as in English."
+        },
+        {
+          "id": "t07",
+          "en": "It's normal for you to have doubts before an interview.",
+          "hint": "tu",
+          "fr": "C'est normal que tu aies des doutes avant un entretien.",
+          "also": [
+            "Il est normal que tu aies des doutes avant un entretien.",
+            "C'est normal que tu doutes avant un entretien.",
+            "Il est normal que tu doutes avant un entretien."
+          ],
+          "note": "A judgement (**c'est normal que**) takes the subjunctive: *que tu aies*. English \"for you to\" becomes a *que* clause."
+        },
+        {
+          "id": "t08",
+          "en": "It annoys me that he never answers his emails.",
+          "fr": "Ça m'énerve qu'il ne réponde jamais à ses mails.",
+          "also": [
+            "Ça m'agace qu'il ne réponde jamais à ses mails.",
+            "Cela m'énerve qu'il ne réponde jamais à ses mails.",
+            "Ça m'énerve qu'il ne réponde jamais à ses e-mails.",
+            "Ça m'agace qu'il ne réponde jamais à ses e-mails.",
+            "Ça m'énerve qu'il ne réponde jamais à ses courriels."
+          ],
+          "note": "A feeling (**ça m'énerve que**) takes the subjunctive: *qu'il ne réponde*, even though it is a fact."
+        },
+        {
+          "id": "t09",
+          "en": "I'd rather you didn't mention it to anyone.",
+          "hint": "tu",
+          "fr": "Je préférerais que tu n'en parles à personne.",
+          "also": [
+            "J'aimerais mieux que tu n'en parles à personne.",
+            "Je préfère que tu n'en parles à personne.",
+            "Je préférerais que tu ne le dises à personne.",
+            "J'aimerais mieux que tu ne le dises à personne."
+          ],
+          "note": "English \"I'd rather you didn't\" uses a past form; French uses **préférer que** + present subjunctive: *que tu n'en parles*."
+        },
+        {
+          "id": "t10",
+          "en": "It's essential that the children drink enough water in this heat.",
+          "fr": "Il est essentiel que les enfants boivent assez d'eau par cette chaleur.",
+          "also": [
+            "Il est essentiel que les enfants boivent suffisamment d'eau par cette chaleur.",
+            "C'est essentiel que les enfants boivent assez d'eau par cette chaleur.",
+            "Il est essentiel que les enfants boivent assez d'eau avec cette chaleur.",
+            "Il est essentiel que les enfants boivent suffisamment d'eau avec cette chaleur.",
+            "Il est indispensable que les enfants boivent assez d'eau par cette chaleur."
+          ],
+          "note": "**Il est essentiel que** + subjunctive: *boivent* (boire)."
+        },
+        {
+          "id": "t11",
+          "en": "I want the kids in bed by nine.",
+          "fr": "Je veux que les enfants soient couchés avant neuf heures.",
+          "also": [
+            "Je veux que les enfants soient au lit avant neuf heures.",
+            "Je veux que les enfants soient couchés avant 21 heures.",
+            "Je veux que les enfants soient au lit avant 21 heures.",
+            "Je veux que les enfants soient couchés pour neuf heures.",
+            "Je veux que les enfants soient au lit pour neuf heures.",
+            "Je veux que les enfants soient couchés à neuf heures au plus tard."
+          ],
+          "note": "English can drop the verb (\"the kids in bed\"); French needs **vouloir que** + a subjunctive verb: *soient*."
+        },
+        {
+          "id": "t12",
+          "en": "The union is demanding that the company reverse its decision.",
+          "fr": "Le syndicat exige que l'entreprise revienne sur sa décision.",
+          "also": [
+            "Le syndicat exige que l'entreprise annule sa décision.",
+            "Le syndicat exige que la société revienne sur sa décision.",
+            "Le syndicat demande que l'entreprise revienne sur sa décision."
+          ],
+          "note": "**Exiger que** + subjunctive: *revienne* (revenir sur une décision, to go back on it)."
+        },
+        {
+          "id": "t13",
+          "en": "I find it incredible that nobody noticed anything.",
+          "fr": "Je trouve incroyable que personne n'ait rien remarqué.",
+          "also": [
+            "Je trouve ça incroyable que personne n'ait rien remarqué.",
+            "Je trouve incroyable que personne ne se soit rendu compte de rien.",
+            "Je trouve incroyable que personne ne se soit aperçu de rien."
+          ],
+          "note": "**Je trouve incroyable que** + subjunctive; the noticing is over, so past subjunctive: *n'ait rien remarqué*."
+        },
+        {
+          "id": "t14",
+          "en": "She's sorry you can't come to her birthday party.",
+          "fr": "Elle est désolée que vous ne puissiez pas venir à son anniversaire.",
+          "also": [
+            "Elle est désolée que tu ne puisses pas venir à son anniversaire.",
+            "Elle est désolée que vous ne puissiez pas venir à sa fête d'anniversaire.",
+            "Elle est désolée que tu ne puisses pas venir à sa fête d'anniversaire.",
+            "Elle regrette que vous ne puissiez pas venir à son anniversaire.",
+            "Elle regrette que tu ne puisses pas venir à son anniversaire."
+          ],
+          "note": "A feeling (**être désolé que**) takes the subjunctive: *que vous ne puissiez pas*."
+        },
+        {
+          "id": "t15",
+          "en": "Let's hope the weather is nice on Saturday.",
+          "fr": "Espérons qu'il fera beau samedi.",
+          "also": [
+            "Pourvu qu'il fasse beau samedi.",
+            "On espère qu'il fera beau samedi.",
+            "Espérons qu'il va faire beau samedi."
+          ],
+          "note": "**Espérer que** takes the indicative: *il fera*. (*Pourvu que*, another way to say it, takes the subjunctive: *qu'il fasse*.)"
+        },
+        {
+          "id": "t16",
+          "en": "I'm glad you like the flat.",
+          "hint": "tu, a man speaking",
+          "fr": "Je suis content que l'appartement te plaise.",
+          "also": [
+            "Je suis content que tu aimes l'appartement.",
+            "Je suis heureux que l'appartement te plaise.",
+            "Ça me fait plaisir que l'appartement te plaise.",
+            "Je suis ravi que l'appartement te plaise.",
+            "Je suis content que l'appart te plaise.",
+            "Je suis heureux que tu aimes l'appartement.",
+            "Je suis ravi que tu aimes l'appartement.",
+            "Ça me fait plaisir que tu aimes l'appartement."
+          ],
+          "note": "**Être content que** + subjunctive: *que l'appartement te plaise* (plaire) or *que tu aimes*."
+        },
+        {
+          "id": "t17",
+          "en": "I can't stand people talking during a film.",
+          "fr": "Je ne supporte pas qu'on parle pendant un film.",
+          "also": [
+            "Je ne supporte pas que les gens parlent pendant un film.",
+            "Je déteste qu'on parle pendant un film.",
+            "Je déteste que les gens parlent pendant un film.",
+            "Je ne supporte pas qu'on parle pendant les films.",
+            "Je ne supporte pas que les gens parlent pendant les films."
+          ],
+          "note": "English \"people talking\" becomes a clause: a feeling (**ne pas supporter que**) + subjunctive."
+        },
+        {
+          "id": "t18",
+          "en": "It's high time the government did something about housing.",
+          "fr": "Il est grand temps que le gouvernement fasse quelque chose pour le logement.",
+          "also": [
+            "Il est grand temps que le gouvernement agisse pour le logement.",
+            "Il serait grand temps que le gouvernement fasse quelque chose pour le logement.",
+            "Il est grand temps que le gouvernement fasse quelque chose en matière de logement.",
+            "Il est grand temps que le gouvernement agisse en matière de logement."
+          ],
+          "note": "**Il est (grand) temps que** + subjunctive: *fasse*. English uses a past form here, French a present subjunctive."
+        },
+        {
+          "id": "t19",
+          "en": "My mother would like us to spend Christmas with her.",
+          "fr": "Ma mère aimerait que nous passions Noël avec elle.",
+          "also": [
+            "Ma mère voudrait que nous passions Noël avec elle.",
+            "Ma mère aimerait qu'on passe Noël avec elle.",
+            "Ma mère voudrait qu'on passe Noël avec elle."
+          ],
+          "note": "**Aimer que** (here in the conditional) + subjunctive: *que nous passions*."
+        },
+        {
+          "id": "t20",
+          "en": "Is it really necessary for everyone to know?",
+          "fr": "Est-il vraiment nécessaire que tout le monde le sache ?",
+          "also": [
+            "Est-ce qu'il est vraiment nécessaire que tout le monde le sache ?",
+            "Faut-il vraiment que tout le monde le sache ?",
+            "Est-ce vraiment nécessaire que tout le monde le sache ?",
+            "C'est vraiment nécessaire que tout le monde le sache ?",
+            "Il faut vraiment que tout le monde le sache ?",
+            "Est-ce qu'il faut vraiment que tout le monde le sache ?",
+            "Est-il vraiment nécessaire que tout le monde soit au courant ?",
+            "Faut-il vraiment que tout le monde soit au courant ?"
+          ],
+          "note": "**Il est nécessaire que** + subjunctive: *sache* (savoir). French also needs *le*: \"know it\"."
+        },
+        {
+          "id": "t21",
+          "en": "Many economists fear that unemployment will rise again next year.",
+          "fr": "Beaucoup d'économistes craignent que le chômage n'augmente de nouveau l'an prochain.",
+          "also": [
+            "Beaucoup d'économistes craignent que le chômage augmente de nouveau l'an prochain.",
+            "De nombreux économistes craignent que le chômage n'augmente de nouveau l'an prochain.",
+            "De nombreux économistes craignent que le chômage augmente de nouveau l'an prochain.",
+            "Beaucoup d'économistes craignent que le chômage ne reparte à la hausse l'an prochain.",
+            "Beaucoup d'économistes craignent que le chômage reparte à la hausse l'an prochain.",
+            "Beaucoup d'économistes craignent que le chômage n'augmente à nouveau l'année prochaine.",
+            "Beaucoup d'économistes craignent que le chômage n'augmente à nouveau l'an prochain.",
+            "Beaucoup d'économistes craignent que le chômage augmente à nouveau l'an prochain."
+          ],
+          "note": "**Craindre que** + subjunctive. Journalistic French often adds the optional *ne*, which does not negate: *n'augmente*."
+        },
+        {
+          "id": "t22",
+          "en": "I'm happy for you to keep the car until Monday.",
+          "hint": "tu",
+          "fr": "Je veux bien que tu gardes la voiture jusqu'à lundi.",
+          "also": [
+            "Ça ne me dérange pas que tu gardes la voiture jusqu'à lundi.",
+            "Je suis d'accord pour que tu gardes la voiture jusqu'à lundi.",
+            "Ça ne me gêne pas que tu gardes la voiture jusqu'à lundi."
+          ],
+          "note": "**Vouloir bien que** (to be happy for something to happen) + subjunctive: *que tu gardes*."
+        },
+        {
+          "id": "t23",
+          "en": "We regret that the event had to be cancelled.",
+          "fr": "Nous regrettons que l'événement ait dû être annulé.",
+          "also": [
+            "Nous regrettons que l'évènement ait dû être annulé.",
+            "Nous regrettons que la manifestation ait dû être annulée.",
+            "Nous sommes désolés que l'événement ait dû être annulé.",
+            "Nous sommes désolées que l'événement ait dû être annulé."
+          ],
+          "note": "**Regretter que** + subjunctive; the cancellation is over, so past subjunctive: *ait dû être annulé*."
+        },
+        {
+          "id": "t24",
+          "en": "It's hardly surprising that young people go elsewhere to find work.",
+          "fr": "Il n'est guère étonnant que les jeunes aillent chercher du travail ailleurs.",
+          "also": [
+            "Il n'est guère surprenant que les jeunes aillent chercher du travail ailleurs.",
+            "Ce n'est guère étonnant que les jeunes aillent chercher du travail ailleurs.",
+            "Il est peu étonnant que les jeunes aillent chercher du travail ailleurs.",
+            "Il n'est pas étonnant que les jeunes aillent chercher du travail ailleurs.",
+            "Ce n'est pas étonnant que les jeunes aillent chercher du travail ailleurs."
+          ],
+          "note": "A judgement, even a negative one (**il n'est guère étonnant que**), takes the subjunctive: *aillent*."
+        },
+        {
+          "id": "t25",
+          "en": "I'd love you to meet my parents.",
+          "hint": "vous",
+          "fr": "J'aimerais beaucoup que vous rencontriez mes parents.",
+          "also": [
+            "J'aimerais vraiment que vous rencontriez mes parents.",
+            "Je voudrais vraiment que vous rencontriez mes parents.",
+            "J'adorerais que vous rencontriez mes parents.",
+            "J'aimerais beaucoup que vous fassiez la connaissance de mes parents.",
+            "J'aimerais tellement que vous rencontriez mes parents."
+          ],
+          "note": "**Aimer que** + subjunctive: *que vous rencontriez* (the *-iez* ending, like the imperfect)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Mes parents veulent que je fais des études de médecine.",
+          "right": "Mes parents veulent que je fasse des études de médecine.",
+          "why": "**Vouloir que** takes the subjunctive: *que je fasse*, not *fais*."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'espère que tu sois en forme pour la course.",
+          "right": "J'espère que tu seras en forme pour la course.",
+          "also": [
+            "J'espère que tu es en forme pour la course."
+          ],
+          "why": "**Espérer que** takes the indicative, not the subjunctive."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il est dommage qu'elle ne peut pas venir.",
+          "right": "Il est dommage qu'elle ne puisse pas venir.",
+          "why": "A judgement (**il est dommage que**) takes the subjunctive: *puisse*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je suis contente que vous êtes là.",
+          "right": "Je suis contente que vous soyez là.",
+          "why": "A feeling (**être content que**) takes the subjunctive even when the fact is certain: *soyez*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ma sœur veut moi l'accompagner chez le dentiste.",
+          "right": "Ma sœur veut que je l'accompagne chez le dentiste.",
+          "why": "When someone else is to act, French uses **vouloir que** + subjunctive, not an object + infinitive."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je souhaite qu'il réussira son examen.",
+          "right": "Je souhaite qu'il réussisse son examen.",
+          "why": "**Souhaiter que** takes the subjunctive; only *espérer que* takes the indicative."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ça m'étonne que personne ne sait où il est.",
+          "right": "Ça m'étonne que personne ne sache où il est.",
+          "why": "Surprise (**ça m'étonne que**) takes the subjunctive: *sache* (savoir)."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le médecin exige que je prends ce traitement pendant un mois.",
+          "right": "Le médecin exige que je prenne ce traitement pendant un mois.",
+          "why": "**Exiger que** takes the subjunctive: *que je prenne*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il vaut mieux que vous partez avant les bouchons.",
+          "right": "Il vaut mieux que vous partiez avant les bouchons.",
+          "why": "**Il vaut mieux que** takes the subjunctive: *que vous partiez*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je crains qu'il ne fait trop froid pour camper.",
+          "right": "Je crains qu'il ne fasse trop froid pour camper.",
+          "also": [
+            "Je crains qu'il fasse trop froid pour camper."
+          ],
+          "why": "**Craindre que** takes the subjunctive: *fasse*. The *ne* is the optional, non-negative one."
+        },
+        {
+          "id": "f11",
+          "wrong": "Nous sommes ravis que vous avez accepté notre invitation.",
+          "right": "Nous sommes ravis que vous ayez accepté notre invitation.",
+          "why": "A feeling (**être ravi que**) takes the subjunctive; for a finished action, the past subjunctive: *ayez accepté*."
+        },
+        {
+          "id": "f12",
+          "wrong": "C'est bizarre qu'il ne répond pas au téléphone.",
+          "right": "C'est bizarre qu'il ne réponde pas au téléphone.",
+          "why": "A judgement (**c'est bizarre que**) takes the subjunctive: *réponde*."
+        },
+        {
+          "id": "f13",
+          "wrong": "Elle aimerait que son fils va à l'université.",
+          "right": "Elle aimerait que son fils aille à l'université.",
+          "why": "**Aimer que** takes the subjunctive: *aille* (aller)."
+        },
+        {
+          "id": "f14",
+          "wrong": "J'espère que vous ayez fait bon voyage.",
+          "right": "J'espère que vous avez fait bon voyage.",
+          "why": "**Espérer que** takes the indicative: *vous avez fait*, not the subjunctive *ayez fait*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Start with « Je regrette que ».",
+          "from": "Tu ne peux pas venir ce soir.",
+          "fr": "Je regrette que tu ne puisses pas venir ce soir.",
+          "note": "**Regretter que** + subjunctive: *peux* becomes *puisses*."
+        },
+        {
+          "id": "r02",
+          "task": "Start with « Il est indispensable que ».",
+          "from": "Tout le monde est à l'heure demain.",
+          "fr": "Il est indispensable que tout le monde soit à l'heure demain.",
+          "note": "A judgement takes the subjunctive: *est* becomes *soit*."
+        },
+        {
+          "id": "r03",
+          "task": "Start with « Ses parents ne veulent pas que ».",
+          "from": "Elle sort seule le soir.",
+          "fr": "Ses parents ne veulent pas qu'elle sorte seule le soir.",
+          "note": "**Vouloir que** + subjunctive: *sort* becomes *sorte*."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « Je souhaite que » with « J'espère que » and change the verb as needed.",
+          "from": "Je souhaite que vous trouviez rapidement un appartement.",
+          "fr": "J'espère que vous trouverez rapidement un appartement.",
+          "also": [
+            "J'espère que vous allez trouver rapidement un appartement.",
+            "J'espère que vous trouverez un appartement rapidement.",
+            "J'espère que vous allez trouver un appartement rapidement."
+          ],
+          "note": "**Souhaiter que** takes the subjunctive, **espérer que** the indicative (here the future)."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences, starting with « Je suis surpris que ».",
+          "from": "Il a refusé l'offre. Je suis surpris.",
+          "fr": "Je suis surpris qu'il ait refusé l'offre.",
+          "note": "Surprise takes the subjunctive; the refusal is over, so past subjunctive: *ait refusé*."
+        },
+        {
+          "id": "r06",
+          "task": "Start with « Ça m'agace que ».",
+          "from": "Mon colocataire ne fait jamais la vaisselle.",
+          "fr": "Ça m'agace que mon colocataire ne fasse jamais la vaisselle.",
+          "note": "A feeling takes the subjunctive: *fait* becomes *fasse*."
+        },
+        {
+          "id": "r07",
+          "task": "Start with « Le maire souhaite que ».",
+          "from": "Les travaux seront finis avant l'été.",
+          "fr": "Le maire souhaite que les travaux soient finis avant l'été.",
+          "note": "**Souhaiter que** + subjunctive: the future *seront* becomes the subjunctive *soient*."
+        }
+      ]
+    },
+    {
+      "lesson": "doubt-and-certainty",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I doubt the shop is still open at this time of night.",
+          "fr": "Je doute que le magasin soit encore ouvert à cette heure-ci.",
+          "also": [
+            "Je doute que le magasin soit toujours ouvert à cette heure-ci.",
+            "Je doute que le magasin soit encore ouvert à cette heure.",
+            "Je doute que le magasin soit encore ouvert à cette heure-là.",
+            "Je doute que la boutique soit encore ouverte à cette heure-ci."
+          ],
+          "note": "**Douter que** + subjunctive: *soit*."
+        },
+        {
+          "id": "t02",
+          "en": "I think you're right.",
+          "hint": "tu",
+          "fr": "Je pense que tu as raison.",
+          "also": [
+            "Je crois que tu as raison."
+          ],
+          "note": "A plain **je pense que** states a belief: indicative (*tu as*)."
+        },
+        {
+          "id": "t03",
+          "en": "I'm sure you'll love this book.",
+          "hint": "tu",
+          "fr": "Je suis sûr que tu vas adorer ce livre.",
+          "also": [
+            "Je suis sûre que tu vas adorer ce livre.",
+            "Je suis sûr que tu adoreras ce livre.",
+            "Je suis sûre que tu adoreras ce livre.",
+            "Je suis certain que tu vas adorer ce livre.",
+            "Je suis certaine que tu vas adorer ce livre."
+          ],
+          "note": "Certainty (**je suis sûr que**) takes the indicative: *tu vas adorer*."
+        },
+        {
+          "id": "t04",
+          "en": "I'm not sure he understood the question.",
+          "fr": "Je ne suis pas sûr qu'il ait compris la question.",
+          "also": [
+            "Je ne suis pas sûre qu'il ait compris la question.",
+            "Je ne suis pas certain qu'il ait compris la question.",
+            "Je ne suis pas certaine qu'il ait compris la question."
+          ],
+          "note": "Negated certainty is doubt: **je ne suis pas sûr que** + subjunctive, past here (*ait compris*)."
+        },
+        {
+          "id": "t05",
+          "en": "It's possible that the flight will be delayed.",
+          "fr": "Il est possible que le vol soit retardé.",
+          "also": [
+            "Il se peut que le vol soit retardé.",
+            "Il est possible que le vol ait du retard.",
+            "Il se peut que le vol ait du retard.",
+            "C'est possible que le vol soit retardé."
+          ],
+          "note": "**Il est possible que** (and *il se peut que*) take the subjunctive: *soit*."
+        },
+        {
+          "id": "t06",
+          "en": "It's likely that prices will go up again.",
+          "fr": "Il est probable que les prix vont encore augmenter.",
+          "also": [
+            "Il est probable que les prix augmenteront encore.",
+            "Il est probable que les prix augmenteront de nouveau.",
+            "Il est probable que les prix vont de nouveau augmenter.",
+            "Il est probable que les prix vont augmenter à nouveau.",
+            "Il est probable que les prix augmenteront à nouveau."
+          ],
+          "note": "**Il est probable que** takes the indicative, unlike *il est possible que*."
+        },
+        {
+          "id": "t07",
+          "en": "It's unlikely that the builders will finish before Christmas.",
+          "fr": "Il est peu probable que les ouvriers finissent avant Noël.",
+          "also": [
+            "Il est peu probable que les ouvriers aient fini avant Noël.",
+            "Il est peu probable que les ouvriers terminent avant Noël.",
+            "Il est peu probable que les ouvriers aient terminé avant Noël.",
+            "Il y a peu de chances que les ouvriers finissent avant Noël.",
+            "Il y a peu de chances que les ouvriers aient fini avant Noël."
+          ],
+          "note": "**Il est peu probable que** takes the subjunctive (*finissent*), although *il est probable que* takes the indicative."
+        },
+        {
+          "id": "t08",
+          "en": "I don't think he's ready to take over the team.",
+          "fr": "Je ne pense pas qu'il soit prêt à reprendre l'équipe.",
+          "also": [
+            "Je ne crois pas qu'il soit prêt à reprendre l'équipe.",
+            "Je ne pense pas qu'il soit prêt à prendre la tête de l'équipe.",
+            "Je ne crois pas qu'il soit prêt à prendre la tête de l'équipe."
+          ],
+          "note": "**Ne pas penser que** usually takes the subjunctive: *qu'il soit prêt*."
+        },
+        {
+          "id": "t09",
+          "en": "The company denies that the product is dangerous.",
+          "fr": "L'entreprise nie que le produit soit dangereux.",
+          "also": [
+            "La société nie que le produit soit dangereux.",
+            "L'entreprise dément que le produit soit dangereux.",
+            "La société dément que le produit soit dangereux.",
+            "L'entreprise conteste que le produit soit dangereux."
+          ],
+          "note": "Denial (**nier que**) takes the subjunctive: *soit*."
+        },
+        {
+          "id": "t10",
+          "en": "It's obvious that she's lying.",
+          "fr": "Il est évident qu'elle ment.",
+          "also": [
+            "C'est évident qu'elle ment.",
+            "Il est clair qu'elle ment.",
+            "C'est clair qu'elle ment."
+          ],
+          "note": "Certainty (**il est évident que**) takes the indicative: *ment*."
+        },
+        {
+          "id": "t11",
+          "en": "I'd guess she already knows.",
+          "hint": "with « se douter »",
+          "fr": "Je me doute qu'elle le sait déjà.",
+          "also": [
+            "Je me doute bien qu'elle le sait déjà.",
+            "Je me doute qu'elle est déjà au courant.",
+            "Je me doute bien qu'elle est déjà au courant."
+          ],
+          "note": "**Se douter que** (to suspect, to guess) takes the indicative: *elle le sait*. Not *douter que*."
+        },
+        {
+          "id": "t12",
+          "en": "It's hard to believe that he did all this on his own.",
+          "fr": "Il est difficile de croire qu'il ait fait tout ça tout seul.",
+          "also": [
+            "C'est difficile de croire qu'il ait fait tout ça tout seul.",
+            "Il est difficile de croire qu'il ait fait tout cela seul.",
+            "Il est difficile de croire qu'il ait fait tout cela tout seul.",
+            "Difficile de croire qu'il ait fait tout ça tout seul.",
+            "J'ai du mal à croire qu'il ait fait tout ça tout seul."
+          ],
+          "note": "**Difficile de croire que** expresses doubt: past subjunctive *ait fait*."
+        },
+        {
+          "id": "t13",
+          "en": "It appears that the two companies are in talks.",
+          "fr": "Il semble que les deux entreprises soient en négociation.",
+          "also": [
+            "Il semble que les deux entreprises soient en négociations.",
+            "Il semble que les deux entreprises soient en pourparlers.",
+            "Il semble que les deux sociétés soient en négociation.",
+            "Il semble que les deux sociétés soient en négociations.",
+            "Il semble que les deux entreprises soient en discussion.",
+            "Il semble que les deux entreprises soient en train de négocier."
+          ],
+          "note": "**Il semble que** (it appears) usually takes the subjunctive: *soient*."
+        },
+        {
+          "id": "t14",
+          "en": "I have a feeling I left my keys at the office.",
+          "hint": "with « il me semble »",
+          "fr": "Il me semble que j'ai laissé mes clés au bureau.",
+          "also": [
+            "Il me semble avoir laissé mes clés au bureau.",
+            "Il me semble que j'ai oublié mes clés au bureau.",
+            "Il me semble avoir oublié mes clés au bureau."
+          ],
+          "note": "**Il me semble que** (I have the impression) takes the indicative: *j'ai laissé*."
+        },
+        {
+          "id": "t15",
+          "en": "It's not certain that the match will go ahead.",
+          "fr": "Il n'est pas certain que le match ait lieu.",
+          "also": [
+            "Il n'est pas sûr que le match ait lieu.",
+            "Ce n'est pas certain que le match ait lieu.",
+            "Ce n'est pas sûr que le match ait lieu.",
+            "Il n'est pas certain que le match soit maintenu.",
+            "Il n'est pas sûr que le match soit maintenu."
+          ],
+          "note": "Negated certainty (**il n'est pas certain que**) takes the subjunctive: *ait lieu*."
+        },
+        {
+          "id": "t16",
+          "en": "I'm convinced that this decision is a mistake.",
+          "fr": "Je suis convaincu que cette décision est une erreur.",
+          "also": [
+            "Je suis convaincue que cette décision est une erreur.",
+            "Je suis persuadé que cette décision est une erreur.",
+            "Je suis persuadée que cette décision est une erreur."
+          ],
+          "note": "Certainty (**être convaincu que**) takes the indicative: *est*."
+        },
+        {
+          "id": "t17",
+          "en": "Nothing proves that the suspect was in the building that night.",
+          "fr": "Rien ne prouve que le suspect ait été dans l'immeuble cette nuit-là.",
+          "also": [
+            "Rien ne prouve que le suspect se soit trouvé dans l'immeuble cette nuit-là.",
+            "Rien ne prouve que le suspect ait été dans le bâtiment cette nuit-là.",
+            "Rien ne prouve que le suspect se soit trouvé dans le bâtiment cette nuit-là."
+          ],
+          "note": "**Rien ne prouve que** denies, so it takes the subjunctive: *ait été*."
+        },
+        {
+          "id": "t18",
+          "en": "I very much doubt the project will get the go-ahead this year.",
+          "fr": "Je doute fort que le projet obtienne le feu vert cette année.",
+          "also": [
+            "Je doute fortement que le projet obtienne le feu vert cette année.",
+            "Je doute fort que le projet reçoive le feu vert cette année.",
+            "Je doute fortement que le projet reçoive le feu vert cette année."
+          ],
+          "note": "**Douter (fort) que** + subjunctive: *obtienne* (obtenir)."
+        },
+        {
+          "id": "t19",
+          "en": "It's possible that she's already left.",
+          "fr": "Il est possible qu'elle soit déjà partie.",
+          "also": [
+            "Il se peut qu'elle soit déjà partie.",
+            "C'est possible qu'elle soit déjà partie."
+          ],
+          "note": "**Il est possible que** + past subjunctive for something that may already have happened: *soit partie*."
+        },
+        {
+          "id": "t20",
+          "en": "It's clear that nobody read the instructions.",
+          "fr": "Il est clair que personne n'a lu les instructions.",
+          "also": [
+            "C'est clair que personne n'a lu les instructions.",
+            "Il est évident que personne n'a lu les instructions.",
+            "Il est clair que personne n'a lu la notice.",
+            "Il est clair que personne n'a lu le mode d'emploi."
+          ],
+          "note": "Certainty (**il est clair que**) takes the indicative: *n'a lu*."
+        },
+        {
+          "id": "t21",
+          "en": "Do you really think he'll keep his promise?",
+          "hint": "tu",
+          "fr": "Tu crois vraiment qu'il va tenir sa promesse ?",
+          "also": [
+            "Tu penses vraiment qu'il va tenir sa promesse ?",
+            "Crois-tu vraiment qu'il tiendra sa promesse ?",
+            "Crois-tu vraiment qu'il tienne sa promesse ?",
+            "Penses-tu vraiment qu'il tiendra sa promesse ?",
+            "Penses-tu vraiment qu'il tienne sa promesse ?",
+            "Tu crois vraiment qu'il tiendra sa promesse ?",
+            "Est-ce que tu crois vraiment qu'il va tenir sa promesse ?",
+            "Est-ce que tu penses vraiment qu'il va tenir sa promesse ?",
+            "Tu penses vraiment qu'il tiendra sa promesse ?"
+          ],
+          "note": "In a question both moods occur: everyday *tu crois qu'il va tenir*, careful **crois-tu qu'il tienne**."
+        },
+        {
+          "id": "t22",
+          "en": "It's impossible for him to get here before six.",
+          "fr": "Il est impossible qu'il soit là avant six heures.",
+          "also": [
+            "C'est impossible qu'il soit là avant six heures.",
+            "Il est impossible qu'il arrive avant six heures.",
+            "C'est impossible qu'il arrive avant six heures.",
+            "Il est impossible qu'il soit ici avant six heures."
+          ],
+          "note": "**Il est impossible que** + subjunctive: *soit*. English \"for him to\" becomes a *que* clause."
+        },
+        {
+          "id": "t23",
+          "en": "I doubt you remember me.",
+          "hint": "vous",
+          "fr": "Je doute que vous vous souveniez de moi.",
+          "note": "**Douter que** + subjunctive: *que vous vous souveniez*."
+        },
+        {
+          "id": "t24",
+          "en": "It's true that the town has changed a lot.",
+          "fr": "Il est vrai que la ville a beaucoup changé.",
+          "also": [
+            "C'est vrai que la ville a beaucoup changé."
+          ],
+          "note": "**Il est vrai que** presents a fact: indicative (*a changé*)."
+        },
+        {
+          "id": "t25",
+          "en": "I can imagine your parents are worried.",
+          "hint": "tu; with « se douter »",
+          "fr": "Je me doute que tes parents sont inquiets.",
+          "also": [
+            "Je me doute bien que tes parents sont inquiets.",
+            "Je me doute que tes parents s'inquiètent.",
+            "Je me doute bien que tes parents s'inquiètent."
+          ],
+          "note": "**Se douter que** (to imagine, to guess) takes the indicative: *sont*."
+        },
+        {
+          "id": "t26",
+          "en": "It can't be ruled out that the strike will go on until Christmas.",
+          "fr": "Il n'est pas exclu que la grève se poursuive jusqu'à Noël.",
+          "also": [
+            "On ne peut pas exclure que la grève se poursuive jusqu'à Noël.",
+            "Il n'est pas impossible que la grève se poursuive jusqu'à Noël.",
+            "Il n'est pas exclu que la grève se prolonge jusqu'à Noël.",
+            "Il n'est pas exclu que la grève dure jusqu'à Noël.",
+            "Il n'est pas exclu que la grève continue jusqu'à Noël.",
+            "On ne peut pas exclure que la grève dure jusqu'à Noël.",
+            "On ne peut pas exclure que la grève continue jusqu'à Noël."
+          ],
+          "note": "**Il n'est pas exclu que** (it can't be ruled out) states a possibility, so it takes the subjunctive: *se poursuive*, not *se poursuivra*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je pense qu'elle soit déjà rentrée chez elle.",
+          "right": "Je pense qu'elle est déjà rentrée chez elle.",
+          "why": "A plain affirmative **penser que** states a belief: indicative."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je doute qu'il a assez d'argent pour ça.",
+          "right": "Je doute qu'il ait assez d'argent pour ça.",
+          "why": "**Douter que** takes the subjunctive: *ait*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il est possible que nous serons en retard.",
+          "right": "Il est possible que nous soyons en retard.",
+          "why": "**Il est possible que** takes the subjunctive: *soyons*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il est probable qu'elle soit malade.",
+          "right": "Il est probable qu'elle est malade.",
+          "why": "**Il est probable que** takes the indicative (it is *possible* that takes the subjunctive)."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je ne suis pas sûr que ce restaurant est encore ouvert.",
+          "right": "Je ne suis pas sûr que ce restaurant soit encore ouvert.",
+          "why": "Negated certainty (**je ne suis pas sûr que**) takes the subjunctive."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je me doute qu'il soit fatigué après ce voyage.",
+          "right": "Je me doute qu'il est fatigué après ce voyage.",
+          "why": "**Se douter que** means to suspect or guess: indicative. Only *douter que* takes the subjunctive."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il est peu probable qu'il viendra ce soir.",
+          "right": "Il est peu probable qu'il vienne ce soir.",
+          "why": "**Il est peu probable que** takes the subjunctive: *vienne*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il me semble que tu aies maigri.",
+          "right": "Il me semble que tu as maigri.",
+          "why": "**Il me semble que** (I have the impression) takes the indicative."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il se peut que le train aura du retard ce soir.",
+          "right": "Il se peut que le train ait du retard ce soir.",
+          "why": "**Il se peut que** (it may be that) takes the subjunctive: *ait*, never the future."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le club nie que l'entraîneur a été licencié.",
+          "right": "Le club nie que l'entraîneur ait été licencié.",
+          "why": "**Nier que** takes the subjunctive: *ait été*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il est évident que cette solution ne soit pas idéale.",
+          "right": "Il est évident que cette solution n'est pas idéale.",
+          "why": "**Il est évident que** expresses certainty: indicative."
+        },
+        {
+          "id": "f12",
+          "wrong": "Il est impossible que tu as déjà fini !",
+          "right": "Il est impossible que tu aies déjà fini !",
+          "why": "**Il est impossible que** takes the subjunctive: *aies fini*."
+        },
+        {
+          "id": "f13",
+          "wrong": "Je suis certain qu'il fasse de son mieux.",
+          "right": "Je suis certain qu'il fait de son mieux.",
+          "why": "Certainty (**je suis certain que**) takes the indicative: *fait*."
+        },
+        {
+          "id": "f14",
+          "wrong": "Rien ne prouve qu'il a menti.",
+          "right": "Rien ne prouve qu'il ait menti.",
+          "why": "**Rien ne prouve que** denies the fact: subjunctive, *ait menti*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Make it doubtful: start with « Je ne suis pas sûr que ».",
+          "from": "Je suis sûr qu'il a raison.",
+          "fr": "Je ne suis pas sûr qu'il ait raison.",
+          "note": "Certainty takes the indicative, negated certainty the subjunctive: *a* becomes *ait*."
+        },
+        {
+          "id": "r02",
+          "task": "Start with « Il est possible que ».",
+          "from": "Les résultats seront publiés demain.",
+          "fr": "Il est possible que les résultats soient publiés demain.",
+          "note": "**Il est possible que** + subjunctive: *seront* becomes *soient*."
+        },
+        {
+          "id": "r03",
+          "task": "Start with « Je doute que ».",
+          "from": "Il sait conduire.",
+          "fr": "Je doute qu'il sache conduire.",
+          "note": "**Douter que** + subjunctive: *sait* becomes *sache*."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « Il est possible que » with « Il est probable que » and change the verb as needed.",
+          "from": "Il est possible que le directeur prenne sa retraite cette année.",
+          "fr": "Il est probable que le directeur prendra sa retraite cette année.",
+          "also": [
+            "Il est probable que le directeur va prendre sa retraite cette année.",
+            "Il est probable que le directeur prend sa retraite cette année."
+          ],
+          "note": "**Possible** takes the subjunctive, **probable** the indicative: *prenne* becomes *prendra*."
+        },
+        {
+          "id": "r05",
+          "task": "Make it negative: start with « Je ne pense pas que ».",
+          "from": "Je pense que c'est trop tard.",
+          "fr": "Je ne pense pas que ce soit trop tard.",
+          "also": [
+            "Je ne pense pas qu'il soit trop tard."
+          ],
+          "note": "**Ne pas penser que** usually takes the subjunctive: *c'est* becomes *ce soit*."
+        },
+        {
+          "id": "r06",
+          "task": "Start with « Je me doute que ».",
+          "from": "Elle est furieuse.",
+          "fr": "Je me doute qu'elle est furieuse.",
+          "also": [
+            "Je me doute bien qu'elle est furieuse."
+          ],
+          "note": "Careful: **se douter que** (to guess) takes the indicative, so *est* stays."
+        },
+        {
+          "id": "r07",
+          "task": "Make it negative: start with « Il n'est pas certain que ».",
+          "from": "Il est certain que nous pourrons venir.",
+          "fr": "Il n'est pas certain que nous puissions venir.",
+          "note": "Certainty takes the indicative, negated certainty the subjunctive: *pourrons* becomes *puissions*."
+        }
+      ]
+    },
+    {
+      "lesson": "relative-clauses",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "This is the most interesting book I've read this year.",
+          "fr": "C'est le livre le plus intéressant que j'aie lu cette année.",
+          "also": [
+            "C'est le livre le plus intéressant que j'ai lu cette année.",
+            "Ce livre est le plus intéressant que j'aie lu cette année.",
+            "Ce livre est le plus intéressant que j'ai lu cette année."
+          ],
+          "note": "After a superlative, careful French uses the subjunctive: **que j'aie lu**. The indicative *j'ai lu* is also used."
+        },
+        {
+          "id": "t02",
+          "en": "She's the only person who really understands me.",
+          "fr": "C'est la seule personne qui me comprenne vraiment.",
+          "also": [
+            "C'est la seule personne qui me comprend vraiment.",
+            "Elle est la seule personne qui me comprenne vraiment.",
+            "Elle est la seule personne qui me comprend vraiment.",
+            "C'est la seule qui me comprenne vraiment.",
+            "C'est la seule à me comprendre vraiment.",
+            "C'est la seule qui me comprend vraiment.",
+            "Elle est la seule à me comprendre vraiment."
+          ],
+          "note": "After **la seule**, a personal judgement: the subjunctive *comprenne* is usual in careful French."
+        },
+        {
+          "id": "t03",
+          "en": "We're looking for a flatmate who can move in in September.",
+          "fr": "Nous cherchons un colocataire qui puisse emménager en septembre.",
+          "also": [
+            "On cherche un colocataire qui puisse emménager en septembre.",
+            "Nous cherchons une colocataire qui puisse emménager en septembre.",
+            "On cherche une colocataire qui puisse emménager en septembre.",
+            "Nous recherchons un colocataire qui puisse emménager en septembre.",
+            "On recherche un colocataire qui puisse emménager en septembre."
+          ],
+          "note": "The flatmate is still to be found and may not exist: subjunctive, **qui puisse**."
+        },
+        {
+          "id": "t04",
+          "en": "I have a colleague who knows the area very well.",
+          "fr": "J'ai un collègue qui connaît très bien la région.",
+          "also": [
+            "J'ai une collègue qui connaît très bien la région.",
+            "J'ai un collègue qui connaît très bien le coin.",
+            "J'ai une collègue qui connaît très bien le coin.",
+            "J'ai un collègue qui connaît la région très bien."
+          ],
+          "note": "A real, known colleague: indicative, **qui connaît**."
+        },
+        {
+          "id": "t05",
+          "en": "There's nobody in the office who can answer your question.",
+          "hint": "vous",
+          "fr": "Il n'y a personne au bureau qui puisse répondre à votre question.",
+          "also": [
+            "Il n'y a personne dans le bureau qui puisse répondre à votre question."
+          ],
+          "note": "The person is said not to exist (**il n'y a personne qui**): subjunctive, *puisse*."
+        },
+        {
+          "id": "t06",
+          "en": "I need a laptop that's light and has a long battery life.",
+          "fr": "Il me faut un ordinateur portable qui soit léger et qui ait une bonne autonomie.",
+          "also": [
+            "J'ai besoin d'un ordinateur portable qui soit léger et qui ait une bonne autonomie.",
+            "Il me faut un ordinateur portable qui soit léger et ait une bonne autonomie.",
+            "J'ai besoin d'un ordinateur portable qui soit léger et ait une bonne autonomie.",
+            "Il me faut un portable qui soit léger et qui ait une bonne autonomie.",
+            "Il me faut un ordinateur portable léger qui ait une bonne autonomie."
+          ],
+          "note": "A thing still to be found: subjunctive, **qui soit**, **qui ait**."
+        },
+        {
+          "id": "t07",
+          "en": "I don't know anyone who'd be willing to lend him money.",
+          "fr": "Je ne connais personne qui soit prêt à lui prêter de l'argent.",
+          "also": [
+            "Je ne connais personne qui serait prêt à lui prêter de l'argent.",
+            "Je ne connais personne qui veuille lui prêter de l'argent.",
+            "Je ne connais personne qui voudrait lui prêter de l'argent.",
+            "Je ne connais personne qui accepterait de lui prêter de l'argent.",
+            "Je ne connais personne qui accepte de lui prêter de l'argent."
+          ],
+          "note": "After a negative antecedent (**personne qui**), standard French uses the subjunctive: *soit prêt*. The conditional is also right for \"would\"."
+        },
+        {
+          "id": "t08",
+          "en": "It's the only restaurant in the village that's open in winter.",
+          "fr": "C'est le seul restaurant du village qui est ouvert en hiver.",
+          "also": [
+            "C'est le seul restaurant du village qui soit ouvert en hiver.",
+            "C'est le seul restaurant du village ouvert en hiver.",
+            "C'est le seul restaurant du village qui reste ouvert en hiver."
+          ],
+          "note": "A plain, checkable fact after **le seul**: the indicative is usual here; the subjunctive *soit* is also correct."
+        },
+        {
+          "id": "t09",
+          "en": "We need someone who speaks German and knows the market.",
+          "fr": "Il nous faut quelqu'un qui parle allemand et qui connaisse le marché.",
+          "also": [
+            "Il nous faut quelqu'un qui parle allemand et connaisse le marché.",
+            "Nous avons besoin de quelqu'un qui parle allemand et qui connaisse le marché.",
+            "Nous avons besoin de quelqu'un qui parle allemand et connaisse le marché.",
+            "On a besoin de quelqu'un qui parle allemand et qui connaisse le marché.",
+            "Il nous faut quelqu'un qui parle l'allemand et qui connaisse le marché."
+          ],
+          "note": "Someone still to be found: subjunctive, **qui connaisse** (*parle* is the same form in both moods)."
+        },
+        {
+          "id": "t10",
+          "en": "Do you know a good mechanic who isn't too expensive?",
+          "hint": "tu",
+          "fr": "Tu connais un bon garagiste qui ne soit pas trop cher ?",
+          "also": [
+            "Tu connais un bon garagiste qui n'est pas trop cher ?",
+            "Connais-tu un bon garagiste qui ne soit pas trop cher ?",
+            "Est-ce que tu connais un bon garagiste qui ne soit pas trop cher ?",
+            "Est-ce que tu connais un bon garagiste qui n'est pas trop cher ?",
+            "Tu connais un bon mécanicien qui ne soit pas trop cher ?",
+            "Tu connais un bon mécanicien qui n'est pas trop cher ?"
+          ],
+          "note": "You do not know if such a mechanic exists: **qui ne soit pas** in careful French; in this everyday question *qui n'est pas* is also natural."
+        },
+        {
+          "id": "t11",
+          "en": "It's the worst decision the government could have made.",
+          "fr": "C'est la pire décision que le gouvernement ait pu prendre.",
+          "also": [
+            "C'est la pire décision que le gouvernement aurait pu prendre.",
+            "C'est la plus mauvaise décision que le gouvernement ait pu prendre."
+          ],
+          "note": "After a superlative (**la pire**), a judgement: past subjunctive *ait pu prendre*. The conditional *aurait pu* is also right."
+        },
+        {
+          "id": "t12",
+          "en": "There isn't a single hotel in town that has a room available.",
+          "fr": "Il n'y a pas un seul hôtel en ville qui ait une chambre disponible.",
+          "also": [
+            "Il n'y a aucun hôtel en ville qui ait une chambre disponible.",
+            "Il n'y a pas un seul hôtel en ville qui ait une chambre de libre.",
+            "Il n'y a pas un seul hôtel en ville qui ait une chambre libre.",
+            "Il n'y a pas un seul hôtel dans la ville qui ait une chambre disponible."
+          ],
+          "note": "A denied antecedent (**pas un seul hôtel qui**): subjunctive, *ait*."
+        },
+        {
+          "id": "t13",
+          "en": "I'm looking for a recipe that doesn't take too long.",
+          "fr": "Je cherche une recette qui ne prenne pas trop de temps.",
+          "also": [
+            "Je cherche une recette qui ne demande pas trop de temps.",
+            "Je recherche une recette qui ne prenne pas trop de temps."
+          ],
+          "note": "Any recipe that fits, not a known one: subjunctive, **qui ne prenne pas**."
+        },
+        {
+          "id": "t14",
+          "en": "She married a man who speaks five languages.",
+          "fr": "Elle a épousé un homme qui parle cinq langues.",
+          "also": [
+            "Elle s'est mariée avec un homme qui parle cinq langues."
+          ],
+          "note": "A real person: indicative. (*Parle* looks the same in both moods; the point is not to reach for the subjunctive.)"
+        },
+        {
+          "id": "t15",
+          "en": "Is there anything I can do to help?",
+          "hint": "vous",
+          "fr": "Y a-t-il quelque chose que je puisse faire pour vous aider ?",
+          "also": [
+            "Est-ce qu'il y a quelque chose que je puisse faire pour vous aider ?",
+            "Y a-t-il quelque chose que je puisse faire pour aider ?",
+            "Est-ce qu'il y a quelque chose que je puisse faire pour aider ?",
+            "Il y a quelque chose que je peux faire pour vous aider ?",
+            "Il y a quelque chose que je puisse faire pour vous aider ?",
+            "Est-ce qu'il y a quelque chose que je peux faire pour vous aider ?"
+          ],
+          "note": "Something that may not exist: **quelque chose que je puisse faire**. Everyday speech also says *que je peux faire*."
+        },
+        {
+          "id": "t16",
+          "en": "She's the most stubborn person I know.",
+          "fr": "C'est la personne la plus têtue que je connaisse.",
+          "also": [
+            "C'est la personne la plus têtue que je connais.",
+            "C'est la personne la plus entêtée que je connaisse.",
+            "Elle est la personne la plus têtue que je connaisse.",
+            "Elle est la personne la plus têtue que je connais."
+          ],
+          "note": "After a superlative, the subjunctive *connaisse* is usual in careful French; *je connais* is also used."
+        },
+        {
+          "id": "t17",
+          "en": "There's no evidence that could link him to the crime.",
+          "fr": "Il n'existe aucune preuve qui puisse le relier au crime.",
+          "also": [
+            "Il n'y a aucune preuve qui puisse le relier au crime.",
+            "Il n'existe aucune preuve qui pourrait le relier au crime.",
+            "Il n'y a aucune preuve qui pourrait le relier au crime.",
+            "Il n'existe aucune preuve qui permette de le relier au crime.",
+            "Il n'y a aucune preuve qui permette de le relier au crime."
+          ],
+          "note": "A denied antecedent (**aucune preuve qui**): subjunctive, *puisse*. The conditional is also right for \"could\"."
+        },
+        {
+          "id": "t18",
+          "en": "We'd like a flat where you can work in peace.",
+          "fr": "Nous voudrions un appartement où l'on puisse travailler au calme.",
+          "also": [
+            "Nous voudrions un appartement où on puisse travailler au calme.",
+            "Nous aimerions un appartement où l'on puisse travailler au calme.",
+            "On voudrait un appartement où l'on puisse travailler au calme.",
+            "On aimerait un appartement où on puisse travailler au calme.",
+            "Nous voudrions un appartement où l'on puisse travailler tranquillement.",
+            "On voudrait un appartement où on puisse travailler au calme."
+          ],
+          "note": "The flat is wished for, not found: the subjunctive works after **où** too, *où l'on puisse*."
+        },
+        {
+          "id": "t19",
+          "en": "The company is looking for a manager who's capable of making tough decisions.",
+          "fr": "L'entreprise cherche un responsable qui soit capable de prendre des décisions difficiles.",
+          "also": [
+            "L'entreprise recherche un responsable qui soit capable de prendre des décisions difficiles.",
+            "L'entreprise cherche un manager qui soit capable de prendre des décisions difficiles.",
+            "L'entreprise recherche un manager qui soit capable de prendre des décisions difficiles.",
+            "L'entreprise cherche un responsable qui sache prendre des décisions difficiles.",
+            "La société recherche un responsable qui soit capable de prendre des décisions difficiles."
+          ],
+          "note": "A profile, not a known person: subjunctive, **qui soit capable**."
+        },
+        {
+          "id": "t20",
+          "en": "This is the only photo I have of my grandfather.",
+          "fr": "C'est la seule photo que j'aie de mon grand-père.",
+          "also": [
+            "C'est la seule photo que j'ai de mon grand-père."
+          ],
+          "note": "After **la seule**, careful French uses the subjunctive *aie*; *j'ai* is also used for a plain fact."
+        },
+        {
+          "id": "t21",
+          "en": "There's nothing on the menu that I like.",
+          "fr": "Il n'y a rien sur la carte qui me plaise.",
+          "also": [
+            "Il n'y a rien au menu qui me plaise.",
+            "Il n'y a rien sur le menu qui me plaise.",
+            "Il n'y a rien sur la carte qui me fasse envie.",
+            "Il n'y a rien à la carte qui me plaise."
+          ],
+          "note": "After **rien qui**, standard French uses the subjunctive: *plaise* (plaire)."
+        },
+        {
+          "id": "t22",
+          "en": "I've finally found a dentist who doesn't scare me.",
+          "fr": "J'ai enfin trouvé un dentiste qui ne me fait pas peur.",
+          "also": [
+            "J'ai finalement trouvé un dentiste qui ne me fait pas peur.",
+            "J'ai enfin trouvé une dentiste qui ne me fait pas peur."
+          ],
+          "note": "The dentist has been found, so is real: indicative, **qui ne me fait pas peur**."
+        },
+        {
+          "id": "t23",
+          "en": "That's the last film she made before she died.",
+          "fr": "C'est le dernier film qu'elle a tourné avant sa mort.",
+          "also": [
+            "C'est le dernier film qu'elle ait tourné avant sa mort.",
+            "C'est le dernier film qu'elle a tourné avant de mourir.",
+            "C'est le dernier film qu'elle ait tourné avant de mourir.",
+            "C'est le dernier film qu'elle a fait avant sa mort.",
+            "C'est le dernier film qu'elle a réalisé avant sa mort."
+          ],
+          "note": "After **le dernier**, a plain fact: the indicative is natural; the subjunctive *ait tourné* is also correct."
+        },
+        {
+          "id": "t24",
+          "en": "Is there a chemist's around here that's open on Sundays?",
+          "fr": "Y a-t-il une pharmacie près d'ici qui soit ouverte le dimanche ?",
+          "also": [
+            "Est-ce qu'il y a une pharmacie près d'ici qui soit ouverte le dimanche ?",
+            "Est-ce qu'il y a une pharmacie près d'ici qui est ouverte le dimanche ?",
+            "Il y a une pharmacie près d'ici qui est ouverte le dimanche ?",
+            "Y a-t-il une pharmacie dans le coin qui soit ouverte le dimanche ?",
+            "Est-ce qu'il y a une pharmacie dans le coin qui est ouverte le dimanche ?",
+            "Y a-t-il une pharmacie par ici qui soit ouverte le dimanche ?"
+          ],
+          "note": "You don't know if one exists: careful French says **qui soit ouverte**; an everyday question also uses *qui est ouverte*."
+        },
+        {
+          "id": "t25",
+          "en": "I've never met anyone so passionate about their job.",
+          "fr": "Je n'ai jamais rencontré quelqu'un qui soit aussi passionné par son métier.",
+          "also": [
+            "Je n'ai jamais rencontré personne qui soit aussi passionné par son métier.",
+            "Je n'ai jamais rencontré quelqu'un qui soit aussi passionné par son travail.",
+            "Je n'ai jamais rencontré personne qui soit aussi passionné par son travail.",
+            "Je n'ai jamais rencontré quelqu'un d'aussi passionné par son métier.",
+            "Je n'ai jamais rencontré quelqu'un d'aussi passionné par son travail.",
+            "Je n'ai jamais rencontré personne d'aussi passionné par son métier.",
+            "Je n'ai jamais rencontré personne d'aussi passionné par son travail."
+          ],
+          "note": "Under a negative (**je n'ai jamais rencontré quelqu'un qui**), the person is denied: subjunctive, *soit*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il n'y a aucun restaurant ici qui est ouvert après minuit.",
+          "right": "Il n'y a aucun restaurant ici qui soit ouvert après minuit.",
+          "why": "A denied antecedent (**aucun restaurant qui**) takes the subjunctive in standard French."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je ne connais personne qui peut garder mon chien ce week-end.",
+          "right": "Je ne connais personne qui puisse garder mon chien ce week-end.",
+          "why": "After **personne qui**, standard French uses the subjunctive: *puisse*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il n'y a rien qui peut la consoler.",
+          "right": "Il n'y a rien qui puisse la consoler.",
+          "why": "After **rien qui**, standard French uses the subjunctive: *puisse*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je connais quelqu'un qui puisse te prêter une tente.",
+          "right": "Je connais quelqu'un qui peut te prêter une tente.",
+          "why": "The person is real and known: indicative, *peut*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ma sœur a trouvé un travail qui lui plaise beaucoup.",
+          "right": "Ma sœur a trouvé un travail qui lui plaît beaucoup.",
+          "why": "The job has been found, so it is real: indicative, *plaît*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il n'y a pas un seul élève qui a compris l'exercice.",
+          "right": "Il n'y a pas un seul élève qui ait compris l'exercice.",
+          "why": "A denied antecedent (**pas un seul élève qui**) takes the subjunctive: *ait compris*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Mon frère travaille dans une entreprise qui fasse des jeux vidéo.",
+          "right": "Mon frère travaille dans une entreprise qui fait des jeux vidéo.",
+          "why": "The company is real and known: indicative, *fait*. The subjunctive is for something sought, wished for or denied."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il n'existe aucun produit qui fait maigrir sans effort.",
+          "right": "Il n'existe aucun produit qui fasse maigrir sans effort.",
+          "why": "**Aucun produit qui** denies that such a thing exists: subjunctive, *fasse*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il n'y a rien que tu peux faire pour l'en empêcher.",
+          "right": "Il n'y a rien que tu puisses faire pour l'en empêcher.",
+          "why": "After **rien que**, the thing is denied: standard French uses the subjunctive, *puisses*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il n'y a pas de solution qui convient à tout le monde.",
+          "right": "Il n'y a pas de solution qui convienne à tout le monde.",
+          "why": "A denied antecedent (**pas de solution qui**): standard French uses the subjunctive, *convienne*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il n'y a personne dans ma famille qui veut reprendre la ferme.",
+          "right": "Il n'y a personne dans ma famille qui veuille reprendre la ferme.",
+          "why": "After **personne qui**, standard French uses the subjunctive: *veuille*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Elle habite dans une maison qui ait un grand jardin.",
+          "right": "Elle habite dans une maison qui a un grand jardin.",
+          "why": "The house exists and she lives there: indicative, *a*."
+        },
+        {
+          "id": "f13",
+          "wrong": "Il n'y a aucun bus qui va jusqu'à l'aéroport la nuit.",
+          "right": "Il n'y a aucun bus qui aille jusqu'à l'aéroport la nuit.",
+          "why": "**Aucun bus qui** denies that such a bus exists: standard French uses the subjunctive, *aille*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Change « J'ai » to « Je cherche » and adjust the verb.",
+          "from": "J'ai un associé qui connaît bien le droit des affaires.",
+          "fr": "Je cherche un associé qui connaisse bien le droit des affaires.",
+          "note": "A real partner takes the indicative; one you are looking for takes the subjunctive: *connaisse*."
+        },
+        {
+          "id": "r02",
+          "task": "Make it negative: start with « Je n'ai trouvé aucun ».",
+          "from": "J'ai trouvé un vol qui part avant huit heures.",
+          "fr": "Je n'ai trouvé aucun vol qui parte avant huit heures.",
+          "note": "A denied antecedent takes the subjunctive: *part* becomes *parte*."
+        },
+        {
+          "id": "r03",
+          "task": "Make it negative: start with « Il n'y a personne qui ».",
+          "from": "Quelqu'un sait ouvrir cette porte.",
+          "fr": "Il n'y a personne qui sache ouvrir cette porte.",
+          "note": "After **personne qui**, the subjunctive: *sait* becomes *sache*."
+        },
+        {
+          "id": "r04",
+          "task": "Make it negative: start with « Je ne connais aucun ».",
+          "from": "Je connais un restaurant qui fait du couscous le lundi.",
+          "fr": "Je ne connais aucun restaurant qui fasse du couscous le lundi.",
+          "note": "A denied antecedent takes the subjunctive: *fait* becomes *fasse*."
+        },
+        {
+          "id": "r05",
+          "task": "Start with « Il nous faut un appartement qui ».",
+          "from": "Notre appartement est proche des écoles.",
+          "fr": "Il nous faut un appartement qui soit proche des écoles.",
+          "note": "A flat still to be found: subjunctive, *soit*."
+        },
+        {
+          "id": "r06",
+          "task": "Change « Nous cherchons » to « Nous avons trouvé » and adjust the verb.",
+          "from": "Nous cherchons une baby-sitter qui puisse venir le mercredi.",
+          "fr": "Nous avons trouvé une baby-sitter qui peut venir le mercredi.",
+          "note": "Once she is found, she is real: the subjunctive *puisse* becomes the indicative *peut*."
+        }
+      ]
+    },
+    {
+      "lesson": "past-subjunctive-and-avoiding-it",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I'm glad you passed your driving test.",
+          "hint": "tu",
+          "fr": "Je suis content que tu aies réussi ton permis.",
+          "also": [
+            "Je suis contente que tu aies réussi ton permis.",
+            "Je suis content que tu aies eu ton permis.",
+            "Je suis contente que tu aies eu ton permis.",
+            "Je suis heureux que tu aies réussi ton permis.",
+            "Je suis heureuse que tu aies réussi ton permis.",
+            "Je suis content que tu aies obtenu ton permis.",
+            "Je suis contente que tu aies obtenu ton permis.",
+            "Je suis content que tu aies réussi ton permis de conduire.",
+            "Je suis contente que tu aies réussi ton permis de conduire."
+          ],
+          "note": "The test is over: past subjunctive, **que tu aies réussi**."
+        },
+        {
+          "id": "t02",
+          "en": "I'm sorry I forgot your birthday.",
+          "hint": "tu",
+          "fr": "Je suis désolé d'avoir oublié ton anniversaire.",
+          "also": [
+            "Je suis désolée d'avoir oublié ton anniversaire.",
+            "Désolé d'avoir oublié ton anniversaire.",
+            "Désolée d'avoir oublié ton anniversaire."
+          ],
+          "note": "Same subject, earlier action: past infinitive, **d'avoir oublié**, not *que j'aie oublié*."
+        },
+        {
+          "id": "t03",
+          "en": "She's afraid of disappointing her parents.",
+          "fr": "Elle a peur de décevoir ses parents.",
+          "also": [
+            "Elle craint de décevoir ses parents."
+          ],
+          "note": "Same subject: **avoir peur de** + infinitive, not *qu'elle déçoive*."
+        },
+        {
+          "id": "t04",
+          "en": "Call me before you leave.",
+          "hint": "tu",
+          "fr": "Appelle-moi avant de partir.",
+          "also": [
+            "Appelle-moi avant ton départ.",
+            "Téléphone-moi avant de partir.",
+            "Téléphone-moi avant ton départ."
+          ],
+          "note": "The caller and the one leaving are both *tu*: **avant de** + infinitive."
+        },
+        {
+          "id": "t05",
+          "en": "Call me before the children leave.",
+          "hint": "tu",
+          "fr": "Appelle-moi avant que les enfants partent.",
+          "also": [
+            "Appelle-moi avant que les enfants ne partent.",
+            "Appelle-moi avant le départ des enfants.",
+            "Téléphone-moi avant que les enfants partent.",
+            "Téléphone-moi avant que les enfants ne partent.",
+            "Téléphone-moi avant le départ des enfants."
+          ],
+          "note": "Two different subjects: **avant que** + subjunctive (optional *ne*), or a noun, *avant le départ des enfants*."
+        },
+        {
+          "id": "t06",
+          "en": "It's a pity your parents sold the house.",
+          "hint": "tu",
+          "fr": "C'est dommage que tes parents aient vendu la maison.",
+          "also": [
+            "Dommage que tes parents aient vendu la maison.",
+            "Il est dommage que tes parents aient vendu la maison."
+          ],
+          "note": "The sale is over: past subjunctive, **aient vendu**."
+        },
+        {
+          "id": "t07",
+          "en": "We're proud to have taken part in this project.",
+          "fr": "Nous sommes fiers d'avoir participé à ce projet.",
+          "also": [
+            "Nous sommes fières d'avoir participé à ce projet.",
+            "On est fiers d'avoir participé à ce projet.",
+            "Nous sommes fiers d'avoir pris part à ce projet.",
+            "Nous sommes fières d'avoir pris part à ce projet.",
+            "On est fières d'avoir participé à ce projet."
+          ],
+          "note": "Same subject, earlier action: past infinitive, **d'avoir participé**."
+        },
+        {
+          "id": "t08",
+          "en": "I'm working overtime so that my son can go to university.",
+          "fr": "Je fais des heures supplémentaires pour que mon fils puisse aller à l'université.",
+          "also": [
+            "Je fais des heures supplémentaires pour que mon fils puisse aller à la fac.",
+            "Je fais des heures sup pour que mon fils puisse aller à l'université.",
+            "Je fais des heures supplémentaires pour que mon fils puisse faire des études."
+          ],
+          "note": "Two different subjects (*je*, *mon fils*): **pour que** + subjunctive, *puisse*."
+        },
+        {
+          "id": "t09",
+          "en": "I'm working overtime to pay for my son's studies.",
+          "fr": "Je fais des heures supplémentaires pour payer les études de mon fils.",
+          "also": [
+            "Je fais des heures supplémentaires pour financer les études de mon fils.",
+            "Je fais des heures sup pour payer les études de mon fils."
+          ],
+          "note": "Same subject: **pour** + infinitive, no subjunctive needed."
+        },
+        {
+          "id": "t10",
+          "en": "He left without anyone noticing.",
+          "fr": "Il est parti sans que personne s'en aperçoive.",
+          "also": [
+            "Il est parti sans que personne ne s'en aperçoive.",
+            "Il est parti sans que personne s'en rende compte.",
+            "Il est parti sans que personne ne s'en rende compte.",
+            "Il est parti sans que personne le remarque.",
+            "Il est parti sans que personne ne le remarque."
+          ],
+          "note": "Two different subjects: **sans que** + subjunctive. With *personne*, a *ne* is often added too."
+        },
+        {
+          "id": "t11",
+          "en": "He left without saying goodbye.",
+          "fr": "Il est parti sans dire au revoir.",
+          "note": "Same subject: **sans** + infinitive, not *sans qu'il dise*."
+        },
+        {
+          "id": "t12",
+          "en": "Since he arrived, the atmosphere in the team has changed.",
+          "hint": "with a noun, not a clause",
+          "fr": "Depuis son arrivée, l'ambiance dans l'équipe a changé.",
+          "also": [
+            "Depuis son arrivée, l'ambiance de l'équipe a changé.",
+            "Depuis son arrivée, l'ambiance au sein de l'équipe a changé.",
+            "Depuis son arrivée, l'atmosphère dans l'équipe a changé.",
+            "L'ambiance dans l'équipe a changé depuis son arrivée.",
+            "L'ambiance de l'équipe a changé depuis son arrivée."
+          ],
+          "note": "A noun replaces the clause, as written French often does: **depuis son arrivée**."
+        },
+        {
+          "id": "t13",
+          "en": "Despite his absence, the meeting went ahead.",
+          "fr": "Malgré son absence, la réunion a eu lieu.",
+          "also": [
+            "Malgré son absence, la réunion a quand même eu lieu.",
+            "Malgré son absence, la réunion s'est tenue.",
+            "Malgré son absence, la réunion a été maintenue.",
+            "En dépit de son absence, la réunion a eu lieu.",
+            "En dépit de son absence, la réunion s'est tenue."
+          ],
+          "note": "**Malgré** + noun says it without a *bien que* clause."
+        },
+        {
+          "id": "t14",
+          "en": "I regret not studying harder at school.",
+          "fr": "Je regrette de ne pas avoir travaillé plus à l'école.",
+          "also": [
+            "Je regrette de ne pas avoir plus travaillé à l'école.",
+            "Je regrette de ne pas avoir davantage travaillé à l'école.",
+            "Je regrette de n'avoir pas travaillé plus à l'école.",
+            "Je regrette de ne pas avoir mieux travaillé à l'école.",
+            "Je regrette de ne pas avoir travaillé davantage à l'école.",
+            "Je regrette de ne pas avoir travaillé plus dur à l'école."
+          ],
+          "note": "Same subject, earlier action: past infinitive, **de ne pas avoir travaillé**. English uses -ing; French needs the past."
+        },
+        {
+          "id": "t15",
+          "en": "The boss is sorry we didn't warn him sooner.",
+          "fr": "Le patron regrette que nous ne l'ayons pas prévenu plus tôt.",
+          "also": [
+            "Le patron regrette qu'on ne l'ait pas prévenu plus tôt.",
+            "Le patron est désolé que nous ne l'ayons pas prévenu plus tôt.",
+            "Le patron est désolé qu'on ne l'ait pas prévenu plus tôt.",
+            "Le chef regrette que nous ne l'ayons pas prévenu plus tôt.",
+            "Le chef regrette qu'on ne l'ait pas prévenu plus tôt."
+          ],
+          "note": "Different subjects and a finished action: past subjunctive, **que nous ne l'ayons pas prévenu**."
+        },
+        {
+          "id": "t16",
+          "en": "I need to have finished this report before the meeting.",
+          "fr": "Il faut que j'aie fini ce rapport avant la réunion.",
+          "also": [
+            "Il faut que j'aie terminé ce rapport avant la réunion.",
+            "Je dois avoir fini ce rapport avant la réunion.",
+            "Je dois avoir terminé ce rapport avant la réunion."
+          ],
+          "note": "The past subjunctive marks a deadline: **il faut que j'aie fini** (*aie*, with an *e*)."
+        },
+        {
+          "id": "t17",
+          "en": "I'm surprised she hasn't replied yet.",
+          "fr": "Ça m'étonne qu'elle n'ait pas encore répondu.",
+          "also": [
+            "Cela m'étonne qu'elle n'ait pas encore répondu.",
+            "Je suis surpris qu'elle n'ait pas encore répondu.",
+            "Je suis surprise qu'elle n'ait pas encore répondu.",
+            "Je suis étonné qu'elle n'ait pas encore répondu.",
+            "Je suis étonnée qu'elle n'ait pas encore répondu."
+          ],
+          "note": "Surprise about something that has (not) happened: past subjunctive, **n'ait pas répondu**."
+        },
+        {
+          "id": "t18",
+          "en": "We're thrilled to be back in Lyon.",
+          "fr": "Nous sommes ravis d'être de retour à Lyon.",
+          "also": [
+            "Nous sommes ravies d'être de retour à Lyon.",
+            "On est ravis d'être de retour à Lyon.",
+            "On est ravies d'être de retour à Lyon.",
+            "Nous sommes ravis de revenir à Lyon.",
+            "Nous sommes ravis d'être revenus à Lyon.",
+            "Nous sommes ravies de revenir à Lyon.",
+            "Nous sommes ravies d'être revenues à Lyon."
+          ],
+          "note": "Same subject: **ravis de** + infinitive, not *que nous soyons*."
+        },
+        {
+          "id": "t19",
+          "en": "Before you sign anything, read the contract carefully.",
+          "hint": "vous",
+          "fr": "Avant de signer quoi que ce soit, lisez attentivement le contrat.",
+          "also": [
+            "Avant de signer quoi que ce soit, lisez le contrat attentivement.",
+            "Avant de signer quoi que ce soit, lisez bien le contrat.",
+            "Lisez attentivement le contrat avant de signer quoi que ce soit.",
+            "Lisez le contrat attentivement avant de signer quoi que ce soit.",
+            "Avant de signer quoi que ce soit, lisez soigneusement le contrat."
+          ],
+          "note": "The reader and the signer are the same person: **avant de** + infinitive."
+        },
+        {
+          "id": "t20",
+          "en": "She left the company before her contract ended.",
+          "fr": "Elle a quitté l'entreprise avant la fin de son contrat.",
+          "also": [
+            "Elle a quitté l'entreprise avant que son contrat se termine.",
+            "Elle a quitté l'entreprise avant que son contrat ne se termine.",
+            "Elle a quitté l'entreprise avant que son contrat prenne fin.",
+            "Elle a quitté l'entreprise avant que son contrat ne prenne fin.",
+            "Elle a quitté la société avant la fin de son contrat."
+          ],
+          "note": "A noun, **avant la fin de son contrat**, is the simplest way; *avant que* + subjunctive is also right."
+        },
+        {
+          "id": "t21",
+          "en": "It's strange that nobody saw anything.",
+          "fr": "C'est étrange que personne n'ait rien vu.",
+          "also": [
+            "Il est étrange que personne n'ait rien vu.",
+            "C'est bizarre que personne n'ait rien vu.",
+            "Il est bizarre que personne n'ait rien vu."
+          ],
+          "note": "A judgement about something already over: past subjunctive, **n'ait rien vu**."
+        },
+        {
+          "id": "t22",
+          "en": "My parents are relieved that I've found a job.",
+          "fr": "Mes parents sont soulagés que j'aie trouvé du travail.",
+          "also": [
+            "Mes parents sont soulagés que j'aie trouvé un emploi.",
+            "Mes parents sont soulagés que j'aie trouvé un travail.",
+            "Mes parents sont soulagés que j'aie trouvé un boulot."
+          ],
+          "note": "Past subjunctive: **que j'aie trouvé**, with *aie*, not *ai*."
+        },
+        {
+          "id": "t23",
+          "en": "He apologised for raising his voice.",
+          "fr": "Il s'est excusé d'avoir haussé le ton.",
+          "also": [
+            "Il s'est excusé d'avoir élevé la voix.",
+            "Il s'est excusé d'avoir haussé la voix.",
+            "Il s'est excusé d'avoir crié."
+          ],
+          "note": "Same subject, earlier action: past infinitive, **d'avoir haussé le ton**. English uses -ing."
+        },
+        {
+          "id": "t24",
+          "en": "I'd like to see you before you go back to Canada.",
+          "hint": "tu",
+          "fr": "J'aimerais te voir avant ton retour au Canada.",
+          "also": [
+            "J'aimerais te voir avant que tu rentres au Canada.",
+            "J'aimerais te voir avant que tu ne rentres au Canada.",
+            "J'aimerais te voir avant que tu repartes au Canada.",
+            "J'aimerais te voir avant que tu ne repartes au Canada.",
+            "Je voudrais te voir avant ton retour au Canada.",
+            "Je voudrais te voir avant que tu rentres au Canada."
+          ],
+          "note": "Two subjects (*je*, *tu*): a noun (**avant ton retour**) or *avant que tu rentres*. *Avant de rentrer* would mean before I go back."
+        },
+        {
+          "id": "t25",
+          "en": "I'm afraid I've made a mistake.",
+          "fr": "J'ai peur d'avoir fait une erreur.",
+          "also": [
+            "Je crains d'avoir fait une erreur.",
+            "J'ai peur d'avoir commis une erreur.",
+            "Je crains d'avoir commis une erreur.",
+            "J'ai peur de m'être trompé.",
+            "J'ai peur de m'être trompée.",
+            "Je crains de m'être trompé.",
+            "Je crains de m'être trompée."
+          ],
+          "note": "Same subject, earlier action: past infinitive, **d'avoir fait**."
+        },
+        {
+          "id": "t26",
+          "en": "I'm delighted that the two of you met at my party.",
+          "hint": "vous",
+          "fr": "Je suis ravi que vous vous soyez rencontrés à ma fête.",
+          "also": [
+            "Je suis ravie que vous vous soyez rencontrés à ma fête.",
+            "Je suis ravi que vous vous soyez rencontrés à ma soirée.",
+            "Je suis ravie que vous vous soyez rencontrés à ma soirée.",
+            "Je suis ravi que vous vous soyez connus à ma fête.",
+            "Je suis ravie que vous vous soyez connus à ma fête.",
+            "Je suis ravi que vous vous soyez rencontrées à ma fête.",
+            "Je suis ravie que vous vous soyez rencontrées à ma fête.",
+            "Je suis ravi que vous vous soyez rencontrées à ma soirée.",
+            "Je suis ravie que vous vous soyez rencontrées à ma soirée.",
+            "Je suis ravi que vous vous soyez connues à ma fête.",
+            "Je suis ravie que vous vous soyez connues à ma fête.",
+            "Je suis ravi que vous ayez fait connaissance à ma fête.",
+            "Je suis ravie que vous ayez fait connaissance à ma fête."
+          ],
+          "note": "A finished event: past subjunctive of a pronominal verb, with *être*: **que vous vous soyez rencontrés** (*rencontrées* if you are two women)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je suis contente que je puisse enfin me reposer.",
+          "right": "Je suis contente de pouvoir enfin me reposer.",
+          "why": "Same subject in both clauses: **de** + infinitive, not *que je* + subjunctive."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle est partie sans qu'elle dise au revoir.",
+          "right": "Elle est partie sans dire au revoir.",
+          "why": "Same subject: **sans** + infinitive, not *sans qu'elle*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je regrette que je n'aie pas pu venir.",
+          "right": "Je regrette de ne pas avoir pu venir.",
+          "also": [
+            "Je regrette de n'avoir pas pu venir."
+          ],
+          "why": "Same subject, earlier action: past infinitive, **de ne pas avoir pu**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nous sommes contents que nos amis viennent hier soir.",
+          "right": "Nous sommes contents que nos amis soient venus hier soir.",
+          "why": "The visit is over (*hier soir*): past subjunctive, **soient venus**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Avant que je parte, je dois arroser les plantes.",
+          "right": "Avant de partir, je dois arroser les plantes.",
+          "also": [
+            "Avant mon départ, je dois arroser les plantes."
+          ],
+          "why": "Same subject (*je*): **avant de** + infinitive, not *avant que je*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il faut que j'ai rendu ce dossier avant vendredi.",
+          "right": "Il faut que j'aie rendu ce dossier avant vendredi.",
+          "why": "Past subjunctive: **que j'aie** + participle; *j'ai* is the indicative."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je travaille dur pour que je puisse m'acheter une maison.",
+          "right": "Je travaille dur pour pouvoir m'acheter une maison.",
+          "why": "Same subject: **pour** + infinitive, not *pour que je*."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'ai peur que je n'aie pas le temps de tout faire.",
+          "right": "J'ai peur de ne pas avoir le temps de tout faire.",
+          "also": [
+            "J'ai peur de n'avoir pas le temps de tout faire."
+          ],
+          "why": "Same subject: **avoir peur de** + infinitive."
+        },
+        {
+          "id": "f09",
+          "wrong": "C'est dommage que tu ne pouvais pas venir hier.",
+          "right": "C'est dommage que tu n'aies pas pu venir hier.",
+          "why": "After **c'est dommage que**, a finished past event takes the past subjunctive, not the imperfect."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ils sont fiers qu'ils aient gagné le match.",
+          "right": "Ils sont fiers d'avoir gagné le match.",
+          "why": "Same subject, earlier action: past infinitive, **d'avoir gagné**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Je doute qu'elle a déjà reçu ma lettre.",
+          "right": "Je doute qu'elle ait déjà reçu ma lettre.",
+          "why": "**Douter que** + past subjunctive for something that may have happened: *ait reçu*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Nous sommes heureux que nous ayons pu vous aider.",
+          "right": "Nous sommes heureux d'avoir pu vous aider.",
+          "why": "Same subject: past infinitive, **d'avoir pu**, not *que nous ayons pu*."
+        },
+        {
+          "id": "f13",
+          "wrong": "Je suis navré que tu as dû annuler tes vacances.",
+          "right": "Je suis navré que tu aies dû annuler tes vacances.",
+          "why": "A feeling about something already done: past subjunctive, **aies dû**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « avant de ».",
+          "from": "Je fermerai toutes les fenêtres. Ensuite, je partirai.",
+          "fr": "Je fermerai toutes les fenêtres avant de partir.",
+          "also": [
+            "Avant de partir, je fermerai toutes les fenêtres."
+          ],
+          "note": "One subject: **avant de** + infinitive, not *avant que je parte*."
+        },
+        {
+          "id": "r02",
+          "task": "Replace the clause with a noun: start with « Depuis son ».",
+          "from": "Depuis qu'il est parti, la maison est bien calme.",
+          "fr": "Depuis son départ, la maison est bien calme.",
+          "note": "A noun replaces the clause: **son départ**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace the « avant que » clause with a noun.",
+          "from": "Avant que le spectacle commence, éteignez vos téléphones.",
+          "fr": "Avant le début du spectacle, éteignez vos téléphones.",
+          "also": [
+            "Éteignez vos téléphones avant le début du spectacle."
+          ],
+          "note": "**Avant le début de** + noun avoids the subjunctive."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with a past infinitive.",
+          "from": "Elle est fière parce qu'elle a terminé le marathon.",
+          "fr": "Elle est fière d'avoir terminé le marathon.",
+          "note": "Same subject, earlier action: **d'avoir terminé**."
+        },
+        {
+          "id": "r05",
+          "task": "The decision has already been taken: put the second verb in the past subjunctive.",
+          "from": "Je suis heureux que vous preniez cette décision.",
+          "fr": "Je suis heureux que vous ayez pris cette décision.",
+          "note": "Past subjunctive: **ayez pris**."
+        },
+        {
+          "id": "r06",
+          "task": "Replace the clause with a noun: start with « Malgré ».",
+          "from": "Bien qu'il pleuve, le marché a lieu.",
+          "fr": "Malgré la pluie, le marché a lieu.",
+          "also": [
+            "Malgré la pluie, le marché a quand même lieu."
+          ],
+          "note": "**Malgré la pluie** replaces *bien qu'il pleuve*."
+        },
+        {
+          "id": "r07",
+          "task": "Join the sentences with « pour » + infinitive.",
+          "from": "Elle économise. Elle veut s'acheter une moto.",
+          "fr": "Elle économise pour s'acheter une moto.",
+          "also": [
+            "Elle économise pour pouvoir s'acheter une moto."
+          ],
+          "note": "Same subject: **pour** + infinitive, no subjunctive needed."
+        },
+        {
+          "id": "r08",
+          "task": "Rewrite with « sans » + infinitive.",
+          "from": "Il a signé le contrat, mais il ne l'a pas lu.",
+          "fr": "Il a signé le contrat sans le lire.",
+          "also": [
+            "Il a signé le contrat sans l'avoir lu."
+          ],
+          "note": "Same subject: **sans** + infinitive (or past infinitive, *sans l'avoir lu*)."
+        }
+      ]
+    }
+  ]
+}

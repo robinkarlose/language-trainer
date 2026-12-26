@@ -1,0 +1,1985 @@
+{
+  "topic": "connectors",
+  "lessons": [
+    {
+      "lesson": "cause",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My sister isn't coming tonight because she's exhausted.",
+          "fr": "Ma sœur ne vient pas ce soir parce qu'elle est épuisée.",
+          "also": [
+            "Ma sœur ne vient pas ce soir car elle est épuisée.",
+            "Ma sœur ne viendra pas ce soir parce qu'elle est épuisée.",
+            "Ma sœur ne viendra pas ce soir car elle est épuisée."
+          ],
+          "note": "**Parce que** gives the reason; *que* becomes *qu'* before *elle*."
+        },
+        {
+          "id": "t02",
+          "en": "Why are you crying? — Because I've lost my cat.",
+          "hint": "tu",
+          "fr": "Pourquoi tu pleures ? — Parce que j'ai perdu mon chat.",
+          "also": [
+            "Pourquoi pleures-tu ? — Parce que j'ai perdu mon chat.",
+            "Pourquoi est-ce que tu pleures ? — Parce que j'ai perdu mon chat."
+          ],
+          "note": "Only **parce que** answers *pourquoi ?*; *car* cannot."
+        },
+        {
+          "id": "t03",
+          "en": "Since you're going to the bakery, can you get me a baguette?",
+          "hint": "tu",
+          "fr": "Puisque tu vas à la boulangerie, tu peux me prendre une baguette ?",
+          "also": [
+            "Puisque tu vas à la boulangerie, peux-tu me prendre une baguette ?",
+            "Puisque tu vas à la boulangerie, tu peux me rapporter une baguette ?",
+            "Puisque tu vas à la boulangerie, tu peux m'acheter une baguette ?",
+            "Comme tu vas à la boulangerie, tu peux me prendre une baguette ?",
+            "Comme tu vas à la boulangerie, peux-tu me prendre une baguette ?",
+            "Puisque tu vas à la boulangerie, est-ce que tu peux me prendre une baguette ?"
+          ],
+          "note": "A reason the listener already knows: **puisque**."
+        },
+        {
+          "id": "t04",
+          "en": "The match was cancelled because of the snow.",
+          "fr": "Le match a été annulé à cause de la neige.",
+          "note": "Before a noun: **à cause de**."
+        },
+        {
+          "id": "t05",
+          "en": "Thanks to you, I passed my exam.",
+          "hint": "tu",
+          "fr": "Grâce à toi, j'ai réussi mon examen.",
+          "also": [
+            "Grâce à toi, j'ai eu mon examen."
+          ],
+          "note": "A good result: **grâce à**."
+        },
+        {
+          "id": "t06",
+          "en": "We can't go out because it's raining too hard.",
+          "fr": "On ne peut pas sortir parce qu'il pleut trop fort.",
+          "also": [
+            "Nous ne pouvons pas sortir parce qu'il pleut trop fort.",
+            "On ne peut pas sortir car il pleut trop fort.",
+            "Nous ne pouvons pas sortir car il pleut trop fort."
+          ],
+          "note": "**Parce que** + a clause with a verb."
+        },
+        {
+          "id": "t07",
+          "en": "Since you know everything, tell me where my keys are!",
+          "hint": "tu",
+          "fr": "Puisque tu sais tout, dis-moi où sont mes clés !",
+          "also": [
+            "Puisque tu sais tout, dis-moi où se trouvent mes clés !",
+            "Puisque tu sais tout, dis-moi où elles sont, mes clés !"
+          ],
+          "note": "**Puisque**: the reason is taken as given (here with irony)."
+        },
+        {
+          "id": "t08",
+          "en": "Flights are delayed because of the strike.",
+          "fr": "Les vols sont retardés à cause de la grève.",
+          "also": [
+            "Les vols ont du retard à cause de la grève."
+          ],
+          "note": "Before a noun: **à cause de**."
+        },
+        {
+          "id": "t09",
+          "en": "Please use the stairs, as the lift is out of order.",
+          "fr": "Merci de prendre l'escalier, car l'ascenseur est en panne.",
+          "also": [
+            "Veuillez prendre l'escalier, car l'ascenseur est en panne.",
+            "Merci de prendre l'escalier, car l'ascenseur est hors service.",
+            "Veuillez prendre l'escalier, car l'ascenseur est hors service.",
+            "Veuillez emprunter l'escalier, car l'ascenseur est en panne.",
+            "Merci d'emprunter l'escalier, car l'ascenseur est en panne."
+          ],
+          "note": "A written notice explaining itself: **car**, after the statement."
+        },
+        {
+          "id": "t10",
+          "en": "He was fired because he was always late.",
+          "fr": "Il a été licencié parce qu'il était toujours en retard.",
+          "also": [
+            "Il a été renvoyé parce qu'il était toujours en retard.",
+            "Il a été viré parce qu'il était toujours en retard.",
+            "On l'a licencié parce qu'il était toujours en retard.",
+            "On l'a renvoyé parce qu'il était toujours en retard.",
+            "Il a été licencié car il était toujours en retard."
+          ],
+          "note": "**Parce que** + a clause; *qu'* before *il*."
+        },
+        {
+          "id": "t11",
+          "en": "Since it's your birthday, I'm paying.",
+          "hint": "tu",
+          "fr": "Puisque c'est ton anniversaire, c'est moi qui paie.",
+          "also": [
+            "Puisque c'est ton anniversaire, c'est moi qui paye.",
+            "Puisque c'est ton anniversaire, je paie.",
+            "Puisque c'est ton anniversaire, je t'invite.",
+            "Comme c'est ton anniversaire, c'est moi qui paie.",
+            "Comme c'est ton anniversaire, je t'invite."
+          ],
+          "note": "A reason both people know: **puisque**."
+        },
+        {
+          "id": "t12",
+          "en": "We arrived late because of the traffic jams on the motorway.",
+          "fr": "Nous sommes arrivés en retard à cause des bouchons sur l'autoroute.",
+          "also": [
+            "On est arrivés en retard à cause des bouchons sur l'autoroute.",
+            "Nous sommes arrivés en retard à cause des embouteillages sur l'autoroute.",
+            "On est arrivés en retard à cause des embouteillages sur l'autoroute."
+          ],
+          "note": "**À cause de** + *les* = **à cause des**."
+        },
+        {
+          "id": "t13",
+          "en": "I'm learning French because I want to work in Montreal.",
+          "fr": "J'apprends le français parce que je veux travailler à Montréal.",
+          "also": [
+            "J'apprends le français car je veux travailler à Montréal.",
+            "J'apprends le français parce que je voudrais travailler à Montréal.",
+            "J'apprends le français parce que j'aimerais travailler à Montréal."
+          ],
+          "note": "**Parce que** gives the reason."
+        },
+        {
+          "id": "t14",
+          "en": "She didn't call back because she had lost her phone.",
+          "fr": "Elle n'a pas rappelé parce qu'elle avait perdu son téléphone.",
+          "also": [
+            "Elle n'a pas rappelé car elle avait perdu son téléphone.",
+            "Elle n'a pas rappelé parce qu'elle avait perdu son portable.",
+            "Elle n'a pas rappelé car elle avait perdu son portable."
+          ],
+          "note": "**Parce que** + a clause; *qu'* before *elle*."
+        },
+        {
+          "id": "t15",
+          "en": "It's thanks to his grandmother that he speaks Italian.",
+          "fr": "C'est grâce à sa grand-mère qu'il parle italien.",
+          "note": "A good result: **grâce à**."
+        },
+        {
+          "id": "t16",
+          "en": "Since nobody's listening, I'll stop talking.",
+          "fr": "Puisque personne n'écoute, j'arrête de parler.",
+          "also": [
+            "Puisque personne ne m'écoute, j'arrête de parler.",
+            "Puisque personne n'écoute, je me tais.",
+            "Puisque personne ne m'écoute, je me tais.",
+            "Comme personne n'écoute, j'arrête de parler.",
+            "Comme personne ne m'écoute, j'arrête de parler."
+          ],
+          "note": "A fact everyone can see: **puisque**."
+        },
+        {
+          "id": "t17",
+          "en": "The road is closed because a tree has fallen.",
+          "fr": "La route est fermée parce qu'un arbre est tombé.",
+          "also": [
+            "La route est fermée car un arbre est tombé.",
+            "La route est barrée parce qu'un arbre est tombé."
+          ],
+          "note": "**Parce que** + a clause; *qu'* before *un*."
+        },
+        {
+          "id": "t18",
+          "en": "Because of you, we missed the train!",
+          "hint": "tu",
+          "fr": "À cause de toi, on a raté le train !",
+          "also": [
+            "À cause de toi, nous avons raté le train !",
+            "À cause de toi, on a manqué le train !",
+            "À cause de toi, nous avons manqué le train !"
+          ],
+          "note": "A bad result, before a pronoun: **à cause de toi**."
+        },
+        {
+          "id": "t19",
+          "en": "I didn't buy anything because everything was too expensive.",
+          "fr": "Je n'ai rien acheté parce que tout était trop cher.",
+          "also": [
+            "Je n'ai rien acheté car tout était trop cher."
+          ],
+          "note": "**Parce que** + a clause with a verb."
+        },
+        {
+          "id": "t20",
+          "en": "The concert has been postponed, as the singer is ill.",
+          "fr": "Le concert a été reporté, car le chanteur est malade.",
+          "also": [
+            "Le concert a été reporté, car la chanteuse est malade.",
+            "Le concert a été reporté parce que le chanteur est malade.",
+            "Le concert a été reporté parce que la chanteuse est malade."
+          ],
+          "note": "An explanation added after the statement, as in an announcement: **car**."
+        },
+        {
+          "id": "t21",
+          "en": "Why did your parents leave so early? — Because they were tired.",
+          "hint": "tu",
+          "fr": "Pourquoi tes parents sont partis si tôt ? — Parce qu'ils étaient fatigués.",
+          "also": [
+            "Pourquoi tes parents sont-ils partis si tôt ? — Parce qu'ils étaient fatigués.",
+            "Pourquoi est-ce que tes parents sont partis si tôt ? — Parce qu'ils étaient fatigués.",
+            "Pourquoi tes parents sont partis aussi tôt ? — Parce qu'ils étaient fatigués."
+          ],
+          "note": "The answer to *pourquoi ?* starts with **parce que**."
+        },
+        {
+          "id": "t22",
+          "en": "We stayed at home because of the heat.",
+          "fr": "Nous sommes restés à la maison à cause de la chaleur.",
+          "also": [
+            "On est restés à la maison à cause de la chaleur.",
+            "Nous sommes restés chez nous à cause de la chaleur.",
+            "On est restés chez nous à cause de la chaleur."
+          ],
+          "note": "Before a noun: **à cause de**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je reste à la maison parce que la grève.",
+          "right": "Je reste à la maison à cause de la grève.",
+          "why": "*Parce que* needs a clause with a verb; before a noun, use **à cause de**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Pourquoi tu pars ? — Car je suis fatigué.",
+          "right": "Pourquoi tu pars ? — Parce que je suis fatigué.",
+          "why": "*Car* never answers *pourquoi ?*: use **parce que**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Grâce à la pluie, le match a été annulé.",
+          "right": "À cause de la pluie, le match a été annulé.",
+          "why": "*Grâce à* is for a good result; a bad one takes **à cause de**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nous avons gagné à cause de toi, merci !",
+          "right": "Nous avons gagné grâce à toi, merci !",
+          "why": "A good result you are thankful for takes **grâce à**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Car il fait beau, on mange dehors.",
+          "right": "Puisqu'il fait beau, on mange dehors.",
+          "also": [
+            "Comme il fait beau, on mange dehors."
+          ],
+          "why": "*Car* cannot start a sentence; for a reason everyone can see, use **puisque**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Le train a du retard à cause qu'il y a une panne.",
+          "right": "Le train a du retard parce qu'il y a une panne.",
+          "why": "Before a clause, use **parce que**; *à cause de* only goes before a noun."
+        },
+        {
+          "id": "f07",
+          "wrong": "On a tout annulé à cause le mauvais temps.",
+          "right": "On a tout annulé à cause du mauvais temps.",
+          "why": "It is **à cause de**, and *de* + *le* = **du**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Les écoles sont fermées aujourd'hui car la tempête.",
+          "right": "Les écoles sont fermées aujourd'hui à cause de la tempête.",
+          "also": [
+            "Les écoles sont fermées aujourd'hui en raison de la tempête."
+          ],
+          "why": "*Car* needs a clause with a verb; before a noun, use **à cause de**."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai réussi grâce de mes amis.",
+          "right": "J'ai réussi grâce à mes amis.",
+          "why": "The phrase is **grâce à**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Pourquoi tu n'es pas venu ? — Puisque j'étais malade.",
+          "right": "Pourquoi tu n'es pas venu ? — Parce que j'étais malade.",
+          "why": "*Puisque* does not answer *pourquoi ?*: use **parce que**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « à cause de » + a noun.",
+          "from": "Nous sommes rentrés parce qu'il pleuvait.",
+          "fr": "Nous sommes rentrés à cause de la pluie.",
+          "note": "The clause *il pleuvait* becomes the noun *la pluie* after **à cause de**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « parce que ».",
+          "from": "Je ne bois pas de café le soir. Ça m'empêche de dormir.",
+          "fr": "Je ne bois pas de café le soir parce que ça m'empêche de dormir.",
+          "also": [
+            "Je ne bois pas de café le soir parce que cela m'empêche de dormir."
+          ],
+          "note": "**Parce que** + a full clause."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite starting with « Puisque ».",
+          "from": "Tu as déjà vu ce film, donc on peut choisir autre chose.",
+          "fr": "Puisque tu as déjà vu ce film, on peut choisir autre chose.",
+          "note": "**Puisque** opens with the known reason; *donc* goes."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « grâce à » + a noun.",
+          "from": "J'ai trouvé ce travail parce que mon oncle m'a aidé.",
+          "fr": "J'ai trouvé ce travail grâce à l'aide de mon oncle.",
+          "also": [
+            "J'ai trouvé ce travail grâce à mon oncle."
+          ],
+          "note": "A good result: **grâce à** + noun."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « car », as in writing.",
+          "from": "Le vol est retardé. Il y a du brouillard.",
+          "fr": "Le vol est retardé, car il y a du brouillard.",
+          "note": "**Car** comes after the statement it explains."
+        }
+      ]
+    },
+    {
+      "lesson": "contrast",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The meeting isn't at ten, but at eleven.",
+          "fr": "La réunion n'est pas à dix heures, mais à onze heures.",
+          "also": [
+            "La réunion n'est pas à dix heures, mais à onze.",
+            "La réunion n'a pas lieu à dix heures, mais à onze heures."
+          ],
+          "note": "**Mais** corrects a negative: *pas …, mais …*."
+        },
+        {
+          "id": "t02",
+          "en": "I'd love to help you, but I don't have time.",
+          "hint": "tu",
+          "fr": "J'aimerais bien t'aider, mais je n'ai pas le temps.",
+          "also": [
+            "J'adorerais t'aider, mais je n'ai pas le temps.",
+            "Je voudrais bien t'aider, mais je n'ai pas le temps.",
+            "J'aimerais beaucoup t'aider, mais je n'ai pas le temps."
+          ],
+          "note": "The everyday \"but\": **mais**."
+        },
+        {
+          "id": "t03",
+          "en": "He eats a lot, and yet he never puts on weight.",
+          "fr": "Il mange beaucoup, et pourtant il ne grossit jamais.",
+          "also": [
+            "Il mange beaucoup, pourtant il ne grossit jamais.",
+            "Il mange beaucoup, et pourtant il ne prend jamais de poids.",
+            "Il mange beaucoup, pourtant il ne prend jamais de poids.",
+            "Il mange beaucoup, et il ne grossit pourtant jamais."
+          ],
+          "note": "Something surprising: **et pourtant**."
+        },
+        {
+          "id": "t04",
+          "en": "My brother is very tidy, whereas I'm messy.",
+          "fr": "Mon frère est très ordonné, alors que moi, je suis désordonné.",
+          "also": [
+            "Mon frère est très ordonné, alors que moi, je suis désordonnée.",
+            "Mon frère est très ordonné, alors que je suis désordonné.",
+            "Mon frère est très ordonné, alors que je suis désordonnée.",
+            "Mon frère est très ordonné, tandis que moi, je suis désordonné.",
+            "Mon frère est très ordonné, tandis que moi, je suis désordonnée."
+          ],
+          "note": "Two facts side by side: **alors que** + indicative."
+        },
+        {
+          "id": "t05",
+          "en": "The flat is small; however, it is very bright.",
+          "fr": "L'appartement est petit ; cependant, il est très lumineux.",
+          "also": [
+            "L'appartement est petit ; il est cependant très lumineux.",
+            "L'appartement est petit ; toutefois, il est très lumineux.",
+            "L'appartement est petit ; il est toutefois très lumineux.",
+            "L'appartement est petit ; pourtant, il est très lumineux.",
+            "L'appartement est petit, mais il est très lumineux."
+          ],
+          "note": "**Cependant** is a more formal \"however\"; it can open the clause or follow the verb."
+        },
+        {
+          "id": "t06",
+          "en": "He's playing video games when he's supposed to be working.",
+          "fr": "Il joue aux jeux vidéo alors qu'il est censé travailler.",
+          "also": [
+            "Il joue aux jeux vidéo alors qu'il devrait travailler."
+          ],
+          "note": "Two facts that clash: **alors que** (\"when\", \"whereas\")."
+        },
+        {
+          "id": "t07",
+          "en": "I studied German for five years, and yet I can't speak a word of it.",
+          "fr": "J'ai étudié l'allemand pendant cinq ans, et pourtant je n'en parle pas un mot.",
+          "also": [
+            "J'ai étudié l'allemand pendant cinq ans, pourtant je n'en parle pas un mot.",
+            "J'ai appris l'allemand pendant cinq ans, et pourtant je n'en parle pas un mot.",
+            "J'ai étudié l'allemand cinq ans, et pourtant je n'en parle pas un mot.",
+            "J'ai fait de l'allemand pendant cinq ans, et pourtant je n'en parle pas un mot.",
+            "J'ai étudié l'allemand pendant cinq ans, et pourtant je ne sais pas en dire un mot."
+          ],
+          "note": "A surprising result: **et pourtant**."
+        },
+        {
+          "id": "t08",
+          "en": "In the north it's raining, whereas in the south it's sunny.",
+          "fr": "Dans le nord, il pleut, alors que dans le sud, il fait beau.",
+          "also": [
+            "Au nord, il pleut, alors qu'au sud, il fait beau.",
+            "Il pleut dans le nord, alors qu'il fait beau dans le sud.",
+            "Dans le nord, il pleut, alors que dans le sud, il y a du soleil.",
+            "Dans le nord, il pleut, tandis que dans le sud, il fait beau.",
+            "Il pleut dans le nord, tandis qu'il fait beau dans le sud."
+          ],
+          "note": "**Alors que** sets two facts side by side."
+        },
+        {
+          "id": "t09",
+          "en": "The results are encouraging; however, we must remain cautious.",
+          "fr": "Les résultats sont encourageants ; cependant, nous devons rester prudents.",
+          "also": [
+            "Les résultats sont encourageants ; nous devons cependant rester prudents.",
+            "Les résultats sont encourageants ; toutefois, nous devons rester prudents.",
+            "Les résultats sont encourageants ; nous devons toutefois rester prudents.",
+            "Les résultats sont encourageants ; cependant, il faut rester prudent.",
+            "Les résultats sont encourageants ; il faut cependant rester prudent."
+          ],
+          "note": "Formal \"however\": **cependant**."
+        },
+        {
+          "id": "t10",
+          "en": "It's not my fault, it's yours!",
+          "hint": "tu",
+          "fr": "Ce n'est pas ma faute, mais la tienne !",
+          "also": [
+            "Ce n'est pas ma faute, c'est la tienne !",
+            "Ce n'est pas de ma faute, mais de la tienne !",
+            "Ce n'est pas de ma faute, c'est la tienne !"
+          ],
+          "note": "Correcting a negative: *pas ma faute, **mais** la tienne* (*c'est la tienne* is also right)."
+        },
+        {
+          "id": "t11",
+          "en": "Whereas his sister is very shy, Tom talks to everyone.",
+          "fr": "Alors que sa sœur est très timide, Tom parle à tout le monde.",
+          "also": [
+            "Tandis que sa sœur est très timide, Tom parle à tout le monde."
+          ],
+          "note": "**Alors que** can open the sentence."
+        },
+        {
+          "id": "t12",
+          "en": "She left early, and yet she arrived late.",
+          "fr": "Elle est partie tôt, et pourtant elle est arrivée en retard.",
+          "also": [
+            "Elle est partie tôt, pourtant elle est arrivée en retard.",
+            "Elle est partie tôt, et elle est pourtant arrivée en retard.",
+            "Elle est partie de bonne heure, et pourtant elle est arrivée en retard."
+          ],
+          "note": "**Et pourtant**: a result that goes against what you expect."
+        },
+        {
+          "id": "t13",
+          "en": "This restaurant is expensive, but the food is excellent.",
+          "fr": "Ce restaurant est cher, mais la cuisine est excellente.",
+          "also": [
+            "Ce restaurant est cher, mais la nourriture est excellente.",
+            "Ce restaurant est cher, mais on y mange très bien."
+          ],
+          "note": "The everyday \"but\": **mais**."
+        },
+        {
+          "id": "t14",
+          "en": "He says he's broke, and yet he's just bought a new car.",
+          "fr": "Il dit qu'il est fauché, et pourtant il vient de s'acheter une nouvelle voiture.",
+          "also": [
+            "Il dit qu'il est fauché, et pourtant il vient d'acheter une nouvelle voiture.",
+            "Il dit qu'il est fauché, et pourtant il vient de s'acheter une voiture neuve.",
+            "Il dit qu'il est fauché, et pourtant il vient d'acheter une voiture neuve.",
+            "Il dit qu'il n'a pas d'argent, et pourtant il vient de s'acheter une nouvelle voiture.",
+            "Il dit qu'il est fauché, pourtant il vient de s'acheter une nouvelle voiture."
+          ],
+          "note": "**Et pourtant** stresses the surprise."
+        },
+        {
+          "id": "t15",
+          "en": "She earns twice as much as me, whereas we do the same job.",
+          "fr": "Elle gagne deux fois plus que moi, alors que nous faisons le même travail.",
+          "also": [
+            "Elle gagne deux fois plus que moi, alors qu'on fait le même travail.",
+            "Elle gagne deux fois plus que moi, alors que nous faisons le même métier.",
+            "Elle gagne deux fois plus que moi, alors qu'on fait le même métier.",
+            "Elle gagne deux fois plus que moi, alors que nous faisons le même boulot.",
+            "Elle gagne deux fois plus que moi, alors qu'on fait le même boulot."
+          ],
+          "note": "**Alors que** + indicative for two facts that clash."
+        },
+        {
+          "id": "t16",
+          "en": "The weather was awful, and yet we had a wonderful holiday.",
+          "fr": "Il a fait un temps affreux, et pourtant nous avons passé de très bonnes vacances.",
+          "also": [
+            "Il a fait un temps affreux, et pourtant on a passé de très bonnes vacances.",
+            "Il a fait un temps horrible, et pourtant nous avons passé de très bonnes vacances.",
+            "Il a fait un temps horrible, et pourtant on a passé de très bonnes vacances.",
+            "Il a fait un temps affreux, et pourtant nous avons passé des vacances merveilleuses.",
+            "Il a fait un temps affreux, et pourtant on a passé des vacances merveilleuses.",
+            "Il a fait un temps affreux, et pourtant nous avons passé d'excellentes vacances.",
+            "Il a fait un temps affreux, et pourtant on a passé d'excellentes vacances."
+          ],
+          "note": "**Et pourtant**: the holiday was good despite expectations."
+        },
+        {
+          "id": "t17",
+          "en": "I called you three times, but you didn't answer.",
+          "hint": "tu",
+          "fr": "Je t'ai appelé trois fois, mais tu n'as pas répondu.",
+          "also": [
+            "Je t'ai appelée trois fois, mais tu n'as pas répondu."
+          ],
+          "note": "The everyday \"but\": **mais**."
+        },
+        {
+          "id": "t18",
+          "en": "Whereas the town centre is noisy, our neighbourhood is very quiet.",
+          "fr": "Alors que le centre-ville est bruyant, notre quartier est très calme.",
+          "also": [
+            "Alors que le centre-ville est bruyant, notre quartier est très tranquille.",
+            "Tandis que le centre-ville est bruyant, notre quartier est très calme."
+          ],
+          "note": "**Alors que** at the start: two facts side by side."
+        },
+        {
+          "id": "t19",
+          "en": "The idea is interesting. It is, however, very expensive.",
+          "fr": "L'idée est intéressante. Elle est cependant très coûteuse.",
+          "also": [
+            "L'idée est intéressante. Elle est toutefois très coûteuse.",
+            "L'idée est intéressante. Cependant, elle est très coûteuse.",
+            "L'idée est intéressante. Toutefois, elle est très coûteuse.",
+            "L'idée est intéressante. Elle est cependant très chère.",
+            "L'idée est intéressante. Cependant, elle coûte très cher."
+          ],
+          "note": "**Cependant** can sit after the verb, like English \"however\"."
+        },
+        {
+          "id": "t20",
+          "en": "He complains all the time, when he has everything he needs.",
+          "fr": "Il se plaint tout le temps, alors qu'il a tout ce qu'il lui faut.",
+          "also": [
+            "Il se plaint tout le temps, alors qu'il a tout ce dont il a besoin.",
+            "Il se plaint sans arrêt, alors qu'il a tout ce qu'il lui faut.",
+            "Il se plaint sans arrêt, alors qu'il a tout ce dont il a besoin."
+          ],
+          "note": "**Alors que** for a clash between two facts."
+        },
+        {
+          "id": "t21",
+          "en": "We're not going by car, but on foot.",
+          "fr": "On n'y va pas en voiture, mais à pied.",
+          "also": [
+            "Nous n'y allons pas en voiture, mais à pied.",
+            "On ne va pas y aller en voiture, mais à pied.",
+            "On ne part pas en voiture, mais à pied."
+          ],
+          "note": "**Mais** after a negative: *pas …, mais …*."
+        },
+        {
+          "id": "t22",
+          "en": "She had promised to come, and yet she didn't turn up.",
+          "fr": "Elle avait promis de venir, et pourtant elle n'est pas venue.",
+          "also": [
+            "Elle avait promis de venir, pourtant elle n'est pas venue.",
+            "Elle avait promis de venir, et pourtant elle ne s'est pas montrée.",
+            "Elle avait promis de venir, et pourtant elle n'est jamais venue."
+          ],
+          "note": "**Et pourtant**: what happened goes against the promise."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Elle sourit toujours alors qu'elle ait des soucis.",
+          "right": "Elle sourit toujours alors qu'elle a des soucis.",
+          "why": "**Alors que** takes the indicative."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ce n'est pas un chat, pourtant un chien.",
+          "right": "Ce n'est pas un chat, mais un chien.",
+          "why": "Correcting a negative takes **mais**: *pas …, mais …*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle s'entraîne tous les jours, donc elle perd tous ses matchs.",
+          "right": "Elle s'entraîne tous les jours, pourtant elle perd tous ses matchs.",
+          "also": [
+            "Elle s'entraîne tous les jours, et pourtant elle perd tous ses matchs.",
+            "Elle s'entraîne tous les jours, mais elle perd tous ses matchs."
+          ],
+          "why": "The result is the opposite of what you expect: **pourtant**, not *donc*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Mon frère adore le sport, alors moi, je déteste ça.",
+          "right": "Mon frère adore le sport, alors que moi, je déteste ça.",
+          "why": "\"Whereas\" is **alors que**; *alors* alone means \"so\"."
+        },
+        {
+          "id": "f05",
+          "wrong": "Alors que son âge, mon grand-père court encore des marathons.",
+          "right": "Malgré son âge, mon grand-père court encore des marathons.",
+          "also": [
+            "En dépit de son âge, mon grand-père court encore des marathons."
+          ],
+          "why": "*Alors que* needs a clause with a verb; before a noun, use **malgré**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il dit qu'il n'a pas le temps, et alors il regarde la télé toute la journée.",
+          "right": "Il dit qu'il n'a pas le temps, et pourtant il regarde la télé toute la journée.",
+          "why": "A surprising contradiction takes **et pourtant**, not *et alors*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il avait révisé toute la nuit. Il pourtant a raté l'examen.",
+          "right": "Il avait révisé toute la nuit. Il a pourtant raté l'examen.",
+          "also": [
+            "Il avait révisé toute la nuit. Pourtant, il a raté l'examen."
+          ],
+          "why": "**Pourtant** goes after the auxiliary (*il a pourtant raté*) or at the start of the clause, never between the subject and the verb."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il refuse de manger, pourtant qu'il a faim.",
+          "right": "Il refuse de manger, alors qu'il a faim.",
+          "why": "*Pourtant* is never followed by *que*: before a clause, use **alors que**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Elle a réussi, malgré qu'elle n'avait pas révisé.",
+          "right": "Elle a réussi, alors qu'elle n'avait pas révisé.",
+          "also": [
+            "Elle a réussi, bien qu'elle n'ait pas révisé."
+          ],
+          "why": "*Malgré* goes before a noun; before a clause, use **alors que** + indicative (or *bien que* + subjunctive)."
+        },
+        {
+          "id": "f10",
+          "wrong": "J'ai invité Paul, alors qu'il n'est pas venu.",
+          "right": "J'ai invité Paul, mais il n'est pas venu.",
+          "also": [
+            "J'ai invité Paul, et pourtant il n'est pas venu."
+          ],
+          "why": "This is a plain \"but\": **mais**; *alors que* means \"whereas\"."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « alors que ».",
+          "from": "Mon mari adore le jazz. Moi, je préfère le rock.",
+          "fr": "Mon mari adore le jazz, alors que moi, je préfère le rock.",
+          "also": [
+            "Mon mari adore le jazz, alors que je préfère le rock.",
+            "Alors que mon mari adore le jazz, moi, je préfère le rock.",
+            "Alors que mon mari adore le jazz, je préfère le rock."
+          ],
+          "note": "**Alors que** + indicative sets the two facts side by side."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « et pourtant ».",
+          "from": "Il a dormi dix heures. Il est encore fatigué.",
+          "fr": "Il a dormi dix heures, et pourtant il est encore fatigué.",
+          "also": [
+            "Il a dormi dix heures, et pourtant il est toujours fatigué."
+          ],
+          "note": "**Et pourtant** marks the surprise."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite for a formal report, using « cependant » instead of « mais ».",
+          "from": "Les ventes ont augmenté, mais les bénéfices ont baissé.",
+          "fr": "Les ventes ont augmenté ; cependant, les bénéfices ont baissé.",
+          "also": [
+            "Les ventes ont augmenté ; les bénéfices ont cependant baissé.",
+            "Les ventes ont augmenté. Cependant, les bénéfices ont baissé.",
+            "Les ventes ont augmenté. Les bénéfices ont cependant baissé."
+          ],
+          "note": "**Cependant** is the written \"however\"."
+        },
+        {
+          "id": "r04",
+          "task": "Move « pourtant » inside the second sentence, after the verb.",
+          "from": "Elle n'a rien dit. Pourtant, elle savait tout.",
+          "fr": "Elle n'a rien dit. Elle savait pourtant tout.",
+          "note": "**Pourtant** can sit after the verb."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences, starting with « Alors que ».",
+          "from": "Les jeunes utilisent leur téléphone pour tout. Leurs grands-parents préfèrent le papier.",
+          "fr": "Alors que les jeunes utilisent leur téléphone pour tout, leurs grands-parents préfèrent le papier.",
+          "note": "**Alors que** can open the sentence."
+        }
+      ]
+    },
+    {
+      "lesson": "result",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "She was tired, so she went to bed early.",
+          "fr": "Elle était fatiguée, donc elle s'est couchée tôt.",
+          "also": [
+            "Elle était fatiguée, alors elle s'est couchée tôt.",
+            "Elle était fatiguée, du coup elle s'est couchée tôt.",
+            "Elle était fatiguée, elle s'est donc couchée tôt."
+          ],
+          "note": "**Donc** (neutral), **alors** (spoken) or **du coup** (casual) all mean \"so\" here."
+        },
+        {
+          "id": "t02",
+          "en": "There was no bread left, so we made pancakes.",
+          "fr": "Il n'y avait plus de pain, alors on a fait des crêpes.",
+          "also": [
+            "Il n'y avait plus de pain, donc on a fait des crêpes.",
+            "Il n'y avait plus de pain, du coup on a fait des crêpes.",
+            "Il n'y avait plus de pain, alors nous avons fait des crêpes.",
+            "Il n'y avait plus de pain, donc nous avons fait des crêpes.",
+            "Il n'y avait plus de pain, du coup nous avons fait des crêpes."
+          ],
+          "note": "\"So\" in speech: **alors**, **donc** or **du coup**."
+        },
+        {
+          "id": "t03",
+          "en": "So, did you like the film?",
+          "hint": "tu",
+          "fr": "Alors, tu as aimé le film ?",
+          "also": [
+            "Alors, le film t'a plu ?",
+            "Alors, ça t'a plu, le film ?",
+            "Alors, est-ce que tu as aimé le film ?",
+            "Alors, as-tu aimé le film ?",
+            "Alors, il t'a plu, le film ?"
+          ],
+          "note": "**Alors** often opens a question or a reaction."
+        },
+        {
+          "id": "t04",
+          "en": "The company has lost its biggest client; consequently, it will have to cut jobs.",
+          "fr": "L'entreprise a perdu son plus gros client ; par conséquent, elle devra supprimer des emplois.",
+          "also": [
+            "L'entreprise a perdu son plus gros client ; par conséquent, elle va devoir supprimer des emplois.",
+            "L'entreprise a perdu son plus gros client ; par conséquent, elle devra supprimer des postes.",
+            "L'entreprise a perdu son plus gros client ; elle devra donc supprimer des emplois.",
+            "L'entreprise a perdu son plus gros client ; c'est pourquoi elle devra supprimer des emplois.",
+            "L'entreprise a perdu son plus important client ; par conséquent, elle devra supprimer des emplois."
+          ],
+          "note": "Formal \"consequently\": **par conséquent** (never *du coup* in this register)."
+        },
+        {
+          "id": "t05",
+          "en": "My phone was dead, so I couldn't call you.",
+          "hint": "tu",
+          "fr": "Mon téléphone était déchargé, du coup je n'ai pas pu t'appeler.",
+          "also": [
+            "Mon téléphone était déchargé, donc je n'ai pas pu t'appeler.",
+            "Mon téléphone était déchargé, alors je n'ai pas pu t'appeler.",
+            "Mon portable était déchargé, du coup je n'ai pas pu t'appeler.",
+            "Mon portable était déchargé, donc je n'ai pas pu t'appeler.",
+            "Mon portable était déchargé, alors je n'ai pas pu t'appeler.",
+            "Mon téléphone n'avait plus de batterie, du coup je n'ai pas pu t'appeler.",
+            "Mon téléphone n'avait plus de batterie, donc je n'ai pas pu t'appeler."
+          ],
+          "note": "Casual \"so\": **du coup** (or *donc*, *alors*)."
+        },
+        {
+          "id": "t06",
+          "en": "We must therefore act quickly.",
+          "fr": "Nous devons donc agir vite.",
+          "also": [
+            "Nous devons donc agir rapidement.",
+            "Il faut donc agir vite.",
+            "Il faut donc agir rapidement.",
+            "On doit donc agir vite."
+          ],
+          "note": "**Donc** can sit right after the verb: *nous devons donc*."
+        },
+        {
+          "id": "t07",
+          "en": "The shops were closed, so we went for a walk.",
+          "fr": "Les magasins étaient fermés, alors on est allés se promener.",
+          "also": [
+            "Les magasins étaient fermés, donc on est allés se promener.",
+            "Les magasins étaient fermés, du coup on est allés se promener.",
+            "Les magasins étaient fermés, alors nous sommes allés nous promener.",
+            "Les magasins étaient fermés, donc nous sommes allés nous promener.",
+            "Les magasins étaient fermés, du coup nous sommes allés nous promener.",
+            "Les magasins étaient fermés, alors on s'est promenés.",
+            "Les magasins étaient fermés, donc on s'est promenés."
+          ],
+          "note": "\"So\": **alors**, **donc** or **du coup**."
+        },
+        {
+          "id": "t08",
+          "en": "He didn't revise at all, so he failed his exam.",
+          "fr": "Il n'a pas du tout révisé, donc il a raté son examen.",
+          "also": [
+            "Il n'a pas du tout révisé, alors il a raté son examen.",
+            "Il n'a pas du tout révisé, du coup il a raté son examen.",
+            "Il n'a pas révisé du tout, donc il a raté son examen.",
+            "Il n'a rien révisé, donc il a raté son examen.",
+            "Il n'a pas du tout révisé, donc il a échoué à son examen.",
+            "Il n'a pas du tout révisé, il a donc raté son examen."
+          ],
+          "note": "Neutral \"so\": **donc**."
+        },
+        {
+          "id": "t09",
+          "en": "You're tired? Then go to bed!",
+          "hint": "tu",
+          "fr": "Tu es fatigué ? Alors va te coucher !",
+          "also": [
+            "Tu es fatiguée ? Alors va te coucher !",
+            "Tu es fatigué ? Alors va au lit !",
+            "Tu es fatiguée ? Alors va au lit !"
+          ],
+          "note": "**Alors** = \"then, in that case\"."
+        },
+        {
+          "id": "t10",
+          "en": "The film is sold out, so we'll come back tomorrow.",
+          "fr": "La séance est complète, donc on reviendra demain.",
+          "also": [
+            "La séance est complète, alors on reviendra demain.",
+            "La séance est complète, du coup on reviendra demain.",
+            "La séance est complète, donc nous reviendrons demain.",
+            "La séance est complète, alors nous reviendrons demain.",
+            "La séance est complète, donc on revient demain.",
+            "Le film est complet, donc on reviendra demain.",
+            "Le film est complet, alors on reviendra demain.",
+            "Le film est complet, du coup on reviendra demain.",
+            "La séance est complète, donc on va revenir demain."
+          ],
+          "note": "\"So\": **donc**, **alors** or **du coup**."
+        },
+        {
+          "id": "t11",
+          "en": "The baby was crying, so nobody could sleep.",
+          "fr": "Le bébé pleurait, alors personne n'a pu dormir.",
+          "also": [
+            "Le bébé pleurait, donc personne n'a pu dormir.",
+            "Le bébé pleurait, du coup personne n'a pu dormir.",
+            "Le bébé pleurait, alors personne ne pouvait dormir.",
+            "Le bébé pleurait, donc personne ne pouvait dormir."
+          ],
+          "note": "\"So\": **alors**, **donc** or **du coup**."
+        },
+        {
+          "id": "t12",
+          "en": "The candidate does not meet the requirements; we cannot therefore accept his application.",
+          "fr": "Le candidat ne remplit pas les conditions ; nous ne pouvons donc pas accepter sa candidature.",
+          "also": [
+            "Le candidat ne remplit pas les conditions ; par conséquent, nous ne pouvons pas accepter sa candidature.",
+            "Le candidat ne remplit pas les conditions ; c'est pourquoi nous ne pouvons pas accepter sa candidature.",
+            "Le candidat ne remplit pas les critères ; nous ne pouvons donc pas accepter sa candidature.",
+            "Le candidat ne répond pas aux critères ; nous ne pouvons donc pas accepter sa candidature."
+          ],
+          "note": "In a negative, **donc** goes after the conjugated verb: *nous ne pouvons donc pas*."
+        },
+        {
+          "id": "t13",
+          "en": "I've got a cold, so I'm staying at home today.",
+          "fr": "J'ai un rhume, du coup je reste à la maison aujourd'hui.",
+          "also": [
+            "J'ai un rhume, donc je reste à la maison aujourd'hui.",
+            "J'ai un rhume, alors je reste à la maison aujourd'hui.",
+            "J'ai un rhume, du coup je reste chez moi aujourd'hui.",
+            "J'ai un rhume, donc je reste chez moi aujourd'hui.",
+            "J'ai un rhume, alors je reste chez moi aujourd'hui.",
+            "Je suis enrhumé, du coup je reste à la maison aujourd'hui.",
+            "Je suis enrhumée, du coup je reste à la maison aujourd'hui."
+          ],
+          "note": "Casual \"so\": **du coup**."
+        },
+        {
+          "id": "t14",
+          "en": "Prices have risen sharply; that is why consumers are buying less.",
+          "fr": "Les prix ont fortement augmenté ; c'est pourquoi les consommateurs achètent moins.",
+          "also": [
+            "Les prix ont fortement augmenté ; par conséquent, les consommateurs achètent moins.",
+            "Les prix ont fortement augmenté ; les consommateurs achètent donc moins.",
+            "Les prix ont beaucoup augmenté ; c'est pourquoi les consommateurs achètent moins.",
+            "Les prix ont nettement augmenté ; c'est pourquoi les consommateurs achètent moins."
+          ],
+          "note": "Written \"that is why\": **c'est pourquoi**."
+        },
+        {
+          "id": "t15",
+          "en": "We're early, so let's go and have a coffee.",
+          "fr": "On est en avance, alors allons prendre un café.",
+          "also": [
+            "On est en avance, donc allons prendre un café.",
+            "On est en avance, du coup allons prendre un café.",
+            "On est en avance, alors on va prendre un café.",
+            "On est en avance, du coup on va prendre un café.",
+            "Nous sommes en avance, alors allons prendre un café.",
+            "On est en avance, alors on va boire un café.",
+            "On est en avance, alors allons boire un café."
+          ],
+          "note": "Spoken \"so\": **alors** (or *du coup*, *donc*)."
+        },
+        {
+          "id": "t16",
+          "en": "So you're the famous Julie!",
+          "fr": "Alors c'est toi, la fameuse Julie !",
+          "also": [
+            "Donc c'est toi, la fameuse Julie !",
+            "C'est donc toi, la fameuse Julie !"
+          ],
+          "note": "**Alors** or **donc** for a realisation."
+        },
+        {
+          "id": "t17",
+          "en": "My parents are away this weekend, so I've got the house to myself.",
+          "fr": "Mes parents sont absents ce week-end, du coup j'ai la maison pour moi.",
+          "also": [
+            "Mes parents sont absents ce week-end, donc j'ai la maison pour moi.",
+            "Mes parents sont absents ce week-end, alors j'ai la maison pour moi.",
+            "Mes parents sont absents ce week-end, du coup j'ai la maison pour moi tout seul.",
+            "Mes parents sont absents ce week-end, du coup j'ai la maison pour moi toute seule.",
+            "Mes parents ne sont pas là ce week-end, du coup j'ai la maison pour moi.",
+            "Mes parents ne sont pas là ce week-end, donc j'ai la maison pour moi."
+          ],
+          "note": "Casual \"so\": **du coup**."
+        },
+        {
+          "id": "t18",
+          "en": "The train was cancelled. As a result, hundreds of passengers were stuck at the station.",
+          "fr": "Le train a été annulé. Par conséquent, des centaines de voyageurs sont restés bloqués à la gare.",
+          "also": [
+            "Le train a été annulé. Par conséquent, des centaines de passagers sont restés bloqués à la gare.",
+            "Le train a été annulé. Des centaines de voyageurs sont donc restés bloqués à la gare.",
+            "Le train a été annulé. C'est pourquoi des centaines de voyageurs sont restés bloqués à la gare.",
+            "Le train a été annulé ; par conséquent, des centaines de voyageurs sont restés bloqués à la gare.",
+            "Le train a été annulé. Par conséquent, des centaines de voyageurs se sont retrouvés bloqués à la gare."
+          ],
+          "note": "Formal \"as a result\": **par conséquent**."
+        },
+        {
+          "id": "t19",
+          "en": "I don't know the way, so I'll follow you.",
+          "hint": "tu",
+          "fr": "Je ne connais pas le chemin, donc je te suis.",
+          "also": [
+            "Je ne connais pas le chemin, alors je te suis.",
+            "Je ne connais pas le chemin, du coup je te suis.",
+            "Je ne connais pas le chemin, donc je vais te suivre.",
+            "Je ne connais pas le chemin, alors je vais te suivre.",
+            "Je ne connais pas le chemin, du coup je vais te suivre.",
+            "Je ne connais pas la route, donc je te suis."
+          ],
+          "note": "\"So\": **donc**, **alors** or **du coup**."
+        },
+        {
+          "id": "t20",
+          "en": "It's raining, so take an umbrella.",
+          "hint": "tu",
+          "fr": "Il pleut, alors prends un parapluie.",
+          "also": [
+            "Il pleut, donc prends un parapluie.",
+            "Il pleut, du coup prends un parapluie.",
+            "Il pleut, prends donc un parapluie."
+          ],
+          "note": "\"So\" before a command: **alors** (or *donc*)."
+        },
+        {
+          "id": "t21",
+          "en": "He's never at home, so we hardly ever see him.",
+          "fr": "Il n'est jamais chez lui, donc on ne le voit presque jamais.",
+          "also": [
+            "Il n'est jamais chez lui, alors on ne le voit presque jamais.",
+            "Il n'est jamais chez lui, du coup on ne le voit presque jamais.",
+            "Il n'est jamais chez lui, donc nous ne le voyons presque jamais.",
+            "Il n'est jamais chez lui, alors nous ne le voyons presque jamais.",
+            "Il n'est jamais chez lui, donc on ne le voit pratiquement jamais.",
+            "Il n'est jamais à la maison, donc on ne le voit presque jamais."
+          ],
+          "note": "\"So\": **donc**, **alors** or **du coup**."
+        },
+        {
+          "id": "t22",
+          "en": "Several employees are ill; that is why the shop will close earlier today.",
+          "fr": "Plusieurs employés sont malades ; c'est pourquoi la boutique fermera plus tôt aujourd'hui.",
+          "also": [
+            "Plusieurs employés sont malades ; c'est pourquoi le magasin fermera plus tôt aujourd'hui.",
+            "Plusieurs employés sont malades ; par conséquent, la boutique fermera plus tôt aujourd'hui.",
+            "Plusieurs employés sont malades ; la boutique fermera donc plus tôt aujourd'hui.",
+            "Plusieurs employés sont malades ; c'est pourquoi la boutique ferme plus tôt aujourd'hui.",
+            "Plusieurs employés sont malades ; c'est pourquoi le magasin ferme plus tôt aujourd'hui.",
+            "Plusieurs employés sont malades ; c'est pourquoi la boutique va fermer plus tôt aujourd'hui."
+          ],
+          "note": "Written \"that is why\": **c'est pourquoi**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il faisait beau, alors que nous avons mangé dehors.",
+          "right": "Il faisait beau, alors nous avons mangé dehors.",
+          "also": [
+            "Il faisait beau, donc nous avons mangé dehors.",
+            "Il faisait beau, du coup nous avons mangé dehors."
+          ],
+          "why": "A result takes **alors** with no *que*; *alors que* means \"whereas\"."
+        },
+        {
+          "id": "f02",
+          "wrong": "Nous avons le regret de vous informer que votre dossier est incomplet ; du coup, nous ne sommes pas en mesure de le traiter.",
+          "right": "Nous avons le regret de vous informer que votre dossier est incomplet ; par conséquent, nous ne sommes pas en mesure de le traiter.",
+          "also": [
+            "Nous avons le regret de vous informer que votre dossier est incomplet ; nous ne sommes donc pas en mesure de le traiter.",
+            "Nous avons le regret de vous informer que votre dossier est incomplet ; c'est pourquoi nous ne sommes pas en mesure de le traiter."
+          ],
+          "why": "*Du coup* is casual speech; a formal letter needs **par conséquent** (or *donc*, *c'est pourquoi*)."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je n'avais pas faim, donc que je n'ai rien mangé.",
+          "right": "Je n'avais pas faim, donc je n'ai rien mangé.",
+          "why": "**Donc** is never followed by *que*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il a plu toute la journée, pourtant le match a été annulé.",
+          "right": "Il a plu toute la journée, donc le match a été annulé.",
+          "also": [
+            "Il a plu toute la journée, alors le match a été annulé.",
+            "Il a plu toute la journée, du coup le match a été annulé."
+          ],
+          "why": "The cancellation follows from the rain: a result takes **donc**, not *pourtant*."
+        },
+        {
+          "id": "f05",
+          "wrong": "J'ai beaucoup travaillé ; par conséquence, je suis épuisé.",
+          "right": "J'ai beaucoup travaillé ; par conséquent, je suis épuisé.",
+          "why": "The fixed phrase is **par conséquent**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Nous devons partir donc tôt demain.",
+          "right": "Nous devons donc partir tôt demain.",
+          "why": "Inside the clause, **donc** goes right after the conjugated verb."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le vol a été annulé, c'est pourquoi que nous restons à l'hôtel.",
+          "right": "Le vol a été annulé, c'est pourquoi nous restons à l'hôtel.",
+          "also": [
+            "Le vol a été annulé, c'est pour ça que nous restons à l'hôtel."
+          ],
+          "why": "**C'est pourquoi** is followed directly by the clause, with no *que* (unlike *c'est pour ça que*)."
+        },
+        {
+          "id": "f08",
+          "wrong": "Alors que, tu viens ce soir ?",
+          "right": "Alors, tu viens ce soir ?",
+          "why": "To open a question, use **alors** alone; *alors que* means \"whereas\"."
+        },
+        {
+          "id": "f09",
+          "wrong": "Puisqu'il pleut, donc on reste à la maison.",
+          "right": "Puisqu'il pleut, on reste à la maison.",
+          "also": [
+            "Il pleut, donc on reste à la maison."
+          ],
+          "why": "Use either the cause (*puisque*) or the result (**donc**), not both."
+        },
+        {
+          "id": "f10",
+          "wrong": "J'ai perdu mes clés, parce que je ne peux pas rentrer chez moi.",
+          "right": "J'ai perdu mes clés, donc je ne peux pas rentrer chez moi.",
+          "also": [
+            "J'ai perdu mes clés, alors je ne peux pas rentrer chez moi.",
+            "J'ai perdu mes clés, du coup je ne peux pas rentrer chez moi."
+          ],
+          "why": "Not getting in is the result, not the reason: **donc**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « donc ».",
+          "from": "Il n'y a plus de place dans ce train. Nous prendrons le suivant.",
+          "fr": "Il n'y a plus de place dans ce train, donc nous prendrons le suivant.",
+          "also": [
+            "Il n'y a plus de place dans ce train ; nous prendrons donc le suivant.",
+            "Il n'y a plus de place dans ce train, nous prendrons donc le suivant."
+          ],
+          "note": "**Donc** joins the result to its cause."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in formal style: replace « du coup » with « par conséquent ».",
+          "from": "Le budget a été réduit, du coup le projet est reporté.",
+          "fr": "Le budget a été réduit ; par conséquent, le projet est reporté.",
+          "also": [
+            "Le budget a été réduit. Par conséquent, le projet est reporté.",
+            "Le budget a été réduit, par conséquent le projet est reporté.",
+            "Le budget a été réduit ; le projet est par conséquent reporté."
+          ],
+          "note": "**Par conséquent** is the written equivalent of *du coup*."
+        },
+        {
+          "id": "r03",
+          "task": "Move « donc » after the verb of the second clause.",
+          "from": "Le musée est fermé, donc nous visiterons la cathédrale.",
+          "fr": "Le musée est fermé ; nous visiterons donc la cathédrale.",
+          "also": [
+            "Le musée est fermé, nous visiterons donc la cathédrale.",
+            "Le musée est fermé. Nous visiterons donc la cathédrale."
+          ],
+          "note": "**Donc** can sit right after the verb."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal style: replace « c'est pour ça que » with « c'est pourquoi ».",
+          "from": "Beaucoup de lecteurs se sont plaints. C'est pour ça que le journal a changé de format.",
+          "fr": "Beaucoup de lecteurs se sont plaints. C'est pourquoi le journal a changé de format.",
+          "also": [
+            "Beaucoup de lecteurs se sont plaints ; c'est pourquoi le journal a changé de format.",
+            "Beaucoup de lecteurs se sont plaints, c'est pourquoi le journal a changé de format."
+          ],
+          "note": "**C'est pourquoi** has no *que* after it."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « du coup », as in casual speech.",
+          "from": "Il y avait trop de monde au restaurant. On a mangé des sandwichs dans le parc.",
+          "fr": "Il y avait trop de monde au restaurant, du coup on a mangé des sandwichs dans le parc.",
+          "note": "**Du coup** is the casual \"so\"."
+        }
+      ]
+    },
+    {
+      "lesson": "purpose",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I'm saving up to buy a car.",
+          "fr": "J'économise pour acheter une voiture.",
+          "also": [
+            "J'économise pour m'acheter une voiture.",
+            "Je mets de l'argent de côté pour acheter une voiture.",
+            "Je mets de l'argent de côté pour m'acheter une voiture.",
+            "J'économise afin d'acheter une voiture."
+          ],
+          "note": "Same subject: **pour** + infinitive."
+        },
+        {
+          "id": "t02",
+          "en": "I'll explain it again so that you understand.",
+          "hint": "tu",
+          "fr": "Je vais te l'expliquer encore une fois pour que tu comprennes.",
+          "also": [
+            "Je vais te le réexpliquer pour que tu comprennes.",
+            "Je te l'explique encore une fois pour que tu comprennes.",
+            "Je te le réexplique pour que tu comprennes.",
+            "Je vais te l'expliquer encore une fois pour que tu comprennes bien.",
+            "Je vais te le réexpliquer pour que tu comprennes bien."
+          ],
+          "note": "Different subjects: **pour que** + subjunctive (*comprennes*)."
+        },
+        {
+          "id": "t03",
+          "en": "She turned the music down so as not to disturb the neighbours.",
+          "fr": "Elle a baissé la musique pour ne pas déranger les voisins.",
+          "also": [
+            "Elle a baissé la musique afin de ne pas déranger les voisins.",
+            "Elle a baissé le son pour ne pas déranger les voisins.",
+            "Elle a baissé le son afin de ne pas déranger les voisins."
+          ],
+          "note": "**Pour ne pas** + infinitive: *ne pas* stays together."
+        },
+        {
+          "id": "t04",
+          "en": "I'm leaving you my keys so that you can get in.",
+          "hint": "tu",
+          "fr": "Je te laisse mes clés pour que tu puisses entrer.",
+          "also": [
+            "Je te laisse mes clés afin que tu puisses entrer.",
+            "Je te laisse mes clés pour que tu puisses rentrer."
+          ],
+          "note": "Different subjects: **pour que** + subjunctive (*puisses*)."
+        },
+        {
+          "id": "t05",
+          "en": "We left early to avoid the traffic.",
+          "fr": "Nous sommes partis tôt pour éviter les bouchons.",
+          "also": [
+            "On est partis tôt pour éviter les bouchons.",
+            "Nous sommes partis tôt afin d'éviter les bouchons.",
+            "Nous sommes partis tôt pour éviter la circulation.",
+            "On est partis tôt pour éviter la circulation.",
+            "Nous sommes partis tôt pour éviter les embouteillages.",
+            "On est partis tôt pour éviter les embouteillages."
+          ],
+          "note": "Same subject: **pour** + infinitive."
+        },
+        {
+          "id": "t06",
+          "en": "Speak slowly so that everyone understands you.",
+          "hint": "vous",
+          "fr": "Parlez lentement pour que tout le monde vous comprenne.",
+          "also": [
+            "Parlez lentement afin que tout le monde vous comprenne."
+          ],
+          "note": "Different subjects: **pour que** + subjunctive (*comprenne*)."
+        },
+        {
+          "id": "t07",
+          "en": "He goes running every morning to keep fit.",
+          "fr": "Il court tous les matins pour rester en forme.",
+          "also": [
+            "Il va courir tous les matins pour rester en forme.",
+            "Il court tous les matins pour garder la forme.",
+            "Il va courir tous les matins pour garder la forme.",
+            "Il fait un footing tous les matins pour rester en forme."
+          ],
+          "note": "Same subject: **pour** + infinitive."
+        },
+        {
+          "id": "t08",
+          "en": "Put the milk in the fridge so it doesn't go off.",
+          "hint": "tu",
+          "fr": "Mets le lait au frigo pour qu'il ne tourne pas.",
+          "also": [
+            "Mets le lait dans le frigo pour qu'il ne tourne pas.",
+            "Mets le lait au réfrigérateur pour qu'il ne tourne pas.",
+            "Mets le lait au frigo pour qu'il ne se gâte pas.",
+            "Mets le lait au frigo afin qu'il ne tourne pas."
+          ],
+          "note": "Different subjects: **pour qu'il ne** + subjunctive **pas**."
+        },
+        {
+          "id": "t09",
+          "en": "I'm telling you this so that you're not surprised.",
+          "hint": "tu",
+          "fr": "Je te dis ça pour que tu ne sois pas surpris.",
+          "also": [
+            "Je te dis ça pour que tu ne sois pas surprise.",
+            "Je te le dis pour que tu ne sois pas surpris.",
+            "Je te le dis pour que tu ne sois pas surprise."
+          ],
+          "note": "**Pour que** + subjunctive: *que tu ne sois pas*."
+        },
+        {
+          "id": "t10",
+          "en": "Please keep your ticket in order to be able to leave the car park.",
+          "hint": "vous",
+          "fr": "Veuillez conserver votre ticket afin de pouvoir sortir du parking.",
+          "also": [
+            "Merci de conserver votre ticket afin de pouvoir sortir du parking.",
+            "Veuillez garder votre ticket afin de pouvoir sortir du parking.",
+            "Merci de garder votre ticket afin de pouvoir sortir du parking.",
+            "Veuillez conserver votre ticket pour pouvoir sortir du parking.",
+            "Conservez votre ticket afin de pouvoir sortir du parking."
+          ],
+          "note": "Formal \"in order to\": **afin de** + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "My parents worked hard so that we could go to university.",
+          "fr": "Mes parents ont beaucoup travaillé pour que nous puissions faire des études.",
+          "also": [
+            "Mes parents ont beaucoup travaillé pour qu'on puisse faire des études.",
+            "Mes parents ont beaucoup travaillé pour que nous puissions aller à l'université.",
+            "Mes parents ont beaucoup travaillé pour qu'on puisse aller à l'université.",
+            "Mes parents ont travaillé dur pour que nous puissions faire des études.",
+            "Mes parents ont travaillé dur pour qu'on puisse faire des études.",
+            "Mes parents ont beaucoup travaillé afin que nous puissions faire des études.",
+            "Mes parents ont travaillé dur pour que nous puissions aller à l'université."
+          ],
+          "note": "Different subjects: **pour que** + present subjunctive, even after a past verb."
+        },
+        {
+          "id": "t12",
+          "en": "Shut the window so the cat doesn't get out.",
+          "hint": "tu",
+          "fr": "Ferme la fenêtre pour que le chat ne sorte pas.",
+          "also": [
+            "Ferme la fenêtre afin que le chat ne sorte pas."
+          ],
+          "note": "**Pour que** + subjunctive (*sorte*)."
+        },
+        {
+          "id": "t13",
+          "en": "I'm calling to cancel my appointment.",
+          "fr": "J'appelle pour annuler mon rendez-vous.",
+          "also": [
+            "Je vous appelle pour annuler mon rendez-vous.",
+            "Je téléphone pour annuler mon rendez-vous.",
+            "Je vous téléphone pour annuler mon rendez-vous.",
+            "J'appelle afin d'annuler mon rendez-vous."
+          ],
+          "note": "Same subject: **pour** + infinitive, not *pour que j'annule*."
+        },
+        {
+          "id": "t14",
+          "en": "We're putting up a fence so that the dog can't get out.",
+          "fr": "Nous installons une clôture pour que le chien ne puisse pas sortir.",
+          "also": [
+            "On installe une clôture pour que le chien ne puisse pas sortir.",
+            "Nous installons une clôture pour que le chien ne sorte pas.",
+            "On installe une clôture pour que le chien ne sorte pas.",
+            "Nous posons une clôture pour que le chien ne puisse pas sortir.",
+            "On pose une clôture pour que le chien ne puisse pas sortir.",
+            "Nous installons une clôture pour que le chien ne puisse pas s'échapper.",
+            "On installe une clôture pour que le chien ne puisse pas s'échapper."
+          ],
+          "note": "**Pour que** + subjunctive (*puisse*)."
+        },
+        {
+          "id": "t15",
+          "en": "The government has cut taxes in order to boost consumption.",
+          "fr": "Le gouvernement a baissé les impôts afin de relancer la consommation.",
+          "also": [
+            "Le gouvernement a réduit les impôts afin de relancer la consommation.",
+            "Le gouvernement a baissé les impôts pour relancer la consommation.",
+            "Le gouvernement a réduit les impôts pour relancer la consommation.",
+            "Le gouvernement a diminué les impôts afin de relancer la consommation."
+          ],
+          "note": "Formal \"in order to\": **afin de** + infinitive."
+        },
+        {
+          "id": "t16",
+          "en": "I'll lend you my car so that you don't have to take the bus.",
+          "hint": "tu",
+          "fr": "Je te prête ma voiture pour que tu n'aies pas à prendre le bus.",
+          "also": [
+            "Je vais te prêter ma voiture pour que tu n'aies pas à prendre le bus.",
+            "Je te prêterai ma voiture pour que tu n'aies pas à prendre le bus.",
+            "Je te prête ma voiture afin que tu n'aies pas à prendre le bus.",
+            "Je te prête ma voiture pour que tu ne sois pas obligé de prendre le bus.",
+            "Je te prête ma voiture pour que tu ne sois pas obligée de prendre le bus."
+          ],
+          "note": "**Pour que** + subjunctive: *que tu n'aies pas*."
+        },
+        {
+          "id": "t17",
+          "en": "She's learning Spanish so that she can talk to her in-laws.",
+          "fr": "Elle apprend l'espagnol pour pouvoir parler avec sa belle-famille.",
+          "also": [
+            "Elle apprend l'espagnol pour pouvoir parler à sa belle-famille.",
+            "Elle apprend l'espagnol afin de pouvoir parler avec sa belle-famille.",
+            "Elle apprend l'espagnol afin de pouvoir parler à sa belle-famille.",
+            "Elle apprend l'espagnol pour parler avec sa belle-famille.",
+            "Elle apprend l'espagnol pour pouvoir parler avec ses beaux-parents.",
+            "Elle apprend l'espagnol pour pouvoir parler à ses beaux-parents."
+          ],
+          "note": "Same subject (*elle*): **pour** + infinitive, even where English says \"so that she\"."
+        },
+        {
+          "id": "t18",
+          "en": "Send me a message so I know you've got there safely.",
+          "hint": "tu",
+          "fr": "Envoie-moi un message pour que je sache que tu es bien arrivé.",
+          "also": [
+            "Envoie-moi un message pour que je sache que tu es bien arrivée.",
+            "Envoie-moi un texto pour que je sache que tu es bien arrivé.",
+            "Envoie-moi un texto pour que je sache que tu es bien arrivée.",
+            "Envoie-moi un SMS pour que je sache que tu es bien arrivé.",
+            "Envoie-moi un SMS pour que je sache que tu es bien arrivée."
+          ],
+          "note": "**Pour que** + subjunctive of *savoir*: *que je sache*."
+        },
+        {
+          "id": "t19",
+          "en": "We switched off our phones so as not to be disturbed.",
+          "fr": "Nous avons éteint nos téléphones pour ne pas être dérangés.",
+          "also": [
+            "On a éteint nos téléphones pour ne pas être dérangés.",
+            "Nous avons éteint nos téléphones afin de ne pas être dérangés.",
+            "Nous avons éteint nos portables pour ne pas être dérangés.",
+            "On a éteint nos portables pour ne pas être dérangés."
+          ],
+          "note": "**Pour ne pas être** + participle: *ne pas* stays together."
+        },
+        {
+          "id": "t20",
+          "en": "I'm doing all this so that you'll be happy.",
+          "hint": "tu",
+          "fr": "Je fais tout ça pour que tu sois heureux.",
+          "also": [
+            "Je fais tout ça pour que tu sois heureuse.",
+            "Je fais tout cela pour que tu sois heureux.",
+            "Je fais tout cela pour que tu sois heureuse."
+          ],
+          "note": "**Pour que** + subjunctive: no future after *pour que*."
+        },
+        {
+          "id": "t21",
+          "en": "The teacher repeats the instructions so that the pupils don't make mistakes.",
+          "fr": "Le professeur répète les consignes pour que les élèves ne fassent pas d'erreurs.",
+          "also": [
+            "La professeure répète les consignes pour que les élèves ne fassent pas d'erreurs.",
+            "Le professeur répète les consignes pour que les élèves ne se trompent pas.",
+            "La professeure répète les consignes pour que les élèves ne se trompent pas.",
+            "Le professeur répète les consignes afin que les élèves ne fassent pas d'erreurs.",
+            "Le prof répète les consignes pour que les élèves ne fassent pas d'erreurs."
+          ],
+          "note": "**Pour que** + subjunctive (*fassent*)."
+        },
+        {
+          "id": "t22",
+          "en": "He works at weekends to pay for his studies.",
+          "fr": "Il travaille le week-end pour payer ses études.",
+          "also": [
+            "Il travaille le week-end pour financer ses études.",
+            "Il travaille les week-ends pour payer ses études.",
+            "Il travaille les week-ends pour financer ses études."
+          ],
+          "note": "Same subject: **pour** + infinitive."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je fais du sport pour que je reste en forme.",
+          "right": "Je fais du sport pour rester en forme.",
+          "why": "Same subject in both parts: **pour** + infinitive, not *pour que je*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je t'explique tout pour que tu comprends.",
+          "right": "Je t'explique tout pour que tu comprennes.",
+          "why": "**Pour que** takes the subjunctive: *comprennes*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle s'est levée tôt pour pas rater le bus.",
+          "right": "Elle s'est levée tôt pour ne pas rater le bus.",
+          "why": "In standard French the infinitive is negated with **ne pas**, together before it."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il est parti tôt pour ne être pas en retard.",
+          "right": "Il est parti tôt pour ne pas être en retard.",
+          "why": "Before an infinitive, **ne pas** stays together: *pour ne pas être*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je laisse la porte ouverte pour le chat puisse entrer.",
+          "right": "Je laisse la porte ouverte pour que le chat puisse entrer.",
+          "why": "A new subject needs **pour que**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Nous économisons afin de que nos enfants fassent des études.",
+          "right": "Nous économisons afin que nos enfants fassent des études.",
+          "why": "With a new subject it is **afin que**, without *de*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Viens tôt pour que nous pouvons parler tranquillement.",
+          "right": "Viens tôt pour que nous puissions parler tranquillement.",
+          "why": "**Pour que** takes the subjunctive: *puissions*."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'apprends le français afin que je puisse travailler en France.",
+          "right": "J'apprends le français afin de pouvoir travailler en France.",
+          "also": [
+            "J'apprends le français pour pouvoir travailler en France."
+          ],
+          "why": "Same subject: **afin de** + infinitive, not *afin que je*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je note tout dans un carnet pour que je n'oublie rien.",
+          "right": "Je note tout dans un carnet pour ne rien oublier.",
+          "also": [
+            "Je note tout dans un carnet afin de ne rien oublier."
+          ],
+          "why": "Same subject: **pour** + infinitive, with *ne rien* together before it."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je t'appelle pour que tu sais que tout va bien.",
+          "right": "Je t'appelle pour que tu saches que tout va bien.",
+          "why": "**Pour que** takes the subjunctive: *saches*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ils ont déménagé pour que leurs enfants vont dans une meilleure école.",
+          "right": "Ils ont déménagé pour que leurs enfants aillent dans une meilleure école.",
+          "why": "**Pour que** takes the subjunctive: *aillent*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « pour » + infinitive.",
+          "from": "Je me lève tôt. Je veux profiter de la matinée.",
+          "fr": "Je me lève tôt pour profiter de la matinée.",
+          "note": "Same subject: **pour** + infinitive."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « pour que ».",
+          "from": "Je parle lentement. Je veux que tout le monde comprenne.",
+          "fr": "Je parle lentement pour que tout le monde comprenne.",
+          "note": "New subject: **pour que** + subjunctive."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « pour ne pas » + infinitive.",
+          "from": "Elle prend un taxi parce qu'elle ne veut pas être en retard.",
+          "fr": "Elle prend un taxi pour ne pas être en retard.",
+          "note": "**Pour ne pas** + infinitive, *ne pas* together."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal style with « afin que ».",
+          "from": "Nous vous envoyons ce document pour que vous puissiez le signer.",
+          "fr": "Nous vous envoyons ce document afin que vous puissiez le signer.",
+          "note": "**Afin que** is the formal *pour que*, also with the subjunctive."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « pour que ».",
+          "from": "Je t'envoie le plan. Je veux que tu trouves facilement la maison.",
+          "fr": "Je t'envoie le plan pour que tu trouves facilement la maison.",
+          "also": [
+            "Je t'envoie le plan pour que tu trouves la maison facilement."
+          ],
+          "note": "New subject (*tu*): **pour que** + subjunctive."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « afin de » + infinitive.",
+          "from": "Il fait des heures supplémentaires parce qu'il veut payer ses dettes.",
+          "fr": "Il fait des heures supplémentaires afin de payer ses dettes.",
+          "note": "Same subject: **afin de** + infinitive."
+        }
+      ]
+    },
+    {
+      "lesson": "subjunctive-or-not",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Although it's raining, the children are playing outside.",
+          "fr": "Bien qu'il pleuve, les enfants jouent dehors.",
+          "also": [
+            "Quoiqu'il pleuve, les enfants jouent dehors."
+          ],
+          "note": "**Bien que** takes the subjunctive: *qu'il pleuve*."
+        },
+        {
+          "id": "t02",
+          "en": "Wait here until I come back.",
+          "hint": "tu",
+          "fr": "Attends ici jusqu'à ce que je revienne.",
+          "also": [
+            "Attends ici que je revienne."
+          ],
+          "note": "**Jusqu'à ce que** takes the subjunctive: *revienne*."
+        },
+        {
+          "id": "t03",
+          "en": "As soon as you arrive, call me.",
+          "hint": "tu",
+          "fr": "Dès que tu arrives, appelle-moi.",
+          "also": [
+            "Dès que tu arriveras, appelle-moi.",
+            "Dès que tu seras arrivé, appelle-moi.",
+            "Dès que tu seras arrivée, appelle-moi.",
+            "Appelle-moi dès que tu arrives.",
+            "Appelle-moi dès que tu arriveras."
+          ],
+          "note": "**Dès que** takes the indicative."
+        },
+        {
+          "id": "t04",
+          "en": "I'll finish this before the guests arrive.",
+          "fr": "Je vais finir ça avant que les invités arrivent.",
+          "also": [
+            "Je vais finir ça avant que les invités n'arrivent.",
+            "Je finirai ça avant que les invités arrivent.",
+            "Je finirai ça avant que les invités n'arrivent.",
+            "Je vais terminer ça avant que les invités arrivent.",
+            "Je vais finir cela avant que les invités arrivent."
+          ],
+          "note": "**Avant que** takes the subjunctive; the extra *ne* is optional and not negative."
+        },
+        {
+          "id": "t05",
+          "en": "We'll have dinner on the terrace, unless it gets too cold.",
+          "fr": "On dînera sur la terrasse, à moins qu'il fasse trop froid.",
+          "also": [
+            "On dînera sur la terrasse, à moins qu'il ne fasse trop froid.",
+            "Nous dînerons sur la terrasse, à moins qu'il fasse trop froid.",
+            "Nous dînerons sur la terrasse, à moins qu'il ne fasse trop froid.",
+            "On va dîner sur la terrasse, à moins qu'il fasse trop froid.",
+            "On va dîner sur la terrasse, à moins qu'il ne fasse trop froid."
+          ],
+          "note": "**À moins que** takes the subjunctive: *qu'il fasse*."
+        },
+        {
+          "id": "t06",
+          "en": "She went out while I was asleep.",
+          "fr": "Elle est sortie pendant que je dormais.",
+          "note": "**Pendant que** takes the indicative."
+        },
+        {
+          "id": "t07",
+          "en": "Although he's only twenty, he already runs his own company.",
+          "fr": "Bien qu'il n'ait que vingt ans, il dirige déjà sa propre entreprise.",
+          "also": [
+            "Bien qu'il n'ait que vingt ans, il dirige déjà sa propre société.",
+            "Bien qu'il n'ait que vingt ans, il a déjà sa propre entreprise.",
+            "Bien qu'il ait seulement vingt ans, il dirige déjà sa propre entreprise."
+          ],
+          "note": "**Bien que** + subjunctive: *qu'il n'ait que*."
+        },
+        {
+          "id": "t08",
+          "en": "He takes the train because he's afraid of flying.",
+          "fr": "Il prend le train parce qu'il a peur de l'avion.",
+          "also": [
+            "Il prend le train parce qu'il a peur de prendre l'avion.",
+            "Il prend le train car il a peur de l'avion.",
+            "Il prend le train car il a peur de prendre l'avion."
+          ],
+          "note": "**Parce que** takes the indicative."
+        },
+        {
+          "id": "t09",
+          "en": "Wash your hands before you eat.",
+          "hint": "tu",
+          "fr": "Lave-toi les mains avant de manger.",
+          "also": [
+            "Lave-toi les mains avant de passer à table."
+          ],
+          "note": "Same subject: **avant de** + infinitive, not *avant que tu*."
+        },
+        {
+          "id": "t10",
+          "en": "We'll wait until the rain stops.",
+          "fr": "Nous attendrons jusqu'à ce que la pluie s'arrête.",
+          "also": [
+            "On attendra jusqu'à ce que la pluie s'arrête.",
+            "Nous allons attendre jusqu'à ce que la pluie s'arrête.",
+            "On va attendre jusqu'à ce que la pluie s'arrête.",
+            "Nous attendrons jusqu'à ce qu'il arrête de pleuvoir.",
+            "On attendra jusqu'à ce qu'il arrête de pleuvoir.",
+            "On attendra jusqu'à ce qu'il s'arrête de pleuvoir."
+          ],
+          "note": "**Jusqu'à ce que** takes the subjunctive."
+        },
+        {
+          "id": "t11",
+          "en": "After he left, everyone burst out laughing.",
+          "fr": "Après qu'il est parti, tout le monde a éclaté de rire.",
+          "also": [
+            "Après qu'il est parti, tout le monde s'est mis à rire.",
+            "Après son départ, tout le monde a éclaté de rire.",
+            "Après son départ, tout le monde s'est mis à rire.",
+            "Après qu'il soit parti, tout le monde a éclaté de rire.",
+            "Après qu'il soit parti, tout le monde s'est mis à rire."
+          ],
+          "note": "The norm is **après que** + indicative (*qu'il est parti*); the subjunctive *qu'il soit parti* is very common too."
+        },
+        {
+          "id": "t12",
+          "en": "I'll tidy up while you do the shopping.",
+          "hint": "tu",
+          "fr": "Je range pendant que tu fais les courses.",
+          "also": [
+            "Je vais ranger pendant que tu fais les courses.",
+            "Je rangerai pendant que tu feras les courses.",
+            "Je fais le rangement pendant que tu fais les courses."
+          ],
+          "note": "**Pendant que** takes the indicative."
+        },
+        {
+          "id": "t13",
+          "en": "I'm giving you my number so you can call me.",
+          "hint": "tu",
+          "fr": "Je te donne mon numéro pour que tu puisses m'appeler.",
+          "also": [
+            "Je te donne mon numéro afin que tu puisses m'appeler."
+          ],
+          "note": "**Pour que** takes the subjunctive: *puisses*."
+        },
+        {
+          "id": "t14",
+          "en": "Although it was late, the restaurant agreed to serve us.",
+          "fr": "Bien qu'il soit tard, le restaurant a accepté de nous servir.",
+          "also": [
+            "Bien qu'il ait été tard, le restaurant a accepté de nous servir.",
+            "Même s'il était tard, le restaurant a accepté de nous servir.",
+            "Bien qu'il fût tard, le restaurant a accepté de nous servir."
+          ],
+          "note": "**Bien que** + subjunctive, even about the past (*même si* would take the indicative)."
+        },
+        {
+          "id": "t15",
+          "en": "Since it's free, let's go.",
+          "fr": "Puisque c'est gratuit, allons-y.",
+          "also": [
+            "Puisque c'est gratuit, on y va.",
+            "Comme c'est gratuit, allons-y."
+          ],
+          "note": "**Puisque** takes the indicative."
+        },
+        {
+          "id": "t16",
+          "en": "Go before he sees you!",
+          "hint": "tu",
+          "fr": "Pars avant qu'il te voie !",
+          "also": [
+            "Pars avant qu'il ne te voie !",
+            "Va-t'en avant qu'il te voie !",
+            "Va-t'en avant qu'il ne te voie !",
+            "File avant qu'il te voie !"
+          ],
+          "note": "**Avant que** + subjunctive: *qu'il te voie*."
+        },
+        {
+          "id": "t17",
+          "en": "I'll keep trying until I succeed.",
+          "fr": "Je vais continuer à essayer jusqu'à ce que je réussisse.",
+          "also": [
+            "Je vais continuer d'essayer jusqu'à ce que je réussisse.",
+            "Je continuerai à essayer jusqu'à ce que je réussisse.",
+            "Je continuerai d'essayer jusqu'à ce que je réussisse.",
+            "J'essaierai jusqu'à ce que je réussisse.",
+            "J'essaierai jusqu'à ce que j'y arrive.",
+            "Je vais continuer à essayer jusqu'à ce que j'y arrive."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive: *réussisse*, *arrive*."
+        },
+        {
+          "id": "t18",
+          "en": "The museum is open, although it's a public holiday.",
+          "fr": "Le musée est ouvert, bien que ce soit un jour férié.",
+          "note": "**Bien que** + subjunctive: *ce soit*."
+        },
+        {
+          "id": "t19",
+          "en": "Call me as soon as you know the results.",
+          "hint": "tu",
+          "fr": "Appelle-moi dès que tu connais les résultats.",
+          "also": [
+            "Appelle-moi dès que tu connaîtras les résultats.",
+            "Appelle-moi dès que tu as les résultats.",
+            "Appelle-moi dès que tu auras les résultats."
+          ],
+          "note": "**Dès que** takes the indicative (présent or futur)."
+        },
+        {
+          "id": "t20",
+          "en": "Unless I'm mistaken, the shop closes at noon.",
+          "fr": "À moins que je me trompe, le magasin ferme à midi.",
+          "also": [
+            "À moins que je ne me trompe, le magasin ferme à midi.",
+            "À moins que je me trompe, la boutique ferme à midi.",
+            "À moins que je ne me trompe, la boutique ferme à midi."
+          ],
+          "note": "**À moins que** + subjunctive (*me trompe*); the extra *ne* is optional."
+        },
+        {
+          "id": "t21",
+          "en": "Although he apologised, she's still angry.",
+          "fr": "Bien qu'il se soit excusé, elle est toujours fâchée.",
+          "also": [
+            "Bien qu'il se soit excusé, elle est encore fâchée.",
+            "Bien qu'il se soit excusé, elle est toujours en colère.",
+            "Bien qu'il se soit excusé, elle est encore en colère.",
+            "Bien qu'il se soit excusé, elle lui en veut toujours.",
+            "Bien qu'il se soit excusé, elle lui en veut encore."
+          ],
+          "note": "**Bien que** + past subjunctive: *qu'il se soit excusé*."
+        },
+        {
+          "id": "t22",
+          "en": "Let's talk about it before it's too late.",
+          "fr": "Parlons-en avant qu'il soit trop tard.",
+          "also": [
+            "Parlons-en avant qu'il ne soit trop tard.",
+            "On en parle avant qu'il soit trop tard.",
+            "Parlons-en avant que ce soit trop tard.",
+            "Parlons-en avant que ce ne soit trop tard."
+          ],
+          "note": "**Avant que** + subjunctive: *qu'il soit*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Bien qu'elle a beaucoup d'amis, elle se sent seule.",
+          "right": "Bien qu'elle ait beaucoup d'amis, elle se sent seule.",
+          "why": "**Bien que** always takes the subjunctive: *ait*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Attends-moi jusqu'à ce que je suis prêt.",
+          "right": "Attends-moi jusqu'à ce que je sois prêt.",
+          "why": "**Jusqu'à ce que** takes the subjunctive: *sois*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il reste à la maison parce qu'il soit malade.",
+          "right": "Il reste à la maison parce qu'il est malade.",
+          "why": "**Parce que** takes the indicative."
+        },
+        {
+          "id": "f04",
+          "wrong": "Range tes affaires avant que tu partes.",
+          "right": "Range tes affaires avant de partir.",
+          "why": "Same subject: **avant de** + infinitive."
+        },
+        {
+          "id": "f05",
+          "wrong": "Dès que tu sois arrivé, appelle-moi.",
+          "right": "Dès que tu seras arrivé, appelle-moi.",
+          "also": [
+            "Dès que tu es arrivé, appelle-moi."
+          ],
+          "why": "**Dès que** takes the indicative, here the futur antérieur."
+        },
+        {
+          "id": "f06",
+          "wrong": "On ira au parc, à moins qu'il fait trop chaud.",
+          "right": "On ira au parc, à moins qu'il fasse trop chaud.",
+          "also": [
+            "On ira au parc, à moins qu'il ne fasse trop chaud."
+          ],
+          "why": "**À moins que** takes the subjunctive: *fasse*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je lis pendant que les enfants fassent la sieste.",
+          "right": "Je lis pendant que les enfants font la sieste.",
+          "why": "**Pendant que** takes the indicative: *font*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je veux te parler avant que tu pars.",
+          "right": "Je veux te parler avant que tu partes.",
+          "also": [
+            "Je veux te parler avant que tu ne partes."
+          ],
+          "why": "**Avant que** takes the subjunctive: *partes*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Puisque tu sois là, aide-moi à mettre la table.",
+          "right": "Puisque tu es là, aide-moi à mettre la table.",
+          "why": "**Puisque** takes the indicative."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je resterai près de toi jusqu'à ce que tu t'endors.",
+          "right": "Je resterai près de toi jusqu'à ce que tu t'endormes.",
+          "why": "**Jusqu'à ce que** takes the subjunctive: *t'endormes*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il reste enfermé alors qu'il fasse si beau.",
+          "right": "Il reste enfermé alors qu'il fait si beau.",
+          "why": "**Alors que** takes the indicative."
+        },
+        {
+          "id": "f12",
+          "wrong": "Je parle fort afin que tout le monde m'entend au fond de la salle.",
+          "right": "Je parle fort afin que tout le monde m'entende au fond de la salle.",
+          "why": "**Afin que** takes the subjunctive: *entende*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite starting with « Bien que ».",
+          "from": "Il fait froid, mais nous allons nous baigner.",
+          "fr": "Bien qu'il fasse froid, nous allons nous baigner.",
+          "also": [
+            "Bien qu'il fasse froid, on va se baigner."
+          ],
+          "note": "**Bien que** + subjunctive replaces *mais*."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « avant que ».",
+          "from": "Rentre le linge. Il va pleuvoir.",
+          "fr": "Rentre le linge avant qu'il pleuve.",
+          "also": [
+            "Rentre le linge avant qu'il ne pleuve."
+          ],
+          "note": "**Avant que** + subjunctive: *qu'il pleuve*."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two parts with « avant de ».",
+          "from": "Je me brosse les dents, puis je me couche.",
+          "fr": "Je me brosse les dents avant de me coucher.",
+          "note": "Same subject: **avant de** + infinitive."
+        },
+        {
+          "id": "r04",
+          "task": "Join the two sentences with « jusqu'à ce que ».",
+          "from": "Je vais attendre. Le colis va arriver.",
+          "fr": "Je vais attendre jusqu'à ce que le colis arrive.",
+          "also": [
+            "J'attendrai jusqu'à ce que le colis arrive."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite starting with « Bien que ».",
+          "from": "Elle n'a pas beaucoup d'expérience ; pourtant, elle a obtenu le poste.",
+          "fr": "Bien qu'elle n'ait pas beaucoup d'expérience, elle a obtenu le poste.",
+          "note": "**Bien que** + subjunctive: *qu'elle n'ait pas*."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « sauf si » with « à moins que ».",
+          "from": "Nous partirons à huit heures, sauf s'il y a un problème.",
+          "fr": "Nous partirons à huit heures, à moins qu'il y ait un problème.",
+          "also": [
+            "Nous partirons à huit heures, à moins qu'il n'y ait un problème."
+          ],
+          "note": "*Sauf si* takes the indicative; **à moins que** takes the subjunctive."
+        }
+      ]
+    }
+  ]
+}

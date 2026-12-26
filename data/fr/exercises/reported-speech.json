@@ -1,0 +1,970 @@
+{
+  "topic": "reported-speech",
+  "lessons": [
+    {
+      "lesson": "il-dit-que",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Julie says she can't come tonight.",
+          "fr": "Julie dit qu'elle ne peut pas venir ce soir.",
+          "note": "French never drops **que**: *Julie dit qu'elle…*."
+        },
+        {
+          "id": "t02",
+          "en": "My brother says his boss is very nice.",
+          "fr": "Mon frère dit que son patron est très sympa.",
+          "also": [
+            "Mon frère dit que son patron est très sympathique.",
+            "Mon frère dit que son patron est très gentil.",
+            "Mon frère dit que son chef est très sympa.",
+            "Mon frère dit que son chef est très sympathique."
+          ],
+          "note": "\"His boss\" from the brother's point of view: **son** patron."
+        },
+        {
+          "id": "t03",
+          "en": "The forecast says it's going to rain tomorrow.",
+          "fr": "La météo dit qu'il va pleuvoir demain.",
+          "also": [
+            "La météo dit qu'il pleuvra demain.",
+            "La météo annonce qu'il va pleuvoir demain.",
+            "La météo annonce qu'il pleuvra demain."
+          ],
+          "note": "**Dit que**; with a present reporting verb, the tense stays."
+        },
+        {
+          "id": "t04",
+          "en": "My parents say they're happy with the result.",
+          "fr": "Mes parents disent qu'ils sont contents du résultat.",
+          "also": [
+            "Mes parents disent qu'ils sont satisfaits du résultat.",
+            "Mes parents disent qu'ils sont heureux du résultat."
+          ],
+          "note": "**Disent qu'ils**: pronouns change to fit the new speaker."
+        },
+        {
+          "id": "t05",
+          "en": "Paul says he'll call you back.",
+          "hint": "tu",
+          "fr": "Paul dit qu'il te rappellera.",
+          "also": [
+            "Paul dit qu'il va te rappeler.",
+            "Paul dit qu'il te rappelle."
+          ],
+          "note": "**Dit qu'il**; the futur stays after a present reporting verb."
+        },
+        {
+          "id": "t06",
+          "en": "She explains that she's lost her keys and that she can't get in.",
+          "fr": "Elle explique qu'elle a perdu ses clés et qu'elle ne peut pas entrer.",
+          "also": [
+            "Elle explique qu'elle a perdu ses clés et qu'elle ne peut pas rentrer."
+          ],
+          "note": "Two reported clauses: repeat **que**."
+        },
+        {
+          "id": "t07",
+          "en": "The doctor says I need to rest.",
+          "fr": "Le médecin dit que je dois me reposer.",
+          "also": [
+            "Le médecin dit que j'ai besoin de repos.",
+            "Le médecin dit que j'ai besoin de me reposer.",
+            "Le docteur dit que je dois me reposer."
+          ],
+          "note": "**Dit que** + clause."
+        },
+        {
+          "id": "t08",
+          "en": "My grandparents say they're coming on Sunday.",
+          "fr": "Mes grands-parents disent qu'ils viennent dimanche.",
+          "also": [
+            "Mes grands-parents disent qu'ils viendront dimanche."
+          ],
+          "note": "**Disent qu'ils** + présent (or futur)."
+        },
+        {
+          "id": "t09",
+          "en": "He promises he'll be on time.",
+          "fr": "Il promet qu'il sera à l'heure.",
+          "also": [
+            "Il promet d'être à l'heure.",
+            "Il promet qu'il va être à l'heure."
+          ],
+          "note": "**Promettre que** + futur."
+        },
+        {
+          "id": "t10",
+          "en": "The teacher says the exam is on Friday.",
+          "fr": "Le professeur dit que l'examen est vendredi.",
+          "also": [
+            "Le professeur dit que l'examen a lieu vendredi.",
+            "La professeure dit que l'examen est vendredi.",
+            "La professeure dit que l'examen a lieu vendredi.",
+            "Le prof dit que l'examen est vendredi."
+          ],
+          "note": "**Dit que** + clause."
+        },
+        {
+          "id": "t11",
+          "en": "Léa says she's never been to Italy.",
+          "fr": "Léa dit qu'elle n'est jamais allée en Italie.",
+          "also": [
+            "Léa dit qu'elle n'a jamais été en Italie."
+          ],
+          "note": "The passé composé stays after a present reporting verb."
+        },
+        {
+          "id": "t12",
+          "en": "She replies that she doesn't know.",
+          "fr": "Elle répond qu'elle ne sait pas.",
+          "also": [
+            "Elle répond qu'elle n'en sait rien."
+          ],
+          "note": "**Répondre que** + clause."
+        },
+        {
+          "id": "t13",
+          "en": "They're announcing that the train will be twenty minutes late.",
+          "fr": "Ils annoncent que le train aura vingt minutes de retard.",
+          "also": [
+            "On annonce que le train aura vingt minutes de retard.",
+            "Ils annoncent que le train va avoir vingt minutes de retard."
+          ],
+          "note": "**Annoncer que** + clause."
+        },
+        {
+          "id": "t14",
+          "en": "Tom says his sister lives in Berlin.",
+          "fr": "Tom dit que sa sœur habite à Berlin.",
+          "also": [
+            "Tom dit que sa sœur vit à Berlin."
+          ],
+          "note": "\"His sister\" from Tom's point of view: **sa** sœur."
+        },
+        {
+          "id": "t15",
+          "en": "He adds that he's sorry.",
+          "fr": "Il ajoute qu'il est désolé.",
+          "note": "**Ajouter que** + clause."
+        },
+        {
+          "id": "t16",
+          "en": "My neighbour says she heard a noise last night.",
+          "fr": "Ma voisine dit qu'elle a entendu un bruit cette nuit.",
+          "also": [
+            "Ma voisine dit qu'elle a entendu un bruit la nuit dernière.",
+            "Ma voisine dit qu'elle a entendu un bruit hier soir."
+          ],
+          "note": "The passé composé stays after *dit que*."
+        },
+        {
+          "id": "t17",
+          "en": "You say you're not hungry, but you're eating my chips!",
+          "hint": "tu",
+          "fr": "Tu dis que tu n'as pas faim, mais tu manges mes frites !",
+          "note": "**Tu dis que tu** + clause."
+        },
+        {
+          "id": "t18",
+          "en": "She writes that she misses us.",
+          "fr": "Elle écrit que nous lui manquons.",
+          "also": [
+            "Elle écrit qu'on lui manque."
+          ],
+          "note": "**Écrire que**; with *manquer*, the person missed is the subject."
+        },
+        {
+          "id": "t19",
+          "en": "The manager says the shop will close early and that we can go home.",
+          "fr": "Le gérant dit que le magasin fermera tôt et que nous pouvons rentrer.",
+          "also": [
+            "Le gérant dit que le magasin fermera tôt et qu'on peut rentrer.",
+            "La gérante dit que le magasin fermera tôt et que nous pouvons rentrer.",
+            "La gérante dit que le magasin fermera tôt et qu'on peut rentrer.",
+            "Le gérant dit que le magasin va fermer tôt et qu'on peut rentrer chez nous.",
+            "Le gérant dit que le magasin fermera tôt et que nous pouvons rentrer chez nous."
+          ],
+          "note": "Repeat **que** before the second clause."
+        },
+        {
+          "id": "t20",
+          "en": "Hugo tells me he wants to change jobs.",
+          "fr": "Hugo me dit qu'il veut changer de travail.",
+          "also": [
+            "Hugo me dit qu'il veut changer de métier.",
+            "Hugo me dit qu'il veut changer de boulot.",
+            "Hugo me dit qu'il veut changer d'emploi."
+          ],
+          "note": "**Me dit qu'il** + clause."
+        },
+        {
+          "id": "t21",
+          "en": "The website says the museum is closed on Tuesdays.",
+          "fr": "Le site dit que le musée est fermé le mardi.",
+          "also": [
+            "Le site indique que le musée est fermé le mardi.",
+            "Le site internet dit que le musée est fermé le mardi."
+          ],
+          "note": "**Dit que** + clause."
+        },
+        {
+          "id": "t22",
+          "en": "My daughter says she's finished her homework.",
+          "fr": "Ma fille dit qu'elle a fini ses devoirs.",
+          "also": [
+            "Ma fille dit qu'elle a terminé ses devoirs."
+          ],
+          "note": "**Dit qu'elle** + passé composé."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Elle dit elle est malade.",
+          "right": "Elle dit qu'elle est malade.",
+          "why": "French needs **que** to join the two clauses."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il a dit qu'il était en retard et il arriverait dans dix minutes.",
+          "right": "Il a dit qu'il était en retard et qu'il arriverait dans dix minutes.",
+          "why": "With two reported clauses, repeat **que**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il dit que viendra demain.",
+          "right": "Il dit qu'il viendra demain.",
+          "why": "The reported clause needs its own subject: **qu'il**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Le guide dit nous devons partir à huit heures.",
+          "right": "Le guide dit que nous devons partir à huit heures.",
+          "why": "French cannot drop **que**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Mes amis disent que ils arrivent dans une heure.",
+          "right": "Mes amis disent qu'ils arrivent dans une heure.",
+          "why": "**Que** becomes **qu'** before a vowel: *qu'ils*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle dit qu'elle était fatiguée maintenant.",
+          "right": "Elle dit qu'elle est fatiguée maintenant.",
+          "why": "After *dit* in the present, the tense of the original words stays: **est**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le directeur annonce l'école sera fermée lundi.",
+          "right": "Le directeur annonce que l'école sera fermée lundi.",
+          "why": "French needs **que** after the reporting verb."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il dit à moi qu'il part demain.",
+          "right": "Il me dit qu'il part demain.",
+          "why": "\"Tells me\" is **me dit**, with the pronoun before the verb."
+        },
+        {
+          "id": "f09",
+          "wrong": "Paul dit qu'il travaillait beaucoup en ce moment.",
+          "right": "Paul dit qu'il travaille beaucoup en ce moment.",
+          "why": "After *dit* in the present, keep the original tense: **travaille** (*en ce moment* means now)."
+        },
+        {
+          "id": "f10",
+          "wrong": "Mon fils dit qu'il ait mal au ventre.",
+          "right": "Mon fils dit qu'il a mal au ventre.",
+          "why": "*Dire que* takes the indicative: **a**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Report what Paul says, starting with « Paul dit que ».",
+          "from": "Paul : « Je suis perdu. »",
+          "fr": "Paul dit qu'il est perdu.",
+          "note": "*Je* becomes **il**; the tense stays."
+        },
+        {
+          "id": "r02",
+          "task": "Report what Léa says, starting with « Léa dit que ».",
+          "from": "Léa : « Mon frère est malade. »",
+          "fr": "Léa dit que son frère est malade.",
+          "note": "*Mon* becomes **son**."
+        },
+        {
+          "id": "r03",
+          "task": "Report what the neighbours say, starting with « Mes voisins disent que ».",
+          "from": "Mes voisins : « Nous partons en vacances demain. »",
+          "fr": "Mes voisins disent qu'ils partent en vacances demain.",
+          "note": "*Nous* becomes **ils**."
+        },
+        {
+          "id": "r04",
+          "task": "Report what Marc says, starting with « Marc dit que ».",
+          "from": "Marc : « J'ai perdu mon portefeuille et je n'ai plus d'argent. »",
+          "fr": "Marc dit qu'il a perdu son portefeuille et qu'il n'a plus d'argent.",
+          "note": "Repeat **que** before the second clause."
+        },
+        {
+          "id": "r05",
+          "task": "Your mother said this to you. Tell a friend, starting with « Ma mère dit qu'elle ».",
+          "from": "Ma mère : « Je t'appellerai ce soir. »",
+          "fr": "Ma mère dit qu'elle m'appellera ce soir.",
+          "note": "*Je* becomes **elle**, *te* becomes **me**."
+        },
+        {
+          "id": "r06",
+          "task": "Sophie said this to you. Report it, starting with « Sophie dit que ».",
+          "from": "Sophie : « Tu as raison. »",
+          "fr": "Sophie dit que j'ai raison.",
+          "note": "*Tu* (you) becomes **je** (me, the one reporting)."
+        }
+      ]
+    },
+    {
+      "lesson": "tense-shift",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "He said he was tired.",
+          "fr": "Il a dit qu'il était fatigué.",
+          "note": "Présent → **imparfait** after *il a dit que*."
+        },
+        {
+          "id": "t02",
+          "en": "She told me she had found a new job.",
+          "fr": "Elle m'a dit qu'elle avait trouvé un nouveau travail.",
+          "also": [
+            "Elle m'a dit qu'elle avait trouvé un nouvel emploi.",
+            "Elle m'a dit qu'elle avait trouvé un nouveau boulot.",
+            "Elle m'a dit qu'elle avait trouvé un nouveau poste."
+          ],
+          "note": "Passé composé → **plus-que-parfait**."
+        },
+        {
+          "id": "t03",
+          "en": "My friends promised they would call.",
+          "fr": "Mes amis ont promis qu'ils appelleraient.",
+          "also": [
+            "Mes amis ont promis qu'ils téléphoneraient.",
+            "Mes amis ont promis d'appeler.",
+            "Mes amis ont promis qu'ils m'appelleraient."
+          ],
+          "note": "Futur → **conditionnel**."
+        },
+        {
+          "id": "t04",
+          "en": "I thought you were at work.",
+          "hint": "tu",
+          "fr": "Je croyais que tu étais au travail.",
+          "also": [
+            "Je pensais que tu étais au travail.",
+            "Je croyais que tu étais au boulot.",
+            "Je pensais que tu étais au boulot."
+          ],
+          "note": "After a past verb of thinking, présent → **imparfait**."
+        },
+        {
+          "id": "t05",
+          "en": "She explained that her flight had been cancelled.",
+          "fr": "Elle a expliqué que son vol avait été annulé.",
+          "note": "Passé composé → **plus-que-parfait**: *avait été annulé*."
+        },
+        {
+          "id": "t06",
+          "en": "My boss told me I would get a pay rise.",
+          "fr": "Mon patron m'a dit que j'aurais une augmentation.",
+          "also": [
+            "Mon chef m'a dit que j'aurais une augmentation.",
+            "Ma patronne m'a dit que j'aurais une augmentation.",
+            "Ma cheffe m'a dit que j'aurais une augmentation."
+          ],
+          "note": "Futur → **conditionnel**: *j'aurais*."
+        },
+        {
+          "id": "t07",
+          "en": "You said you'd be here at eight!",
+          "hint": "tu",
+          "fr": "Tu as dit que tu serais là à huit heures !",
+          "also": [
+            "Tu avais dit que tu serais là à huit heures !",
+            "Tu m'as dit que tu serais là à huit heures !",
+            "Tu m'avais dit que tu serais là à huit heures !"
+          ],
+          "note": "Futur → **conditionnel**: *tu serais*."
+        },
+        {
+          "id": "t08",
+          "en": "She said she was leaving the next day.",
+          "fr": "Elle a dit qu'elle partait le lendemain.",
+          "note": "*Demain* becomes **le lendemain**."
+        },
+        {
+          "id": "t09",
+          "en": "He told us he had already eaten.",
+          "fr": "Il nous a dit qu'il avait déjà mangé.",
+          "note": "Passé composé → **plus-que-parfait**."
+        },
+        {
+          "id": "t10",
+          "en": "I didn't know you spoke Italian.",
+          "hint": "tu",
+          "fr": "Je ne savais pas que tu parlais italien.",
+          "also": [
+            "Je ne savais pas que tu parlais l'italien."
+          ],
+          "note": "After a past verb, présent → **imparfait**."
+        },
+        {
+          "id": "t11",
+          "en": "They told me the film had already started.",
+          "fr": "Ils m'ont dit que le film avait déjà commencé.",
+          "also": [
+            "On m'a dit que le film avait déjà commencé.",
+            "Elles m'ont dit que le film avait déjà commencé."
+          ],
+          "note": "Passé composé → **plus-que-parfait**."
+        },
+        {
+          "id": "t12",
+          "en": "She said she would come if she had time.",
+          "fr": "Elle a dit qu'elle viendrait si elle avait le temps.",
+          "note": "Futur → **conditionnel**; *si* + présent → *si* + imparfait."
+        },
+        {
+          "id": "t13",
+          "en": "He said he had been ill the day before.",
+          "fr": "Il a dit qu'il avait été malade la veille.",
+          "note": "*Hier* becomes **la veille**."
+        },
+        {
+          "id": "t14",
+          "en": "The forecast said it would snow.",
+          "fr": "La météo a dit qu'il neigerait.",
+          "also": [
+            "La météo avait dit qu'il neigerait.",
+            "La météo a annoncé qu'il neigerait.",
+            "La météo avait annoncé qu'il neigerait.",
+            "La météo a dit qu'il allait neiger."
+          ],
+          "note": "Futur → **conditionnel**: *il neigerait*."
+        },
+        {
+          "id": "t15",
+          "en": "I was sure you'd forgotten.",
+          "hint": "tu",
+          "fr": "J'étais sûr que tu avais oublié.",
+          "also": [
+            "J'étais sûre que tu avais oublié.",
+            "J'étais certain que tu avais oublié.",
+            "J'étais certaine que tu avais oublié."
+          ],
+          "note": "Something before a past moment: **plus-que-parfait**."
+        },
+        {
+          "id": "t16",
+          "en": "She told me she lived in Lyon.",
+          "fr": "Elle m'a dit qu'elle habitait à Lyon.",
+          "also": [
+            "Elle m'a dit qu'elle vivait à Lyon.",
+            "Elle m'a dit qu'elle habite à Lyon.",
+            "Elle m'a dit qu'elle vit à Lyon."
+          ],
+          "note": "Présent → **imparfait**; if it is still true, the présent is also correct."
+        },
+        {
+          "id": "t17",
+          "en": "He announced that he would retire at the end of the year.",
+          "fr": "Il a annoncé qu'il prendrait sa retraite à la fin de l'année.",
+          "also": [
+            "Il a annoncé qu'il partirait à la retraite à la fin de l'année.",
+            "Il a annoncé qu'il prendrait sa retraite en fin d'année."
+          ],
+          "note": "Futur → **conditionnel**."
+        },
+        {
+          "id": "t18",
+          "en": "Tom said he would have finished by Friday.",
+          "fr": "Tom a dit qu'il aurait fini avant vendredi.",
+          "also": [
+            "Tom a dit qu'il aurait fini d'ici vendredi.",
+            "Tom a dit qu'il aurait fini pour vendredi.",
+            "Tom a dit qu'il aurait terminé avant vendredi.",
+            "Tom a dit qu'il aurait terminé d'ici vendredi."
+          ],
+          "note": "Futur antérieur → **conditionnel passé**."
+        },
+        {
+          "id": "t19",
+          "en": "They said they were waiting for us at the restaurant.",
+          "fr": "Ils ont dit qu'ils nous attendaient au restaurant.",
+          "also": [
+            "Elles ont dit qu'elles nous attendaient au restaurant."
+          ],
+          "note": "Présent → **imparfait**."
+        },
+        {
+          "id": "t20",
+          "en": "She told me she had been living here for two years.",
+          "fr": "Elle m'a dit qu'elle habitait ici depuis deux ans.",
+          "also": [
+            "Elle m'a dit qu'elle vivait ici depuis deux ans."
+          ],
+          "note": "Présent + *depuis* → **imparfait** + *depuis*."
+        },
+        {
+          "id": "t21",
+          "en": "You told me you didn't like fish!",
+          "hint": "tu",
+          "fr": "Tu m'as dit que tu n'aimais pas le poisson !",
+          "also": [
+            "Tu m'avais dit que tu n'aimais pas le poisson !"
+          ],
+          "note": "Présent → **imparfait**."
+        },
+        {
+          "id": "t22",
+          "en": "The mechanic said the car would be ready the next day.",
+          "fr": "Le garagiste a dit que la voiture serait prête le lendemain.",
+          "also": [
+            "Le mécanicien a dit que la voiture serait prête le lendemain."
+          ],
+          "note": "Futur → **conditionnel**; *demain* → **le lendemain**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il m'a dit qu'il est arrivé la veille.",
+          "right": "Il m'a dit qu'il était arrivé la veille.",
+          "why": "After *il a dit que*, the passé composé becomes the **plus-que-parfait**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle a dit qu'elle viendra le lendemain.",
+          "right": "Elle a dit qu'elle viendrait le lendemain.",
+          "why": "After a past reporting verb, the futur becomes the **conditionnel**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le mois dernier, Hugo m'a dit qu'il commençait son nouveau travail demain.",
+          "right": "Le mois dernier, Hugo m'a dit qu'il commençait son nouveau travail le lendemain.",
+          "why": "Reported later, *demain* becomes **le lendemain**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Tu as dit que tu as fini ton travail, mais ce n'était pas vrai.",
+          "right": "Tu as dit que tu avais fini ton travail, mais ce n'était pas vrai.",
+          "why": "After *tu as dit que*, careful French shifts the passé composé to the **plus-que-parfait** (*tu as fini* is often heard in speech)."
+        },
+        {
+          "id": "f05",
+          "wrong": "Hier, elle m'a dit qu'elle a vu ton frère.",
+          "right": "Hier, elle m'a dit qu'elle avait vu ton frère.",
+          "why": "After a past reporting verb, careful French shifts the passé composé to the **plus-que-parfait** (*qu'elle a vu* is often heard in speech)."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il a promis qu'il m'appellera, mais il ne l'a pas fait.",
+          "right": "Il a promis qu'il m'appellerait, mais il ne l'a pas fait.",
+          "why": "After a past reporting verb, the futur becomes the **conditionnel**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le mois dernier, elle m'a dit qu'elle va déménager le lendemain.",
+          "right": "Le mois dernier, elle m'a dit qu'elle allait déménager le lendemain.",
+          "why": "*Aller* + infinitive shifts to the imparfait: **allait déménager**."
+        },
+        {
+          "id": "f08",
+          "wrong": "L'an dernier, il m'a dit qu'il se mariera en juin, mais il ne s'est jamais marié.",
+          "right": "L'an dernier, il m'a dit qu'il se marierait en juin, mais il ne s'est jamais marié.",
+          "why": "The time he spoke of is over: futur → **conditionnel**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Elle m'a dit qu'elle aura fini avant midi, mais à deux heures elle travaillait encore.",
+          "right": "Elle m'a dit qu'elle aurait fini avant midi, mais à deux heures elle travaillait encore.",
+          "why": "Futur antérieur → **conditionnel passé** after a past reporting verb."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ils ont annoncé que le magasin fermera la semaine suivante.",
+          "right": "Ils ont annoncé que le magasin fermerait la semaine suivante.",
+          "why": "After a past reporting verb, the futur becomes the **conditionnel**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Report what Paul said, starting with « Paul a dit que ».",
+          "from": "Paul : « Je suis malade. »",
+          "fr": "Paul a dit qu'il était malade.",
+          "note": "Présent → **imparfait**."
+        },
+        {
+          "id": "r02",
+          "task": "Report what Léa said, starting with « Léa a dit que ».",
+          "from": "Léa : « J'ai raté mon bus. »",
+          "fr": "Léa a dit qu'elle avait raté son bus.",
+          "note": "Passé composé → **plus-que-parfait**."
+        },
+        {
+          "id": "r03",
+          "task": "Report what your parents said, starting with « Mes parents ont dit que ».",
+          "from": "Mes parents : « Nous viendrons à Noël. »",
+          "fr": "Mes parents ont dit qu'ils viendraient à Noël.",
+          "note": "Futur → **conditionnel**."
+        },
+        {
+          "id": "r04",
+          "task": "Report it a week later, starting with « Marc a dit que ».",
+          "from": "Marc : « Je partirai demain. »",
+          "fr": "Marc a dit qu'il partirait le lendemain.",
+          "note": "Futur → **conditionnel**; *demain* → **le lendemain**."
+        },
+        {
+          "id": "r05",
+          "task": "Report what Julie said, starting with « Julie a dit que ».",
+          "from": "Julie : « Je vivais à Rome quand j'étais petite. »",
+          "fr": "Julie a dit qu'elle vivait à Rome quand elle était petite.",
+          "note": "The imparfait does not change."
+        },
+        {
+          "id": "r06",
+          "task": "Report it a few days later, starting with « Le guide a dit que ».",
+          "from": "Le guide : « Le musée a fermé hier. »",
+          "fr": "Le guide a dit que le musée avait fermé la veille.",
+          "note": "Passé composé → **plus-que-parfait**; *hier* → **la veille**."
+        },
+        {
+          "id": "r07",
+          "task": "Report what Tom said, starting with « Tom a dit que ».",
+          "from": "Tom : « J'aurai fini à midi. »",
+          "fr": "Tom a dit qu'il aurait fini à midi.",
+          "note": "Futur antérieur → **conditionnel passé**."
+        }
+      ]
+    },
+    {
+      "lesson": "questions-and-orders",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "He asked me if I was hungry.",
+          "fr": "Il m'a demandé si j'avais faim.",
+          "note": "A yes-or-no question is reported with **si**."
+        },
+        {
+          "id": "t02",
+          "en": "My mother wants to know when you're coming.",
+          "hint": "tu",
+          "fr": "Ma mère veut savoir quand tu viens.",
+          "also": [
+            "Ma mère veut savoir quand tu viendras.",
+            "Ma mère veut savoir quand tu arrives.",
+            "Ma mère voudrait savoir quand tu viens."
+          ],
+          "note": "The question word **quand** stays; normal word order."
+        },
+        {
+          "id": "t03",
+          "en": "The doctor told me to stop smoking.",
+          "fr": "Le médecin m'a dit d'arrêter de fumer.",
+          "also": [
+            "Le médecin m'a demandé d'arrêter de fumer.",
+            "Le docteur m'a dit d'arrêter de fumer."
+          ],
+          "note": "An order: **dire à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t04",
+          "en": "I asked them what they were doing.",
+          "fr": "Je leur ai demandé ce qu'ils faisaient.",
+          "also": [
+            "Je leur ai demandé ce qu'elles faisaient."
+          ],
+          "note": "*Qu'est-ce que* becomes **ce que**; présent → imparfait."
+        },
+        {
+          "id": "t05",
+          "en": "She told us not to make any noise.",
+          "fr": "Elle nous a dit de ne pas faire de bruit.",
+          "also": [
+            "Elle nous a demandé de ne pas faire de bruit."
+          ],
+          "note": "A negative order: **de ne pas** + infinitive."
+        },
+        {
+          "id": "t06",
+          "en": "He asked me why I was crying.",
+          "fr": "Il m'a demandé pourquoi je pleurais.",
+          "note": "**Pourquoi** stays, with normal word order."
+        },
+        {
+          "id": "t07",
+          "en": "Ask her if she needs help.",
+          "hint": "tu",
+          "fr": "Demande-lui si elle a besoin d'aide.",
+          "note": "**Si** + normal order (no elision before *elle*)."
+        },
+        {
+          "id": "t08",
+          "en": "The police officer asked us to show our papers.",
+          "fr": "Le policier nous a demandé de montrer nos papiers.",
+          "also": [
+            "La policière nous a demandé de montrer nos papiers.",
+            "L'agent nous a demandé de montrer nos papiers.",
+            "Le policier nous a demandé de présenter nos papiers."
+          ],
+          "note": "**Demander à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t09",
+          "en": "They asked me what had happened.",
+          "fr": "Ils m'ont demandé ce qui s'était passé.",
+          "also": [
+            "On m'a demandé ce qui s'était passé.",
+            "Ils m'ont demandé ce qui était arrivé.",
+            "Elles m'ont demandé ce qui s'était passé."
+          ],
+          "note": "*Qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "t10",
+          "en": "My boss asked me to come in on Saturday.",
+          "fr": "Mon chef m'a demandé de venir samedi.",
+          "also": [
+            "Mon patron m'a demandé de venir samedi.",
+            "Ma cheffe m'a demandé de venir samedi.",
+            "Ma patronne m'a demandé de venir samedi.",
+            "Mon chef m'a demandé de venir travailler samedi."
+          ],
+          "note": "**Demander à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "I wonder whether he got my message.",
+          "fr": "Je me demande s'il a reçu mon message.",
+          "also": [
+            "Je me demande s'il a bien reçu mon message."
+          ],
+          "note": "**Si** becomes *s'* before *il*."
+        },
+        {
+          "id": "t12",
+          "en": "She asked me how I had found out.",
+          "fr": "Elle m'a demandé comment je l'avais appris.",
+          "also": [
+            "Elle m'a demandé comment je l'avais su.",
+            "Elle m'a demandé comment je l'avais découvert."
+          ],
+          "note": "**Comment** stays; passé composé → plus-que-parfait."
+        },
+        {
+          "id": "t13",
+          "en": "Tell him to call me back.",
+          "hint": "tu",
+          "fr": "Dis-lui de me rappeler.",
+          "also": [
+            "Dis-lui qu'il me rappelle."
+          ],
+          "note": "An order: **dire à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t14",
+          "en": "The receptionist asked us how long we were staying.",
+          "fr": "La réceptionniste nous a demandé combien de temps nous restions.",
+          "also": [
+            "Le réceptionniste nous a demandé combien de temps nous restions.",
+            "La réceptionniste nous a demandé combien de temps on restait.",
+            "La réceptionniste nous a demandé combien de temps nous allions rester."
+          ],
+          "note": "**Combien de temps** + normal order."
+        },
+        {
+          "id": "t15",
+          "en": "He asked me if I had ever been to Japan.",
+          "fr": "Il m'a demandé si j'étais déjà allé au Japon.",
+          "also": [
+            "Il m'a demandé si j'étais déjà allée au Japon.",
+            "Il m'a demandé si j'avais déjà été au Japon."
+          ],
+          "note": "**Si**; passé composé → plus-que-parfait."
+        },
+        {
+          "id": "t16",
+          "en": "My parents told me not to come home late.",
+          "fr": "Mes parents m'ont dit de ne pas rentrer tard.",
+          "note": "**De ne pas** + infinitive."
+        },
+        {
+          "id": "t17",
+          "en": "She asked me what I wanted for Christmas.",
+          "fr": "Elle m'a demandé ce que je voulais pour Noël.",
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "t18",
+          "en": "The guide asked us to follow him.",
+          "fr": "Le guide nous a demandé de le suivre.",
+          "note": "**Demander à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t19",
+          "en": "I asked her whether she would come to the party.",
+          "fr": "Je lui ai demandé si elle viendrait à la fête.",
+          "note": "**Si**; futur → conditionnel after a past verb."
+        },
+        {
+          "id": "t20",
+          "en": "He wanted to know who had broken the window.",
+          "fr": "Il voulait savoir qui avait cassé la fenêtre.",
+          "note": "**Qui** stays; passé composé → plus-que-parfait."
+        },
+        {
+          "id": "t21",
+          "en": "They asked us to wait outside.",
+          "fr": "Ils nous ont demandé d'attendre dehors.",
+          "also": [
+            "On nous a demandé d'attendre dehors.",
+            "Elles nous ont demandé d'attendre dehors."
+          ],
+          "note": "**Demander de** + infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "She asked me where I had put the keys.",
+          "fr": "Elle m'a demandé où j'avais mis les clés.",
+          "note": "**Où** + normal order; no inversion."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il m'a demandé si est-ce que j'étais libre.",
+          "right": "Il m'a demandé si j'étais libre.",
+          "why": "A reported question has no *est-ce que*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Le serveur nous a dit à attendre ici.",
+          "right": "Le serveur nous a dit d'attendre ici.",
+          "why": "An order is reported with **dire à quelqu'un de** + infinitive, not *à*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle m'a demandé qu'est-ce que je faisais.",
+          "right": "Elle m'a demandé ce que je faisais.",
+          "why": "In a reported question, *qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il m'a demandé où allais-je.",
+          "right": "Il m'a demandé où j'allais.",
+          "why": "No inversion of the pronoun in a reported question."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le prof nous a dit de ne parler pas.",
+          "right": "Le prof nous a dit de ne pas parler.",
+          "why": "Before an infinitive, **ne pas** stays together: *de ne pas parler*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle lui a demandé si il voulait du café.",
+          "right": "Elle lui a demandé s'il voulait du café.",
+          "why": "**Si** becomes *s'* before *il*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le professeur a demandé les élèves de se taire.",
+          "right": "Le professeur a demandé aux élèves de se taire.",
+          "why": "**Demander à quelqu'un de** + infinitive: the person takes *à* (*aux élèves*)."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le médecin m'a demandé qu'est-ce qui me faisait mal.",
+          "right": "Le médecin m'a demandé ce qui me faisait mal.",
+          "why": "In a reported question, *qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je lui ai demandé s'elle était prête.",
+          "right": "Je lui ai demandé si elle était prête.",
+          "why": "**Si** only shortens before *il* and *ils*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le médecin m'a dit ne pas manger de sucre.",
+          "right": "Le médecin m'a dit de ne pas manger de sucre.",
+          "why": "An order needs **de** before the infinitive: *de ne pas manger*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il m'a demandé si je viendrai à sa fête, mais finalement je n'y suis pas allé.",
+          "right": "Il m'a demandé si je viendrais à sa fête, mais finalement je n'y suis pas allé.",
+          "why": "After a past reporting verb, the futur becomes the **conditionnel**, especially when the time spoken of is over."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Report the question, starting with « Il m'a demandé ».",
+          "from": "« Tu viens ce soir ? »",
+          "fr": "Il m'a demandé si je venais ce soir.",
+          "note": "Yes-or-no: **si**; présent → imparfait."
+        },
+        {
+          "id": "r02",
+          "task": "Report the question, starting with « Il m'a demandé ».",
+          "from": "« Où est-ce que tu habites ? »",
+          "fr": "Il m'a demandé où j'habitais.",
+          "also": [
+            "Il m'a demandé où j'habite."
+          ],
+          "note": "**Où** stays; *est-ce que* disappears."
+        },
+        {
+          "id": "r03",
+          "task": "Report the question, starting with « Elle m'a demandé ».",
+          "from": "« Qu'est-ce que tu veux boire ? »",
+          "fr": "Elle m'a demandé ce que je voulais boire.",
+          "note": "*Qu'est-ce que* becomes **ce que**."
+        },
+        {
+          "id": "r04",
+          "task": "Report the order, starting with « Il m'a dit ».",
+          "from": "« Éteins la lumière ! »",
+          "fr": "Il m'a dit d'éteindre la lumière.",
+          "note": "An order: **de** (here *d'*) + infinitive."
+        },
+        {
+          "id": "r05",
+          "task": "Report the order, starting with « Le gardien nous a dit ».",
+          "from": "« Ne touchez pas aux œuvres ! »",
+          "fr": "Le gardien nous a dit de ne pas toucher aux œuvres.",
+          "note": "A negative order: **de ne pas** + infinitive."
+        },
+        {
+          "id": "r06",
+          "task": "Report the question, starting with « Elle a demandé ».",
+          "from": "« Qu'est-ce qui ne va pas ? »",
+          "fr": "Elle a demandé ce qui n'allait pas.",
+          "note": "*Qu'est-ce qui* becomes **ce qui**; présent → imparfait."
+        },
+        {
+          "id": "r07",
+          "task": "Report the question, starting with « Mon frère m'a demandé ».",
+          "from": "« Pourquoi es-tu parti si tôt ? »",
+          "fr": "Mon frère m'a demandé pourquoi j'étais parti si tôt.",
+          "note": "No inversion; passé composé → plus-que-parfait."
+        }
+      ]
+    }
+  ]
+}

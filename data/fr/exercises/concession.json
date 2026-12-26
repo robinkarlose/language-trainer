@@ -1,0 +1,1771 @@
+{
+  "topic": "concession",
+  "lessons": [
+    {
+      "lesson": "bien-que-and-meme-si",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Although it was raining, we went for a walk.",
+          "fr": "Bien qu'il pleuve, nous sommes allés nous promener.",
+          "also": [
+            "Quoiqu'il pleuve, nous sommes allés nous promener.",
+            "Même s'il pleuvait, nous sommes allés nous promener.",
+            "Bien qu'il pleuve, nous sommes quand même allés nous promener.",
+            "Bien qu'il pleuve, on est allés se promener.",
+            "Même s'il pleuvait, on est allés se promener.",
+            "Bien qu'il pleuve, nous sommes allés faire une promenade.",
+            "Bien qu'il pleuve, nous sommes allées nous promener.",
+            "Même s'il pleuvait, nous sommes allées nous promener.",
+            "Bien qu'il pleuve, on est allées se promener."
+          ],
+          "note": "**Bien que** + subjunctive; modern French uses the present subjunctive (*pleuve*) even in a past story."
+        },
+        {
+          "id": "t02",
+          "en": "Even if you apologise, she won't forgive you.",
+          "hint": "tu",
+          "fr": "Même si tu t'excuses, elle ne te pardonnera pas.",
+          "also": [
+            "Même si tu lui demandes pardon, elle ne te pardonnera pas.",
+            "Même si tu lui présentes tes excuses, elle ne te pardonnera pas.",
+            "Elle ne te pardonnera pas, même si tu t'excuses."
+          ],
+          "note": "**Même si** follows the *si* rules: present, never the future, even for a future event."
+        },
+        {
+          "id": "t03",
+          "en": "Although she's only twenty, she runs her own company.",
+          "fr": "Bien qu'elle n'ait que vingt ans, elle dirige sa propre entreprise.",
+          "also": [
+            "Quoiqu'elle n'ait que vingt ans, elle dirige sa propre entreprise.",
+            "Même si elle n'a que vingt ans, elle dirige sa propre entreprise.",
+            "Bien qu'elle n'ait que vingt ans, elle dirige sa propre société.",
+            "Bien qu'elle ait seulement vingt ans, elle dirige sa propre entreprise."
+          ],
+          "note": "**Bien que** + subjunctive concedes a real fact: *n'ait que*."
+        },
+        {
+          "id": "t04",
+          "en": "Even if I had the money, I wouldn't buy that car.",
+          "fr": "Même si j'avais l'argent, je n'achèterais pas cette voiture.",
+          "also": [
+            "Même si j'avais les moyens, je n'achèterais pas cette voiture.",
+            "Je n'achèterais pas cette voiture, même si j'avais l'argent.",
+            "Même si j'avais assez d'argent, je n'achèterais pas cette voiture."
+          ],
+          "note": "A mere supposition: **même si** + imperfect, then the conditional. *Bien que* cannot say this."
+        },
+        {
+          "id": "t05",
+          "en": "Although he's very talented, he lacks confidence.",
+          "fr": "Bien qu'il soit très doué, il manque de confiance en lui.",
+          "also": [
+            "Quoiqu'il soit très doué, il manque de confiance en lui.",
+            "Même s'il est très doué, il manque de confiance en lui.",
+            "Bien que très doué, il manque de confiance en lui.",
+            "Bien qu'il soit très talentueux, il manque de confiance en lui.",
+            "Bien qu'il soit très doué, il manque de confiance en soi."
+          ],
+          "note": "**Bien que** + subjunctive (*soit*); with the same subject, *bien que très doué* also works."
+        },
+        {
+          "id": "t06",
+          "en": "Even though we left early, we got stuck in traffic.",
+          "fr": "Bien que nous soyons partis tôt, nous avons été pris dans les bouchons.",
+          "also": [
+            "Même si nous sommes partis tôt, nous avons été pris dans les bouchons.",
+            "Quoique nous soyons partis tôt, nous avons été pris dans les bouchons.",
+            "Bien que nous soyons partis tôt, nous avons été pris dans les embouteillages.",
+            "Bien que nous soyons partis tôt, nous sommes restés coincés dans les bouchons.",
+            "Même si on est partis tôt, on a été pris dans les bouchons.",
+            "Bien que nous soyons parties tôt, nous avons été prises dans les bouchons.",
+            "Même si nous sommes parties tôt, nous avons été prises dans les bouchons.",
+            "Même si on est parties tôt, on a été prises dans les bouchons."
+          ],
+          "note": "A finished fact: past subjunctive after **bien que** (*soyons partis*), or *même si* + passé composé."
+        },
+        {
+          "id": "t07",
+          "en": "I'll come, although I have a lot of work.",
+          "fr": "Je viendrai, bien que j'aie beaucoup de travail.",
+          "also": [
+            "Je viendrai, quoique j'aie beaucoup de travail.",
+            "Je viendrai, même si j'ai beaucoup de travail.",
+            "Je viendrai, bien que j'aie énormément de travail."
+          ],
+          "note": "**Bien que** / *quoique* + subjunctive, added as an afterthought: *j'aie* (with an *e*)."
+        },
+        {
+          "id": "t08",
+          "en": "Even if it's expensive, it's worth it.",
+          "fr": "Même si c'est cher, ça vaut le coup.",
+          "also": [
+            "Même si c'est cher, ça en vaut la peine.",
+            "Même si c'est cher, cela en vaut la peine.",
+            "Même si c'est cher, ça vaut la peine.",
+            "Même si c'est cher, cela vaut le coup."
+          ],
+          "note": "**Même si** + indicative: *c'est*."
+        },
+        {
+          "id": "t09",
+          "en": "Although the hotel was a bit old, the rooms were very clean.",
+          "fr": "Bien que l'hôtel soit un peu vieux, les chambres étaient très propres.",
+          "also": [
+            "Bien que l'hôtel ait été un peu vieux, les chambres étaient très propres.",
+            "Quoique l'hôtel soit un peu vieux, les chambres étaient très propres.",
+            "Même si l'hôtel était un peu vieux, les chambres étaient très propres.",
+            "Bien que l'hôtel soit un peu ancien, les chambres étaient très propres.",
+            "Bien que l'hôtel soit un peu vétuste, les chambres étaient très propres."
+          ],
+          "note": "**Bien que** + subjunctive, present (*soit*) or past (*ait été*), even in a past description."
+        },
+        {
+          "id": "t10",
+          "en": "Even if he had told me, I wouldn't have believed him.",
+          "fr": "Même s'il me l'avait dit, je ne l'aurais pas cru.",
+          "also": [
+            "Je ne l'aurais pas cru, même s'il me l'avait dit."
+          ],
+          "note": "**Même si** + pluperfect, then the past conditional: the *si* pattern."
+        },
+        {
+          "id": "t11",
+          "en": "Although exhausted, the runners finished the race.",
+          "fr": "Bien qu'épuisés, les coureurs ont terminé la course.",
+          "also": [
+            "Bien qu'ils soient épuisés, les coureurs ont terminé la course.",
+            "Bien qu'ils aient été épuisés, les coureurs ont terminé la course.",
+            "Quoique épuisés, les coureurs ont terminé la course.",
+            "Bien qu'épuisés, les coureurs ont fini la course.",
+            "Même s'ils étaient épuisés, les coureurs ont terminé la course.",
+            "Quoiqu'épuisés, les coureurs ont terminé la course."
+          ],
+          "note": "Same subject: **bien que** + adjective, no verb (*bien qu'épuisés*)."
+        },
+        {
+          "id": "t12",
+          "en": "Even if you don't agree, listen to what she has to say.",
+          "hint": "tu",
+          "fr": "Même si tu n'es pas d'accord, écoute ce qu'elle a à dire.",
+          "also": [
+            "Écoute ce qu'elle a à dire, même si tu n'es pas d'accord."
+          ],
+          "note": "**Même si** + indicative: *tu n'es pas*."
+        },
+        {
+          "id": "t13",
+          "en": "Although I understand your point of view, I cannot accept it.",
+          "hint": "vous",
+          "fr": "Bien que je comprenne votre point de vue, je ne peux pas l'accepter.",
+          "also": [
+            "Quoique je comprenne votre point de vue, je ne peux pas l'accepter.",
+            "Même si je comprends votre point de vue, je ne peux pas l'accepter.",
+            "Bien que je comprenne votre point de vue, je ne peux l'accepter.",
+            "Bien que je comprenne votre point de vue, je ne puis l'accepter."
+          ],
+          "note": "**Bien que** + subjunctive: *je comprenne*, a classic formal-letter turn."
+        },
+        {
+          "id": "t14",
+          "en": "Even if it snowed, the school wouldn't close.",
+          "fr": "Même s'il neigeait, l'école ne fermerait pas.",
+          "also": [
+            "L'école ne fermerait pas, même s'il neigeait.",
+            "Même s'il neigeait, l'école resterait ouverte."
+          ],
+          "note": "**Même si** + imperfect for a supposition, then the conditional."
+        },
+        {
+          "id": "t15",
+          "en": "Although the film got good reviews, it was a commercial flop.",
+          "fr": "Bien que le film ait reçu de bonnes critiques, il a été un échec commercial.",
+          "also": [
+            "Bien que le film ait eu de bonnes critiques, il a été un échec commercial.",
+            "Même si le film a reçu de bonnes critiques, il a été un échec commercial.",
+            "Quoique le film ait reçu de bonnes critiques, il a été un échec commercial.",
+            "Bien que le film ait été bien accueilli par la critique, il a été un échec commercial.",
+            "Bien que le film ait reçu de bonnes critiques, ça a été un échec commercial.",
+            "Bien que le film ait reçu de bonnes critiques, il a fait un flop."
+          ],
+          "note": "A finished fact after **bien que**: past subjunctive, *ait reçu*."
+        },
+        {
+          "id": "t16",
+          "en": "Although I don't know him well, I trust him.",
+          "fr": "Bien que je ne le connaisse pas bien, je lui fais confiance.",
+          "also": [
+            "Quoique je ne le connaisse pas bien, je lui fais confiance.",
+            "Même si je ne le connais pas bien, je lui fais confiance.",
+            "Bien que je ne le connaisse pas très bien, je lui fais confiance."
+          ],
+          "note": "**Bien que** + subjunctive: *je ne le connaisse pas*."
+        },
+        {
+          "id": "t17",
+          "en": "The flat is lovely, although it's a bit far from the centre.",
+          "fr": "L'appartement est charmant, bien qu'il soit un peu loin du centre.",
+          "also": [
+            "L'appartement est charmant, quoiqu'il soit un peu loin du centre.",
+            "L'appartement est charmant, même s'il est un peu loin du centre.",
+            "L'appartement est charmant, bien qu'un peu loin du centre.",
+            "L'appartement est très joli, bien qu'il soit un peu loin du centre.",
+            "L'appartement est ravissant, bien qu'il soit un peu éloigné du centre.",
+            "L'appartement est très joli, même s'il est un peu loin du centre."
+          ],
+          "note": "**Bien que** / **quoique** at the end adds a reservation: *bien qu'il soit*."
+        },
+        {
+          "id": "t18",
+          "en": "Even if she left now, she wouldn't get there in time.",
+          "fr": "Même si elle partait maintenant, elle n'arriverait pas à temps.",
+          "also": [
+            "Même si elle partait tout de suite, elle n'arriverait pas à temps.",
+            "Même si elle partait maintenant, elle n'arriverait pas à l'heure.",
+            "Même si elle partait maintenant, elle ne serait pas à l'heure.",
+            "Elle n'arriverait pas à temps, même si elle partait maintenant."
+          ],
+          "note": "Supposition: **même si** + imperfect (*partait*), never *partirait*."
+        },
+        {
+          "id": "t19",
+          "en": "Although they've lived here for ten years, my neighbours still don't speak French.",
+          "fr": "Bien qu'ils habitent ici depuis dix ans, mes voisins ne parlent toujours pas français.",
+          "also": [
+            "Bien qu'ils vivent ici depuis dix ans, mes voisins ne parlent toujours pas français.",
+            "Même s'ils habitent ici depuis dix ans, mes voisins ne parlent toujours pas français.",
+            "Quoiqu'ils habitent ici depuis dix ans, mes voisins ne parlent toujours pas français.",
+            "Bien qu'ils habitent ici depuis dix ans, mes voisins ne parlent toujours pas le français.",
+            "Bien que mes voisins habitent ici depuis dix ans, ils ne parlent toujours pas français."
+          ],
+          "note": "With *depuis*, still going on: present subjunctive, **bien qu'ils habitent**."
+        },
+        {
+          "id": "t20",
+          "en": "Even though it's Sunday, the shop is open.",
+          "fr": "Bien que ce soit dimanche, le magasin est ouvert.",
+          "also": [
+            "Même si c'est dimanche, le magasin est ouvert.",
+            "Quoique ce soit dimanche, le magasin est ouvert.",
+            "Bien qu'on soit dimanche, le magasin est ouvert.",
+            "Même si on est dimanche, le magasin est ouvert."
+          ],
+          "note": "**Bien que ce soit**, or **même si c'est**: the two moods side by side."
+        },
+        {
+          "id": "t21",
+          "en": "Although he had never skied before, he went down the black run.",
+          "fr": "Bien qu'il n'ait jamais skié auparavant, il a descendu la piste noire.",
+          "also": [
+            "Bien qu'il n'ait jamais skié avant, il a descendu la piste noire.",
+            "Bien qu'il n'ait jamais fait de ski auparavant, il a descendu la piste noire.",
+            "Bien qu'il n'ait jamais fait de ski avant, il a descendu la piste noire.",
+            "Même s'il n'avait jamais skié auparavant, il a descendu la piste noire.",
+            "Même s'il n'avait jamais skié avant, il a descendu la piste noire.",
+            "Quoiqu'il n'ait jamais skié auparavant, il a descendu la piste noire."
+          ],
+          "note": "An earlier fact: past subjunctive, **bien qu'il n'ait jamais skié**."
+        },
+        {
+          "id": "t22",
+          "en": "Although it is a minor detail, it deserves to be corrected.",
+          "fr": "Bien qu'il s'agisse d'un détail mineur, il mérite d'être corrigé.",
+          "also": [
+            "Quoiqu'il s'agisse d'un détail mineur, il mérite d'être corrigé.",
+            "Même s'il s'agit d'un détail mineur, il mérite d'être corrigé.",
+            "Bien qu'il s'agisse d'un petit détail, il mérite d'être corrigé.",
+            "Bien que ce soit un détail mineur, il mérite d'être corrigé.",
+            "Bien qu'il s'agisse d'un détail, il mérite d'être corrigé.",
+            "Bien qu'il s'agisse d'un détail mineur, cela mérite d'être corrigé.",
+            "Même s'il s'agit d'un détail mineur, cela mérite d'être corrigé."
+          ],
+          "note": "Formal French likes **bien qu'il s'agisse de** (subjunctive of *il s'agit*)."
+        },
+        {
+          "id": "t23",
+          "en": "Even if we don't win, we'll have learned a lot.",
+          "fr": "Même si nous ne gagnons pas, nous aurons beaucoup appris.",
+          "also": [
+            "Même si on ne gagne pas, on aura beaucoup appris.",
+            "Même si nous ne gagnons pas, nous aurons appris beaucoup de choses.",
+            "Même si on ne gagne pas, on aura appris beaucoup de choses."
+          ],
+          "note": "**Même si** + present for a future possibility; the main clause can be in the futur antérieur."
+        },
+        {
+          "id": "t24",
+          "en": "Although he's my brother, I don't always agree with him.",
+          "fr": "Bien que ce soit mon frère, je ne suis pas toujours d'accord avec lui.",
+          "also": [
+            "Bien qu'il soit mon frère, je ne suis pas toujours d'accord avec lui.",
+            "Même si c'est mon frère, je ne suis pas toujours d'accord avec lui.",
+            "Quoique ce soit mon frère, je ne suis pas toujours d'accord avec lui.",
+            "Quoiqu'il soit mon frère, je ne suis pas toujours d'accord avec lui."
+          ],
+          "note": "**Bien que** + subjunctive even for a plain fact: *ce soit*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Bien que nous avons réservé, il n'y avait pas de table pour nous.",
+          "right": "Bien que nous ayons réservé, il n'y avait pas de table pour nous.",
+          "why": "**Bien que** takes the subjunctive: *ayons réservé*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Même s'il pleuvra demain, nous partirons en randonnée.",
+          "right": "Même s'il pleut demain, nous partirons en randonnée.",
+          "why": "**Même si** follows the *si* rules: never the future."
+        },
+        {
+          "id": "f03",
+          "wrong": "Même si tu me le demanderais, je ne le ferais pas.",
+          "right": "Même si tu me le demandais, je ne le ferais pas.",
+          "why": "**Même si** never takes the conditional: imperfect, *demandais*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Bien qu'il fait froid, les enfants jouent dehors.",
+          "right": "Bien qu'il fasse froid, les enfants jouent dehors.",
+          "also": [
+            "Quoiqu'il fasse froid, les enfants jouent dehors."
+          ],
+          "why": "**Bien que** takes the subjunctive, even for a certain fact: *fasse*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Même s'il soit en retard, il ne s'excuse jamais.",
+          "right": "Même s'il est en retard, il ne s'excuse jamais.",
+          "why": "**Même si** takes the indicative, not the subjunctive."
+        },
+        {
+          "id": "f06",
+          "wrong": "Quoiqu'il a beaucoup travaillé, il n'a pas eu son examen.",
+          "right": "Quoiqu'il ait beaucoup travaillé, il n'a pas eu son examen.",
+          "why": "**Quoique** (although) takes the subjunctive: *ait travaillé*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Bien qu'il peut venir, il préfère rester chez lui.",
+          "right": "Bien qu'il puisse venir, il préfère rester chez lui.",
+          "why": "**Bien que** takes the subjunctive: *puisse*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Elle a accepté le poste, bien que le salaire n'est pas très élevé.",
+          "right": "Elle a accepté le poste, bien que le salaire ne soit pas très élevé.",
+          "also": [
+            "Elle a accepté le poste, même si le salaire n'est pas très élevé."
+          ],
+          "why": "**Bien que** takes the subjunctive, also when it comes second: *ne soit pas*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Même s'il serait d'accord, ses parents refuseraient.",
+          "right": "Même s'il était d'accord, ses parents refuseraient.",
+          "why": "**Même si** + imperfect for a supposition, never the conditional."
+        },
+        {
+          "id": "f10",
+          "wrong": "Bien qu'ils savent la vérité, ils se taisent.",
+          "right": "Bien qu'ils sachent la vérité, ils se taisent.",
+          "why": "**Bien que** takes the subjunctive: *sachent* (savoir)."
+        },
+        {
+          "id": "f11",
+          "wrong": "Bien que je ne suis pas spécialiste, je trouve ce rapport confus.",
+          "right": "Bien que je ne sois pas spécialiste, je trouve ce rapport confus.",
+          "why": "**Bien que** takes the subjunctive: *je ne sois pas*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Bien qu'être fatigué, il a fini son travail.",
+          "right": "Bien que fatigué, il a fini son travail.",
+          "also": [
+            "Bien qu'il soit fatigué, il a fini son travail.",
+            "Bien qu'il ait été fatigué, il a fini son travail."
+          ],
+          "why": "**Bien que** has no infinitive form: use the adjective alone (*bien que fatigué*) or a subjunctive clause."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « Même si » with « Bien que » and change the verb as needed.",
+          "from": "Même s'il connaît bien la ville, il s'est perdu.",
+          "fr": "Bien qu'il connaisse bien la ville, il s'est perdu.",
+          "note": "**Bien que** + subjunctive: *connaît* becomes *connaisse*."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « bien que ».",
+          "from": "Elle a peu dormi. Elle est en pleine forme.",
+          "fr": "Bien qu'elle ait peu dormi, elle est en pleine forme.",
+          "also": [
+            "Elle est en pleine forme, bien qu'elle ait peu dormi."
+          ],
+          "note": "A finished fact after **bien que**: past subjunctive, *ait dormi*."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « Bien que » with « Même si » and change the verb as needed.",
+          "from": "Bien que le restaurant soit cher, il est toujours plein.",
+          "fr": "Même si le restaurant est cher, il est toujours plein.",
+          "note": "**Même si** takes the indicative: *soit* becomes *est*."
+        },
+        {
+          "id": "r04",
+          "task": "Shorten the clause: keep « bien que » but drop the subject and the verb.",
+          "from": "Bien qu'il soit très âgé, il conduit encore.",
+          "fr": "Bien que très âgé, il conduit encore.",
+          "note": "Same subject: **bien que** + adjective alone."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « quoique », added at the end as an afterthought.",
+          "from": "Le séjour était parfait. La météo n'a pas toujours été clémente.",
+          "fr": "Le séjour était parfait, quoique la météo n'ait pas toujours été clémente.",
+          "note": "**Quoique** + subjunctive: *n'ait pas été*."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « même si »: his coming is only a possibility.",
+          "from": "Il viendra peut-être. Je ne changerai pas d'avis.",
+          "fr": "Même s'il vient, je ne changerai pas d'avis.",
+          "also": [
+            "Je ne changerai pas d'avis, même s'il vient."
+          ],
+          "note": "**Même si** + present for a possible future event; *bien que* would state it as a fact."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite with « bien que » instead of « mais ».",
+          "from": "Il a beaucoup d'amis, mais il se sent seul.",
+          "fr": "Bien qu'il ait beaucoup d'amis, il se sent seul.",
+          "also": [
+            "Il se sent seul, bien qu'il ait beaucoup d'amis."
+          ],
+          "note": "**Bien que** + subjunctive: *a* becomes *ait*."
+        }
+      ]
+    },
+    {
+      "lesson": "avoir-beau-quand-bien-meme",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "However hard I try, I can't remember his name.",
+          "hint": "with « avoir beau »",
+          "fr": "J'ai beau essayer, je n'arrive pas à me souvenir de son nom.",
+          "also": [
+            "J'ai beau essayer, je ne me souviens pas de son nom.",
+            "J'ai beau essayer, je n'arrive pas à me rappeler son nom.",
+            "J'ai beau faire des efforts, je n'arrive pas à me souvenir de son nom.",
+            "J'ai beau chercher, je n'arrive pas à me souvenir de son nom.",
+            "J'ai beau essayer, je n'arrive pas à me souvenir de son prénom."
+          ],
+          "note": "**Avoir beau** + infinitive = however hard; the second clause follows without *mais*."
+        },
+        {
+          "id": "t02",
+          "en": "You can complain all you like, it won't change anything.",
+          "hint": "tu; with « avoir beau »",
+          "fr": "Tu as beau te plaindre, ça ne changera rien.",
+          "also": [
+            "Tu as beau te plaindre, cela ne changera rien.",
+            "Tu as beau te plaindre, ça n'y changera rien.",
+            "Tu as beau râler, ça ne changera rien.",
+            "Tu as beau te plaindre, ça ne va rien changer.",
+            "Tu as beau te plaindre, cela n'y changera rien."
+          ],
+          "note": "\"You can… all you like\" = **tu as beau** + infinitive (a pronominal verb keeps its pronoun: *te plaindre*)."
+        },
+        {
+          "id": "t03",
+          "en": "However much she explained, he didn't understand.",
+          "hint": "with « avoir beau »",
+          "fr": "Elle avait beau lui expliquer, il ne comprenait pas.",
+          "also": [
+            "Elle avait beau expliquer, il ne comprenait pas.",
+            "Elle a eu beau lui expliquer, il n'a pas compris.",
+            "Elle a eu beau expliquer, il n'a pas compris.",
+            "Elle avait beau lui expliquer, il ne comprenait toujours pas."
+          ],
+          "note": "The tense goes on *avoir*: **elle avait beau** (repeated tries) or *elle a eu beau* (one episode)."
+        },
+        {
+          "id": "t04",
+          "en": "However much we save, we never have enough money.",
+          "hint": "with « avoir beau »",
+          "fr": "Nous avons beau économiser, nous n'avons jamais assez d'argent.",
+          "also": [
+            "On a beau économiser, on n'a jamais assez d'argent.",
+            "Nous avons beau faire des économies, nous n'avons jamais assez d'argent.",
+            "On a beau faire des économies, on n'a jamais assez d'argent.",
+            "Nous avons beau économiser, nous n'avons jamais suffisamment d'argent."
+          ],
+          "note": "**Nous avons beau** + infinitive, then the result, with no *mais*."
+        },
+        {
+          "id": "t05",
+          "en": "Even if he begged me on his knees, I would say no.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même il me supplierait à genoux, je dirais non.",
+          "also": [
+            "Quand bien même il me supplierait à genoux, je refuserais.",
+            "Quand bien même il me supplierait à genoux, je lui dirais non."
+          ],
+          "note": "**Quand bien même** + conditional, and the conditional again in the main clause."
+        },
+        {
+          "id": "t06",
+          "en": "However many times I tell him, he always forgets.",
+          "hint": "with « avoir beau »",
+          "fr": "J'ai beau le lui répéter, il oublie toujours.",
+          "also": [
+            "J'ai beau lui répéter, il oublie toujours.",
+            "J'ai beau le lui dire, il oublie toujours.",
+            "J'ai beau le lui rappeler, il oublie toujours.",
+            "J'ai beau le lui répéter, il oublie à chaque fois.",
+            "J'ai beau le lui dire et le lui répéter, il oublie toujours."
+          ],
+          "note": "**Avoir beau** + infinitive; object pronouns go before the infinitive: *le lui répéter*."
+        },
+        {
+          "id": "t07",
+          "en": "The government can say what it likes, people are worried.",
+          "hint": "with « avoir beau »",
+          "fr": "Le gouvernement a beau dire, les gens sont inquiets.",
+          "also": [
+            "Le gouvernement a beau dire, la population est inquiète.",
+            "Le gouvernement a beau dire, les gens s'inquiètent.",
+            "Le gouvernement a beau dire ce qu'il veut, les gens sont inquiets."
+          ],
+          "note": "**Avoir beau dire** is a set phrase: \"can say what one likes\"."
+        },
+        {
+          "id": "t08",
+          "en": "He may well be the boss, but he has no right to talk to you like that.",
+          "hint": "tu; with « avoir beau »",
+          "fr": "Il a beau être le patron, il n'a pas le droit de te parler comme ça.",
+          "also": [
+            "Il a beau être le chef, il n'a pas le droit de te parler comme ça.",
+            "Il a beau être le patron, il n'a pas le droit de te parler ainsi.",
+            "Il a beau être le patron, il n'a pas le droit de te parler sur ce ton.",
+            "Il a beau être le patron, il n'a aucun droit de te parler comme ça."
+          ],
+          "note": "**Avoir beau être** = \"may well be\". French drops the *but*: no *mais* after *avoir beau*."
+        },
+        {
+          "id": "t09",
+          "en": "Even if the court ruled in his favour, the damage would already be done.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même le tribunal lui donnerait raison, le mal serait déjà fait.",
+          "also": [
+            "Quand bien même la justice lui donnerait raison, le mal serait déjà fait.",
+            "Quand bien même le tribunal trancherait en sa faveur, le mal serait déjà fait.",
+            "Quand bien même le tribunal statuerait en sa faveur, le mal serait déjà fait."
+          ],
+          "note": "Formal and emphatic: **quand bien même** + conditional in both clauses."
+        },
+        {
+          "id": "t10",
+          "en": "However hard he worked, his boss was never satisfied.",
+          "hint": "with « avoir beau »",
+          "fr": "Il avait beau travailler dur, son patron n'était jamais satisfait.",
+          "also": [
+            "Il avait beau travailler dur, son chef n'était jamais satisfait.",
+            "Il avait beau travailler dur, son patron n'était jamais content.",
+            "Il avait beau beaucoup travailler, son patron n'était jamais satisfait.",
+            "Il avait beau travailler d'arrache-pied, son patron n'était jamais satisfait.",
+            "Il avait beau travailler dur, son chef n'était jamais content."
+          ],
+          "note": "A repeated past situation: imperfect on *avoir*, **il avait beau**."
+        },
+        {
+          "id": "t11",
+          "en": "Although the engineers had checked everything, the system crashed on the very first day.",
+          "hint": "with « avoir beau »",
+          "fr": "Les ingénieurs avaient beau avoir tout vérifié, le système a planté dès le premier jour.",
+          "also": [
+            "Les ingénieurs ont beau avoir tout vérifié, le système a planté dès le premier jour.",
+            "Les ingénieurs avaient beau avoir tout vérifié, le système est tombé en panne dès le premier jour.",
+            "Les ingénieurs avaient beau avoir tout contrôlé, le système a planté dès le premier jour.",
+            "Les ingénieurs avaient beau avoir tout vérifié, le système a planté le premier jour.",
+            "Les ingénieurs ont eu beau tout vérifier, le système a planté dès le premier jour."
+          ],
+          "note": "For an earlier action: **avoir beau avoir** + past participle (*avaient beau avoir vérifié*)."
+        },
+        {
+          "id": "t12",
+          "en": "Even if it were true, it wouldn't change anything.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même ce serait vrai, cela ne changerait rien.",
+          "also": [
+            "Quand bien même ce serait vrai, ça ne changerait rien.",
+            "Quand bien même ce serait vrai, cela n'y changerait rien.",
+            "Quand bien même ce serait vrai, ça n'y changerait rien.",
+            "Quand bien même cela serait vrai, cela ne changerait rien."
+          ],
+          "note": "**Quand bien même** + conditional (*serait*), where everyday French says *même si c'était vrai*."
+        },
+        {
+          "id": "t13",
+          "en": "However carefully you check, there are always mistakes.",
+          "hint": "with « avoir beau »",
+          "fr": "On a beau vérifier, il y a toujours des erreurs.",
+          "also": [
+            "On a beau tout vérifier, il y a toujours des erreurs.",
+            "On a beau vérifier soigneusement, il y a toujours des erreurs.",
+            "On a beau vérifier, il reste toujours des erreurs.",
+            "On a beau tout vérifier, il reste toujours des erreurs.",
+            "On a beau vérifier attentivement, il y a toujours des erreurs.",
+            "Tu as beau vérifier, il y a toujours des erreurs.",
+            "Vous avez beau vérifier, il y a toujours des erreurs."
+          ],
+          "note": "General \"you\" is *on*: **on a beau** + infinitive."
+        },
+        {
+          "id": "t14",
+          "en": "However often I clean the windows, they're always dirty.",
+          "hint": "with « avoir beau »",
+          "fr": "J'ai beau nettoyer les vitres, elles sont toujours sales.",
+          "also": [
+            "J'ai beau laver les vitres, elles sont toujours sales.",
+            "J'ai beau faire les vitres, elles sont toujours sales.",
+            "J'ai beau nettoyer les fenêtres, elles sont toujours sales.",
+            "J'ai beau laver les fenêtres, elles sont toujours sales.",
+            "J'ai beau laver les carreaux, ils sont toujours sales."
+          ],
+          "note": "**J'ai beau** + infinitive, then the disappointing result."
+        },
+        {
+          "id": "t15",
+          "en": "She may be only eight, but she already reads like an adult.",
+          "hint": "with « avoir beau »",
+          "fr": "Elle a beau n'avoir que huit ans, elle lit déjà comme une adulte.",
+          "also": [
+            "Elle a beau n'avoir que huit ans, elle lit déjà comme un adulte.",
+            "Elle a beau avoir seulement huit ans, elle lit déjà comme une adulte.",
+            "Elle a beau avoir seulement huit ans, elle lit déjà comme un adulte."
+          ],
+          "note": "**Avoir beau n'avoir que** = \"may be only\": both *avoir* verbs, the first conjugated."
+        },
+        {
+          "id": "t16",
+          "en": "Even if all the experts agreed, I would remain sceptical.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même tous les experts seraient d'accord, je resterais sceptique.",
+          "also": [
+            "Quand bien même tous les experts seraient unanimes, je resterais sceptique.",
+            "Quand bien même tous les spécialistes seraient d'accord, je resterais sceptique.",
+            "Quand bien même tous les experts seraient d'accord, je demeurerais sceptique."
+          ],
+          "note": "**Quand bien même** + conditional: *seraient*, then *je resterais*."
+        },
+        {
+          "id": "t17",
+          "en": "However early I go to bed, I'm tired in the morning.",
+          "hint": "with « avoir beau »",
+          "fr": "J'ai beau me coucher tôt, je suis fatigué le matin.",
+          "also": [
+            "J'ai beau me coucher tôt, je suis fatiguée le matin.",
+            "J'ai beau me coucher tôt, je suis toujours fatigué le matin.",
+            "J'ai beau me coucher tôt, je suis toujours fatiguée le matin.",
+            "J'ai beau aller me coucher tôt, je suis fatigué le matin.",
+            "J'ai beau aller me coucher tôt, je suis fatiguée le matin."
+          ],
+          "note": "**J'ai beau me coucher**: the reflexive pronoun stays with the infinitive."
+        },
+        {
+          "id": "t18",
+          "en": "We knocked and knocked, but nobody opened the door.",
+          "hint": "with « avoir beau »",
+          "fr": "Nous avons eu beau frapper, personne n'a ouvert.",
+          "also": [
+            "Nous avions beau frapper, personne n'ouvrait.",
+            "On a eu beau frapper, personne n'a ouvert.",
+            "On avait beau frapper, personne n'ouvrait.",
+            "Nous avons eu beau frapper, personne n'a ouvert la porte.",
+            "Nous avions beau frapper à la porte, personne n'ouvrait.",
+            "Nous avons eu beau frapper à la porte, personne n'a ouvert."
+          ],
+          "note": "One episode in the past: **nous avons eu beau** (or *nous avions beau*), and no *mais*."
+        },
+        {
+          "id": "t19",
+          "en": "Even if the company went bankrupt, the employees would still be paid.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même l'entreprise ferait faillite, les salariés seraient payés.",
+          "also": [
+            "Quand bien même l'entreprise ferait faillite, les salariés seraient quand même payés.",
+            "Quand bien même la société ferait faillite, les salariés seraient payés.",
+            "Quand bien même l'entreprise ferait faillite, les employés seraient payés.",
+            "Quand bien même l'entreprise ferait faillite, les salariés toucheraient leur salaire."
+          ],
+          "note": "**Quand bien même** + conditional (*ferait*), never the imperfect as after *même si*."
+        },
+        {
+          "id": "t20",
+          "en": "You can tell me it's normal, I still find it strange.",
+          "hint": "tu; with « avoir beau »",
+          "fr": "Tu as beau me dire que c'est normal, je trouve ça bizarre.",
+          "also": [
+            "Tu as beau me dire que c'est normal, je trouve ça étrange.",
+            "Tu as beau me dire que c'est normal, je trouve cela étrange.",
+            "Tu as beau me dire que c'est normal, je trouve quand même ça bizarre.",
+            "Tu as beau me dire que c'est normal, je trouve ça quand même bizarre.",
+            "Tu as beau me dire que c'est normal, ça me paraît bizarre.",
+            "Tu as beau me dire que c'est normal, je trouve toujours ça bizarre."
+          ],
+          "note": "**Tu as beau me dire que…**: \"you can tell me…\", with the contrast built in."
+        },
+        {
+          "id": "t21",
+          "en": "However hard the doctors tried, they couldn't save him.",
+          "hint": "with « avoir beau »",
+          "fr": "Les médecins ont eu beau tout tenter, ils n'ont pas pu le sauver.",
+          "also": [
+            "Les médecins ont eu beau tout essayer, ils n'ont pas pu le sauver.",
+            "Les médecins ont eu beau essayer, ils n'ont pas pu le sauver.",
+            "Les médecins ont eu beau faire tout leur possible, ils n'ont pas pu le sauver.",
+            "Les médecins ont eu beau tout tenter, ils n'ont pas réussi à le sauver.",
+            "Les médecins avaient beau tout tenter, ils ne pouvaient pas le sauver."
+          ],
+          "note": "A single past event: passé composé on *avoir*, **ont eu beau**."
+        },
+        {
+          "id": "t22",
+          "en": "Even if it took me all night, I would finish this report.",
+          "hint": "with « quand bien même »",
+          "fr": "Quand bien même cela me prendrait toute la nuit, je finirais ce rapport.",
+          "also": [
+            "Quand bien même ça me prendrait toute la nuit, je finirais ce rapport.",
+            "Quand bien même cela me prendrait toute la nuit, je terminerais ce rapport.",
+            "Quand bien même ça me prendrait toute la nuit, je terminerais ce rapport.",
+            "Quand bien même il me faudrait toute la nuit, je finirais ce rapport.",
+            "Quand bien même il me faudrait toute la nuit, je terminerais ce rapport."
+          ],
+          "note": "**Quand bien même** + conditional in both clauses."
+        },
+        {
+          "id": "t23",
+          "en": "Even if he paid me back tomorrow, I wouldn't lend him money again.",
+          "fr": "Même s'il me remboursait demain, je ne lui prêterais plus d'argent.",
+          "also": [
+            "Quand bien même il me rembourserait demain, je ne lui prêterais plus d'argent.",
+            "Même s'il me remboursait demain, je ne lui prêterais plus jamais d'argent.",
+            "Quand bien même il me rembourserait demain, je ne lui prêterais plus jamais d'argent."
+          ],
+          "note": "Everyday French: **même si** + imperfect; formal and emphatic: *quand bien même* + conditional."
+        },
+        {
+          "id": "t24",
+          "en": "Pierre may be clever, but he makes silly mistakes.",
+          "hint": "with « avoir beau »",
+          "fr": "Pierre a beau être intelligent, il fait des erreurs bêtes.",
+          "also": [
+            "Pierre a beau être intelligent, il fait quand même des erreurs bêtes.",
+            "Pierre a beau être intelligent, il fait des fautes bêtes.",
+            "Pierre a beau être intelligent, il fait des erreurs stupides.",
+            "Pierre a beau être intelligent, il commet des erreurs bêtes.",
+            "Pierre a beau être malin, il fait des erreurs bêtes."
+          ],
+          "note": "**Avoir beau être** = may be; no *mais* in the second clause."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il a beau courir vite, mais il arrive toujours dernier.",
+          "right": "Il a beau courir vite, il arrive toujours dernier.",
+          "why": "**Avoir beau** already contains the contrast: no *mais* in careful French."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'ai beau de chercher mes clés, je ne les trouve pas.",
+          "right": "J'ai beau chercher mes clés, je ne les trouve pas.",
+          "why": "**Avoir beau** is followed directly by the infinitive, with no *de*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Quand bien même tu as raison, je ne changerais pas d'avis.",
+          "right": "Quand bien même tu aurais raison, je ne changerais pas d'avis.",
+          "why": "**Quand bien même** takes the conditional: *aurais*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Tu as beau à protester, la décision est prise.",
+          "right": "Tu as beau protester, la décision est prise.",
+          "why": "**Avoir beau** + bare infinitive: no *à*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Quand bien même il s'excusera, je ne lui pardonnerais pas.",
+          "right": "Quand bien même il s'excuserait, je ne lui pardonnerais pas.",
+          "why": "**Quand bien même** takes the conditional, not the future: *s'excuserait*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Hier, j'ai beau chercher partout, je n'ai pas trouvé mon portefeuille.",
+          "right": "Hier, j'ai eu beau chercher partout, je n'ai pas trouvé mon portefeuille.",
+          "also": [
+            "Hier, j'avais beau chercher partout, je n'ai pas trouvé mon portefeuille."
+          ],
+          "why": "The tense goes on *avoir*: for one past episode, **j'ai eu beau**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Même si tu aurais raison, tu devrais rester poli.",
+          "right": "Même si tu avais raison, tu devrais rester poli.",
+          "why": "Everyday **même si** + imperfect; only *quand bien même* takes the conditional."
+        },
+        {
+          "id": "f08",
+          "wrong": "Quand bien même ils avaient raison, personne ne les écouterait.",
+          "right": "Quand bien même ils auraient raison, personne ne les écouterait.",
+          "why": "**Quand bien même** takes the conditional, not the imperfect used after *même si*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il est beau être ministre, il doit respecter la loi.",
+          "right": "Il a beau être ministre, il doit respecter la loi.",
+          "why": "The expression is **avoir beau**, with *avoir*, even before *être*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Quand bien même elle soit innocente, personne ne la croirait.",
+          "right": "Quand bien même elle serait innocente, personne ne la croirait.",
+          "why": "**Quand bien même** takes the conditional (*serait*), not the subjunctive."
+        },
+        {
+          "id": "f11",
+          "wrong": "J'ai beau dormir dix heures cette nuit, je me sens encore épuisé.",
+          "right": "J'ai beau avoir dormi dix heures cette nuit, je me sens encore épuisé.",
+          "also": [
+            "J'ai eu beau dormir dix heures cette nuit, je me sens encore épuisé."
+          ],
+          "why": "For an earlier action, **avoir beau avoir** + past participle: *avoir dormi*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « avoir beau ».",
+          "from": "Même s'il mange beaucoup, il reste mince.",
+          "fr": "Il a beau manger beaucoup, il reste mince.",
+          "note": "**Avoir beau** + infinitive replaces *même si* + verb."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « avoir beau », keeping the passé composé.",
+          "from": "Nous avons cherché partout, mais nous n'avons pas trouvé la clé.",
+          "fr": "Nous avons eu beau chercher partout, nous n'avons pas trouvé la clé.",
+          "note": "The tense goes on *avoir* (**avons eu beau**), and *mais* disappears."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « quand bien même ».",
+          "from": "Même s'il était le meilleur candidat, on ne l'embaucherait pas.",
+          "fr": "Quand bien même il serait le meilleur candidat, on ne l'embaucherait pas.",
+          "note": "**Quand bien même** takes the conditional: *était* becomes *serait*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « avoir beau ».",
+          "from": "Elle répète la consigne, mais les élèves ne l'écoutent pas.",
+          "fr": "Elle a beau répéter la consigne, les élèves ne l'écoutent pas.",
+          "note": "**Avoir beau** + infinitive, and no *mais*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in everyday French with « même si ».",
+          "from": "Quand bien même nous partirions à l'aube, nous n'arriverions pas avant midi.",
+          "fr": "Même si nous partions à l'aube, nous n'arriverions pas avant midi.",
+          "note": "**Même si** + imperfect replaces *quand bien même* + conditional."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « avoir beau » and a past infinitive.",
+          "from": "Il s'est entraîné tout l'hiver, mais il a perdu au premier tour.",
+          "fr": "Il a beau s'être entraîné tout l'hiver, il a perdu au premier tour.",
+          "also": [
+            "Il avait beau s'être entraîné tout l'hiver, il a perdu au premier tour."
+          ],
+          "note": "Earlier action: **avoir beau** + past infinitive of a pronominal verb, *s'être entraîné*."
+        }
+      ]
+    },
+    {
+      "lesson": "despite-and-however",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Despite the cold, the children played outside all afternoon.",
+          "fr": "Malgré le froid, les enfants ont joué dehors tout l'après-midi.",
+          "also": [
+            "Malgré le froid, les enfants ont joué dehors toute l'après-midi.",
+            "En dépit du froid, les enfants ont joué dehors tout l'après-midi.",
+            "En dépit du froid, les enfants ont joué dehors toute l'après-midi."
+          ],
+          "note": "**Malgré** + noun: *malgré le froid*."
+        },
+        {
+          "id": "t02",
+          "en": "In spite of his injury, he finished the match.",
+          "fr": "Malgré sa blessure, il a terminé le match.",
+          "also": [
+            "En dépit de sa blessure, il a terminé le match.",
+            "Malgré sa blessure, il a fini le match.",
+            "En dépit de sa blessure, il a fini le match.",
+            "Malgré sa blessure, il est allé au bout du match."
+          ],
+          "note": "**Malgré** or the more formal **en dépit de**, both before a noun."
+        },
+        {
+          "id": "t03",
+          "en": "She's very rich, and yet she lives in a tiny flat.",
+          "fr": "Elle est très riche, et pourtant elle vit dans un tout petit appartement.",
+          "also": [
+            "Elle est très riche, pourtant elle vit dans un tout petit appartement.",
+            "Elle est très riche, et pourtant elle habite dans un tout petit appartement.",
+            "Elle est très riche, et pourtant elle habite un tout petit appartement.",
+            "Elle est très riche, et pourtant elle vit dans un minuscule appartement.",
+            "Elle est très riche ; pourtant, elle vit dans un tout petit appartement.",
+            "Elle est très riche, elle vit pourtant dans un tout petit appartement."
+          ],
+          "note": "**Pourtant** (and yet) points out something surprising."
+        },
+        {
+          "id": "t04",
+          "en": "And yet I had warned him.",
+          "fr": "Je l'avais pourtant prévenu.",
+          "also": [
+            "Pourtant, je l'avais prévenu.",
+            "Et pourtant, je l'avais prévenu.",
+            "Je l'avais prévenu, pourtant."
+          ],
+          "note": "**Pourtant** often slips in after the auxiliary: *je l'avais pourtant prévenu*."
+        },
+        {
+          "id": "t05",
+          "en": "The plan is ambitious; it is, however, realistic.",
+          "fr": "Le projet est ambitieux ; il est cependant réaliste.",
+          "also": [
+            "Le projet est ambitieux ; il est toutefois réaliste.",
+            "Le projet est ambitieux ; il est néanmoins réaliste.",
+            "Le projet est ambitieux ; cependant, il est réaliste.",
+            "Le projet est ambitieux ; toutefois, il est réaliste.",
+            "Le plan est ambitieux ; il est cependant réaliste.",
+            "Le plan est ambitieux ; il est toutefois réaliste."
+          ],
+          "note": "Formal **cependant** / *toutefois* / *néanmoins*, here after the verb."
+        },
+        {
+          "id": "t06",
+          "en": "The hotel was a bit noisy. That said, the staff were very friendly.",
+          "fr": "L'hôtel était un peu bruyant. Cela dit, le personnel était très aimable.",
+          "also": [
+            "L'hôtel était un peu bruyant. Cela dit, le personnel était très sympathique.",
+            "L'hôtel était un peu bruyant. Cela dit, le personnel était très accueillant.",
+            "L'hôtel était un peu bruyant. Ceci dit, le personnel était très aimable.",
+            "L'hôtel était un peu bruyant. Ceci dit, le personnel était très sympathique.",
+            "L'hôtel était un peu bruyant. Cela étant dit, le personnel était très aimable.",
+            "L'hôtel était un peu bruyant. Cela dit, le personnel était très sympa."
+          ],
+          "note": "**Cela dit** opens the second sentence; note *le personnel était* (singular in French)."
+        },
+        {
+          "id": "t07",
+          "en": "Despite everything, we had a wonderful holiday.",
+          "fr": "Malgré tout, nous avons passé de merveilleuses vacances.",
+          "also": [
+            "Malgré tout, on a passé de merveilleuses vacances.",
+            "Malgré tout, nous avons passé des vacances merveilleuses.",
+            "Malgré tout, nous avons passé d'excellentes vacances.",
+            "Malgré tout, nous avons passé de très bonnes vacances.",
+            "Malgré tout, on a passé de super vacances."
+          ],
+          "note": "**Malgré tout**: \"despite everything\", a set phrase."
+        },
+        {
+          "id": "t08",
+          "en": "Despite the rise in prices, sales are going up.",
+          "fr": "Malgré la hausse des prix, les ventes augmentent.",
+          "also": [
+            "Malgré la hausse des prix, les ventes progressent.",
+            "Malgré l'augmentation des prix, les ventes augmentent.",
+            "Malgré l'augmentation des prix, les ventes progressent.",
+            "En dépit de la hausse des prix, les ventes augmentent.",
+            "En dépit de la hausse des prix, les ventes progressent."
+          ],
+          "note": "**Malgré** + noun (*la hausse des prix*), not a clause."
+        },
+        {
+          "id": "t09",
+          "en": "He had promised to come, and yet he didn't turn up.",
+          "fr": "Il avait promis de venir, et pourtant il ne s'est pas présenté.",
+          "also": [
+            "Il avait promis de venir, pourtant il ne s'est pas présenté.",
+            "Il avait promis de venir, et pourtant il n'est pas venu.",
+            "Il avait promis de venir, et pourtant il ne s'est pas montré.",
+            "Il avait promis de venir ; pourtant, il ne s'est pas présenté."
+          ],
+          "note": "**Pourtant** highlights the contradiction."
+        },
+        {
+          "id": "t10",
+          "en": "The results are good. However, we must remain cautious.",
+          "fr": "Les résultats sont bons. Toutefois, nous devons rester prudents.",
+          "also": [
+            "Les résultats sont bons. Cependant, nous devons rester prudents.",
+            "Les résultats sont bons. Néanmoins, nous devons rester prudents.",
+            "Les résultats sont bons. Nous devons toutefois rester prudents.",
+            "Les résultats sont bons. Nous devons cependant rester prudents.",
+            "Les résultats sont bons. Nous devons néanmoins rester prudents.",
+            "Les résultats sont bons. Il faut toutefois rester prudent."
+          ],
+          "note": "**Toutefois** adds a reservation; it can open the sentence or follow the verb."
+        },
+        {
+          "id": "t11",
+          "en": "In spite of the bad weather, the festival attracted thousands of visitors.",
+          "fr": "Malgré le mauvais temps, le festival a attiré des milliers de visiteurs.",
+          "also": [
+            "En dépit du mauvais temps, le festival a attiré des milliers de visiteurs.",
+            "Malgré le mauvais temps, le festival a attiré des milliers de spectateurs.",
+            "En dépit du mauvais temps, le festival a attiré des milliers de spectateurs.",
+            "Malgré la météo, le festival a attiré des milliers de visiteurs."
+          ],
+          "note": "**En dépit de** + *le* becomes *en dépit du*; *malgré* needs no *de*."
+        },
+        {
+          "id": "t12",
+          "en": "Yet the instructions were clear.",
+          "fr": "Les consignes étaient pourtant claires.",
+          "also": [
+            "Pourtant, les consignes étaient claires.",
+            "Et pourtant, les consignes étaient claires.",
+            "Les instructions étaient pourtant claires.",
+            "Pourtant, les instructions étaient claires."
+          ],
+          "note": "**Pourtant** sits naturally after the verb: *étaient pourtant claires*."
+        },
+        {
+          "id": "t13",
+          "en": "Despite her fear of flying, she took the plane to New York.",
+          "fr": "Malgré sa peur de l'avion, elle a pris l'avion pour New York.",
+          "also": [
+            "En dépit de sa peur de l'avion, elle a pris l'avion pour New York.",
+            "Malgré sa peur de voler, elle a pris l'avion pour New York.",
+            "Malgré sa peur de prendre l'avion, elle a pris l'avion pour New York.",
+            "Malgré sa peur de l'avion, elle est partie en avion à New York."
+          ],
+          "note": "**Malgré** + a noun group: *sa peur de l'avion*."
+        },
+        {
+          "id": "t14",
+          "en": "The proposal is tempting. Nevertheless, I'm going to turn it down.",
+          "fr": "La proposition est tentante. Néanmoins, je vais la refuser.",
+          "also": [
+            "La proposition est tentante. Je vais néanmoins la refuser.",
+            "La proposition est tentante. Toutefois, je vais la refuser.",
+            "La proposition est tentante. Cependant, je vais la refuser.",
+            "La proposition est tentante. Je vais cependant la refuser.",
+            "La proposition est tentante. Je vais toutefois la refuser.",
+            "La proposition est tentante. Néanmoins, je vais la décliner."
+          ],
+          "note": "**Néanmoins** opens the sentence or follows the conjugated verb: *je vais néanmoins la refuser*."
+        },
+        {
+          "id": "t15",
+          "en": "Despite what people say, the neighbourhood is fairly safe.",
+          "fr": "Malgré ce que disent les gens, le quartier est plutôt sûr.",
+          "also": [
+            "Malgré ce que les gens disent, le quartier est plutôt sûr.",
+            "En dépit de ce que disent les gens, le quartier est plutôt sûr.",
+            "Malgré ce qu'on dit, le quartier est plutôt sûr.",
+            "Malgré ce que disent les gens, le quartier est assez sûr.",
+            "Contrairement à ce que disent les gens, le quartier est plutôt sûr."
+          ],
+          "note": "**Malgré ce que** + clause is fine (*malgré* + the pronoun *ce*); it is *malgré que* that is criticised."
+        },
+        {
+          "id": "t16",
+          "en": "The train was late; we nevertheless made our connection.",
+          "fr": "Le train avait du retard ; nous avons néanmoins eu notre correspondance.",
+          "also": [
+            "Le train avait du retard ; nous avons néanmoins pu prendre notre correspondance.",
+            "Le train était en retard ; nous avons néanmoins eu notre correspondance.",
+            "Le train avait du retard ; néanmoins, nous avons eu notre correspondance.",
+            "Le train avait du retard ; nous avons cependant eu notre correspondance.",
+            "Le train avait du retard ; nous avons toutefois eu notre correspondance.",
+            "Le train avait du retard ; nous avons quand même eu notre correspondance."
+          ],
+          "note": "In a compound tense the adverb goes after the auxiliary: **nous avons néanmoins eu**."
+        },
+        {
+          "id": "t17",
+          "en": "He's not an expert. That said, his advice is often useful.",
+          "fr": "Ce n'est pas un expert. Cela dit, ses conseils sont souvent utiles.",
+          "also": [
+            "Il n'est pas expert. Cela dit, ses conseils sont souvent utiles.",
+            "Ce n'est pas un spécialiste. Cela dit, ses conseils sont souvent utiles.",
+            "Ce n'est pas un expert. Ceci dit, ses conseils sont souvent utiles.",
+            "Il n'est pas expert. Ceci dit, ses conseils sont souvent utiles.",
+            "Ce n'est pas un expert. Cela dit, il donne souvent de bons conseils."
+          ],
+          "note": "**Cela dit** suits speech and writing; \"advice\" is plural in French: *ses conseils sont*."
+        },
+        {
+          "id": "t18",
+          "en": "Despite all our efforts, the project failed.",
+          "fr": "Malgré tous nos efforts, le projet a échoué.",
+          "also": [
+            "En dépit de tous nos efforts, le projet a échoué.",
+            "Malgré tous nos efforts, le projet n'a pas abouti.",
+            "En dépit de tous nos efforts, le projet n'a pas abouti."
+          ],
+          "note": "**Malgré** + noun group: *tous nos efforts*."
+        },
+        {
+          "id": "t19",
+          "en": "The house is small; however, the garden is huge.",
+          "fr": "La maison est petite ; cependant, le jardin est immense.",
+          "also": [
+            "La maison est petite ; toutefois, le jardin est immense.",
+            "La maison est petite ; le jardin est cependant immense.",
+            "La maison est petite ; le jardin est toutefois immense.",
+            "La maison est petite ; en revanche, le jardin est immense.",
+            "La maison est petite ; le jardin, en revanche, est immense.",
+            "La maison est petite ; par contre, le jardin est immense."
+          ],
+          "note": "**Cependant** (formal \"however\"); *en revanche* (on the other hand) also fits this contrast."
+        },
+        {
+          "id": "t20",
+          "en": "Despite being tired, she went to the party.",
+          "fr": "Malgré sa fatigue, elle est allée à la fête.",
+          "also": [
+            "Malgré la fatigue, elle est allée à la fête.",
+            "En dépit de sa fatigue, elle est allée à la fête.",
+            "Bien qu'elle soit fatiguée, elle est allée à la fête.",
+            "Bien que fatiguée, elle est allée à la fête.",
+            "Même si elle était fatiguée, elle est allée à la fête.",
+            "Malgré sa fatigue, elle est allée à la soirée."
+          ],
+          "note": "\"Despite being\": **malgré** + a noun (*sa fatigue*) or *bien que*; never *malgré être*."
+        },
+        {
+          "id": "t21",
+          "en": "The report is well written. It does, however, contain several errors.",
+          "fr": "Le rapport est bien écrit. Il contient toutefois plusieurs erreurs.",
+          "also": [
+            "Le rapport est bien écrit. Il contient cependant plusieurs erreurs.",
+            "Le rapport est bien écrit. Il contient néanmoins plusieurs erreurs.",
+            "Le rapport est bien rédigé. Il contient toutefois plusieurs erreurs.",
+            "Le rapport est bien écrit. Toutefois, il contient plusieurs erreurs.",
+            "Le rapport est bien écrit. Cependant, il contient plusieurs erreurs.",
+            "Le rapport est bien rédigé. Il comporte toutefois plusieurs erreurs."
+          ],
+          "note": "**Toutefois** after the verb adds a reservation to the praise."
+        },
+        {
+          "id": "t22",
+          "en": "I don't like him much. He did lend me money when I needed it, though.",
+          "fr": "Je ne l'aime pas beaucoup. Il m'a pourtant prêté de l'argent quand j'en avais besoin.",
+          "also": [
+            "Je ne l'aime pas beaucoup. Pourtant, il m'a prêté de l'argent quand j'en avais besoin.",
+            "Je ne l'aime pas beaucoup. Il m'a quand même prêté de l'argent quand j'en avais besoin.",
+            "Je ne l'aime pas beaucoup. Il m'a pourtant prêté de l'argent quand j'en ai eu besoin.",
+            "Je ne l'apprécie pas beaucoup. Il m'a pourtant prêté de l'argent quand j'en avais besoin."
+          ],
+          "note": "English \"though\" at the end = **pourtant**, after the auxiliary: *il m'a pourtant prêté*."
+        },
+        {
+          "id": "t23",
+          "en": "The town is small, and yet it has three cinemas.",
+          "fr": "La ville est petite, et pourtant elle a trois cinémas.",
+          "also": [
+            "La ville est petite, pourtant elle a trois cinémas.",
+            "La ville est petite, et pourtant elle compte trois cinémas.",
+            "La ville est petite, et pourtant il y a trois cinémas.",
+            "La ville est petite ; elle a pourtant trois cinémas.",
+            "La ville est petite ; elle compte pourtant trois cinémas."
+          ],
+          "note": "**Et pourtant**: \"and yet\"."
+        },
+        {
+          "id": "t24",
+          "en": "Despite his age, he still runs marathons.",
+          "fr": "Malgré son âge, il court encore des marathons.",
+          "also": [
+            "En dépit de son âge, il court encore des marathons.",
+            "Malgré son âge, il court toujours des marathons.",
+            "Malgré son âge, il fait encore des marathons.",
+            "Malgré son âge, il continue à courir des marathons.",
+            "Malgré son âge, il continue de courir des marathons."
+          ],
+          "note": "**Malgré** + noun: *malgré son âge*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "En dépit de le bruit, le bébé a dormi toute la nuit.",
+          "right": "En dépit du bruit, le bébé a dormi toute la nuit.",
+          "also": [
+            "Malgré le bruit, le bébé a dormi toute la nuit."
+          ],
+          "why": "**En dépit de** + *le* contracts to *en dépit du*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Malgré il y avait du vent, le bateau est sorti.",
+          "right": "Malgré le vent, le bateau est sorti.",
+          "also": [
+            "Bien qu'il y ait du vent, le bateau est sorti.",
+            "Même s'il y avait du vent, le bateau est sorti."
+          ],
+          "why": "**Malgré** goes before a noun, not a clause."
+        },
+        {
+          "id": "f03",
+          "wrong": "En dépit les embouteillages, nous sommes arrivés à l'heure.",
+          "right": "En dépit des embouteillages, nous sommes arrivés à l'heure.",
+          "why": "**En dépit de**: *de* + *les* gives *des*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Malgré du brouillard, l'avion a pu atterrir.",
+          "right": "Malgré le brouillard, l'avion a pu atterrir.",
+          "why": "**Malgré** takes the noun directly, with its article (*le brouillard*); only *en dépit* needs *de*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Malgré être fatigué, il a continué à travailler.",
+          "right": "Malgré sa fatigue, il a continué à travailler.",
+          "also": [
+            "Malgré la fatigue, il a continué à travailler.",
+            "Bien que fatigué, il a continué à travailler.",
+            "Bien qu'il soit fatigué, il a continué à travailler."
+          ],
+          "why": "**Malgré** cannot take an infinitive: use a noun (*sa fatigue*) or *bien que*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Malgré avoir réservé, nous n'avons pas eu de table.",
+          "right": "Malgré notre réservation, nous n'avons pas eu de table.",
+          "also": [
+            "Bien que nous ayons réservé, nous n'avons pas eu de table.",
+            "Même si nous avions réservé, nous n'avons pas eu de table."
+          ],
+          "why": "**Malgré** cannot take an infinitive, not even a past one: use a noun (*notre réservation*) or *bien que* + subjunctive."
+        },
+        {
+          "id": "f07",
+          "wrong": "Cependant la pluie, le concert a continué.",
+          "right": "Malgré la pluie, le concert a continué.",
+          "also": [
+            "En dépit de la pluie, le concert a continué."
+          ],
+          "why": "**Cependant** is an adverb (however) and cannot take a noun; before a noun use *malgré*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Malgré nous sommes partis tôt, nous avons raté le train.",
+          "right": "Bien que nous soyons partis tôt, nous avons raté le train.",
+          "also": [
+            "Même si nous sommes partis tôt, nous avons raté le train.",
+            "Quoique nous soyons partis tôt, nous avons raté le train."
+          ],
+          "why": "Before a clause, not **malgré** but *bien que* + subjunctive (or *même si* + indicative)."
+        },
+        {
+          "id": "f09",
+          "wrong": "Malgré tu es mon ami, je ne peux pas t'aider.",
+          "right": "Bien que tu sois mon ami, je ne peux pas t'aider.",
+          "also": [
+            "Même si tu es mon ami, je ne peux pas t'aider.",
+            "Quoique tu sois mon ami, je ne peux pas t'aider."
+          ],
+          "why": "**Malgré** cannot introduce a clause: *bien que* + subjunctive or *même si* + indicative."
+        },
+        {
+          "id": "f10",
+          "wrong": "Toutefois les critiques, le film a eu du succès.",
+          "right": "Malgré les critiques, le film a eu du succès.",
+          "also": [
+            "En dépit des critiques, le film a eu du succès."
+          ],
+          "why": "**Toutefois** links two statements; it cannot be followed by a noun like *malgré*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace the « bien que » clause with « malgré » + noun.",
+          "from": "Bien qu'il soit âgé, il fait du vélo tous les jours.",
+          "fr": "Malgré son âge, il fait du vélo tous les jours.",
+          "note": "**Malgré son âge** replaces *bien qu'il soit âgé*."
+        },
+        {
+          "id": "r02",
+          "task": "Replace the « bien que » clause with « malgré » + noun.",
+          "from": "Bien qu'il y ait eu une panne, le spectacle a commencé à l'heure.",
+          "fr": "Malgré la panne, le spectacle a commencé à l'heure.",
+          "also": [
+            "Malgré une panne, le spectacle a commencé à l'heure."
+          ],
+          "note": "A noun (**la panne**) after *malgré*, no clause."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two sentences with « pourtant », placed after the verb.",
+          "from": "Il connaît bien la route. Il s'est perdu.",
+          "fr": "Il connaît bien la route ; il s'est pourtant perdu.",
+          "also": [
+            "Il connaît bien la route, il s'est pourtant perdu.",
+            "Il connaît bien la route. Il s'est pourtant perdu.",
+            "Il connaît bien la route et il s'est pourtant perdu."
+          ],
+          "note": "In a compound tense **pourtant** follows the auxiliary: *il s'est pourtant perdu*."
+        },
+        {
+          "id": "r04",
+          "task": "Make it more formal: replace « mais » with « néanmoins » placed after the verb.",
+          "from": "Le projet est coûteux, mais il est indispensable.",
+          "fr": "Le projet est coûteux ; il est néanmoins indispensable.",
+          "also": [
+            "Le projet est coûteux, il est néanmoins indispensable.",
+            "Le projet est coûteux. Il est néanmoins indispensable."
+          ],
+          "note": "**Néanmoins** after the verb, in a formal register."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « en dépit de ».",
+          "from": "Malgré les protestations, la loi a été adoptée.",
+          "fr": "En dépit des protestations, la loi a été adoptée.",
+          "note": "**En dépit de** + *les* gives *en dépit des*."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « mais » with « Cela dit » at the start of a new sentence.",
+          "from": "Le loyer est élevé, mais l'appartement est très lumineux.",
+          "fr": "Le loyer est élevé. Cela dit, l'appartement est très lumineux.",
+          "also": [
+            "Le loyer est élevé ; cela dit, l'appartement est très lumineux."
+          ],
+          "note": "**Cela dit** opens the second statement."
+        }
+      ]
+    },
+    {
+      "lesson": "whatever-whoever-wherever",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Whatever happens, I'll be there for you.",
+          "hint": "tu",
+          "fr": "Quoi qu'il arrive, je serai là pour toi.",
+          "also": [
+            "Quoi qu'il se passe, je serai là pour toi.",
+            "Quoi qu'il arrive, je serai toujours là pour toi."
+          ],
+          "note": "**Quoi qu'il arrive**: a set phrase with the subjunctive."
+        },
+        {
+          "id": "t02",
+          "en": "Whatever the reason, you should have told us.",
+          "hint": "tu; « la raison »",
+          "fr": "Quelle que soit la raison, tu aurais dû nous le dire.",
+          "also": [
+            "Quelle que soit la raison, tu aurais dû nous prévenir.",
+            "Quelle qu'en soit la raison, tu aurais dû nous le dire.",
+            "Quelle qu'en soit la raison, tu aurais dû nous prévenir."
+          ],
+          "note": "**Quel que soit** + noun: *quel* agrees with *la raison*, so **quelle**."
+        },
+        {
+          "id": "t03",
+          "en": "Whatever you do, don't tell her I'm here.",
+          "hint": "tu",
+          "fr": "Quoi que tu fasses, ne lui dis pas que je suis là.",
+          "also": [
+            "Quoi que tu fasses, ne lui dis pas que je suis ici.",
+            "Quoi que tu fasses, ne lui dis surtout pas que je suis là."
+          ],
+          "note": "**Quoi que** (two words) + subjunctive: *quoi que tu fasses*."
+        },
+        {
+          "id": "t04",
+          "en": "Wherever we go, we always meet French people.",
+          "fr": "Où que nous allions, nous rencontrons toujours des Français.",
+          "also": [
+            "Où qu'on aille, on rencontre toujours des Français.",
+            "Où que nous allions, nous croisons toujours des Français.",
+            "Où qu'on aille, on croise toujours des Français.",
+            "Où que nous allions, nous tombons toujours sur des Français.",
+            "Où qu'on aille, on tombe toujours sur des Français."
+          ],
+          "note": "**Où que** + subjunctive: *nous allions*."
+        },
+        {
+          "id": "t05",
+          "en": "Whoever you are, you have the right to a lawyer.",
+          "hint": "vous",
+          "fr": "Qui que vous soyez, vous avez droit à un avocat.",
+          "also": [
+            "Qui que vous soyez, vous avez le droit d'avoir un avocat."
+          ],
+          "note": "**Qui que** + subjunctive: *qui que vous soyez*."
+        },
+        {
+          "id": "t06",
+          "en": "Whatever their age, all participants must wear a helmet.",
+          "hint": "« l'âge », masculine",
+          "fr": "Quel que soit leur âge, tous les participants doivent porter un casque.",
+          "also": [
+            "Quel que soit leur âge, tous les participants sont tenus de porter un casque.",
+            "Quel que soit leur âge, tous les participants doivent mettre un casque."
+          ],
+          "note": "**Quel que soit** + noun, here masculine singular: *quel que soit leur âge*."
+        },
+        {
+          "id": "t07",
+          "en": "Whatever you think, I did my best.",
+          "hint": "tu",
+          "fr": "Quoi que tu en penses, j'ai fait de mon mieux.",
+          "also": [
+            "Quoi que tu penses, j'ai fait de mon mieux.",
+            "Quoi que tu puisses penser, j'ai fait de mon mieux.",
+            "Quoi que tu puisses en penser, j'ai fait de mon mieux."
+          ],
+          "note": "**Quoi que** + subjunctive: *penses* (same form as the present); French likes adding *en*."
+        },
+        {
+          "id": "t08",
+          "en": "Be that as it may, the decision has been made.",
+          "fr": "Quoi qu'il en soit, la décision est prise.",
+          "also": [
+            "Quoi qu'il en soit, la décision a été prise."
+          ],
+          "note": "**Quoi qu'il en soit**: \"be that as it may\", \"anyway\"."
+        },
+        {
+          "id": "t09",
+          "en": "Whatever the difficulties, we will finish on time.",
+          "hint": "« les difficultés », feminine",
+          "fr": "Quelles que soient les difficultés, nous finirons à temps.",
+          "also": [
+            "Quelles que soient les difficultés, nous terminerons à temps.",
+            "Quelles que soient les difficultés, nous finirons dans les délais.",
+            "Quelles que soient les difficultés, nous terminerons dans les délais.",
+            "Quelles que soient les difficultés, on finira à temps.",
+            "Quelles que soient les difficultés, nous respecterons les délais."
+          ],
+          "note": "Both words agree with the noun: **quelles que soient** les difficultés."
+        },
+        {
+          "id": "t10",
+          "en": "Wherever you look, there are new buildings.",
+          "fr": "Où que l'on regarde, il y a de nouveaux immeubles.",
+          "also": [
+            "Où qu'on regarde, il y a de nouveaux immeubles.",
+            "Où que l'on regarde, on voit de nouveaux immeubles.",
+            "Où qu'on regarde, on voit de nouveaux immeubles.",
+            "Où que l'on regarde, il y a des immeubles neufs.",
+            "Où qu'on regarde, il y a des immeubles neufs.",
+            "Où que tu regardes, il y a de nouveaux immeubles.",
+            "Où que vous regardiez, il y a de nouveaux immeubles."
+          ],
+          "note": "General \"you\" is *on*: **où que l'on regarde** (subjunctive, same form as the present)."
+        },
+        {
+          "id": "t11",
+          "en": "Whatever he says, don't believe him.",
+          "hint": "tu",
+          "fr": "Quoi qu'il dise, ne le crois pas.",
+          "also": [
+            "Quoi qu'il te dise, ne le crois pas.",
+            "Quoi qu'il raconte, ne le crois pas."
+          ],
+          "note": "**Quoi qu'il dise** (two words, subjunctive), not *quoiqu'il* (although)."
+        },
+        {
+          "id": "t12",
+          "en": "Whatever your decision, we will respect it.",
+          "hint": "vous; « la décision »",
+          "fr": "Quelle que soit votre décision, nous la respecterons.",
+          "also": [
+            "Quelle que soit votre décision, on la respectera."
+          ],
+          "note": "**Quelle que soit** agrees with *décision*."
+        },
+        {
+          "id": "t13",
+          "en": "Whoever wins, the match will be a great show.",
+          "hint": "« le vainqueur »",
+          "fr": "Quel que soit le vainqueur, le match sera un beau spectacle.",
+          "also": [
+            "Quel que soit le vainqueur, ce match sera un beau spectacle.",
+            "Quel que soit le vainqueur, le match sera un grand spectacle.",
+            "Quel que soit le vainqueur, le match sera un superbe spectacle."
+          ],
+          "note": "\"Whoever wins\" is naturally **quel que soit le vainqueur**; *qui que* goes with *être*: *qui que tu sois*."
+        },
+        {
+          "id": "t14",
+          "en": "I won't open the door to anyone, whoever it is.",
+          "fr": "Je n'ouvrirai la porte à personne, qui que ce soit.",
+          "also": [
+            "Je n'ouvrirai à personne, qui que ce soit."
+          ],
+          "note": "**Qui que ce soit** = whoever it is, anyone at all."
+        },
+        {
+          "id": "t15",
+          "en": "Whatever the outcome of the vote, the debate was useful.",
+          "hint": "« l'issue », feminine",
+          "fr": "Quelle que soit l'issue du vote, le débat a été utile.",
+          "also": [
+            "Quelle que soit l'issue du scrutin, le débat a été utile.",
+            "Quelle que soit l'issue du vote, le débat aura été utile.",
+            "Quelle que soit l'issue du scrutin, le débat aura été utile."
+          ],
+          "note": "**Quelle que soit l'issue**: *quel* agrees with the feminine noun *issue*."
+        },
+        {
+          "id": "t16",
+          "en": "Wherever he goes, his dog follows him.",
+          "fr": "Où qu'il aille, son chien le suit.",
+          "also": [
+            "Où qu'il aille, son chien le suit partout."
+          ],
+          "note": "**Où que** + subjunctive: *où qu'il aille*."
+        },
+        {
+          "id": "t17",
+          "en": "Whatever you may have heard, the company is not for sale.",
+          "hint": "vous",
+          "fr": "Quoi que vous ayez entendu, l'entreprise n'est pas à vendre.",
+          "also": [
+            "Quoi que vous ayez pu entendre, l'entreprise n'est pas à vendre.",
+            "Quoi que vous ayez entendu dire, l'entreprise n'est pas à vendre.",
+            "Quoi que vous ayez pu entendre dire, l'entreprise n'est pas à vendre.",
+            "Quoi que vous ayez entendu, la société n'est pas à vendre.",
+            "Quoi que vous ayez pu entendre, la société n'est pas à vendre."
+          ],
+          "note": "**Quoi que** + past subjunctive for something already said: *vous ayez entendu*."
+        },
+        {
+          "id": "t18",
+          "en": "Although the salary is modest, the job is interesting.",
+          "fr": "Quoique le salaire soit modeste, le poste est intéressant.",
+          "also": [
+            "Bien que le salaire soit modeste, le poste est intéressant.",
+            "Même si le salaire est modeste, le poste est intéressant.",
+            "Quoique le salaire soit modeste, le travail est intéressant.",
+            "Bien que le salaire soit modeste, le travail est intéressant.",
+            "Même si le salaire est modeste, le travail est intéressant."
+          ],
+          "note": "**Quoique** in one word means \"although\"; *quoi que* in two means \"whatever\"."
+        },
+        {
+          "id": "t19",
+          "en": "Whatever the consequences, I'll tell the truth.",
+          "hint": "« les conséquences », feminine",
+          "fr": "Quelles que soient les conséquences, je dirai la vérité.",
+          "also": [
+            "Quelles que soient les conséquences, je vais dire la vérité."
+          ],
+          "note": "Plural feminine noun: **quelles que soient** les conséquences."
+        },
+        {
+          "id": "t20",
+          "en": "Whatever problem you have, you can come and see me.",
+          "hint": "tu; « le problème »",
+          "fr": "Quel que soit ton problème, tu peux venir me voir.",
+          "also": [
+            "Quel que soit le problème, tu peux venir me voir.",
+            "Quel que soit ton problème, tu peux venir m'en parler.",
+            "Quel que soit le problème, tu peux venir m'en parler.",
+            "Quelque problème que tu aies, tu peux venir me voir."
+          ],
+          "note": "**Quel que soit ton problème** (formal: *quelque problème que tu aies*)."
+        },
+        {
+          "id": "t21",
+          "en": "Whatever he does, he does it well.",
+          "fr": "Quoi qu'il fasse, il le fait bien.",
+          "note": "**Quoi qu'il fasse**: whatever + another verb than *être* takes *quoi que*."
+        },
+        {
+          "id": "t22",
+          "en": "Wherever you are in the city, you can see the cathedral.",
+          "fr": "Où que l'on soit dans la ville, on voit la cathédrale.",
+          "also": [
+            "Où qu'on soit dans la ville, on voit la cathédrale.",
+            "Où que l'on soit dans la ville, on peut voir la cathédrale.",
+            "Où qu'on soit dans la ville, on peut voir la cathédrale.",
+            "Où que vous soyez dans la ville, vous voyez la cathédrale.",
+            "Où que vous soyez dans la ville, vous pouvez voir la cathédrale.",
+            "Où qu'on soit en ville, on voit la cathédrale.",
+            "Où que tu sois dans la ville, tu vois la cathédrale.",
+            "Où que tu sois dans la ville, tu peux voir la cathédrale."
+          ],
+          "note": "**Où que** + subjunctive: *où que l'on soit*."
+        },
+        {
+          "id": "t23",
+          "en": "Whatever their political views, the residents agree on one point.",
+          "hint": "« les opinions », feminine",
+          "fr": "Quelles que soient leurs opinions politiques, les habitants sont d'accord sur un point.",
+          "also": [
+            "Quelles que soient leurs opinions politiques, les habitants s'accordent sur un point.",
+            "Quelles que soient leurs opinions politiques, les riverains sont d'accord sur un point.",
+            "Quelles que soient leurs opinions politiques, les habitants tombent d'accord sur un point."
+          ],
+          "note": "**Quelles que soient** agrees with *opinions* (feminine plural)."
+        },
+        {
+          "id": "t24",
+          "en": "Whatever you choose, you'll have to live with it.",
+          "hint": "tu",
+          "fr": "Quoi que tu choisisses, tu devras l'assumer.",
+          "also": [
+            "Quoi que tu choisisses, il faudra que tu l'assumes.",
+            "Quoi que tu choisisses, tu devras vivre avec.",
+            "Quoi que tu choisisses, il faudra l'assumer.",
+            "Quel que soit ton choix, tu devras l'assumer."
+          ],
+          "note": "**Quoi que** + subjunctive: *tu choisisses*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Quoique tu fasses, tes parents t'aimeront.",
+          "right": "Quoi que tu fasses, tes parents t'aimeront.",
+          "why": "\"Whatever\" is **quoi que** in two words; *quoique* means \"although\"."
+        },
+        {
+          "id": "f02",
+          "wrong": "Quoi que tu fais, fais-le bien.",
+          "right": "Quoi que tu fasses, fais-le bien.",
+          "why": "**Quoi que** takes the subjunctive: *fasses*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Où que tu vas, emporte ton passeport.",
+          "right": "Où que tu ailles, emporte ton passeport.",
+          "why": "**Où que** takes the subjunctive: *ailles*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Quel que soit les obstacles, elle ira jusqu'au bout.",
+          "right": "Quels que soient les obstacles, elle ira jusqu'au bout.",
+          "why": "**Quel** and **soit** both agree with the plural noun: *quels que soient les obstacles*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Qui que vous êtes, vous devez faire la queue.",
+          "right": "Qui que vous soyez, vous devez faire la queue.",
+          "why": "**Qui que** takes the subjunctive: *soyez*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Quoi qu'il arrivera, je ne regretterai rien.",
+          "right": "Quoi qu'il arrive, je ne regretterai rien.",
+          "why": "**Quoi qu'il arrive** is a set phrase with the subjunctive, never the future."
+        },
+        {
+          "id": "f07",
+          "wrong": "Quoique ce soit, ça peut attendre demain.",
+          "right": "Quoi que ce soit, ça peut attendre demain.",
+          "why": "\"Whatever it is\" is **quoi que ce soit**, in two words."
+        },
+        {
+          "id": "f08",
+          "wrong": "Quelque soit le résultat, nous serons fiers de vous.",
+          "right": "Quel que soit le résultat, nous serons fiers de vous.",
+          "why": "Before *soit* + noun, write **quel que** in two words; *quel* agrees with the noun (*le résultat*)."
+        },
+        {
+          "id": "f09",
+          "wrong": "Quoi qu'il en est, nous devons décider aujourd'hui.",
+          "right": "Quoi qu'il en soit, nous devons décider aujourd'hui.",
+          "why": "The set phrase is **quoi qu'il en soit**, with the subjunctive."
+        },
+        {
+          "id": "f10",
+          "wrong": "Où qu'il est allé, il s'est fait des amis.",
+          "right": "Où qu'il soit allé, il s'est fait des amis.",
+          "why": "**Où que** takes the subjunctive, past here: *soit allé*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Quoi que vous dites, je ne vous crois pas.",
+          "right": "Quoi que vous disiez, je ne vous crois pas.",
+          "why": "**Quoi que** takes the subjunctive: *disiez*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Quels que sont les risques, il faut essayer.",
+          "right": "Quels que soient les risques, il faut essayer.",
+          "why": "**Quel que** takes the subjunctive of *être*: *soient*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Start with « Quoi que ».",
+          "from": "Tu peux dire n'importe quoi, je ne changerai pas d'avis.",
+          "fr": "Quoi que tu dises, je ne changerai pas d'avis.",
+          "note": "*N'importe quoi* + verb becomes **quoi que** + subjunctive."
+        },
+        {
+          "id": "r02",
+          "task": "Start with « Où que ».",
+          "from": "Il peut aller n'importe où, on le reconnaît.",
+          "fr": "Où qu'il aille, on le reconnaît.",
+          "note": "**Où que** + subjunctive: *aille*."
+        },
+        {
+          "id": "r03",
+          "task": "Start with « Qui que ».",
+          "from": "Vous pouvez être n'importe qui, les règles sont les mêmes pour tout le monde.",
+          "fr": "Qui que vous soyez, les règles sont les mêmes pour tout le monde.",
+          "note": "**Qui que** + subjunctive of *être*: *vous soyez*."
+        },
+        {
+          "id": "r04",
+          "task": "Start with « Quels que soient ».",
+          "from": "Les prix peuvent changer, les clients reviennent toujours.",
+          "fr": "Quels que soient les prix, les clients reviennent toujours.",
+          "note": "**Quels que soient** + plural noun."
+        },
+        {
+          "id": "r05",
+          "task": "Start with « Quelle que soit ».",
+          "from": "La saison n'a pas d'importance : le refuge est ouvert.",
+          "fr": "Quelle que soit la saison, le refuge est ouvert.",
+          "note": "**Quelle que soit la saison**: *quel* agrees with the noun."
+        },
+        {
+          "id": "r06",
+          "task": "Start with « Quoi qu'il ».",
+          "from": "Peu importe ce qui se passe, gardez votre calme.",
+          "fr": "Quoi qu'il se passe, gardez votre calme.",
+          "also": [
+            "Quoi qu'il arrive, gardez votre calme."
+          ],
+          "note": "**Quoi qu'il** + subjunctive: *se passe* (or the set phrase *quoi qu'il arrive*)."
+        }
+      ]
+    }
+  ]
+}

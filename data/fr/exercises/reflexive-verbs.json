@@ -1,0 +1,1028 @@
+{
+  "topic": "reflexive-verbs",
+  "lessons": [
+    {
+      "lesson": "how-they-work",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I go to bed early during the week.",
+          "fr": "Je me couche tôt en semaine.",
+          "also": [
+            "Je me couche tôt pendant la semaine.",
+            "En semaine, je me couche tôt."
+          ],
+          "note": "**Se coucher**: the pronoun matches the subject, *je me*."
+        },
+        {
+          "id": "t02",
+          "en": "She woke up at six.",
+          "fr": "Elle s'est réveillée à six heures.",
+          "note": "Reflexive verbs take **être**; the participle agrees with *elle*."
+        },
+        {
+          "id": "t03",
+          "en": "Sit down, please.",
+          "hint": "vous",
+          "fr": "Asseyez-vous, s'il vous plaît.",
+          "note": "Positive command: the pronoun follows, **asseyez-vous**."
+        },
+        {
+          "id": "t04",
+          "en": "Don't worry about me.",
+          "hint": "tu",
+          "fr": "Ne t'inquiète pas pour moi.",
+          "also": [
+            "Ne t'en fais pas pour moi."
+          ],
+          "note": "Negative command: the pronoun stays before the verb, **ne t'inquiète pas**."
+        },
+        {
+          "id": "t05",
+          "en": "The children had a great time at the beach.",
+          "fr": "Les enfants se sont bien amusés à la plage.",
+          "also": [
+            "Les enfants se sont beaucoup amusés à la plage.",
+            "Les enfants se sont amusés à la plage."
+          ],
+          "note": "**S'amuser** = have fun; passé composé with *être*."
+        },
+        {
+          "id": "t06",
+          "en": "Do you remember our first trip?",
+          "hint": "tu",
+          "fr": "Tu te souviens de notre premier voyage ?",
+          "also": [
+            "Te souviens-tu de notre premier voyage ?",
+            "Est-ce que tu te souviens de notre premier voyage ?",
+            "Tu te rappelles notre premier voyage ?",
+            "Te rappelles-tu notre premier voyage ?"
+          ],
+          "note": "**Se souvenir de** is reflexive in French, not in English."
+        },
+        {
+          "id": "t07",
+          "en": "I'm bored.",
+          "fr": "Je m'ennuie.",
+          "note": "**S'ennuyer** = be bored."
+        },
+        {
+          "id": "t08",
+          "en": "Hurry up, the film's starting!",
+          "hint": "vous",
+          "fr": "Dépêchez-vous, le film commence !",
+          "also": [
+            "Dépêchez-vous, le film va commencer !"
+          ],
+          "note": "Positive command: **dépêchez-vous**."
+        },
+        {
+          "id": "t09",
+          "en": "My brother never shaves at the weekend.",
+          "fr": "Mon frère ne se rase jamais le week-end.",
+          "note": "*Ne* goes before the pronoun: **ne se rase jamais**."
+        },
+        {
+          "id": "t10",
+          "en": "You're going to hurt yourself.",
+          "hint": "tu",
+          "fr": "Tu vas te faire mal.",
+          "also": [
+            "Tu vas te blesser."
+          ],
+          "note": "With an infinitive, the pronoun still matches the subject: **tu vas te**."
+        },
+        {
+          "id": "t11",
+          "en": "She washed her hair this morning.",
+          "fr": "Elle s'est lavé les cheveux ce matin.",
+          "note": "A direct object follows (*les cheveux*), so **lavé** does not agree."
+        },
+        {
+          "id": "t12",
+          "en": "Get dressed, we're leaving in five minutes!",
+          "hint": "tu",
+          "fr": "Habille-toi, on part dans cinq minutes !",
+          "also": [
+            "Habille-toi, nous partons dans cinq minutes !"
+          ],
+          "note": "Positive command: **habille-toi**."
+        },
+        {
+          "id": "t13",
+          "en": "We got lost in the old town.",
+          "fr": "Nous nous sommes perdus dans la vieille ville.",
+          "also": [
+            "On s'est perdus dans la vieille ville.",
+            "Nous nous sommes perdues dans la vieille ville.",
+            "On s'est perdues dans la vieille ville."
+          ],
+          "note": "**Se perdre** with *être*: *nous nous sommes perdus*."
+        },
+        {
+          "id": "t14",
+          "en": "I can't concentrate with this noise.",
+          "fr": "Je n'arrive pas à me concentrer avec ce bruit.",
+          "also": [
+            "Je ne peux pas me concentrer avec ce bruit.",
+            "Je ne parviens pas à me concentrer avec ce bruit."
+          ],
+          "note": "Before an infinitive, the pronoun matches the subject: **me concentrer**."
+        },
+        {
+          "id": "t15",
+          "en": "Don't get up, I'll go.",
+          "hint": "tu",
+          "fr": "Ne te lève pas, j'y vais.",
+          "note": "Negative command: **ne te lève pas**."
+        },
+        {
+          "id": "t16",
+          "en": "My grandparents have settled on the coast.",
+          "fr": "Mes grands-parents se sont installés sur la côte.",
+          "also": [
+            "Mes grands-parents se sont installés au bord de la mer."
+          ],
+          "note": "**S'installer** with *être*; the participle agrees: *installés*."
+        },
+        {
+          "id": "t17",
+          "en": "What's your name?",
+          "hint": "tu",
+          "fr": "Comment tu t'appelles ?",
+          "also": [
+            "Comment t'appelles-tu ?",
+            "Tu t'appelles comment ?",
+            "Comment est-ce que tu t'appelles ?"
+          ],
+          "note": "**S'appeler**: *tu t'appelles*."
+        },
+        {
+          "id": "t18",
+          "en": "I broke my arm skiing.",
+          "fr": "Je me suis cassé le bras au ski.",
+          "also": [
+            "Je me suis cassé le bras en faisant du ski.",
+            "Je me suis cassé le bras en skiant."
+          ],
+          "note": "A direct object follows (*le bras*), so **cassé** does not agree."
+        },
+        {
+          "id": "t19",
+          "en": "They're getting married in June.",
+          "fr": "Ils se marient en juin.",
+          "also": [
+            "Ils vont se marier en juin.",
+            "Elles se marient en juin.",
+            "Elles vont se marier en juin."
+          ],
+          "note": "**Se marier** = get married."
+        },
+        {
+          "id": "t20",
+          "en": "Have a rest, you look tired.",
+          "hint": "tu",
+          "fr": "Repose-toi, tu as l'air fatigué.",
+          "also": [
+            "Repose-toi, tu as l'air fatiguée.",
+            "Repose-toi, tu sembles fatigué.",
+            "Repose-toi, tu sembles fatiguée."
+          ],
+          "note": "Positive command: **repose-toi**."
+        },
+        {
+          "id": "t21",
+          "en": "She sat down next to me.",
+          "fr": "Elle s'est assise à côté de moi.",
+          "note": "**S'asseoir**: *elle s'est assise*."
+        },
+        {
+          "id": "t22",
+          "en": "I'm going to have a shower.",
+          "fr": "Je vais me doucher.",
+          "also": [
+            "Je vais prendre une douche."
+          ],
+          "note": "**Je vais me** + infinitive: the pronoun matches *je*."
+        },
+        {
+          "id": "t23",
+          "en": "We're used to getting up early.",
+          "fr": "Nous avons l'habitude de nous lever tôt.",
+          "also": [
+            "On a l'habitude de se lever tôt.",
+            "Nous sommes habitués à nous lever tôt.",
+            "On est habitués à se lever tôt."
+          ],
+          "note": "The infinitive's pronoun matches the subject: **nous** … **nous lever**."
+        },
+        {
+          "id": "t24",
+          "en": "My sister got angry when she saw the bill.",
+          "fr": "Ma sœur s'est fâchée quand elle a vu la facture.",
+          "also": [
+            "Ma sœur s'est fâchée quand elle a vu l'addition.",
+            "Ma sœur s'est mise en colère quand elle a vu la facture.",
+            "Ma sœur s'est mise en colère quand elle a vu l'addition."
+          ],
+          "note": "**Se fâcher** with *être*; the participle agrees with *ma sœur*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Hier soir, je suis endormi devant la télé.",
+          "right": "Hier soir, je me suis endormi devant la télé.",
+          "why": "**S'endormir** keeps its pronoun: *je me suis endormi*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Mes parents ont promené dans le parc.",
+          "right": "Mes parents se sont promenés dans le parc.",
+          "why": "**Se promener** keeps its pronoun and takes *être*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je vais lever tôt demain.",
+          "right": "Je vais me lever tôt demain.",
+          "why": "Before the infinitive, the pronoun is still needed: **me lever**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Assieds-te, je reviens tout de suite.",
+          "right": "Assieds-toi, je reviens tout de suite.",
+          "why": "In a positive command, *te* becomes **toi**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Tu te ne lèves pas ?",
+          "right": "Tu ne te lèves pas ?",
+          "why": "*Ne* comes before the reflexive pronoun: **ne te lèves**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ne dépêche-toi pas, on a le temps.",
+          "right": "Ne te dépêche pas, on a le temps.",
+          "why": "A negative command keeps the pronoun before the verb: **ne te dépêche pas**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je souviens très bien de cette journée.",
+          "right": "Je me souviens très bien de cette journée.",
+          "why": "**Se souvenir** is reflexive: *je me souviens*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Nous nous sommes lavés les mains avant de manger.",
+          "right": "Nous nous sommes lavé les mains avant de manger.",
+          "why": "A direct object follows (*les mains*), so the participle does not agree."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il s'a coupé le doigt en cuisinant.",
+          "right": "Il s'est coupé le doigt en cuisinant.",
+          "why": "Reflexive verbs take **être**: *il s'est coupé*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Nous allons se promener après le dîner.",
+          "right": "Nous allons nous promener après le dîner.",
+          "why": "The pronoun matches the subject: *nous* … **nous promener**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il ennuie beaucoup en vacances.",
+          "right": "Il s'ennuie beaucoup en vacances.",
+          "why": "\"He gets bored\" is **s'ennuyer**; *il ennuie* means \"he bores people\"."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Je me lève à sept heures.",
+          "fr": "Je me suis levé à sept heures.",
+          "also": [
+            "Je me suis levée à sept heures."
+          ],
+          "note": "**Je me suis** + participle."
+        },
+        {
+          "id": "r02",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Elle se promène au bord du lac.",
+          "fr": "Elle s'est promenée au bord du lac.",
+          "note": "**S'est promenée**: *être*, agreeing with *elle*."
+        },
+        {
+          "id": "r03",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Ils s'amusent bien.",
+          "fr": "Ils se sont bien amusés.",
+          "note": "*Bien* goes between the auxiliary and the participle."
+        },
+        {
+          "id": "r04",
+          "task": "Make the command negative.",
+          "from": "Lève-toi !",
+          "fr": "Ne te lève pas !",
+          "note": "Negative command: the pronoun goes back before the verb."
+        },
+        {
+          "id": "r05",
+          "task": "Make the command positive.",
+          "from": "Ne vous asseyez pas ici.",
+          "fr": "Asseyez-vous ici.",
+          "note": "Positive command: the pronoun follows, **asseyez-vous**."
+        },
+        {
+          "id": "r06",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Elle se lave les mains.",
+          "fr": "Elle s'est lavé les mains.",
+          "note": "A direct object follows, so **lavé** does not agree."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite with « aller » + infinitive.",
+          "from": "Nous nous couchons tard.",
+          "fr": "Nous allons nous coucher tard.",
+          "note": "The pronoun moves to the infinitive: **nous allons nous coucher**."
+        }
+      ]
+    },
+    {
+      "lesson": "each-other",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "They love each other.",
+          "fr": "Ils s'aiment.",
+          "also": [
+            "Elles s'aiment."
+          ],
+          "note": "With a plural subject, **se** can mean \"each other\"."
+        },
+        {
+          "id": "t02",
+          "en": "We've known each other for ten years.",
+          "fr": "Nous nous connaissons depuis dix ans.",
+          "also": [
+            "On se connaît depuis dix ans."
+          ],
+          "note": "**Nous nous** (or *on se*) = each other."
+        },
+        {
+          "id": "t03",
+          "en": "Shall we call each other tonight?",
+          "fr": "On s'appelle ce soir ?",
+          "also": [
+            "On se téléphone ce soir ?",
+            "On s'appelle ce soir, d'accord ?"
+          ],
+          "note": "Everyday speech: **on se** for \"we … each other\"."
+        },
+        {
+          "id": "t04",
+          "en": "Léa and Hugo met at a wedding.",
+          "fr": "Léa et Hugo se sont rencontrés à un mariage.",
+          "also": [
+            "Léa et Hugo se sont rencontrés lors d'un mariage.",
+            "Léa et Hugo se sont connus à un mariage."
+          ],
+          "note": "**Rencontrer quelqu'un** is direct, so *rencontrés* agrees."
+        },
+        {
+          "id": "t05",
+          "en": "The two sisters used to phone each other every day.",
+          "fr": "Les deux sœurs se téléphonaient tous les jours.",
+          "also": [
+            "Les deux sœurs s'appelaient tous les jours."
+          ],
+          "note": "**Se téléphoner** = phone each other."
+        },
+        {
+          "id": "t06",
+          "en": "We help each other a lot.",
+          "fr": "On s'entraide beaucoup.",
+          "also": [
+            "Nous nous entraidons beaucoup.",
+            "On s'aide beaucoup.",
+            "Nous nous aidons beaucoup."
+          ],
+          "note": "**S'entraider** (or *s'aider*) = help each other."
+        },
+        {
+          "id": "t07",
+          "en": "They wrote to each other for years.",
+          "fr": "Ils se sont écrit pendant des années.",
+          "also": [
+            "Elles se sont écrit pendant des années.",
+            "Ils se sont écrit des lettres pendant des années."
+          ],
+          "note": "**Écrire à**: *se* is indirect, so *écrit* does not agree."
+        },
+        {
+          "id": "t08",
+          "en": "The children are looking at each other without saying anything.",
+          "fr": "Les enfants se regardent sans rien dire.",
+          "note": "**Se regarder** = look at each other."
+        },
+        {
+          "id": "t09",
+          "en": "My brother and I understand each other perfectly.",
+          "fr": "Mon frère et moi, nous nous comprenons parfaitement.",
+          "also": [
+            "Mon frère et moi nous comprenons parfaitement.",
+            "Mon frère et moi, on se comprend parfaitement."
+          ],
+          "note": "*Mon frère et moi* = *nous*: **nous nous comprenons**."
+        },
+        {
+          "id": "t10",
+          "en": "Let's meet at the café at noon.",
+          "fr": "On se retrouve au café à midi.",
+          "also": [
+            "Retrouvons-nous au café à midi.",
+            "Nous nous retrouvons au café à midi."
+          ],
+          "note": "**Se retrouver** = meet up."
+        },
+        {
+          "id": "t11",
+          "en": "The players congratulated each other.",
+          "fr": "Les joueurs se sont félicités.",
+          "also": [
+            "Les joueurs se sont félicités les uns les autres.",
+            "Les joueuses se sont félicitées."
+          ],
+          "note": "**Féliciter quelqu'un** is direct, so *félicités* agrees."
+        },
+        {
+          "id": "t12",
+          "en": "They lied to each other.",
+          "fr": "Ils se sont menti.",
+          "also": [
+            "Elles se sont menti."
+          ],
+          "note": "**Mentir à**: *se* is indirect, so *menti* does not agree."
+        },
+        {
+          "id": "t13",
+          "en": "Do you still see each other?",
+          "hint": "vous",
+          "fr": "Vous vous voyez encore ?",
+          "also": [
+            "Vous vous voyez toujours ?",
+            "Est-ce que vous vous voyez encore ?",
+            "Est-ce que vous vous voyez toujours ?",
+            "Vous voyez-vous encore ?"
+          ],
+          "note": "**Vous vous** = each other."
+        },
+        {
+          "id": "t14",
+          "en": "Paul and Julie said hello to each other.",
+          "fr": "Paul et Julie se sont dit bonjour.",
+          "note": "**Dire à**: *se* is indirect, so *dit* does not agree."
+        },
+        {
+          "id": "t15",
+          "en": "The two teams hate each other.",
+          "fr": "Les deux équipes se détestent.",
+          "note": "**Se détester** = hate each other."
+        },
+        {
+          "id": "t16",
+          "en": "We often send each other messages.",
+          "fr": "On s'envoie souvent des messages.",
+          "also": [
+            "Nous nous envoyons souvent des messages."
+          ],
+          "note": "**S'envoyer** = send each other."
+        },
+        {
+          "id": "t17",
+          "en": "They looked at each other and burst out laughing.",
+          "fr": "Ils se sont regardés et ont éclaté de rire.",
+          "also": [
+            "Ils se sont regardés et ils ont éclaté de rire.",
+            "Elles se sont regardées et ont éclaté de rire.",
+            "Elles se sont regardées et elles ont éclaté de rire."
+          ],
+          "note": "**Regarder quelqu'un** is direct, so *regardés* agrees."
+        },
+        {
+          "id": "t18",
+          "en": "We see each other less since she moved.",
+          "fr": "On se voit moins depuis qu'elle a déménagé.",
+          "also": [
+            "Nous nous voyons moins depuis qu'elle a déménagé."
+          ],
+          "note": "**On se voit** = we see each other."
+        },
+        {
+          "id": "t19",
+          "en": "The neighbours greet each other every morning.",
+          "fr": "Les voisins se saluent tous les matins.",
+          "also": [
+            "Les voisins se disent bonjour tous les matins."
+          ],
+          "note": "**Se saluer** = greet each other."
+        },
+        {
+          "id": "t20",
+          "en": "My cousins and I gave each other presents.",
+          "fr": "Mes cousins et moi, nous nous sommes offert des cadeaux.",
+          "also": [
+            "Mes cousins et moi nous sommes offert des cadeaux.",
+            "Mes cousins et moi, on s'est offert des cadeaux.",
+            "Mes cousins et moi, nous nous sommes fait des cadeaux.",
+            "Mes cousins et moi, on s'est fait des cadeaux."
+          ],
+          "note": "**Offrir à**: *se* is indirect (the presents are the object), so no agreement."
+        },
+        {
+          "id": "t21",
+          "en": "They promised each other to stay in touch.",
+          "fr": "Ils se sont promis de rester en contact.",
+          "also": [
+            "Elles se sont promis de rester en contact."
+          ],
+          "note": "**Promettre à**: *se* is indirect, so *promis* does not agree."
+        },
+        {
+          "id": "t22",
+          "en": "Shall we call each other tu?",
+          "fr": "On se tutoie ?",
+          "also": [
+            "On peut se tutoyer ?",
+            "On se dit tu ?"
+          ],
+          "note": "**Se tutoyer** = use *tu* with each other."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ils se sont parlés pendant des heures.",
+          "right": "Ils se sont parlé pendant des heures.",
+          "why": "**Parler à**: *se* is indirect, so the participle does not agree."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ils se sont écrits tous les jours pendant l'été.",
+          "right": "Ils se sont écrit tous les jours pendant l'été.",
+          "why": "**Écrire à**: *se* is indirect, so the participle does not agree."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous se voyons souvent le week-end.",
+          "right": "Nous nous voyons souvent le week-end.",
+          "why": "With *nous*, the pronoun is **nous**."
+        },
+        {
+          "id": "f04",
+          "wrong": "On nous voit demain pour le déjeuner ?",
+          "right": "On se voit demain pour le déjeuner ?",
+          "why": "With *on*, the pronoun is **se**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Mes grands-parents se sont rencontré à Lyon.",
+          "right": "Mes grands-parents se sont rencontrés à Lyon.",
+          "why": "**Rencontrer quelqu'un** is direct, so the participle agrees: *rencontrés*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Mes frères ont disputé hier soir.",
+          "right": "Mes frères se sont disputés hier soir.",
+          "why": "**Se disputer** keeps its pronoun and takes *être*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Les deux amis s'aident l'un à l'autre.",
+          "right": "Les deux amis s'aident l'un l'autre.",
+          "why": "**Aider quelqu'un** is direct: *l'un l'autre*, with no *à*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ils se sont souris en se croisant.",
+          "right": "Ils se sont souri en se croisant.",
+          "why": "**Sourire à**: *se* is indirect, so the participle does not agree."
+        },
+        {
+          "id": "f09",
+          "wrong": "Toi et moi, nous devons se parler sérieusement.",
+          "right": "Toi et moi, nous devons nous parler sérieusement.",
+          "also": [
+            "Toi et moi, on doit se parler sérieusement."
+          ],
+          "why": "With *nous*, the pronoun before the infinitive is **nous** too: *nous devons nous parler*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Nous nous sommes donnés rendez-vous devant le cinéma.",
+          "right": "Nous nous sommes donné rendez-vous devant le cinéma.",
+          "why": "*Rendez-vous* is the direct object; *se* is indirect (*donner à*), so no agreement."
+        },
+        {
+          "id": "f11",
+          "wrong": "Vous vous êtes téléphonés hier ?",
+          "right": "Vous vous êtes téléphoné hier ?",
+          "why": "**Téléphoner à**: *se* is indirect, so the participle does not agree."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Combine into one sentence with « se » meaning \"each other\".",
+          "from": "Paul aime Julie et Julie aime Paul.",
+          "fr": "Paul et Julie s'aiment.",
+          "note": "**Se** = each other."
+        },
+        {
+          "id": "r02",
+          "task": "Combine into one sentence with « nous » meaning \"each other\".",
+          "from": "Je t'appelle et tu m'appelles tous les soirs.",
+          "fr": "Nous nous appelons tous les soirs.",
+          "also": [
+            "On s'appelle tous les soirs."
+          ],
+          "note": "**Nous nous appelons** (or *on s'appelle*)."
+        },
+        {
+          "id": "r03",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Ils se parlent au téléphone.",
+          "fr": "Ils se sont parlé au téléphone.",
+          "note": "**Parler à**: no agreement."
+        },
+        {
+          "id": "r04",
+          "task": "Put the sentence in the passé composé.",
+          "from": "Ils se voient à la gare.",
+          "fr": "Ils se sont vus à la gare.",
+          "note": "**Voir quelqu'un**: *se* is direct, so *vus* agrees."
+        },
+        {
+          "id": "r05",
+          "task": "Combine into one sentence with « se » meaning \"each other\".",
+          "from": "Léa a écrit à Tom, et Tom a écrit à Léa.",
+          "fr": "Léa et Tom se sont écrit.",
+          "note": "**Écrire à**: no agreement."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « on » instead of « nous ».",
+          "from": "Nous nous retrouvons au cinéma.",
+          "fr": "On se retrouve au cinéma.",
+          "note": "Everyday speech: **on se**."
+        }
+      ]
+    },
+    {
+      "lesson": "change-of-meaning",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Sorry, I've got the wrong number.",
+          "fr": "Pardon, je me suis trompé de numéro.",
+          "also": [
+            "Pardon, je me suis trompée de numéro.",
+            "Désolé, je me suis trompé de numéro.",
+            "Désolée, je me suis trompée de numéro.",
+            "Excusez-moi, je me suis trompé de numéro.",
+            "Excusez-moi, je me suis trompée de numéro."
+          ],
+          "note": "\"Get the wrong one\": **se tromper de** + noun."
+        },
+        {
+          "id": "t02",
+          "en": "What's going on outside?",
+          "fr": "Qu'est-ce qui se passe dehors ?",
+          "also": [
+            "Que se passe-t-il dehors ?",
+            "Il se passe quoi dehors ?"
+          ],
+          "note": "**Se passer** = happen."
+        },
+        {
+          "id": "t03",
+          "en": "I wasn't expecting that.",
+          "fr": "Je ne m'attendais pas à ça.",
+          "also": [
+            "Je ne m'attendais pas à cela.",
+            "Je ne m'y attendais pas."
+          ],
+          "note": "**S'attendre à** = expect."
+        },
+        {
+          "id": "t04",
+          "en": "Do you get on with your colleagues?",
+          "hint": "tu",
+          "fr": "Tu t'entends bien avec tes collègues ?",
+          "also": [
+            "Est-ce que tu t'entends bien avec tes collègues ?",
+            "T'entends-tu bien avec tes collègues ?",
+            "Tu t'entends avec tes collègues ?"
+          ],
+          "note": "**S'entendre avec** = get on with."
+        },
+        {
+          "id": "t05",
+          "en": "I wonder if he's telling the truth.",
+          "fr": "Je me demande s'il dit la vérité.",
+          "note": "**Se demander** = wonder."
+        },
+        {
+          "id": "t06",
+          "en": "Can I use your phone?",
+          "hint": "tu",
+          "fr": "Je peux me servir de ton téléphone ?",
+          "also": [
+            "Est-ce que je peux me servir de ton téléphone ?",
+            "Puis-je me servir de ton téléphone ?",
+            "Je peux utiliser ton téléphone ?",
+            "Est-ce que je peux utiliser ton téléphone ?"
+          ],
+          "note": "**Se servir de** = use."
+        },
+        {
+          "id": "t07",
+          "en": "She started crying.",
+          "fr": "Elle s'est mise à pleurer.",
+          "also": [
+            "Elle a commencé à pleurer."
+          ],
+          "note": "**Se mettre à** = start."
+        },
+        {
+          "id": "t08",
+          "en": "He cheated on his wife.",
+          "fr": "Il a trompé sa femme.",
+          "note": "Without *se*, **tromper** = deceive, cheat on."
+        },
+        {
+          "id": "t09",
+          "en": "You're wrong, it's not that simple.",
+          "hint": "tu",
+          "fr": "Tu te trompes, ce n'est pas si simple.",
+          "also": [
+            "Tu te trompes, ce n'est pas aussi simple."
+          ],
+          "note": "**Se tromper** = be wrong."
+        },
+        {
+          "id": "t10",
+          "en": "We spent the weekend in the mountains.",
+          "fr": "Nous avons passé le week-end à la montagne.",
+          "also": [
+            "On a passé le week-end à la montagne.",
+            "Nous avons passé le week-end en montagne.",
+            "On a passé le week-end en montagne."
+          ],
+          "note": "Without *se*, **passer** = spend (time)."
+        },
+        {
+          "id": "t11",
+          "en": "I'm waiting for the bus.",
+          "fr": "J'attends le bus.",
+          "note": "Without *se*, **attendre** = wait for (no preposition)."
+        },
+        {
+          "id": "t12",
+          "en": "How did the interview go?",
+          "fr": "Comment s'est passé l'entretien ?",
+          "also": [
+            "Comment l'entretien s'est-il passé ?",
+            "L'entretien s'est passé comment ?",
+            "Comment s'est passé ton entretien ?",
+            "Comment s'est passé votre entretien ?"
+          ],
+          "note": "**Se passer** = go (well, badly), happen."
+        },
+        {
+          "id": "t13",
+          "en": "I realised I'd forgotten my passport.",
+          "fr": "Je me suis rendu compte que j'avais oublié mon passeport.",
+          "also": [
+            "Je me suis aperçu que j'avais oublié mon passeport.",
+            "Je me suis aperçue que j'avais oublié mon passeport."
+          ],
+          "note": "**Se rendre compte** = realise; *rendu* never agrees here."
+        },
+        {
+          "id": "t14",
+          "en": "She realised her mistake too late.",
+          "fr": "Elle s'est rendu compte de son erreur trop tard.",
+          "also": [
+            "Elle s'est rendu compte trop tard de son erreur.",
+            "Elle s'est aperçue de son erreur trop tard.",
+            "Elle s'est aperçue trop tard de son erreur."
+          ],
+          "note": "In **se rendre compte**, *rendu* does not agree, even with *elle*."
+        },
+        {
+          "id": "t15",
+          "en": "Help yourselves!",
+          "hint": "vous",
+          "fr": "Servez-vous !",
+          "note": "**Se servir** = help yourself (to food)."
+        },
+        {
+          "id": "t16",
+          "en": "I can hear music next door.",
+          "fr": "J'entends de la musique à côté.",
+          "also": [
+            "J'entends de la musique chez les voisins."
+          ],
+          "note": "Without *se*, **entendre** = hear."
+        },
+        {
+          "id": "t17",
+          "en": "We got on the wrong train.",
+          "fr": "Nous nous sommes trompés de train.",
+          "also": [
+            "On s'est trompés de train.",
+            "Nous nous sommes trompées de train.",
+            "On s'est trompées de train."
+          ],
+          "note": "**Se tromper de** + noun, with no article."
+        },
+        {
+          "id": "t18",
+          "en": "He asked me for my phone number.",
+          "fr": "Il m'a demandé mon numéro de téléphone.",
+          "also": [
+            "Il m'a demandé mon numéro."
+          ],
+          "note": "Without *se*, **demander** = ask (for)."
+        },
+        {
+          "id": "t19",
+          "en": "I expect he'll be late.",
+          "fr": "Je m'attends à ce qu'il soit en retard.",
+          "also": [
+            "Je m'attends à ce qu'il arrive en retard."
+          ],
+          "note": "**S'attendre à ce que** + subjunctive."
+        },
+        {
+          "id": "t20",
+          "en": "She uses a dictionary for every word.",
+          "fr": "Elle se sert d'un dictionnaire pour chaque mot.",
+          "also": [
+            "Elle utilise un dictionnaire pour chaque mot."
+          ],
+          "note": "**Se servir de** = use."
+        },
+        {
+          "id": "t21",
+          "en": "It started to snow during the night.",
+          "fr": "Il s'est mis à neiger pendant la nuit.",
+          "also": [
+            "Il a commencé à neiger pendant la nuit."
+          ],
+          "note": "**Se mettre à** = start."
+        },
+        {
+          "id": "t22",
+          "en": "My brother and his wife don't get on any more.",
+          "fr": "Mon frère et sa femme ne s'entendent plus.",
+          "also": [
+            "Mon frère et sa femme ne s'entendent plus bien."
+          ],
+          "note": "**S'entendre** = get on."
+        },
+        {
+          "id": "t23",
+          "en": "Everything went very well.",
+          "fr": "Tout s'est très bien passé.",
+          "note": "**Se passer** = go (well)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il a trompé d'adresse et il est arrivé en retard.",
+          "right": "Il s'est trompé d'adresse et il est arrivé en retard.",
+          "why": "\"Get the wrong address\" is **se tromper d'adresse**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Qu'est-ce qui a passé hier soir ?",
+          "right": "Qu'est-ce qui s'est passé hier soir ?",
+          "why": "\"Happen\" is **se passer**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je n'attendais pas à cette réponse.",
+          "right": "Je ne m'attendais pas à cette réponse.",
+          "why": "\"Expect\" is **s'attendre à**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ils se sont rendus compte de leur erreur.",
+          "right": "Ils se sont rendu compte de leur erreur.",
+          "why": "In **se rendre compte**, *rendu* never agrees."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il entend bien avec son patron.",
+          "right": "Il s'entend bien avec son patron.",
+          "why": "\"Get on with\" is **s'entendre avec**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle a aperçu de son erreur le lendemain.",
+          "right": "Elle s'est aperçue de son erreur le lendemain.",
+          "also": [
+            "Elle s'est rendu compte de son erreur le lendemain."
+          ],
+          "why": "\"Notice, realise\" is **s'apercevoir de**; *apercevoir* alone means \"catch sight of\"."
+        },
+        {
+          "id": "f07",
+          "wrong": "Tu peux servir de mon ordinateur si tu veux.",
+          "right": "Tu peux te servir de mon ordinateur si tu veux.",
+          "why": "\"Use\" is **se servir de**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le bébé a mis à pleurer dès qu'on est sortis.",
+          "right": "Le bébé s'est mis à pleurer dès qu'on est sortis.",
+          "why": "\"Start\" is **se mettre à**, with *être*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je me sers un couteau pour ouvrir le colis.",
+          "right": "Je me sers d'un couteau pour ouvrir le colis.",
+          "why": "**Se servir de** + the thing used."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il s'est trompé sa femme pendant des années.",
+          "right": "Il a trompé sa femme pendant des années.",
+          "why": "\"Cheat on someone\" is **tromper** with no *se*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Je m'attends le bus depuis vingt minutes.",
+          "right": "J'attends le bus depuis vingt minutes.",
+          "why": "\"Wait for\" is **attendre**, with no *se*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « se tromper de ».",
+          "from": "Il n'a pas composé le bon numéro.",
+          "fr": "Il s'est trompé de numéro.",
+          "note": "**Se tromper de** + noun, no article."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « se servir de ».",
+          "from": "J'utilise un tableur pour mes comptes.",
+          "fr": "Je me sers d'un tableur pour mes comptes.",
+          "note": "**Se servir de** = use."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « se mettre à ».",
+          "from": "Il a commencé à pleuvoir.",
+          "fr": "Il s'est mis à pleuvoir.",
+          "note": "**Se mettre à** = start, with *être*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « s'attendre à ».",
+          "from": "Je ne pensais pas recevoir une telle réponse.",
+          "fr": "Je ne m'attendais pas à une telle réponse.",
+          "also": [
+            "Je ne m'attendais pas à recevoir une telle réponse."
+          ],
+          "note": "**S'attendre à** + noun or infinitive."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « se rendre compte ».",
+          "from": "Elle a remarqué trop tard qu'elle avait oublié ses clés.",
+          "fr": "Elle s'est rendu compte trop tard qu'elle avait oublié ses clés.",
+          "note": "**S'est rendu compte**: no agreement."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « se tromper de ».",
+          "from": "Nous ne sommes pas allés à la bonne adresse.",
+          "fr": "Nous nous sommes trompés d'adresse.",
+          "also": [
+            "On s'est trompés d'adresse."
+          ],
+          "note": "**Se tromper d'adresse** = go to the wrong address."
+        }
+      ]
+    }
+  ]
+}

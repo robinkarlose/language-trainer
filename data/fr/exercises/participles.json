@@ -1,0 +1,1561 @@
+{
+  "topic": "participles",
+  "lessons": [
+    {
+      "lesson": "participe-present-ou-gerondif",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I hurt my back moving a wardrobe.",
+          "fr": "Je me suis fait mal au dos en déplaçant une armoire.",
+          "also": [
+            "Je me suis fait mal au dos en bougeant une armoire.",
+            "Je me suis blessé au dos en déplaçant une armoire.",
+            "Je me suis blessée au dos en déplaçant une armoire."
+          ],
+          "note": "Gérondif: **en déplaçant**, the same subject (*je*) does both."
+        },
+        {
+          "id": "t02",
+          "en": "He learned Spanish by watching TV series.",
+          "fr": "Il a appris l'espagnol en regardant des séries.",
+          "also": [
+            "Il a appris l'espagnol en regardant des séries télé.",
+            "Il a appris l'espagnol en regardant des séries télévisées."
+          ],
+          "note": "The gérondif says how: **en regardant**, never *en regarder*."
+        },
+        {
+          "id": "t03",
+          "en": "We are looking for a flat overlooking the sea.",
+          "fr": "Nous cherchons un appartement donnant sur la mer.",
+          "also": [
+            "Nous recherchons un appartement donnant sur la mer.",
+            "Nous cherchons un appartement qui donne sur la mer.",
+            "On cherche un appartement donnant sur la mer.",
+            "On cherche un appartement qui donne sur la mer."
+          ],
+          "note": "A participe présent after a noun replaces *qui* + verb: **donnant sur**."
+        },
+        {
+          "id": "t04",
+          "en": "Not knowing what to say, she said nothing.",
+          "fr": "Ne sachant pas quoi dire, elle n'a rien dit.",
+          "also": [
+            "Ne sachant que dire, elle n'a rien dit.",
+            "Ne sachant pas quoi dire, elle s'est tue.",
+            "Ne sachant que dire, elle s'est tue.",
+            "Ne sachant quoi dire, elle n'a rien dit."
+          ],
+          "note": "A participe présent giving a reason: **ne sachant pas** (savoir → *sachant*)."
+        },
+        {
+          "id": "t05",
+          "en": "If you leave now, you'll avoid the traffic.",
+          "hint": "tu; with a gérondif",
+          "fr": "En partant maintenant, tu éviteras les bouchons.",
+          "also": [
+            "En partant maintenant, tu éviteras les embouteillages.",
+            "En partant tout de suite, tu éviteras les bouchons.",
+            "En partant maintenant, tu vas éviter les bouchons."
+          ],
+          "note": "The gérondif can express a condition: **en partant maintenant** = if you leave now."
+        },
+        {
+          "id": "t06",
+          "en": "She always sings while she's cooking.",
+          "hint": "with a gérondif",
+          "fr": "Elle chante toujours en cuisinant.",
+          "also": [
+            "Elle chante toujours en faisant la cuisine."
+          ],
+          "note": "Two things at once, same subject: **en cuisinant**."
+        },
+        {
+          "id": "t07",
+          "en": "Passengers holding a paper ticket must go to desk 4.",
+          "fr": "Les voyageurs possédant un billet papier doivent se présenter au guichet 4.",
+          "also": [
+            "Les passagers possédant un billet papier doivent se présenter au guichet 4.",
+            "Les voyageurs ayant un billet papier doivent se présenter au guichet 4.",
+            "Les passagers ayant un billet papier doivent se présenter au guichet 4.",
+            "Les voyageurs disposant d'un billet papier doivent se présenter au guichet 4.",
+            "Les voyageurs munis d'un billet papier doivent se présenter au guichet 4."
+          ],
+          "note": "Written notices use the participe présent instead of *qui* + verb: **possédant**."
+        },
+        {
+          "id": "t08",
+          "en": "While admitting his mistake, the minister refused to resign.",
+          "fr": "Tout en reconnaissant son erreur, le ministre a refusé de démissionner.",
+          "also": [
+            "Tout en admettant son erreur, le ministre a refusé de démissionner.",
+            "Tout en reconnaissant son erreur, le ministre a refusé de quitter son poste."
+          ],
+          "note": "**Tout en** + -ant stresses that two things go together, often with a contrast."
+        },
+        {
+          "id": "t09",
+          "en": "I bumped into Paul as I was leaving the gym.",
+          "fr": "J'ai croisé Paul en sortant de la salle de sport.",
+          "also": [
+            "J'ai croisé Paul en quittant la salle de sport.",
+            "J'ai rencontré Paul en sortant de la salle de sport.",
+            "J'ai croisé Paul en sortant de la salle de gym."
+          ],
+          "note": "With **en**, the one leaving is the subject, *je*."
+        },
+        {
+          "id": "t10",
+          "en": "I bumped into Paul, who was coming out of the gym.",
+          "fr": "J'ai croisé Paul sortant de la salle de sport.",
+          "also": [
+            "J'ai croisé Paul qui sortait de la salle de sport.",
+            "J'ai rencontré Paul qui sortait de la salle de sport.",
+            "J'ai croisé Paul qui sortait de la salle de gym."
+          ],
+          "note": "Without *en*, the participle goes with the nearest noun: Paul was the one coming out."
+        },
+        {
+          "id": "t11",
+          "en": "Being very tired, he went to bed early.",
+          "fr": "Étant très fatigué, il s'est couché tôt.",
+          "also": [
+            "Très fatigué, il s'est couché tôt.",
+            "Comme il était très fatigué, il s'est couché tôt.",
+            "Étant très fatigué, il est allé se coucher tôt."
+          ],
+          "note": "**Étant** at the start gives the reason, mostly in writing."
+        },
+        {
+          "id": "t12",
+          "en": "She broke her wrist skiing.",
+          "fr": "Elle s'est cassé le poignet en skiant.",
+          "also": [
+            "Elle s'est cassé le poignet en faisant du ski.",
+            "Elle s'est fracturé le poignet en skiant."
+          ],
+          "note": "**En skiant** says when; note *s'est cassé*, no agreement, as *le poignet* follows."
+        },
+        {
+          "id": "t13",
+          "en": "By working together, we'll find a solution.",
+          "fr": "En travaillant ensemble, nous trouverons une solution.",
+          "also": [
+            "En travaillant ensemble, on trouvera une solution.",
+            "C'est en travaillant ensemble que nous trouverons une solution.",
+            "En travaillant ensemble, nous allons trouver une solution."
+          ],
+          "note": "The gérondif of means: **en travaillant**."
+        },
+        {
+          "id": "t14",
+          "en": "Anyone wishing to take part must register by Friday.",
+          "fr": "Toute personne souhaitant participer doit s'inscrire avant vendredi.",
+          "also": [
+            "Les personnes souhaitant participer doivent s'inscrire avant vendredi.",
+            "Toute personne désirant participer doit s'inscrire avant vendredi.",
+            "Les personnes désirant participer doivent s'inscrire avant vendredi.",
+            "Toute personne qui souhaite participer doit s'inscrire avant vendredi.",
+            "Toute personne souhaitant participer doit s'inscrire d'ici vendredi."
+          ],
+          "note": "Official style: **souhaitant** replaces *qui souhaite*."
+        },
+        {
+          "id": "t15",
+          "en": "He reads the paper while having breakfast.",
+          "fr": "Il lit le journal en prenant son petit déjeuner.",
+          "also": [
+            "Il lit le journal en prenant son petit-déjeuner."
+          ],
+          "note": "Same subject, at the same time: **en prenant**."
+        },
+        {
+          "id": "t16",
+          "en": "Having no money left, they had to go home.",
+          "fr": "N'ayant plus d'argent, ils ont dû rentrer.",
+          "also": [
+            "N'ayant plus d'argent, elles ont dû rentrer.",
+            "N'ayant plus d'argent, ils ont dû rentrer chez eux.",
+            "Comme ils n'avaient plus d'argent, ils ont dû rentrer."
+          ],
+          "note": "**N'ayant plus**: the negation surrounds the participle, which gives the reason."
+        },
+        {
+          "id": "t17",
+          "en": "As we were leaving the restaurant, it started to rain.",
+          "fr": "Au moment où nous sortions du restaurant, il s'est mis à pleuvoir.",
+          "also": [
+            "Alors que nous sortions du restaurant, il s'est mis à pleuvoir.",
+            "Comme nous sortions du restaurant, il s'est mis à pleuvoir.",
+            "Au moment où nous sortions du restaurant, il a commencé à pleuvoir.",
+            "Alors que nous sortions du restaurant, il a commencé à pleuvoir.",
+            "Au moment où on sortait du restaurant, il s'est mis à pleuvoir.",
+            "Quand nous sommes sortis du restaurant, il s'est mis à pleuvoir.",
+            "Quand nous sommes sorties du restaurant, il s'est mis à pleuvoir."
+          ],
+          "note": "Two different subjects (*nous*, *il*): no gérondif, use a full clause."
+        },
+        {
+          "id": "t18",
+          "en": "Documents proving your identity must be originals.",
+          "fr": "Les documents prouvant votre identité doivent être des originaux.",
+          "also": [
+            "Les documents qui prouvent votre identité doivent être des originaux.",
+            "Les justificatifs prouvant votre identité doivent être des originaux.",
+            "Les pièces prouvant votre identité doivent être des originaux.",
+            "Les documents attestant votre identité doivent être des originaux."
+          ],
+          "note": "**Prouvant** = *qui prouvent*, typical of written instructions."
+        },
+        {
+          "id": "t19",
+          "en": "You won't lose weight by skipping meals.",
+          "fr": "On ne maigrit pas en sautant des repas.",
+          "also": [
+            "Vous ne maigrirez pas en sautant des repas.",
+            "Tu ne maigriras pas en sautant des repas.",
+            "On ne perd pas de poids en sautant des repas.",
+            "Ce n'est pas en sautant des repas qu'on maigrit.",
+            "Vous ne perdrez pas de poids en sautant des repas."
+          ],
+          "note": "The gérondif of means: **en sautant des repas**."
+        },
+        {
+          "id": "t20",
+          "en": "The witness, fearing for his safety, refused to testify.",
+          "fr": "Le témoin, craignant pour sa sécurité, a refusé de témoigner.",
+          "also": [
+            "Craignant pour sa sécurité, le témoin a refusé de témoigner.",
+            "Le témoin, qui craignait pour sa sécurité, a refusé de témoigner."
+          ],
+          "note": "A participe présent giving the reason: **craignant** (craindre)."
+        },
+        {
+          "id": "t21",
+          "en": "He came in whistling.",
+          "fr": "Il est entré en sifflant.",
+          "also": [
+            "Il est entré en sifflotant."
+          ],
+          "note": "The gérondif says how: **en sifflant**."
+        },
+        {
+          "id": "t22",
+          "en": "I always read the news while waiting for the bus.",
+          "fr": "Je lis toujours les infos en attendant le bus.",
+          "also": [
+            "Je lis toujours les actualités en attendant le bus.",
+            "Je lis toujours les nouvelles en attendant le bus.",
+            "En attendant le bus, je lis toujours les infos.",
+            "En attendant le bus, je lis toujours les actualités."
+          ],
+          "note": "Same subject, at the same time: **en attendant**."
+        },
+        {
+          "id": "t23",
+          "en": "Our company, which employs 300 people, is the town's largest employer.",
+          "fr": "Notre entreprise, employant trois cents personnes, est le premier employeur de la ville.",
+          "also": [
+            "Notre entreprise, qui emploie trois cents personnes, est le premier employeur de la ville.",
+            "Notre entreprise, employant 300 personnes, est le premier employeur de la ville.",
+            "Notre entreprise, qui emploie 300 personnes, est le premier employeur de la ville.",
+            "Notre entreprise, employant trois cents personnes, est le plus gros employeur de la ville.",
+            "Employant trois cents personnes, notre entreprise est le premier employeur de la ville."
+          ],
+          "note": "Written French often swaps *qui emploie* for **employant**."
+        },
+        {
+          "id": "t24",
+          "en": "Even while smiling, she looked worried.",
+          "fr": "Tout en souriant, elle avait l'air inquiète.",
+          "also": [
+            "Tout en souriant, elle avait l'air inquiet.",
+            "Tout en souriant, elle semblait inquiète.",
+            "Tout en souriant, elle paraissait inquiète."
+          ],
+          "note": "**Tout en souriant**: the two things go together, in contrast."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "En attendant le bus, il a commencé à pleuvoir.",
+          "right": "Pendant que j'attendais le bus, il a commencé à pleuvoir.",
+          "also": [
+            "Alors que j'attendais le bus, il a commencé à pleuvoir.",
+            "Pendant que j'attendais le bus, il s'est mis à pleuvoir.",
+            "Pendant que nous attendions le bus, il a commencé à pleuvoir.",
+            "Pendant qu'on attendait le bus, il a commencé à pleuvoir."
+          ],
+          "why": "The gérondif needs the main verb's subject: *il* was not waiting, so use a full clause."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il a appris à nager en regarder des vidéos.",
+          "right": "Il a appris à nager en regardant des vidéos.",
+          "why": "**En** is followed by the *-ant* form, not the infinitive."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle a perdu du poids par faisant du sport.",
+          "right": "Elle a perdu du poids en faisant du sport.",
+          "why": "\"By doing\" is **en faisant**: the gérondif always uses *en*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Le mail en expliquant le problème est arrivé hier.",
+          "right": "Le mail expliquant le problème est arrivé hier.",
+          "also": [
+            "Le mail qui explique le problème est arrivé hier."
+          ],
+          "why": "To describe a noun (= *qui explique*), use the bare participle, without *en*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il cherche un assistant en parlant chinois.",
+          "right": "Il cherche un assistant parlant chinois.",
+          "also": [
+            "Il cherche un assistant qui parle chinois."
+          ],
+          "why": "With *en*, he would be the one speaking Chinese; the bare participle describes the assistant."
+        },
+        {
+          "id": "f06",
+          "wrong": "Les personnes en souhaitant s'inscrire doivent remplir ce formulaire.",
+          "right": "Les personnes souhaitant s'inscrire doivent remplir ce formulaire.",
+          "also": [
+            "Les personnes qui souhaitent s'inscrire doivent remplir ce formulaire."
+          ],
+          "why": "Describing a noun needs the participe présent, not the gérondif."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ne savant pas où aller, nous avons demandé notre chemin.",
+          "right": "Ne sachant pas où aller, nous avons demandé notre chemin.",
+          "why": "The participe présent of *savoir* is **sachant**; *savant* is an adjective or noun."
+        },
+        {
+          "id": "f08",
+          "wrong": "Avoir peur de rater son train, elle a couru.",
+          "right": "Ayant peur de rater son train, elle a couru.",
+          "also": [
+            "Comme elle avait peur de rater son train, elle a couru."
+          ],
+          "why": "To give a reason, use the participe présent **ayant**, not the infinitive."
+        },
+        {
+          "id": "f09",
+          "wrong": "En ouvrant la porte, le chat s'est échappé.",
+          "right": "Quand j'ai ouvert la porte, le chat s'est échappé.",
+          "also": [
+            "Au moment où j'ouvrais la porte, le chat s'est échappé.",
+            "Quand on a ouvert la porte, le chat s'est échappé.",
+            "Lorsque j'ai ouvert la porte, le chat s'est échappé.",
+            "Au moment où j'ai ouvert la porte, le chat s'est échappé.",
+            "Quand il a ouvert la porte, le chat s'est échappé.",
+            "Quand elle a ouvert la porte, le chat s'est échappé.",
+            "Quand nous avons ouvert la porte, le chat s'est échappé."
+          ],
+          "why": "The cat did not open the door: with different subjects, use a full clause."
+        },
+        {
+          "id": "f10",
+          "wrong": "En comprenant votre point de vue, je ne suis pas d'accord.",
+          "right": "Tout en comprenant votre point de vue, je ne suis pas d'accord.",
+          "why": "For a contrast (while I understand…), French needs **tout en**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace the « qui » clause with a participe présent.",
+          "from": "Les clients qui ont une carte de fidélité bénéficient d'une remise.",
+          "fr": "Les clients ayant une carte de fidélité bénéficient d'une remise.",
+          "note": "*Qui ont* becomes **ayant**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « pendant qu'il » + verb with a gérondif.",
+          "from": "Il écoute la radio pendant qu'il conduit.",
+          "fr": "Il écoute la radio en conduisant.",
+          "note": "Same subject: **en conduisant**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « Comme » + clause with a participe présent.",
+          "from": "Comme il ne connaissait personne, il est resté dans son coin.",
+          "fr": "Ne connaissant personne, il est resté dans son coin.",
+          "note": "A reason: **ne connaissant personne**."
+        },
+        {
+          "id": "r04",
+          "task": "Replace the « si » clause with a gérondif.",
+          "from": "Si vous réservez en ligne, vous paierez moins cher.",
+          "fr": "En réservant en ligne, vous paierez moins cher.",
+          "also": [
+            "En réservant en ligne, vous payerez moins cher."
+          ],
+          "note": "The gérondif can express a condition: **en réservant**."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « tout en ».",
+          "from": "Elle travaille à plein temps. En même temps, elle prépare un master.",
+          "fr": "Elle travaille à plein temps tout en préparant un master.",
+          "also": [
+            "Tout en travaillant à plein temps, elle prépare un master."
+          ],
+          "note": "**Tout en** + -ant: two things at the same time."
+        },
+        {
+          "id": "r06",
+          "task": "Replace the « qui » clause with a participe présent.",
+          "from": "Il y a un panneau qui interdit le stationnement.",
+          "fr": "Il y a un panneau interdisant le stationnement.",
+          "note": "*Qui interdit* becomes **interdisant**."
+        }
+      ]
+    },
+    {
+      "lesson": "participe-ou-adjectif-verbal",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "This job is really tiring.",
+          "fr": "Ce travail est vraiment fatigant.",
+          "also": [
+            "Ce boulot est vraiment fatigant.",
+            "Ce métier est vraiment fatigant.",
+            "Ce poste est vraiment fatigant."
+          ],
+          "note": "An adjective after *être*: **fatigant**, without *u*."
+        },
+        {
+          "id": "t02",
+          "en": "The lawyer was very convincing.",
+          "fr": "L'avocat a été très convaincant.",
+          "also": [
+            "L'avocat était très convaincant.",
+            "L'avocate a été très convaincante.",
+            "L'avocate était très convaincante."
+          ],
+          "note": "The adjective is **convaincant** (with *c*); *convainquant* is the participle."
+        },
+        {
+          "id": "t03",
+          "en": "By convincing the investors, she saved the company.",
+          "fr": "En convainquant les investisseurs, elle a sauvé l'entreprise.",
+          "also": [
+            "En convainquant les investisseurs, elle a sauvé la société."
+          ],
+          "note": "The participle (here in a gérondif) is **convainquant**, with *qu*."
+        },
+        {
+          "id": "t04",
+          "en": "The days preceding the elections were tense.",
+          "fr": "Les jours précédant les élections ont été tendus.",
+          "also": [
+            "Les jours précédant les élections étaient tendus.",
+            "Les jours qui ont précédé les élections ont été tendus."
+          ],
+          "note": "It keeps an object (*les élections*), so it is the participle: **précédant**, invariable."
+        },
+        {
+          "id": "t05",
+          "en": "We had met the previous month.",
+          "fr": "Nous nous étions rencontrés le mois précédent.",
+          "also": [
+            "On s'était rencontrés le mois précédent.",
+            "Nous nous étions connus le mois précédent.",
+            "Nous nous étions rencontrées le mois précédent.",
+            "On s'était rencontrées le mois précédent.",
+            "Nous nous étions connues le mois précédent."
+          ],
+          "note": "An adjective describing *le mois*: **précédent**, with *-ent*."
+        },
+        {
+          "id": "t06",
+          "en": "Their tastes are very different.",
+          "fr": "Leurs goûts sont très différents.",
+          "also": [
+            "Ils ont des goûts très différents."
+          ],
+          "note": "The adjective is **différent** (*-ent*) and agrees: *différents*."
+        },
+        {
+          "id": "t07",
+          "en": "Prices, which differ from one region to another, make comparison difficult.",
+          "fr": "Les prix, différant d'une région à l'autre, rendent la comparaison difficile.",
+          "also": [
+            "Les prix, qui diffèrent d'une région à l'autre, rendent la comparaison difficile.",
+            "Les prix, différant d'une région à l'autre, compliquent la comparaison."
+          ],
+          "note": "A verb action with a complement: the participle **différant**, with *-ant*."
+        },
+        {
+          "id": "t08",
+          "en": "He's a careless driver.",
+          "fr": "C'est un conducteur négligent.",
+          "also": [
+            "C'est un automobiliste négligent."
+          ],
+          "note": "The adjective is **négligent**; *négligeant* is the participle."
+        },
+        {
+          "id": "t09",
+          "en": "Neglecting his health, he worked eighty hours a week.",
+          "fr": "Négligeant sa santé, il travaillait quatre-vingts heures par semaine.",
+          "also": [
+            "Négligeant sa santé, il travaillait 80 heures par semaine."
+          ],
+          "note": "With an object (*sa santé*), it is the participle: **négligeant**."
+        },
+        {
+          "id": "t10",
+          "en": "Our children are very obedient.",
+          "fr": "Nos enfants sont très obéissants.",
+          "note": "After *très* and *être*, it is an adjective and agrees: **obéissants**."
+        },
+        {
+          "id": "t11",
+          "en": "The pupils, obeying the teacher, sat down in silence.",
+          "fr": "Les élèves, obéissant au professeur, se sont assis en silence.",
+          "also": [
+            "Les élèves, obéissant à l'enseignant, se sont assis en silence.",
+            "Les élèves, obéissant au prof, se sont assis en silence."
+          ],
+          "note": "An action with a complement: the participle **obéissant** does not agree."
+        },
+        {
+          "id": "t12",
+          "en": "His remarks were deliberately provocative.",
+          "fr": "Ses propos étaient volontairement provocants.",
+          "also": [
+            "Ses propos étaient délibérément provocants.",
+            "Ses propos ont été volontairement provocants."
+          ],
+          "note": "The adjective is **provocant** (*c*); *provoquant* is the participle."
+        },
+        {
+          "id": "t13",
+          "en": "The floor is slippery, so be careful.",
+          "hint": "vous",
+          "fr": "Le sol est glissant, alors faites attention.",
+          "also": [
+            "Le sol est glissant : faites attention.",
+            "Le sol est glissant, faites attention.",
+            "Le sol est glissant, donc faites attention.",
+            "Le carrelage est glissant, alors faites attention."
+          ],
+          "note": "After *être*, an adjective: **glissant**."
+        },
+        {
+          "id": "t14",
+          "en": "These trips are exhausting.",
+          "fr": "Ces trajets sont épuisants.",
+          "also": [
+            "Ces déplacements sont épuisants.",
+            "Ces voyages sont épuisants."
+          ],
+          "note": "An adjective, so it agrees: **épuisants**."
+        },
+        {
+          "id": "t15",
+          "en": "This detail is intriguing.",
+          "fr": "Ce détail est intrigant.",
+          "note": "The adjective is **intrigant**, without *u*; the participle is *intriguant*."
+        },
+        {
+          "id": "t16",
+          "en": "The party's influential members voted against.",
+          "fr": "Les membres influents du parti ont voté contre.",
+          "note": "The adjective is **influent** (*-ent*); the participle of *influer* is *influant*."
+        },
+        {
+          "id": "t17",
+          "en": "The factors influencing the climate are numerous.",
+          "fr": "Les facteurs influant sur le climat sont nombreux.",
+          "also": [
+            "Les facteurs qui influent sur le climat sont nombreux.",
+            "Les facteurs influençant le climat sont nombreux.",
+            "Les facteurs qui influencent le climat sont nombreux."
+          ],
+          "note": "With a complement, a participle: **influant sur** (invariable, *-ant*), or *influençant* from *influencer*; never the adjective *influent*."
+        },
+        {
+          "id": "t18",
+          "en": "She is a very demanding boss.",
+          "fr": "C'est une patronne très exigeante.",
+          "also": [
+            "C'est une cheffe très exigeante.",
+            "C'est une chef très exigeante.",
+            "Elle est très exigeante comme patronne."
+          ],
+          "note": "After *très*, an adjective, so it agrees: **exigeante**."
+        },
+        {
+          "id": "t19",
+          "en": "Requiring a lot of patience, this job is not for everyone.",
+          "fr": "Exigeant beaucoup de patience, ce métier n'est pas fait pour tout le monde.",
+          "also": [
+            "Exigeant beaucoup de patience, ce travail n'est pas fait pour tout le monde.",
+            "Exigeant beaucoup de patience, ce métier n'est pas pour tout le monde.",
+            "Ce métier, exigeant beaucoup de patience, n'est pas fait pour tout le monde."
+          ],
+          "note": "With an object (*beaucoup de patience*), **exigeant** is the invariable participle."
+        },
+        {
+          "id": "t20",
+          "en": "Excelling at maths, he skipped a year.",
+          "fr": "Excellant en maths, il a sauté une classe.",
+          "also": [
+            "Excellant en mathématiques, il a sauté une classe.",
+            "Excellant en maths, il a sauté une année."
+          ],
+          "note": "The participle of *exceller* is **excellant**; the adjective is *excellent*."
+        },
+        {
+          "id": "t21",
+          "en": "Employees not complying with the safety rules will be sanctioned.",
+          "fr": "Les employés ne respectant pas les règles de sécurité seront sanctionnés.",
+          "also": [
+            "Les salariés ne respectant pas les règles de sécurité seront sanctionnés.",
+            "Les employés qui ne respectent pas les règles de sécurité seront sanctionnés.",
+            "Les employés ne respectant pas les consignes de sécurité seront sanctionnés."
+          ],
+          "note": "*Ne … pas* around the *-ant* word shows it is a participle: **ne respectant pas**."
+        },
+        {
+          "id": "t22",
+          "en": "Reread the previous paragraph.",
+          "hint": "vous",
+          "fr": "Relisez le paragraphe précédent.",
+          "note": "The adjective **précédent**, with *-ent*."
+        },
+        {
+          "id": "t23",
+          "en": "Night work is particularly tiring.",
+          "fr": "Le travail de nuit est particulièrement fatigant.",
+          "also": [
+            "Les horaires de nuit sont particulièrement fatigants.",
+            "Travailler la nuit est particulièrement fatigant."
+          ],
+          "note": "An adjective: **fatigant**, without *u*."
+        },
+        {
+          "id": "t24",
+          "en": "This argument, which convinced nobody, was quickly dropped.",
+          "fr": "Cet argument, ne convainquant personne, a vite été abandonné.",
+          "also": [
+            "Cet argument, qui ne convainquait personne, a vite été abandonné.",
+            "Cet argument, ne convainquant personne, a été rapidement abandonné.",
+            "Cet argument, qui ne convainquait personne, a été rapidement abandonné.",
+            "Cet argument, qui n'a convaincu personne, a vite été abandonné.",
+            "Cet argument, qui n'a convaincu personne, a été rapidement abandonné."
+          ],
+          "note": "With *ne* and an object, the participle: **ne convainquant personne**, with *qu*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ce trajet en voiture est vraiment fatiguant.",
+          "right": "Ce trajet en voiture est vraiment fatigant.",
+          "why": "After *être*, it is the adjective: **fatigant**, without *u*."
+        },
+        {
+          "id": "f02",
+          "wrong": "En le convaincant de rester, tu nous as rendu service.",
+          "right": "En le convainquant de rester, tu nous as rendu service.",
+          "why": "In a gérondif it is the participle: **convainquant**, with *qu*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Les mois précédents son départ, il était très stressé.",
+          "right": "Les mois précédant son départ, il était très stressé.",
+          "why": "It has an object (*son départ*), so it is the participle: **précédant**, invariable."
+        },
+        {
+          "id": "f04",
+          "wrong": "Les touristes respectants les règles n'auront pas d'amende.",
+          "right": "Les touristes respectant les règles n'auront pas d'amende.",
+          "why": "The participe présent never changes: **respectant**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le témoin n'était pas très convainquant.",
+          "right": "Le témoin n'était pas très convaincant.",
+          "why": "After *très*, it is the adjective: **convaincant**, with *c*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il a des goûts très différants des miens.",
+          "right": "Il a des goûts très différents des miens.",
+          "why": "The adjective is spelled **différent**; *différant* is the participle."
+        },
+        {
+          "id": "f07",
+          "wrong": "C'est un employé négligeant.",
+          "right": "C'est un employé négligent.",
+          "why": "Describing a quality, the adjective: **négligent**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Les personnes ayants un billet peuvent entrer.",
+          "right": "Les personnes ayant un billet peuvent entrer.",
+          "why": "**Ayant** is a participle: it never agrees."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ce sont des propos provoquants.",
+          "right": "Ce sont des propos provocants.",
+          "why": "A quality, so the adjective: **provocant**, with *c*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Les enfants, n'obéissants pas à leurs parents, ont été punis.",
+          "right": "Les enfants, n'obéissant pas à leurs parents, ont été punis.",
+          "why": "*Ne … pas* and a complement show the participle: **obéissant**, invariable."
+        },
+        {
+          "id": "f11",
+          "wrong": "Les facteurs influents sur la météo sont nombreux.",
+          "right": "Les facteurs influant sur la météo sont nombreux.",
+          "why": "With *sur* + complement, it is the participle of *influer*: **influant**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace the « qui » clause with an -ant form; watch the spelling.",
+          "from": "Les élèves qui négligent leurs devoirs auront une mauvaise note.",
+          "fr": "Les élèves négligeant leurs devoirs auront une mauvaise note.",
+          "note": "The participle keeps the *e*: **négligeant**, and does not agree."
+        },
+        {
+          "id": "r02",
+          "task": "Replace the « qui » clause with an -ant form; watch the spelling.",
+          "from": "Les candidats qui convainquent le jury passeront à l'oral.",
+          "fr": "Les candidats convainquant le jury passeront à l'oral.",
+          "note": "The participle: **convainquant**, invariable."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « être » + the -ant adjective.",
+          "from": "Ces voyages me fatiguent.",
+          "fr": "Ces voyages sont fatigants.",
+          "also": [
+            "Ces voyages sont fatigants pour moi."
+          ],
+          "note": "The adjective: **fatigants**, without *u*, agreeing with *voyages*."
+        },
+        {
+          "id": "r04",
+          "task": "Replace the « qui » clause with an -ant form; watch the spelling.",
+          "from": "Les jours qui ont précédé la fête, personne n'a dormi.",
+          "fr": "Les jours précédant la fête, personne n'a dormi.",
+          "note": "With an object, the participle: **précédant**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « être » + the -ant adjective.",
+          "from": "Ce sol glisse.",
+          "fr": "Ce sol est glissant.",
+          "note": "After *être*, the adjective **glissant**."
+        },
+        {
+          "id": "r06",
+          "task": "Replace the « qui » clause with an -ant form; watch the spelling.",
+          "from": "Les avis qui diffèrent du sien l'irritent.",
+          "fr": "Les avis différant du sien l'irritent.",
+          "note": "With a complement, the participle **différant**, with *-ant*."
+        }
+      ]
+    },
+    {
+      "lesson": "participe-compose",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Having missed the last train, we took a taxi.",
+          "fr": "Ayant raté le dernier train, nous avons pris un taxi.",
+          "also": [
+            "Ayant manqué le dernier train, nous avons pris un taxi.",
+            "Ayant raté le dernier train, on a pris un taxi.",
+            "Comme nous avions raté le dernier train, nous avons pris un taxi."
+          ],
+          "note": "**Ayant raté**: the missing came first; same subject as *nous avons pris*."
+        },
+        {
+          "id": "t02",
+          "en": "Having arrived early, she waited in the café.",
+          "fr": "Étant arrivée tôt, elle a attendu au café.",
+          "also": [
+            "Étant arrivée en avance, elle a attendu au café.",
+            "Arrivée tôt, elle a attendu au café.",
+            "Comme elle était arrivée tôt, elle a attendu au café."
+          ],
+          "note": "*Arriver* takes *être*: **étant arrivée**, agreeing with *elle*."
+        },
+        {
+          "id": "t03",
+          "en": "Having finished their homework, the children went out to play.",
+          "fr": "Ayant fini leurs devoirs, les enfants sont sortis jouer.",
+          "also": [
+            "Ayant terminé leurs devoirs, les enfants sont sortis jouer.",
+            "Ayant fini leurs devoirs, les enfants sont allés jouer dehors.",
+            "Leurs devoirs finis, les enfants sont sortis jouer.",
+            "Une fois leurs devoirs finis, les enfants sont sortis jouer."
+          ],
+          "note": "**Ayant fini**: one action complete before the other."
+        },
+        {
+          "id": "t04",
+          "en": "Once the contract was signed, work began.",
+          "fr": "Une fois le contrat signé, les travaux ont commencé.",
+          "also": [
+            "Le contrat signé, les travaux ont commencé.",
+            "Une fois que le contrat a été signé, les travaux ont commencé.",
+            "Une fois le contrat signé, le travail a commencé."
+          ],
+          "note": "An absolute clause: **une fois le contrat signé**, with its own noun."
+        },
+        {
+          "id": "t05",
+          "en": "Once the guests had gone, we cleared the table.",
+          "fr": "Une fois les invités partis, nous avons débarrassé la table.",
+          "also": [
+            "Les invités partis, nous avons débarrassé la table.",
+            "Les invités étant partis, nous avons débarrassé la table.",
+            "Une fois les invités partis, on a débarrassé la table.",
+            "Les invités partis, on a débarrassé la table."
+          ],
+          "note": "In an absolute clause the participle agrees with its noun: **les invités partis**."
+        },
+        {
+          "id": "t06",
+          "en": "Having got up at dawn, they were exhausted by midday.",
+          "fr": "S'étant levés à l'aube, ils étaient épuisés à midi.",
+          "also": [
+            "S'étant levées à l'aube, elles étaient épuisées à midi.",
+            "S'étant levés à l'aube, ils étaient épuisés dès midi.",
+            "S'étant levées à l'aube, elles étaient épuisées dès midi.",
+            "Comme ils s'étaient levés à l'aube, ils étaient épuisés à midi."
+          ],
+          "note": "A pronominal verb: **s'étant levés**, agreeing like the passé composé."
+        },
+        {
+          "id": "t07",
+          "en": "Having lived in Japan, he speaks fluent Japanese.",
+          "fr": "Ayant vécu au Japon, il parle couramment japonais.",
+          "also": [
+            "Ayant vécu au Japon, il parle couramment le japonais.",
+            "Ayant habité au Japon, il parle couramment japonais.",
+            "Ayant habité au Japon, il parle couramment le japonais."
+          ],
+          "note": "**Ayant vécu** gives the earlier fact that explains the present."
+        },
+        {
+          "id": "t08",
+          "en": "Once the speeches were over, the buffet opened.",
+          "fr": "Une fois les discours terminés, le buffet a ouvert.",
+          "also": [
+            "Les discours terminés, le buffet a ouvert.",
+            "Une fois les discours finis, le buffet a ouvert.",
+            "Une fois les discours terminés, le buffet a été ouvert.",
+            "Les discours finis, le buffet a ouvert."
+          ],
+          "note": "Absolute clause: **les discours terminés**, the participle agreeing with *discours*."
+        },
+        {
+          "id": "t09",
+          "en": "Having been injured, the player had to leave the pitch.",
+          "fr": "Ayant été blessé, le joueur a dû quitter le terrain.",
+          "also": [
+            "Blessé, le joueur a dû quitter le terrain.",
+            "S'étant blessé, le joueur a dû quitter le terrain.",
+            "Le joueur, ayant été blessé, a dû quitter le terrain."
+          ],
+          "note": "A compound passive participle: **ayant été blessé**."
+        },
+        {
+          "id": "t10",
+          "en": "Having never seen the sea, the children were amazed.",
+          "fr": "N'ayant jamais vu la mer, les enfants étaient émerveillés.",
+          "also": [
+            "N'ayant jamais vu la mer, les enfants ont été émerveillés."
+          ],
+          "note": "The negation surrounds *ayant*: **n'ayant jamais vu**."
+        },
+        {
+          "id": "t11",
+          "en": "The power having been cut off, we had dinner by candlelight.",
+          "fr": "Le courant ayant été coupé, nous avons dîné aux chandelles.",
+          "also": [
+            "Le courant ayant été coupé, nous avons dîné à la bougie.",
+            "Le courant ayant été coupé, on a dîné aux chandelles.",
+            "L'électricité ayant été coupée, nous avons dîné aux chandelles.",
+            "Le courant ayant été coupé, nous avons dîné à la lueur des bougies.",
+            "Comme le courant avait été coupé, nous avons dîné aux chandelles."
+          ],
+          "note": "An absolute clause with its own subject: **le courant ayant été coupé**."
+        },
+        {
+          "id": "t12",
+          "en": "Having forgotten her password, Claire couldn't log in.",
+          "fr": "Ayant oublié son mot de passe, Claire n'a pas pu se connecter.",
+          "also": [
+            "Ayant oublié son mot de passe, Claire ne pouvait pas se connecter.",
+            "Comme elle avait oublié son mot de passe, Claire n'a pas pu se connecter."
+          ],
+          "note": "**Ayant oublié**: its subject is the main subject, Claire."
+        },
+        {
+          "id": "t13",
+          "en": "Having gone out without an umbrella, we came home soaked.",
+          "fr": "Étant sortis sans parapluie, nous sommes rentrés trempés.",
+          "also": [
+            "Étant sorties sans parapluie, nous sommes rentrées trempées.",
+            "Sortis sans parapluie, nous sommes rentrés trempés.",
+            "Comme nous étions sortis sans parapluie, nous sommes rentrés trempés.",
+            "Étant sortis sans parapluie, on est rentrés trempés.",
+            "Sorties sans parapluie, nous sommes rentrées trempées.",
+            "Étant sorties sans parapluie, on est rentrées trempées."
+          ],
+          "note": "*Sortir* takes *être*: **étant sortis**, agreeing with *nous*."
+        },
+        {
+          "id": "t14",
+          "en": "Having read your report, I have a few questions.",
+          "hint": "vous",
+          "fr": "Ayant lu votre rapport, j'ai quelques questions.",
+          "also": [
+            "Après avoir lu votre rapport, j'ai quelques questions.",
+            "Ayant lu votre rapport, j'aurais quelques questions.",
+            "Après avoir lu votre rapport, j'aurais quelques questions."
+          ],
+          "note": "A written turn: **ayant lu**, the reading done first."
+        },
+        {
+          "id": "t15",
+          "en": "Dinner over, the children went to bed.",
+          "fr": "Le dîner terminé, les enfants sont allés se coucher.",
+          "also": [
+            "Une fois le dîner terminé, les enfants sont allés se coucher.",
+            "Le dîner fini, les enfants sont allés se coucher.",
+            "Une fois le dîner fini, les enfants sont allés se coucher.",
+            "Le dîner terminé, les enfants sont allés au lit."
+          ],
+          "note": "Absolute clause: noun + participle, **le dîner terminé**."
+        },
+        {
+          "id": "t16",
+          "en": "Having been warned, I wasn't surprised.",
+          "fr": "Ayant été prévenu, je n'ai pas été surpris.",
+          "also": [
+            "Ayant été prévenue, je n'ai pas été surprise.",
+            "Ayant été prévenu, je n'étais pas surpris.",
+            "Ayant été prévenue, je n'étais pas surprise."
+          ],
+          "note": "Passive compound participle: **ayant été prévenu**, agreeing with the speaker."
+        },
+        {
+          "id": "t17",
+          "en": "My sister, having missed her train, arrived late.",
+          "fr": "Ma sœur, ayant raté son train, est arrivée en retard.",
+          "also": [
+            "Ma sœur, ayant manqué son train, est arrivée en retard.",
+            "Ayant raté son train, ma sœur est arrivée en retard.",
+            "Ayant manqué son train, ma sœur est arrivée en retard."
+          ],
+          "note": "**Ayant raté** between commas, describing the subject."
+        },
+        {
+          "id": "t18",
+          "en": "Having only moved in last week, they don't know anyone yet.",
+          "fr": "N'ayant emménagé que la semaine dernière, ils ne connaissent encore personne.",
+          "also": [
+            "N'ayant emménagé que la semaine dernière, elles ne connaissent encore personne.",
+            "Ayant emménagé la semaine dernière seulement, ils ne connaissent encore personne.",
+            "N'ayant emménagé que la semaine dernière, ils ne connaissent personne pour l'instant.",
+            "Comme ils n'ont emménagé que la semaine dernière, ils ne connaissent encore personne."
+          ],
+          "note": "**N'ayant emménagé que**: *ne … que* surrounds the auxiliary."
+        },
+        {
+          "id": "t19",
+          "en": "Having made a mistake, the bank refunded the charges.",
+          "fr": "Ayant commis une erreur, la banque a remboursé les frais.",
+          "also": [
+            "Ayant fait une erreur, la banque a remboursé les frais.",
+            "La banque, ayant commis une erreur, a remboursé les frais.",
+            "S'étant trompée, la banque a remboursé les frais."
+          ],
+          "note": "Correct here: the bank made the mistake, so it can be the subject of **ayant commis**."
+        },
+        {
+          "id": "t20",
+          "en": "The vote over, the MPs left the chamber.",
+          "fr": "Le vote terminé, les députés ont quitté l'hémicycle.",
+          "also": [
+            "Une fois le vote terminé, les députés ont quitté l'hémicycle.",
+            "Le vote achevé, les députés ont quitté l'hémicycle.",
+            "Le vote terminé, les députés ont quitté la salle."
+          ],
+          "note": "Journalistic absolute clause: **le vote terminé**."
+        },
+        {
+          "id": "t21",
+          "en": "Having realised his mistake, he apologised.",
+          "fr": "S'étant rendu compte de son erreur, il s'est excusé.",
+          "also": [
+            "Ayant compris son erreur, il s'est excusé.",
+            "Ayant pris conscience de son erreur, il s'est excusé.",
+            "Ayant réalisé son erreur, il s'est excusé.",
+            "S'étant aperçu de son erreur, il s'est excusé."
+          ],
+          "note": "**S'étant rendu compte**: no agreement here, as in *il s'est rendu compte*."
+        },
+        {
+          "id": "t22",
+          "en": "Having stayed up all night, she fell asleep in class.",
+          "fr": "Ayant veillé toute la nuit, elle s'est endormie en cours.",
+          "also": [
+            "Ayant veillé toute la nuit, elle s'est endormie en classe.",
+            "N'ayant pas dormi de la nuit, elle s'est endormie en cours.",
+            "Ayant passé une nuit blanche, elle s'est endormie en cours.",
+            "Ayant passé la nuit debout, elle s'est endormie en cours."
+          ],
+          "note": "**Ayant veillé**: the earlier action that explains the later one."
+        },
+        {
+          "id": "t23",
+          "en": "Having gone down to the cellar, he discovered a leak.",
+          "fr": "Étant descendu à la cave, il a découvert une fuite.",
+          "also": [
+            "Descendu à la cave, il a découvert une fuite.",
+            "Une fois descendu à la cave, il a découvert une fuite."
+          ],
+          "note": "*Descendre* (to go down) takes *être*: **étant descendu**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ayant arrivé en retard, il a manqué le début.",
+          "right": "Étant arrivé en retard, il a manqué le début.",
+          "why": "*Arriver* takes *être*, so the compound participle is **étant arrivé**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Étant fini mon travail, je suis sorti.",
+          "right": "Ayant fini mon travail, je suis sorti.",
+          "also": [
+            "Mon travail étant fini, je suis sorti.",
+            "Mon travail fini, je suis sorti."
+          ],
+          "why": "*Finir* takes *avoir*: **ayant fini**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ayant fini le repas, la table a été débarrassée.",
+          "right": "Le repas fini, la table a été débarrassée.",
+          "also": [
+            "Une fois le repas fini, la table a été débarrassée."
+          ],
+          "why": "The table did not finish the meal: use an absolute clause with its own noun."
+        },
+        {
+          "id": "f04",
+          "wrong": "S'ayant levé tard, il a raté le bus.",
+          "right": "S'étant levé tard, il a raté le bus.",
+          "why": "Pronominal verbs take *être*: **s'étant levé**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Les enfants étant rentré, nous avons dîné.",
+          "right": "Les enfants étant rentrés, nous avons dîné.",
+          "why": "After **étant**, the participle agrees with its noun: *rentrés*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Une fois les billets acheté, nous sommes allés sur le quai.",
+          "right": "Une fois les billets achetés, nous sommes allés sur le quai.",
+          "why": "In an absolute clause, the participle agrees with its noun: **achetés**."
+        },
+        {
+          "id": "f07",
+          "wrong": "N'ayant vu pas le panneau, il a continué tout droit.",
+          "right": "N'ayant pas vu le panneau, il a continué tout droit.",
+          "why": "The negation surrounds the auxiliary: **n'ayant pas vu**, as in *il n'a pas vu*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ayant pas compris la question, il n'a pas répondu.",
+          "right": "N'ayant pas compris la question, il n'a pas répondu.",
+          "why": "In writing, the negation surrounds *ayant*: **n'ayant pas**."
+        },
+        {
+          "id": "f09",
+          "wrong": "S'étant rendus compte de l'erreur, ils l'ont corrigée.",
+          "right": "S'étant rendu compte de l'erreur, ils l'ont corrigée.",
+          "why": "*Se rendre compte*: *compte* is the object, so **rendu** never agrees."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ayant né à Lyon, il connaît bien la ville.",
+          "right": "Étant né à Lyon, il connaît bien la ville.",
+          "also": [
+            "Né à Lyon, il connaît bien la ville."
+          ],
+          "why": "*Naître* takes *être*: **étant né**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « ayant » + past participle.",
+          "from": "Comme il avait perdu ses clés, il a dormi chez un ami.",
+          "fr": "Ayant perdu ses clés, il a dormi chez un ami.",
+          "note": "**Ayant perdu** replaces *comme il avait perdu*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « étant » + past participle.",
+          "from": "Comme elle était partie tôt, elle a évité les bouchons.",
+          "fr": "Étant partie tôt, elle a évité les bouchons.",
+          "note": "**Étant partie**, agreeing with *elle*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite as an absolute clause, starting with « Le concert ».",
+          "from": "Après la fin du concert, le public est resté dans la salle.",
+          "fr": "Le concert terminé, le public est resté dans la salle.",
+          "also": [
+            "Le concert fini, le public est resté dans la salle."
+          ],
+          "note": "Noun + participle: **le concert terminé**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in everyday French with « comme ».",
+          "from": "Ayant raté son avion, Julien a dû dormir à l'hôtel.",
+          "fr": "Comme il avait raté son avion, Julien a dû dormir à l'hôtel.",
+          "also": [
+            "Comme Julien avait raté son avion, il a dû dormir à l'hôtel."
+          ],
+          "note": "In speech, **comme** + pluperfect replaces *ayant raté*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « s'étant » + past participle.",
+          "from": "Comme ils s'étaient perdus, ils sont arrivés en retard.",
+          "fr": "S'étant perdus, ils sont arrivés en retard.",
+          "note": "**S'étant perdus**, agreeing like *ils s'étaient perdus*."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite as an absolute clause, starting with « Les bagages ».",
+          "from": "Quand les bagages ont été chargés, le car est parti.",
+          "fr": "Les bagages chargés, le car est parti.",
+          "also": [
+            "Les bagages une fois chargés, le car est parti."
+          ],
+          "note": "Noun + participle agreeing with it: **les bagages chargés**."
+        }
+      ]
+    },
+    {
+      "lesson": "accord-avec-avoir",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The books I lent you are on the shelf.",
+          "hint": "tu",
+          "fr": "Les livres que je t'ai prêtés sont sur l'étagère.",
+          "note": "*Que* stands for *les livres*, a direct object placed before: **prêtés**."
+        },
+        {
+          "id": "t02",
+          "en": "I've already read those articles.",
+          "fr": "J'ai déjà lu ces articles.",
+          "note": "The object comes after the verb: no agreement, **lu**."
+        },
+        {
+          "id": "t03",
+          "en": "Those articles? I've already read them.",
+          "fr": "Ces articles, je les ai déjà lus.",
+          "also": [
+            "Ces articles ? Je les ai déjà lus."
+          ],
+          "note": "*Les* (the articles) comes before: **lus**."
+        },
+        {
+          "id": "t04",
+          "en": "Your parents? I ran into them at the station.",
+          "hint": "tu",
+          "fr": "Tes parents, je les ai croisés à la gare.",
+          "also": [
+            "Tes parents ? Je les ai croisés à la gare.",
+            "Tes parents, je les ai rencontrés à la gare.",
+            "Tes parents ? Je les ai rencontrés à la gare."
+          ],
+          "note": "*Les* (your parents) comes before: **croisés**."
+        },
+        {
+          "id": "t05",
+          "en": "Mushrooms? I picked some this morning.",
+          "fr": "Des champignons ? J'en ai cueilli ce matin.",
+          "also": [
+            "Des champignons, j'en ai cueilli ce matin.",
+            "Des champignons ? J'en ai ramassé ce matin.",
+            "Des champignons, j'en ai ramassé ce matin."
+          ],
+          "note": "With **en**, the usual rule is no agreement: *cueilli*."
+        },
+        {
+          "id": "t06",
+          "en": "The house they had built is magnificent.",
+          "fr": "La maison qu'ils ont fait construire est magnifique.",
+          "also": [
+            "La maison qu'elles ont fait construire est magnifique.",
+            "La maison qu'ils se sont fait construire est magnifique.",
+            "La maison qu'ils avaient fait construire est magnifique."
+          ],
+          "note": "**Fait** + infinitive never agrees."
+        },
+        {
+          "id": "t07",
+          "en": "Think of all the hours of work it took!",
+          "hint": "tu",
+          "fr": "Pense à toutes les heures de travail qu'il a fallu !",
+          "also": [
+            "Imagine toutes les heures de travail qu'il a fallu !"
+          ],
+          "note": "An impersonal verb never agrees: **qu'il a fallu**."
+        },
+        {
+          "id": "t08",
+          "en": "The neighbours I spoke to hadn't heard anything.",
+          "fr": "Les voisins à qui j'ai parlé n'avaient rien entendu.",
+          "also": [
+            "Les voisins auxquels j'ai parlé n'avaient rien entendu."
+          ],
+          "note": "*Parler à*: an indirect object never causes agreement, **parlé**."
+        },
+        {
+          "id": "t09",
+          "en": "Which films did you see during the festival?",
+          "hint": "tu",
+          "fr": "Quels films as-tu vus pendant le festival ?",
+          "also": [
+            "Quels films est-ce que tu as vus pendant le festival ?",
+            "Tu as vu quels films pendant le festival ?",
+            "Quels films tu as vus pendant le festival ?"
+          ],
+          "note": "*Quels films* comes before the verb: **vus**. Placed after (*tu as vu quels films*), no agreement."
+        },
+        {
+          "id": "t10",
+          "en": "Here are the photos we took in Rome.",
+          "hint": "« les photos », feminine",
+          "fr": "Voici les photos que nous avons prises à Rome.",
+          "also": [
+            "Voilà les photos que nous avons prises à Rome.",
+            "Voici les photos qu'on a prises à Rome.",
+            "Voilà les photos qu'on a prises à Rome."
+          ],
+          "note": "*Que* = *les photos*, feminine plural, placed before: **prises**."
+        },
+        {
+          "id": "t11",
+          "en": "Did you get the parcels I sent you?",
+          "hint": "tu",
+          "fr": "Tu as reçu les colis que je t'ai envoyés ?",
+          "also": [
+            "As-tu reçu les colis que je t'ai envoyés ?",
+            "Est-ce que tu as reçu les colis que je t'ai envoyés ?"
+          ],
+          "note": "**Reçu**: object after; **envoyés**: *que* (the parcels) before."
+        },
+        {
+          "id": "t12",
+          "en": "How many emails have you written today?",
+          "hint": "tu",
+          "fr": "Combien de mails as-tu écrits aujourd'hui ?",
+          "also": [
+            "Combien de mails est-ce que tu as écrits aujourd'hui ?",
+            "Combien d'e-mails as-tu écrits aujourd'hui ?",
+            "Combien de mails tu as écrits aujourd'hui ?",
+            "Tu as écrit combien de mails aujourd'hui ?"
+          ],
+          "note": "*Combien de mails* is a direct object placed before: **écrits**."
+        },
+        {
+          "id": "t13",
+          "en": "Emails? I've written about twenty today.",
+          "fr": "Des mails ? J'en ai écrit une vingtaine aujourd'hui.",
+          "also": [
+            "Des mails, j'en ai écrit une vingtaine aujourd'hui.",
+            "Des e-mails ? J'en ai écrit une vingtaine aujourd'hui.",
+            "Des mails ? J'en ai envoyé une vingtaine aujourd'hui."
+          ],
+          "note": "With **en**, no agreement: *écrit*."
+        },
+        {
+          "id": "t14",
+          "en": "The singers we heard last night were excellent.",
+          "fr": "Les chanteurs que nous avons entendus hier soir étaient excellents.",
+          "also": [
+            "Les chanteurs qu'on a entendus hier soir étaient excellents.",
+            "Les chanteuses que nous avons entendues hier soir étaient excellentes.",
+            "Les chanteurs que nous avons entendus hier soir ont été excellents."
+          ],
+          "note": "*Que* (the singers) before the verb: **entendus**."
+        },
+        {
+          "id": "t15",
+          "en": "Marie? I haven't seen her for months.",
+          "fr": "Marie, je ne l'ai pas vue depuis des mois.",
+          "also": [
+            "Marie ? Je ne l'ai pas vue depuis des mois.",
+            "Marie, ça fait des mois que je ne l'ai pas vue.",
+            "Marie ? Ça fait des mois que je ne l'ai pas vue."
+          ],
+          "note": "*L'* stands for Marie, before the verb: **vue**."
+        },
+        {
+          "id": "t16",
+          "en": "The decisions the board has taken are surprising.",
+          "hint": "« les décisions », feminine",
+          "fr": "Les décisions que le conseil a prises sont surprenantes.",
+          "also": [
+            "Les décisions qu'a prises le conseil sont surprenantes.",
+            "Les décisions que le conseil d'administration a prises sont surprenantes.",
+            "Les décisions qu'a prises le conseil d'administration sont surprenantes."
+          ],
+          "note": "*Que* = *les décisions*, placed before: **prises**, even with the subject after the verb."
+        },
+        {
+          "id": "t17",
+          "en": "Here are the curtains I had made.",
+          "fr": "Voici les rideaux que j'ai fait faire.",
+          "also": [
+            "Voilà les rideaux que j'ai fait faire.",
+            "Ce sont les rideaux que j'ai fait faire."
+          ],
+          "note": "**Fait** + infinitive stays invariable, even with a plural object before."
+        },
+        {
+          "id": "t18",
+          "en": "My grandparents, whom I never knew, lived in Algeria.",
+          "fr": "Mes grands-parents, que je n'ai jamais connus, vivaient en Algérie.",
+          "also": [
+            "Mes grands-parents, que je n'ai jamais connus, habitaient en Algérie.",
+            "Mes grands-parents, que je n'ai jamais connus, ont vécu en Algérie.",
+            "Mes grands-parents, que je n'ai jamais rencontrés, vivaient en Algérie."
+          ],
+          "note": "*Que* (my grandparents) before the verb: **connus**."
+        },
+        {
+          "id": "t19",
+          "en": "The sums they spent are enormous.",
+          "hint": "« les sommes », feminine",
+          "fr": "Les sommes qu'ils ont dépensées sont énormes.",
+          "also": [
+            "Les sommes qu'elles ont dépensées sont énormes.",
+            "Les sommes qu'ils ont dépensées sont colossales."
+          ],
+          "note": "*Que* = *les sommes*, before: **dépensées**."
+        },
+        {
+          "id": "t20",
+          "en": "I bought the flowers you like.",
+          "hint": "tu",
+          "fr": "J'ai acheté les fleurs que tu aimes.",
+          "also": [
+            "J'ai acheté les fleurs que tu préfères."
+          ],
+          "note": "*Les fleurs* comes after *acheté*: no agreement. (*Que* is the object of *aimes*.)"
+        },
+        {
+          "id": "t21",
+          "en": "Those podcasts, I listened to them all on the train.",
+          "fr": "Ces podcasts, je les ai tous écoutés dans le train.",
+          "also": [
+            "Ces podcasts ? Je les ai tous écoutés dans le train."
+          ],
+          "note": "*Les* before the verb: **écoutés**, and *tous* agrees too."
+        },
+        {
+          "id": "t22",
+          "en": "We visited the museums you recommended to us.",
+          "fr": "Nous avons visité les musées que tu nous as recommandés.",
+          "also": [
+            "On a visité les musées que tu nous as recommandés.",
+            "Nous avons visité les musées que vous nous avez recommandés.",
+            "On a visité les musées que vous nous avez recommandés.",
+            "Nous avons visité les musées que tu nous avais recommandés.",
+            "Nous avons visité les musées que vous nous aviez recommandés."
+          ],
+          "note": "**Visité**: object after; **recommandés**: *que* (the museums) before."
+        },
+        {
+          "id": "t23",
+          "en": "Your sister? I called her last night.",
+          "hint": "tu",
+          "fr": "Ta sœur, je l'ai appelée hier soir.",
+          "also": [
+            "Ta sœur ? Je l'ai appelée hier soir.",
+            "Ta sœur, je lui ai téléphoné hier soir.",
+            "Ta sœur ? Je lui ai téléphoné hier soir."
+          ],
+          "note": "*Appeler quelqu'un*: **l'ai appelée**; but *téléphoner à*: *lui ai téléphoné*, no agreement."
+        },
+        {
+          "id": "t24",
+          "en": "The two letters I received yesterday came from the bank.",
+          "hint": "« les lettres », feminine",
+          "fr": "Les deux lettres que j'ai reçues hier venaient de la banque.",
+          "also": [
+            "Les deux courriers que j'ai reçus hier venaient de la banque.",
+            "Les deux lettres que j'ai reçues hier provenaient de la banque."
+          ],
+          "note": "*Que* = *les deux lettres*, before: **reçues**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Les livres que j'ai lu cet été étaient passionnants.",
+          "right": "Les livres que j'ai lus cet été étaient passionnants.",
+          "why": "*Que* (the books) is a direct object placed before: **lus**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Les documents qu'a signé le directeur sont sur votre bureau.",
+          "right": "Les documents qu'a signés le directeur sont sur votre bureau.",
+          "also": [
+            "Les documents que le directeur a signés sont sur votre bureau."
+          ],
+          "why": "*Que* (the documents) is a direct object placed before the verb, even when the subject comes after it: **signés**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Les murs qu'ils ont faits repeindre sont jaunes.",
+          "right": "Les murs qu'ils ont fait repeindre sont jaunes.",
+          "why": "**Fait** followed by an infinitive never agrees."
+        },
+        {
+          "id": "f04",
+          "wrong": "Les efforts qu'il a fallus étaient énormes.",
+          "right": "Les efforts qu'il a fallu étaient énormes.",
+          "why": "Impersonal verbs never agree: **il a fallu**."
+        },
+        {
+          "id": "f05",
+          "wrong": "J'ai invités tous mes amis.",
+          "right": "J'ai invité tous mes amis.",
+          "why": "The object comes after the verb: no agreement, **invité**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Mes cousins, je les ai vu à Noël.",
+          "right": "Mes cousins, je les ai vus à Noël.",
+          "why": "*Les* (my cousins) is placed before: **vus**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Les voisins à qui j'ai parlés étaient inquiets.",
+          "right": "Les voisins à qui j'ai parlé étaient inquiets.",
+          "why": "*À qui* is an indirect object: no agreement, **parlé**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Quels musées avez-vous visité ?",
+          "right": "Quels musées avez-vous visités ?",
+          "why": "*Quels musées* is a direct object placed before: **visités**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Combien de kilomètres as-tu parcouru ?",
+          "right": "Combien de kilomètres as-tu parcourus ?",
+          "why": "*Combien de kilomètres*, placed before, is the direct object: **parcourus**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Les orages qu'il y a eus cet été ont fait des dégâts.",
+          "right": "Les orages qu'il y a eu cet été ont fait des dégâts.",
+          "why": "*Il y a* is impersonal: **eu** never agrees."
+        },
+        {
+          "id": "f11",
+          "wrong": "Nous avons repeints tous les volets.",
+          "right": "Nous avons repeint tous les volets.",
+          "why": "The object comes after: no agreement, **repeint**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Mes parents nous ont emmené au restaurant.",
+          "right": "Mes parents nous ont emmenés au restaurant.",
+          "also": [
+            "Mes parents nous ont emmenées au restaurant."
+          ],
+          "why": "*Nous* is a plural direct object placed before: **emmenés**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « les dossiers » with a pronoun.",
+          "from": "J'ai rangé les dossiers.",
+          "fr": "Je les ai rangés.",
+          "note": "*Les* now comes before: **rangés**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « mes cousins » with a pronoun.",
+          "from": "J'ai invité mes cousins à dîner.",
+          "fr": "Je les ai invités à dîner.",
+          "note": "*Les* before the verb: **invités**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « des croissants » with « en ».",
+          "from": "J'ai acheté des croissants.",
+          "fr": "J'en ai acheté.",
+          "note": "With **en**, no agreement: *acheté*."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « que ».",
+          "from": "J'ai écrit des poèmes. Ces poèmes n'ont jamais été publiés.",
+          "fr": "Les poèmes que j'ai écrits n'ont jamais été publiés.",
+          "note": "*Que* (the poems) before the verb: **écrits**."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « Julie » with a pronoun.",
+          "from": "J'ai accompagné Julie à la gare.",
+          "fr": "Je l'ai accompagnée à la gare.",
+          "note": "*L'* (Julie) before the verb: **accompagnée**."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « que ».",
+          "from": "Nous avons fait construire un garage. Ce garage est trop petit.",
+          "fr": "Le garage que nous avons fait construire est trop petit.",
+          "note": "**Fait** + infinitive never agrees."
+        },
+        {
+          "id": "r07",
+          "task": "Replace « à mes amis » with a pronoun.",
+          "from": "J'ai écrit à mes amis.",
+          "fr": "Je leur ai écrit.",
+          "note": "*Leur* is an indirect object: no agreement, **écrit**."
+        }
+      ]
+    }
+  ]
+}

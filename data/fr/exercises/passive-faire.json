@@ -1,0 +1,1037 @@
+{
+  "topic": "passive-faire",
+  "lessons": [
+    {
+      "lesson": "passive",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My sister was invited to the wedding.",
+          "fr": "Ma sœur a été invitée au mariage.",
+          "note": "Passé composé passive: **a été** + participle agreeing with the subject."
+        },
+        {
+          "id": "t02",
+          "en": "The thief was arrested by the police.",
+          "fr": "Le voleur a été arrêté par la police.",
+          "note": "Whoever does the action follows **par**."
+        },
+        {
+          "id": "t03",
+          "en": "This singer is loved by everyone.",
+          "fr": "Ce chanteur est aimé de tous.",
+          "also": [
+            "Ce chanteur est aimé de tout le monde.",
+            "Ce chanteur est aimé par tout le monde.",
+            "Ce chanteur est aimé par tous."
+          ],
+          "note": "Verbs of feeling often take **de**: *aimé de tous*."
+        },
+        {
+          "id": "t04",
+          "en": "The results will be published on Monday.",
+          "fr": "Les résultats seront publiés lundi.",
+          "also": [
+            "Les résultats vont être publiés lundi."
+          ],
+          "note": "Future passive: **seront** + participle."
+        },
+        {
+          "id": "t05",
+          "en": "The village is surrounded by mountains.",
+          "fr": "Le village est entouré de montagnes.",
+          "note": "Description: **entouré de**."
+        },
+        {
+          "id": "t06",
+          "en": "These paintings were stolen last year.",
+          "fr": "Ces tableaux ont été volés l'année dernière.",
+          "also": [
+            "Ces tableaux ont été volés l'an dernier.",
+            "Ces tableaux ont été volés l'année passée."
+          ],
+          "note": "**Ont été volés**: the participle agrees with *ces tableaux*."
+        },
+        {
+          "id": "t07",
+          "en": "The children were taken to hospital.",
+          "fr": "Les enfants ont été emmenés à l'hôpital.",
+          "also": [
+            "Les enfants ont été conduits à l'hôpital.",
+            "Les enfants ont été transportés à l'hôpital."
+          ],
+          "note": "**Ont été emmenés**: *être* carries the tense."
+        },
+        {
+          "id": "t08",
+          "en": "The bridge was built in the nineteenth century.",
+          "fr": "Le pont a été construit au dix-neuvième siècle.",
+          "also": [
+            "Le pont a été construit au XIXe siècle.",
+            "Le pont a été bâti au dix-neuvième siècle."
+          ],
+          "note": "A one-off past event: **a été construit**."
+        },
+        {
+          "id": "t09",
+          "en": "My brother has been taken on by a big company.",
+          "fr": "Mon frère a été embauché par une grande entreprise.",
+          "also": [
+            "Mon frère a été engagé par une grande entreprise.",
+            "Mon frère a été recruté par une grande entreprise.",
+            "Mon frère a été embauché par une grosse entreprise."
+          ],
+          "note": "**A été embauché par**."
+        },
+        {
+          "id": "t10",
+          "en": "The concert was cancelled because of the rain.",
+          "fr": "Le concert a été annulé à cause de la pluie.",
+          "note": "**A été annulé**."
+        },
+        {
+          "id": "t11",
+          "en": "He is admired by all his students.",
+          "fr": "Il est admiré par tous ses élèves.",
+          "also": [
+            "Il est admiré de tous ses élèves.",
+            "Il est admiré par tous ses étudiants.",
+            "Il est admiré de tous ses étudiants."
+          ],
+          "note": "Présent passive: **est admiré**; with a feeling, *de* is also possible."
+        },
+        {
+          "id": "t12",
+          "en": "The new hospital will be opened next year.",
+          "fr": "Le nouvel hôpital sera inauguré l'année prochaine.",
+          "also": [
+            "Le nouvel hôpital sera inauguré l'an prochain.",
+            "Le nouvel hôpital sera ouvert l'année prochaine.",
+            "Le nouvel hôpital va être inauguré l'année prochaine."
+          ],
+          "note": "Future passive: **sera inauguré**."
+        },
+        {
+          "id": "t13",
+          "en": "Was anyone hurt in the accident?",
+          "fr": "Quelqu'un a-t-il été blessé dans l'accident ?",
+          "also": [
+            "Est-ce que quelqu'un a été blessé dans l'accident ?",
+            "Quelqu'un a été blessé dans l'accident ?",
+            "Y a-t-il eu des blessés dans l'accident ?"
+          ],
+          "note": "**A été blessé**."
+        },
+        {
+          "id": "t14",
+          "en": "The patients are looked after by a team of nurses.",
+          "fr": "Les patients sont soignés par une équipe d'infirmiers.",
+          "also": [
+            "Les patients sont soignés par une équipe d'infirmières.",
+            "Les patients sont pris en charge par une équipe d'infirmiers.",
+            "Les patients sont pris en charge par une équipe d'infirmières."
+          ],
+          "note": "**Sont soignés par**."
+        },
+        {
+          "id": "t15",
+          "en": "This novel was written by a teenage girl.",
+          "fr": "Ce roman a été écrit par une adolescente.",
+          "note": "**A été écrit**: agreeing with *ce roman*."
+        },
+        {
+          "id": "t16",
+          "en": "The pavements are cleaned every morning.",
+          "fr": "Les trottoirs sont nettoyés tous les matins.",
+          "also": [
+            "Les trottoirs sont nettoyés chaque matin."
+          ],
+          "note": "Présent passive: **sont nettoyés**."
+        },
+        {
+          "id": "t17",
+          "en": "The prices were set by the government.",
+          "fr": "Les prix ont été fixés par le gouvernement.",
+          "note": "**Ont été fixés par**."
+        },
+        {
+          "id": "t18",
+          "en": "He was elected mayor in 2020.",
+          "fr": "Il a été élu maire en 2020.",
+          "note": "**A été élu**: *être* in the passé composé."
+        },
+        {
+          "id": "t19",
+          "en": "The match will be broadcast live.",
+          "fr": "Le match sera retransmis en direct.",
+          "also": [
+            "Le match sera diffusé en direct.",
+            "Le match va être retransmis en direct."
+          ],
+          "note": "Future passive: **sera retransmis**."
+        },
+        {
+          "id": "t20",
+          "en": "The castle was destroyed during the war.",
+          "fr": "Le château a été détruit pendant la guerre.",
+          "note": "**A été détruit**."
+        },
+        {
+          "id": "t21",
+          "en": "My parents were woken up by the storm.",
+          "fr": "Mes parents ont été réveillés par l'orage.",
+          "also": [
+            "Mes parents ont été réveillés par la tempête."
+          ],
+          "note": "**Ont été réveillés par**."
+        },
+        {
+          "id": "t22",
+          "en": "The museum is visited by thousands of tourists every year.",
+          "fr": "Le musée est visité par des milliers de touristes chaque année.",
+          "also": [
+            "Le musée est visité par des milliers de touristes tous les ans.",
+            "Chaque année, le musée est visité par des milliers de touristes."
+          ],
+          "note": "Présent passive: **est visité par**."
+        },
+        {
+          "id": "t23",
+          "en": "She was given a prize.",
+          "fr": "On lui a donné un prix.",
+          "also": [
+            "On lui a remis un prix.",
+            "Elle a reçu un prix.",
+            "Un prix lui a été remis.",
+            "Un prix lui a été décerné."
+          ],
+          "note": "*Donner à quelqu'un*: the person cannot be the passive subject, so French uses **on**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai été offert un livre pour mon anniversaire.",
+          "right": "On m'a offert un livre pour mon anniversaire.",
+          "why": "*Offrir à quelqu'un*: the person cannot be the subject of a passive; use **on**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Les voleurs ont arrêtés par la police.",
+          "right": "Les voleurs ont été arrêtés par la police.",
+          "why": "The passé composé passive needs **été**: *ont été arrêtés*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ce tableau a été peint de mon grand-père.",
+          "right": "Ce tableau a été peint par mon grand-père.",
+          "why": "Whoever does an action follows **par**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Les résultats sont été publiés hier.",
+          "right": "Les résultats ont été publiés hier.",
+          "why": "The passé composé of *être* is **ont été**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le directeur a été téléphoné ce matin.",
+          "right": "On a téléphoné au directeur ce matin.",
+          "why": "*Téléphoner à quelqu'un* cannot be passive; use **on**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Les billets seront vendu à l'entrée.",
+          "right": "Les billets seront vendus à l'entrée.",
+          "why": "The participle agrees with the subject: **vendus**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Mes amis ont été répondus rapidement.",
+          "right": "On a répondu rapidement à mes amis.",
+          "also": [
+            "On a rapidement répondu à mes amis."
+          ],
+          "why": "*Répondre à quelqu'un* cannot be passive; use **on**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Les invitations ont étées envoyées la semaine dernière.",
+          "right": "Les invitations ont été envoyées la semaine dernière.",
+          "why": "**Été** never agrees; only the main participle does: *ont été envoyées*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Les enfants seront gardé par leur grand-mère.",
+          "right": "Les enfants seront gardés par leur grand-mère.",
+          "why": "The participle agrees with the subject: **gardés**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Les résultats auront publiés demain matin.",
+          "right": "Les résultats seront publiés demain matin.",
+          "also": [
+            "Les résultats auront été publiés demain matin."
+          ],
+          "why": "The future passive is **seront** + participle: *être* carries the tense."
+        },
+        {
+          "id": "f11",
+          "wrong": "J'ai été demandé de rester après le cours.",
+          "right": "On m'a demandé de rester après le cours.",
+          "why": "*Demander à quelqu'un*: the person cannot be the passive subject; use **on**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite in the passive.",
+          "from": "La police a arrêté deux hommes.",
+          "fr": "Deux hommes ont été arrêtés par la police.",
+          "note": "The object becomes the subject; **ont été** + participle + **par**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in the passive.",
+          "from": "Un architecte célèbre a dessiné ce musée.",
+          "fr": "Ce musée a été dessiné par un architecte célèbre.",
+          "note": "**A été dessiné par**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite in the passive.",
+          "from": "Le maire inaugurera le nouveau stade.",
+          "fr": "Le nouveau stade sera inauguré par le maire.",
+          "note": "Futur: **sera inauguré**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in the passive.",
+          "from": "Le facteur apporte le courrier.",
+          "fr": "Le courrier est apporté par le facteur.",
+          "note": "Présent: **est apporté**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in the active.",
+          "from": "Le match a été gagné par l'équipe locale.",
+          "fr": "L'équipe locale a gagné le match.",
+          "note": "The agent after *par* becomes the subject."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in the passive.",
+          "from": "Tous ses collègues respectent Marie.",
+          "fr": "Marie est respectée par tous ses collègues.",
+          "also": [
+            "Marie est respectée de tous ses collègues."
+          ],
+          "note": "**Est respectée**: agreeing with *Marie*."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite in the passive.",
+          "from": "Le comité annoncera les résultats vendredi.",
+          "fr": "Les résultats seront annoncés par le comité vendredi.",
+          "also": [
+            "Les résultats seront annoncés vendredi par le comité."
+          ],
+          "note": "Futur: **seront annoncés**."
+        }
+      ]
+    },
+    {
+      "lesson": "on-and-se",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My phone was repaired in an hour.",
+          "fr": "On a réparé mon téléphone en une heure.",
+          "also": [
+            "On m'a réparé mon téléphone en une heure.",
+            "Mon téléphone a été réparé en une heure.",
+            "On a réparé mon portable en une heure.",
+            "Mon portable a été réparé en une heure."
+          ],
+          "note": "French often prefers **on** + active verb to the passive."
+        },
+        {
+          "id": "t02",
+          "en": "I was asked to wait outside.",
+          "fr": "On m'a demandé d'attendre dehors.",
+          "note": "*Demander à quelqu'un*: use **on**, not a passive."
+        },
+        {
+          "id": "t03",
+          "en": "French is spoken in Quebec.",
+          "fr": "On parle français au Québec.",
+          "also": [
+            "Le français se parle au Québec.",
+            "Au Québec, on parle français."
+          ],
+          "note": "**On parle** or **se parle** for what is generally done."
+        },
+        {
+          "id": "t04",
+          "en": "This dish is eaten cold.",
+          "fr": "Ce plat se mange froid.",
+          "also": [
+            "On mange ce plat froid.",
+            "Ce plat se déguste froid."
+          ],
+          "note": "**Se** + verb says how something is done."
+        },
+        {
+          "id": "t05",
+          "en": "We were told the shop was closed.",
+          "fr": "On nous a dit que le magasin était fermé.",
+          "also": [
+            "On nous a dit que la boutique était fermée."
+          ],
+          "note": "*Dire à quelqu'un*: **on nous a dit**."
+        },
+        {
+          "id": "t06",
+          "en": "That just isn't said!",
+          "fr": "Ça ne se dit pas !",
+          "also": [
+            "Ça ne se dit vraiment pas !",
+            "Cela ne se dit pas !"
+          ],
+          "note": "**Ça ne se dit pas**: what is not done or said."
+        },
+        {
+          "id": "t07",
+          "en": "Her books sell very well.",
+          "fr": "Ses livres se vendent très bien.",
+          "note": "With **se**, the verb agrees with the subject: *se vendent*."
+        },
+        {
+          "id": "t08",
+          "en": "I was given a free coffee.",
+          "fr": "On m'a offert un café.",
+          "also": [
+            "On m'a donné un café gratuit.",
+            "On m'a offert le café."
+          ],
+          "note": "*Donner à quelqu'un* cannot be passive: **on m'a offert**."
+        },
+        {
+          "id": "t09",
+          "en": "You'll be given the results tomorrow.",
+          "hint": "vous",
+          "fr": "On vous donnera les résultats demain.",
+          "also": [
+            "On vous communiquera les résultats demain.",
+            "On va vous donner les résultats demain.",
+            "On vous dira les résultats demain."
+          ],
+          "note": "**On vous donnera**: *on* for an unnamed person."
+        },
+        {
+          "id": "t10",
+          "en": "How is this word pronounced?",
+          "fr": "Comment se prononce ce mot ?",
+          "also": [
+            "Comment prononce-t-on ce mot ?",
+            "Comment on prononce ce mot ?",
+            "Ce mot se prononce comment ?"
+          ],
+          "note": "**Se prononcer** = be pronounced."
+        },
+        {
+          "id": "t11",
+          "en": "This word is spelt with two Ls.",
+          "fr": "Ce mot s'écrit avec deux l.",
+          "note": "**S'écrire** = be spelt."
+        },
+        {
+          "id": "t12",
+          "en": "We've been invited to dinner on Saturday.",
+          "fr": "On nous a invités à dîner samedi.",
+          "also": [
+            "On nous a invitées à dîner samedi.",
+            "Nous avons été invités à dîner samedi.",
+            "Nous avons été invitées à dîner samedi."
+          ],
+          "note": "**On nous a invités** (or the passive, since *inviter* is direct)."
+        },
+        {
+          "id": "t13",
+          "en": "Here, the bread is made every morning.",
+          "fr": "Ici, on fait le pain tous les matins.",
+          "also": [
+            "Ici, le pain est fait tous les matins.",
+            "Ici, le pain est fabriqué tous les matins.",
+            "Ici, on fait le pain chaque matin."
+          ],
+          "note": "**On fait**: French prefers *on* to the passive."
+        },
+        {
+          "id": "t14",
+          "en": "In France, cheese is served before dessert.",
+          "fr": "En France, le fromage se sert avant le dessert.",
+          "also": [
+            "En France, on sert le fromage avant le dessert."
+          ],
+          "note": "**Se servir**: how something is generally done."
+        },
+        {
+          "id": "t15",
+          "en": "My bag was searched at the airport.",
+          "fr": "On a fouillé mon sac à l'aéroport.",
+          "also": [
+            "Mon sac a été fouillé à l'aéroport."
+          ],
+          "note": "**On a fouillé** is the natural spoken form."
+        },
+        {
+          "id": "t16",
+          "en": "That kind of thing is easily forgotten.",
+          "fr": "Ce genre de chose s'oublie facilement.",
+          "also": [
+            "Ce genre de choses s'oublie facilement.",
+            "Ces choses-là s'oublient facilement."
+          ],
+          "note": "**S'oublier** = be forgotten."
+        },
+        {
+          "id": "t17",
+          "en": "The door opens from the inside.",
+          "fr": "La porte s'ouvre de l'intérieur.",
+          "also": [
+            "La porte s'ouvre depuis l'intérieur."
+          ],
+          "note": "**S'ouvrir**: the subject is a thing."
+        },
+        {
+          "id": "t18",
+          "en": "We were stopped by the police.",
+          "fr": "La police nous a arrêtés.",
+          "also": [
+            "Nous avons été arrêtés par la police.",
+            "On a été arrêtés par la police.",
+            "Nous nous sommes fait arrêter par la police.",
+            "On s'est fait arrêter par la police.",
+            "La police nous a arrêtées.",
+            "Nous avons été arrêtées par la police.",
+            "La police nous a contrôlés.",
+            "Nous avons été contrôlés par la police."
+          ],
+          "note": "To say who did it, use an active sentence or the passive with *par*, not *on*."
+        },
+        {
+          "id": "t19",
+          "en": "These glasses can go in the dishwasher.",
+          "fr": "Ces verres se lavent au lave-vaisselle.",
+          "also": [
+            "Ces verres passent au lave-vaisselle.",
+            "Ces verres vont au lave-vaisselle."
+          ],
+          "note": "**Se laver**: the verb agrees with *ces verres*."
+        },
+        {
+          "id": "t20",
+          "en": "I've been offered a job in Montreal.",
+          "fr": "On m'a proposé un poste à Montréal.",
+          "also": [
+            "On m'a proposé un travail à Montréal.",
+            "On m'a proposé un emploi à Montréal.",
+            "On m'a offert un poste à Montréal."
+          ],
+          "note": "*Proposer à quelqu'un*: **on m'a proposé**."
+        },
+        {
+          "id": "t21",
+          "en": "It's not done to arrive late for a dinner party.",
+          "fr": "Ça ne se fait pas d'arriver en retard à un dîner.",
+          "also": [
+            "Ça ne se fait pas d'arriver en retard à un repas.",
+            "Arriver en retard à un dîner, ça ne se fait pas."
+          ],
+          "note": "**Ça ne se fait pas**: what is not done."
+        },
+        {
+          "id": "t22",
+          "en": "Tickets are bought online.",
+          "fr": "Les billets s'achètent en ligne.",
+          "also": [
+            "On achète les billets en ligne.",
+            "Les billets s'achètent sur Internet.",
+            "On achète les billets sur Internet."
+          ],
+          "note": "**S'acheter**: the verb agrees with *les billets*."
+        },
+        {
+          "id": "t23",
+          "en": "My grandmother was operated on yesterday.",
+          "fr": "On a opéré ma grand-mère hier.",
+          "also": [
+            "Ma grand-mère a été opérée hier.",
+            "Ma grand-mère s'est fait opérer hier."
+          ],
+          "note": "**On a opéré**: the everyday way to avoid the passive."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai été demandé mon passeport à la frontière.",
+          "right": "On m'a demandé mon passeport à la frontière.",
+          "why": "*Demander quelque chose à quelqu'un*: the person cannot be the passive subject; use **on**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ces chaussures se vend très bien.",
+          "right": "Ces chaussures se vendent très bien.",
+          "why": "With **se**, the verb agrees with its subject: *se vendent*."
+        },
+        {
+          "id": "f03",
+          "wrong": "On nous ont proposé une table en terrasse.",
+          "right": "On nous a proposé une table en terrasse.",
+          "why": "**On** takes the *il* form of the verb."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ça ne fait pas, de parler la bouche pleine.",
+          "right": "Ça ne se fait pas, de parler la bouche pleine.",
+          "why": "\"It isn't done\" is **ça ne se fait pas**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Nous avons été téléphoné par la banque.",
+          "right": "La banque nous a téléphoné.",
+          "also": [
+            "On nous a téléphoné de la banque."
+          ],
+          "why": "*Téléphoner à quelqu'un* cannot be passive: make it active."
+        },
+        {
+          "id": "f06",
+          "wrong": "Cette soupe mange froide.",
+          "right": "Cette soupe se mange froide.",
+          "why": "\"Is eaten\" is **se mange**: the pronoun is needed."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ici, le pain se fait par le boulanger tous les matins.",
+          "right": "Ici, le pain est fait par le boulanger tous les matins.",
+          "also": [
+            "Ici, le boulanger fait le pain tous les matins."
+          ],
+          "why": "A verb in **se** cannot name who does it with *par*: use the passive (*est fait par*) or an active sentence."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'ai été envoyé un message bizarre.",
+          "right": "On m'a envoyé un message bizarre.",
+          "why": "*Envoyer à quelqu'un*: the person cannot be the passive subject; use **on**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Comment on se dit « merci » en japonais ?",
+          "right": "Comment dit-on « merci » en japonais ?",
+          "also": [
+            "Comment se dit « merci » en japonais ?",
+            "Comment on dit « merci » en japonais ?"
+          ],
+          "why": "Use **on dit** or **se dit**, not both."
+        },
+        {
+          "id": "f10",
+          "wrong": "On m'a invité au restaurant par mes collègues.",
+          "right": "Mes collègues m'ont invité au restaurant.",
+          "also": [
+            "J'ai été invité au restaurant par mes collègues."
+          ],
+          "why": "**On** means nobody in particular, so it cannot be followed by *par* + who did it: make the doer the subject."
+        },
+        {
+          "id": "f11",
+          "wrong": "Mes parents ont été répondu par lettre.",
+          "right": "On a répondu à mes parents par lettre.",
+          "why": "*Répondre à quelqu'un* cannot be passive; use **on**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « on ».",
+          "from": "J'ai été invité à la fête.",
+          "fr": "On m'a invité à la fête.",
+          "note": "**On** + active verb replaces the passive."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « on ».",
+          "from": "Le français est parlé dans ce café.",
+          "fr": "On parle français dans ce café.",
+          "note": "**On parle** for what is generally done."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with a verb in « se ».",
+          "from": "On mange ce fromage avec du pain.",
+          "fr": "Ce fromage se mange avec du pain.",
+          "note": "**Se mange**: the thing becomes the subject."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « on ».",
+          "from": "Les clés ont été trouvées sous le tapis.",
+          "fr": "On a trouvé les clés sous le tapis.",
+          "note": "**On a trouvé** replaces *ont été trouvées*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with a verb in « se ».",
+          "from": "On vend ces gâteaux à la pièce.",
+          "fr": "Ces gâteaux se vendent à la pièce.",
+          "note": "**Se vendent** agrees with *ces gâteaux*."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « on ».",
+          "from": "Les résultats vous seront envoyés par courrier.",
+          "fr": "On vous enverra les résultats par courrier.",
+          "also": [
+            "On va vous envoyer les résultats par courrier."
+          ],
+          "note": "**On vous enverra**: *on* for an unnamed sender."
+        }
+      ]
+    },
+    {
+      "lesson": "faire-infinitive",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I'm having my car serviced tomorrow.",
+          "fr": "Je fais réviser ma voiture demain.",
+          "also": [
+            "Je vais faire réviser ma voiture demain.",
+            "Je fais faire la révision de ma voiture demain."
+          ],
+          "note": "Having something done: **faire** + infinitive."
+        },
+        {
+          "id": "t02",
+          "en": "His jokes always make us laugh.",
+          "fr": "Ses blagues nous font toujours rire.",
+          "note": "Making someone do something: **faire rire**; the pronoun goes before *faire*."
+        },
+        {
+          "id": "t03",
+          "en": "We had a swimming pool built.",
+          "fr": "Nous avons fait construire une piscine.",
+          "also": [
+            "On a fait construire une piscine."
+          ],
+          "note": "**Faire construire**: the infinitive comes straight after *faire*."
+        },
+        {
+          "id": "t04",
+          "en": "Don't keep me waiting!",
+          "hint": "tu",
+          "fr": "Ne me fais pas attendre !",
+          "note": "**Faire attendre** quelqu'un; negative command, pronoun before *faire*."
+        },
+        {
+          "id": "t05",
+          "en": "I need to get my hair cut.",
+          "fr": "Je dois me faire couper les cheveux.",
+          "also": [
+            "Il faut que je me fasse couper les cheveux.",
+            "Je dois aller me faire couper les cheveux.",
+            "J'ai besoin de me faire couper les cheveux."
+          ],
+          "note": "Done to yourself: **se faire couper**."
+        },
+        {
+          "id": "t06",
+          "en": "She had her dress altered.",
+          "fr": "Elle a fait retoucher sa robe.",
+          "note": "**Faire retoucher**: someone else does it."
+        },
+        {
+          "id": "t07",
+          "en": "The teacher made the pupils repeat the sentence.",
+          "fr": "Le professeur a fait répéter la phrase aux élèves.",
+          "also": [
+            "La professeure a fait répéter la phrase aux élèves.",
+            "Le prof a fait répéter la phrase aux élèves.",
+            "La prof a fait répéter la phrase aux élèves."
+          ],
+          "note": "With a thing and a person, the person takes **à**: *aux élèves*."
+        },
+        {
+          "id": "t08",
+          "en": "Show me your photos!",
+          "hint": "tu",
+          "fr": "Fais-moi voir tes photos !",
+          "also": [
+            "Montre-moi tes photos !"
+          ],
+          "note": "**Faire voir** = show."
+        },
+        {
+          "id": "t09",
+          "en": "We'll have the roof repaired next spring.",
+          "fr": "Nous ferons réparer le toit au printemps prochain.",
+          "also": [
+            "On fera réparer le toit au printemps prochain.",
+            "Nous allons faire réparer le toit au printemps prochain.",
+            "On va faire réparer le toit au printemps prochain."
+          ],
+          "note": "**Faire réparer**: someone else does the work."
+        },
+        {
+          "id": "t10",
+          "en": "He got himself fired.",
+          "fr": "Il s'est fait virer.",
+          "also": [
+            "Il s'est fait licencier.",
+            "Il s'est fait renvoyer."
+          ],
+          "note": "Something that happens to you: **se faire** + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "I had the letter translated by a professional.",
+          "fr": "J'ai fait traduire la lettre par un professionnel.",
+          "also": [
+            "J'ai fait traduire la lettre par une professionnelle."
+          ],
+          "note": "The person doing it can follow **par**."
+        },
+        {
+          "id": "t12",
+          "en": "Their house? They had it repainted last year.",
+          "fr": "Leur maison ? Ils l'ont fait repeindre l'année dernière.",
+          "also": [
+            "Leur maison ? Ils l'ont fait repeindre l'an dernier.",
+            "Leur maison ? Elles l'ont fait repeindre l'année dernière."
+          ],
+          "note": "The pronoun goes before *faire*; **fait** does not agree before an infinitive."
+        },
+        {
+          "id": "t13",
+          "en": "You made me jump!",
+          "hint": "tu",
+          "fr": "Tu m'as fait sursauter !",
+          "note": "**Faire sursauter** quelqu'un."
+        },
+        {
+          "id": "t14",
+          "en": "I'm going to have a spare key made.",
+          "fr": "Je vais faire faire un double de la clé.",
+          "also": [
+            "Je vais faire faire un double des clés.",
+            "Je vais faire faire une copie de la clé."
+          ],
+          "note": "**Faire faire** = have something made."
+        },
+        {
+          "id": "t15",
+          "en": "The mechanic had a part sent from Germany.",
+          "fr": "Le garagiste a fait venir une pièce d'Allemagne.",
+          "also": [
+            "Le mécanicien a fait venir une pièce d'Allemagne."
+          ],
+          "note": "**Faire venir** = have something sent, send for."
+        },
+        {
+          "id": "t16",
+          "en": "Have this document signed by your manager.",
+          "hint": "vous",
+          "fr": "Faites signer ce document par votre responsable.",
+          "also": [
+            "Faites signer ce document à votre responsable.",
+            "Faites signer ce document par votre chef.",
+            "Faites signer ce document à votre chef."
+          ],
+          "note": "The person takes **par** or **à**."
+        },
+        {
+          "id": "t17",
+          "en": "These onions are making me cry.",
+          "fr": "Ces oignons me font pleurer.",
+          "note": "**Faire pleurer**: the pronoun goes before *faire*."
+        },
+        {
+          "id": "t18",
+          "en": "She got stung by a wasp.",
+          "fr": "Elle s'est fait piquer par une guêpe.",
+          "note": "**Se faire piquer**; *fait* does not agree before an infinitive."
+        },
+        {
+          "id": "t19",
+          "en": "Let me taste the sauce.",
+          "hint": "tu",
+          "fr": "Fais-moi goûter la sauce.",
+          "also": [
+            "Laisse-moi goûter la sauce."
+          ],
+          "note": "**Faire goûter**: in a positive command, the pronoun follows *fais*."
+        },
+        {
+          "id": "t20",
+          "en": "The repairs I had done cost a fortune.",
+          "fr": "Les réparations que j'ai fait faire ont coûté une fortune.",
+          "note": "Before an infinitive, **fait** never agrees."
+        },
+        {
+          "id": "t21",
+          "en": "The heating? We had it installed in October.",
+          "fr": "Le chauffage ? Nous l'avons fait installer en octobre.",
+          "also": [
+            "Le chauffage ? On l'a fait installer en octobre."
+          ],
+          "note": "Pronoun before *faire*: **l'avons fait installer**."
+        },
+        {
+          "id": "t22",
+          "en": "Have him wait in the lobby.",
+          "hint": "vous",
+          "fr": "Faites-le attendre dans le hall.",
+          "also": [
+            "Faites-le patienter dans le hall."
+          ],
+          "note": "Positive command: the pronoun follows *faire*, **faites-le attendre**."
+        },
+        {
+          "id": "t23",
+          "en": "I'll have the documents sent to you.",
+          "hint": "vous",
+          "fr": "Je vous ferai envoyer les documents.",
+          "also": [
+            "Je vais vous faire envoyer les documents."
+          ],
+          "note": "The pronoun goes before *faire*: **je vous ferai envoyer**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai eu mon ordinateur réparé la semaine dernière.",
+          "right": "J'ai fait réparer mon ordinateur la semaine dernière.",
+          "why": "\"Have something done\" is **faire** + infinitive."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ma montre ? Je fais la réparer demain.",
+          "right": "Ma montre ? Je la fais réparer demain.",
+          "why": "The pronoun goes before **faire**, not before the infinitive."
+        },
+        {
+          "id": "f03",
+          "wrong": "Les meubles que j'ai faits fabriquer sont arrivés.",
+          "right": "Les meubles que j'ai fait fabriquer sont arrivés.",
+          "why": "Before an infinitive, **fait** never agrees."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je fais mon frère réparer mon vélo.",
+          "right": "Je fais réparer mon vélo à mon frère.",
+          "also": [
+            "Je fais réparer mon vélo par mon frère."
+          ],
+          "why": "The infinitive comes straight after *faire*; the person follows with **à** or **par**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ils se sont faits arrêter à la frontière.",
+          "right": "Ils se sont fait arrêter à la frontière.",
+          "why": "In **se faire** + infinitive, *fait* never agrees."
+        },
+        {
+          "id": "f06",
+          "wrong": "Le chef a fait goûter la soupe les clients.",
+          "right": "Le chef a fait goûter la soupe aux clients.",
+          "why": "With a thing and a person, the person takes **à** (here *aux*)."
+        },
+        {
+          "id": "f07",
+          "wrong": "Cette histoire nous a fait à rire aux larmes.",
+          "right": "Cette histoire nous a fait rire aux larmes.",
+          "why": "**Faire** is followed directly by the infinitive, with no *à*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ce comédien fait les gens rire depuis trente ans.",
+          "right": "Ce comédien fait rire les gens depuis trente ans.",
+          "why": "The infinitive comes straight after **faire**, and the noun after it: *fait rire les gens*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il a fait construit une maison.",
+          "right": "Il a fait construire une maison.",
+          "why": "After **faire**, the second verb is an infinitive."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ne fais-la pas réparer chez ce garagiste.",
+          "right": "Ne la fais pas réparer chez ce garagiste.",
+          "why": "In a negative command, the pronoun goes back before **faire**."
+        },
+        {
+          "id": "f11",
+          "wrong": "On a réparé notre toit par un artisan.",
+          "right": "On a fait réparer notre toit par un artisan.",
+          "why": "Someone else did it: **faire réparer**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Say that someone else does it for you: use « faire » + infinitive.",
+          "from": "Je nettoie ma veste moi-même.",
+          "fr": "Je fais nettoyer ma veste.",
+          "note": "**Faire nettoyer**: you have it done."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « se faire » + infinitive, starting with « Paul ».",
+          "from": "Un coiffeur coupe les cheveux de Paul.",
+          "fr": "Paul se fait couper les cheveux.",
+          "also": [
+            "Paul se fait couper les cheveux par un coiffeur."
+          ],
+          "note": "**Se faire couper les cheveux**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « ma machine à laver » with a pronoun.",
+          "from": "J'ai fait réparer ma machine à laver.",
+          "fr": "Je l'ai fait réparer.",
+          "note": "The pronoun goes before the auxiliary; **fait** does not agree."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « ses volets » with a pronoun.",
+          "from": "Il fait repeindre ses volets.",
+          "fr": "Il les fait repeindre.",
+          "note": "The pronoun goes before **faire**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « faire » + infinitive, starting with « Ce film ».",
+          "from": "Grâce à ce film, j'ai beaucoup ri.",
+          "fr": "Ce film m'a beaucoup fait rire.",
+          "also": [
+            "Ce film m'a fait beaucoup rire."
+          ],
+          "note": "**Faire rire** quelqu'un."
+        },
+        {
+          "id": "r06",
+          "task": "Make the command negative.",
+          "from": "Fais-le entrer !",
+          "fr": "Ne le fais pas entrer !",
+          "note": "Negative command: the pronoun goes back before **faire**."
+        }
+      ]
+    }
+  ]
+}

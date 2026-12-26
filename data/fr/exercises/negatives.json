@@ -1,0 +1,1316 @@
+{
+  "topic": "negatives",
+  "lessons": [
+    {
+      "lesson": "plus-jamais-rien-personne",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I don't eat meat any more.",
+          "fr": "Je ne mange plus de viande.",
+          "note": "\"Not any more\": **ne … plus**, with *de* after it."
+        },
+        {
+          "id": "t02",
+          "en": "She has never been to Japan.",
+          "fr": "Elle n'est jamais allée au Japon.",
+          "also": [
+            "Elle n'a jamais été au Japon."
+          ],
+          "note": "**Jamais** goes before the participle."
+        },
+        {
+          "id": "t03",
+          "en": "He didn't say anything.",
+          "fr": "Il n'a rien dit.",
+          "note": "**Rien** goes before the participle; no *pas*."
+        },
+        {
+          "id": "t04",
+          "en": "Nobody called me.",
+          "fr": "Personne ne m'a appelé.",
+          "also": [
+            "Personne ne m'a appelée.",
+            "Personne ne m'a téléphoné."
+          ],
+          "note": "**Personne** as the subject comes first, and *ne* stays."
+        },
+        {
+          "id": "t05",
+          "en": "I didn't see anyone at the office.",
+          "fr": "Je n'ai vu personne au bureau.",
+          "note": "**Personne** goes after the participle."
+        },
+        {
+          "id": "t06",
+          "en": "There's no problem at all.",
+          "fr": "Il n'y a aucun problème.",
+          "note": "\"Not a single\": **ne … aucun**, singular."
+        },
+        {
+          "id": "t07",
+          "en": "Nothing works in this house!",
+          "fr": "Rien ne marche dans cette maison !",
+          "also": [
+            "Rien ne fonctionne dans cette maison !"
+          ],
+          "note": "**Rien** as the subject: **rien ne** + verb."
+        },
+        {
+          "id": "t08",
+          "en": "We never go out during the week.",
+          "fr": "Nous ne sortons jamais en semaine.",
+          "also": [
+            "On ne sort jamais en semaine.",
+            "Nous ne sortons jamais pendant la semaine.",
+            "On ne sort jamais pendant la semaine."
+          ],
+          "note": "**Ne … jamais** around the verb."
+        },
+        {
+          "id": "t09",
+          "en": "I have no idea.",
+          "fr": "Je n'ai aucune idée.",
+          "note": "**Aucune** agrees with *idée*."
+        },
+        {
+          "id": "t10",
+          "en": "He never says anything.",
+          "fr": "Il ne dit jamais rien.",
+          "note": "Two negative words together: **ne … jamais rien**."
+        },
+        {
+          "id": "t11",
+          "en": "Nobody understands me.",
+          "fr": "Personne ne me comprend.",
+          "note": "**Personne ne** + verb."
+        },
+        {
+          "id": "t12",
+          "en": "She doesn't work here any more.",
+          "fr": "Elle ne travaille plus ici.",
+          "note": "\"No longer\": **ne … plus**."
+        },
+        {
+          "id": "t13",
+          "en": "I haven't bought anything for his birthday yet.",
+          "fr": "Je n'ai encore rien acheté pour son anniversaire.",
+          "also": [
+            "Je n'ai rien acheté pour son anniversaire pour l'instant.",
+            "Je n'ai toujours rien acheté pour son anniversaire."
+          ],
+          "note": "**Rien** before the participle: *n'ai encore rien acheté*."
+        },
+        {
+          "id": "t14",
+          "en": "None of my friends came.",
+          "fr": "Aucun de mes amis n'est venu.",
+          "also": [
+            "Aucune de mes amies n'est venue."
+          ],
+          "note": "**Aucun** as the subject is singular: *n'est venu*."
+        },
+        {
+          "id": "t15",
+          "en": "I've never seen anything so beautiful.",
+          "fr": "Je n'ai jamais rien vu d'aussi beau.",
+          "also": [
+            "Je n'ai jamais rien vu de si beau.",
+            "Je n'ai jamais rien vu de plus beau."
+          ],
+          "note": "**Jamais rien**, then *de* + adjective."
+        },
+        {
+          "id": "t16",
+          "en": "There's nobody at home.",
+          "fr": "Il n'y a personne à la maison.",
+          "also": [
+            "Il n'y a personne chez moi.",
+            "Il n'y a personne chez nous."
+          ],
+          "note": "**Il n'y a personne**."
+        },
+        {
+          "id": "t17",
+          "en": "We didn't invite anybody.",
+          "fr": "Nous n'avons invité personne.",
+          "also": [
+            "On n'a invité personne."
+          ],
+          "note": "**Personne** goes after the participle."
+        },
+        {
+          "id": "t18",
+          "en": "He doesn't trust anyone any more.",
+          "fr": "Il ne fait plus confiance à personne.",
+          "note": "Two negative words: **ne … plus … personne**."
+        },
+        {
+          "id": "t19",
+          "en": "The doctor found nothing serious.",
+          "fr": "Le médecin n'a rien trouvé de grave.",
+          "note": "**Rien** + *de* + adjective: *rien de grave*."
+        },
+        {
+          "id": "t20",
+          "en": "Nobody has ever lived in this house.",
+          "fr": "Personne n'a jamais habité dans cette maison.",
+          "also": [
+            "Personne n'a jamais vécu dans cette maison.",
+            "Personne n'a jamais habité cette maison."
+          ],
+          "note": "**Personne** as subject, combined with **jamais**."
+        },
+        {
+          "id": "t21",
+          "en": "They have no chance of winning.",
+          "fr": "Ils n'ont aucune chance de gagner.",
+          "also": [
+            "Elles n'ont aucune chance de gagner."
+          ],
+          "note": "**Ne … aucune** + noun."
+        },
+        {
+          "id": "t22",
+          "en": "Don't touch anything!",
+          "hint": "tu",
+          "fr": "Ne touche à rien !",
+          "also": [
+            "Ne touche rien !"
+          ],
+          "note": "**Toucher à** + **rien**: *ne touche à rien*."
+        },
+        {
+          "id": "t23",
+          "en": "We don't see anyone any more.",
+          "fr": "On ne voit plus personne.",
+          "also": [
+            "Nous ne voyons plus personne."
+          ],
+          "note": "**Ne … plus personne**."
+        },
+        {
+          "id": "t24",
+          "en": "I've never told anyone.",
+          "fr": "Je ne l'ai jamais dit à personne.",
+          "also": [
+            "Je n'en ai jamais parlé à personne.",
+            "Je ne l'ai jamais raconté à personne."
+          ],
+          "note": "**Jamais** before the participle, **personne** after it."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il n'a pas rien mangé.",
+          "right": "Il n'a rien mangé.",
+          "why": "**Rien** replaces *pas*: never both."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je n'ai jamais pas vu ce film.",
+          "right": "Je n'ai jamais vu ce film.",
+          "why": "**Jamais** replaces *pas*: never both."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous n'avons personne rencontré sur le sentier.",
+          "right": "Nous n'avons rencontré personne sur le sentier.",
+          "why": "In a compound tense, **personne** goes after the participle."
+        },
+        {
+          "id": "f04",
+          "wrong": "Personne a appelé ce matin.",
+          "right": "Personne n'a appelé ce matin.",
+          "why": "With **personne** as subject, written French keeps *ne*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je n'ai vu rien.",
+          "right": "Je n'ai rien vu.",
+          "why": "In a compound tense, **rien** goes before the participle."
+        },
+        {
+          "id": "f06",
+          "wrong": "Nous n'avons eu aucuns problèmes pendant le voyage.",
+          "right": "Nous n'avons eu aucun problème pendant le voyage.",
+          "why": "**Aucun** is normally singular, and so is its noun."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je ne vais pas plus à la piscine.",
+          "right": "Je ne vais plus à la piscine.",
+          "why": "**Plus** replaces *pas*: *ne … plus*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Aucune des solutions proposées ne nous conviennent.",
+          "right": "Aucune des solutions proposées ne nous convient.",
+          "why": "**Aucun** as the subject takes a singular verb."
+        },
+        {
+          "id": "f09",
+          "wrong": "Mon grand-père ne jette jamais quelque chose.",
+          "right": "Mon grand-père ne jette jamais rien.",
+          "why": "After a negative, \"anything\" is **rien**, not *quelque chose*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je ne connais quelqu'un ici.",
+          "right": "Je ne connais personne ici.",
+          "why": "\"Nobody, not anyone\" is **ne … personne**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ne dis pas rien à personne !",
+          "right": "Ne dis rien à personne !",
+          "why": "**Rien** and **personne** replace *pas*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Je n'ai trouvé rien d'intéressant.",
+          "right": "Je n'ai rien trouvé d'intéressant.",
+          "why": "**Rien** goes before the participle; *d'intéressant* stays after it."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Make the sentence negative with « ne … jamais ».",
+          "from": "Il fait du sport le week-end.",
+          "fr": "Il ne fait jamais de sport le week-end.",
+          "note": "After **jamais**, *du* becomes *de*."
+        },
+        {
+          "id": "r02",
+          "task": "Make the sentence negative with « ne … rien ».",
+          "from": "J'ai acheté quelque chose au marché.",
+          "fr": "Je n'ai rien acheté au marché.",
+          "note": "**Rien** replaces *quelque chose*, before the participle."
+        },
+        {
+          "id": "r03",
+          "task": "Make the sentence negative with « ne … personne ».",
+          "from": "Nous avons rencontré quelqu'un à la fête.",
+          "fr": "Nous n'avons rencontré personne à la fête.",
+          "note": "**Personne** goes after the participle."
+        },
+        {
+          "id": "r04",
+          "task": "Make the sentence negative, starting with « Personne ».",
+          "from": "Quelqu'un a pris mon parapluie.",
+          "fr": "Personne n'a pris mon parapluie.",
+          "note": "**Personne ne** + verb."
+        },
+        {
+          "id": "r05",
+          "task": "Make the sentence negative with « ne … plus ».",
+          "from": "Elle habite encore chez ses parents.",
+          "fr": "Elle n'habite plus chez ses parents.",
+          "note": "*Encore* (still) becomes **ne … plus** (no longer)."
+        },
+        {
+          "id": "r06",
+          "task": "Make the sentence negative with « ne … aucun ».",
+          "from": "Il a des amis dans cette ville.",
+          "fr": "Il n'a aucun ami dans cette ville.",
+          "note": "**Aucun** + singular noun."
+        },
+        {
+          "id": "r07",
+          "task": "Make the sentence negative, starting with « Rien ».",
+          "from": "Tout a changé.",
+          "fr": "Rien n'a changé.",
+          "note": "**Rien ne** + verb."
+        }
+      ]
+    },
+    {
+      "lesson": "ne-que",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I've only got five euros.",
+          "fr": "Je n'ai que cinq euros.",
+          "also": [
+            "J'ai seulement cinq euros."
+          ],
+          "note": "**Ne … que** = only; *que* goes before what is limited."
+        },
+        {
+          "id": "t02",
+          "en": "He only drinks tea in the morning.",
+          "fr": "Le matin, il ne boit que du thé.",
+          "also": [
+            "Il ne boit que du thé le matin.",
+            "Le matin, il boit seulement du thé."
+          ],
+          "note": "**Du** stays after *ne … que*: it is not a real negative."
+        },
+        {
+          "id": "t03",
+          "en": "We only have one car.",
+          "fr": "Nous n'avons qu'une voiture.",
+          "also": [
+            "On n'a qu'une voiture.",
+            "Nous n'avons qu'une seule voiture.",
+            "On n'a qu'une seule voiture."
+          ],
+          "note": "*Que* becomes **qu'** before a vowel; *une* stays."
+        },
+        {
+          "id": "t04",
+          "en": "The shop only opens in the afternoon.",
+          "fr": "Le magasin n'ouvre que l'après-midi.",
+          "also": [
+            "La boutique n'ouvre que l'après-midi.",
+            "Le magasin ouvre seulement l'après-midi."
+          ],
+          "note": "**Que** goes just before *l'après-midi*, the part that is limited."
+        },
+        {
+          "id": "t05",
+          "en": "It's only a game!",
+          "fr": "Ce n'est qu'un jeu !",
+          "also": [
+            "C'est seulement un jeu !"
+          ],
+          "note": "**Ce n'est qu'un** = it's only a."
+        },
+        {
+          "id": "t06",
+          "en": "I only found out yesterday.",
+          "fr": "Je ne l'ai appris qu'hier.",
+          "also": [
+            "Je ne l'ai su qu'hier.",
+            "Je l'ai appris seulement hier."
+          ],
+          "note": "**Que** goes before *hier*, after the participle."
+        },
+        {
+          "id": "t07",
+          "en": "He only thinks about football.",
+          "fr": "Il ne pense qu'au foot.",
+          "also": [
+            "Il ne pense qu'au football.",
+            "Il pense seulement au foot."
+          ],
+          "note": "**Que** before *au foot*: *qu'au*."
+        },
+        {
+          "id": "t08",
+          "en": "There were only ten people at the meeting.",
+          "fr": "Il n'y avait que dix personnes à la réunion.",
+          "also": [
+            "Il y avait seulement dix personnes à la réunion."
+          ],
+          "note": "**Il n'y avait que** = there were only."
+        },
+        {
+          "id": "t09",
+          "en": "We'll only stay two days.",
+          "fr": "Nous ne resterons que deux jours.",
+          "also": [
+            "On ne restera que deux jours.",
+            "Nous ne restons que deux jours.",
+            "On ne reste que deux jours.",
+            "Nous n'allons rester que deux jours.",
+            "On ne va rester que deux jours."
+          ],
+          "note": "**Ne** + verb + **que** + the limited part."
+        },
+        {
+          "id": "t10",
+          "en": "She only reads detective novels.",
+          "fr": "Elle ne lit que des romans policiers.",
+          "also": [
+            "Elle lit seulement des romans policiers."
+          ],
+          "note": "**Des** stays after *ne … que*."
+        },
+        {
+          "id": "t11",
+          "en": "I only want one thing: to sleep.",
+          "fr": "Je ne veux qu'une chose : dormir.",
+          "note": "**Qu'une chose** = only one thing."
+        },
+        {
+          "id": "t12",
+          "en": "They didn't arrive until midnight.",
+          "fr": "Ils ne sont arrivés qu'à minuit.",
+          "also": [
+            "Elles ne sont arrivées qu'à minuit."
+          ],
+          "note": "\"Not until\" is often **ne … que**: *qu'à minuit*."
+        },
+        {
+          "id": "t13",
+          "en": "You only have to ask.",
+          "hint": "tu",
+          "fr": "Tu n'as qu'à demander.",
+          "also": [
+            "Tu n'as qu'à le demander."
+          ],
+          "note": "Set phrase: **tu n'as qu'à** + infinitive."
+        },
+        {
+          "id": "t14",
+          "en": "He speaks French only with his grandmother.",
+          "fr": "Il ne parle français qu'avec sa grand-mère.",
+          "also": [
+            "Il parle français seulement avec sa grand-mère."
+          ],
+          "note": "**Que** goes right before what is limited: *qu'avec sa grand-mère*."
+        },
+        {
+          "id": "t15",
+          "en": "The film only lasts an hour.",
+          "fr": "Le film ne dure qu'une heure.",
+          "also": [
+            "Le film dure seulement une heure."
+          ],
+          "note": "**Ne** + verb + **qu'une heure**."
+        },
+        {
+          "id": "t16",
+          "en": "My son only eats pasta.",
+          "fr": "Mon fils ne mange que des pâtes.",
+          "also": [
+            "Mon fils mange seulement des pâtes."
+          ],
+          "note": "**Des** stays after *ne … que*."
+        },
+        {
+          "id": "t17",
+          "en": "It's not just a question of money.",
+          "fr": "Ce n'est pas qu'une question d'argent.",
+          "also": [
+            "Ce n'est pas seulement une question d'argent."
+          ],
+          "note": "**Pas que** = not only."
+        },
+        {
+          "id": "t18",
+          "en": "I've only seen him once.",
+          "fr": "Je ne l'ai vu qu'une fois.",
+          "also": [
+            "Je ne l'ai vu qu'une seule fois.",
+            "Je l'ai vu seulement une fois."
+          ],
+          "note": "**Que** after the participle, before *une fois*."
+        },
+        {
+          "id": "t19",
+          "en": "There's only one solution.",
+          "fr": "Il n'y a qu'une solution.",
+          "also": [
+            "Il n'y a qu'une seule solution.",
+            "Il y a seulement une solution."
+          ],
+          "note": "**Il n'y a qu'une** = there's only one."
+        },
+        {
+          "id": "t20",
+          "en": "She only works three days a week.",
+          "fr": "Elle ne travaille que trois jours par semaine.",
+          "also": [
+            "Elle travaille seulement trois jours par semaine."
+          ],
+          "note": "**Ne** + verb + **que** + the limited part."
+        },
+        {
+          "id": "t21",
+          "en": "Only my sister knows.",
+          "fr": "Il n'y a que ma sœur qui le sait.",
+          "also": [
+            "Seule ma sœur le sait.",
+            "Il n'y a que ma sœur qui est au courant.",
+            "Seule ma sœur est au courant.",
+            "Il n'y a que ma sœur qui sait.",
+            "Il n'y a que ma sœur qui le sache.",
+            "Il n'y a que ma sœur qui sache.",
+            "Il n'y a que ma sœur qui soit au courant."
+          ],
+          "note": "*Que* cannot come before the subject: say **il n'y a que … qui** (with *sait* or *sache*), or *seule ma sœur*."
+        },
+        {
+          "id": "t22",
+          "en": "I'm only asking for a little patience.",
+          "fr": "Je ne demande qu'un peu de patience.",
+          "note": "**Qu'un peu de** = only a little."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ce boulanger ne vend que de pain bio.",
+          "right": "Ce boulanger ne vend que du pain bio.",
+          "why": "*Ne … que* is not a real negative, so **du** stays."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il n'y a que de touristes en août.",
+          "right": "Il n'y a que des touristes en août.",
+          "why": "After *ne … que*, the article stays: **des touristes**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous n'avons seulement qu'une heure pour déjeuner.",
+          "right": "Nous n'avons qu'une heure pour déjeuner.",
+          "also": [
+            "Nous avons seulement une heure pour déjeuner."
+          ],
+          "why": "**Ne … que** and *seulement* mean the same: use one of them."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il n'a que mangé une pomme.",
+          "right": "Il n'a mangé qu'une pomme.",
+          "why": "**Que** goes right before what is limited (*une pomme*), after the participle."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle ne pense à que son travail.",
+          "right": "Elle ne pense qu'à son travail.",
+          "why": "**Que** comes before the whole limited part, preposition included: *qu'à son travail*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je n'ai pas qu'un euro sur moi, désolé.",
+          "right": "Je n'ai qu'un euro sur moi, désolé.",
+          "why": "\"Only\" is **ne … que** with no *pas*; *pas que* means \"not only\"."
+        },
+        {
+          "id": "f07",
+          "wrong": "Mon fils ne que regarde des dessins animés.",
+          "right": "Mon fils ne regarde que des dessins animés.",
+          "why": "**Que** goes after the verb, just before what is limited: *que des dessins animés*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ce restaurant n'ouvre le soir que.",
+          "right": "Ce restaurant n'ouvre que le soir.",
+          "why": "**Que** goes before the limited part, never at the end."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il n'a eu que de chance.",
+          "right": "Il n'a eu que de la chance.",
+          "why": "After *ne … que*, **de la** stays."
+        },
+        {
+          "id": "f10",
+          "wrong": "Vous n'avez que remplir ce formulaire.",
+          "right": "Vous n'avez qu'à remplir ce formulaire.",
+          "why": "The set phrase is **n'avoir qu'à** + infinitive."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « ne … que » instead of « seulement ».",
+          "from": "Il a seulement un frère.",
+          "fr": "Il n'a qu'un frère.",
+          "note": "**Ne … qu'un**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « ne … que » instead of « seulement ».",
+          "from": "Nous travaillons seulement le matin.",
+          "fr": "Nous ne travaillons que le matin.",
+          "note": "**Que** before *le matin*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « ne … que » instead of « seulement ».",
+          "from": "Elle mange seulement des légumes.",
+          "fr": "Elle ne mange que des légumes.",
+          "note": "**Des** stays."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « ne … que » instead of « seulement ».",
+          "from": "Il a commencé à parler seulement à trois ans.",
+          "fr": "Il n'a commencé à parler qu'à trois ans.",
+          "note": "**Que** goes before *à trois ans*, the part that is limited."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « seulement » instead of « ne … que ».",
+          "from": "Il ne pense qu'à lui.",
+          "fr": "Il pense seulement à lui.",
+          "note": "*Seulement* needs no *ne*."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « ne … que » instead of « seulement ».",
+          "from": "Il reste seulement trois jours avant les vacances.",
+          "fr": "Il ne reste que trois jours avant les vacances.",
+          "note": "**Il ne reste que** = there are only … left."
+        }
+      ]
+    },
+    {
+      "lesson": "ni-ni",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I have neither the time nor the money.",
+          "fr": "Je n'ai ni le temps ni l'argent.",
+          "also": [
+            "Je n'ai ni le temps ni les moyens."
+          ],
+          "note": "**Le**, **la**, **les** stay after *ni*."
+        },
+        {
+          "id": "t02",
+          "en": "She eats neither eggs nor cheese.",
+          "fr": "Elle ne mange ni œufs ni fromage.",
+          "note": "*Des* and *du* disappear after **ni**."
+        },
+        {
+          "id": "t03",
+          "en": "Neither my brother nor my sister lives in France.",
+          "fr": "Ni mon frère ni ma sœur n'habitent en France.",
+          "also": [
+            "Ni mon frère ni ma sœur n'habite en France.",
+            "Ni mon frère ni ma sœur ne vivent en France.",
+            "Ni mon frère ni ma sœur ne vit en France."
+          ],
+          "note": "As the subject, **ni … ni** comes first and *ne* follows."
+        },
+        {
+          "id": "t04",
+          "en": "It's neither good nor bad.",
+          "fr": "Ce n'est ni bon ni mauvais.",
+          "note": "**Ne … ni … ni**, no *pas*."
+        },
+        {
+          "id": "t05",
+          "en": "We have neither a garden nor a balcony.",
+          "fr": "Nous n'avons ni jardin ni balcon.",
+          "also": [
+            "On n'a ni jardin ni balcon."
+          ],
+          "note": "*Un* disappears after **ni**."
+        },
+        {
+          "id": "t06",
+          "en": "She wrote neither to her parents nor to her friends.",
+          "fr": "Elle n'a écrit ni à ses parents ni à ses amis.",
+          "note": "**Ni** before each item, preposition included."
+        },
+        {
+          "id": "t07",
+          "en": "Neither the train nor the plane is cheap.",
+          "fr": "Ni le train ni l'avion ne sont bon marché.",
+          "also": [
+            "Ni le train ni l'avion n'est bon marché."
+          ],
+          "note": "Subject **ni … ni**, then *ne* before the verb."
+        },
+        {
+          "id": "t08",
+          "en": "He neither smokes nor drinks.",
+          "fr": "Il ne fume ni ne boit.",
+          "also": [
+            "Il ne fume pas et il ne boit pas.",
+            "Il ne fume pas et ne boit pas."
+          ],
+          "note": "With two verbs: **ne** + verb + **ni ne** + verb."
+        },
+        {
+          "id": "t09",
+          "en": "This film is neither funny nor interesting.",
+          "fr": "Ce film n'est ni drôle ni intéressant.",
+          "note": "**Ne … ni … ni** with adjectives."
+        },
+        {
+          "id": "t10",
+          "en": "My grandparents had neither a car nor a telephone.",
+          "fr": "Mes grands-parents n'avaient ni voiture ni téléphone.",
+          "note": "*Une* and *un* disappear after **ni**."
+        },
+        {
+          "id": "t11",
+          "en": "Neither you nor I can change that.",
+          "hint": "tu",
+          "fr": "Ni toi ni moi ne pouvons changer ça.",
+          "also": [
+            "Ni toi ni moi ne pouvons changer cela.",
+            "Ni toi ni moi ne pouvons rien y changer."
+          ],
+          "note": "**Ni toi ni moi** = *nous*, so *ne pouvons*."
+        },
+        {
+          "id": "t12",
+          "en": "She likes neither the city nor the countryside.",
+          "fr": "Elle n'aime ni la ville ni la campagne.",
+          "note": "**La** stays after *ni*."
+        },
+        {
+          "id": "t13",
+          "en": "We saw neither the Eiffel Tower nor the Louvre.",
+          "fr": "Nous n'avons vu ni la tour Eiffel ni le Louvre.",
+          "also": [
+            "On n'a vu ni la tour Eiffel ni le Louvre."
+          ],
+          "note": "**Ni** after the participle, before each item."
+        },
+        {
+          "id": "t14",
+          "en": "The room has neither heating nor hot water.",
+          "fr": "La chambre n'a ni chauffage ni eau chaude.",
+          "also": [
+            "Il n'y a ni chauffage ni eau chaude dans la chambre."
+          ],
+          "note": "*Du* and *de l'* disappear after **ni**."
+        },
+        {
+          "id": "t15",
+          "en": "He left without a word or a smile.",
+          "fr": "Il est parti sans un mot ni un sourire.",
+          "also": [
+            "Il est parti sans un mot ni sourire.",
+            "Il est parti sans un mot et sans un sourire."
+          ],
+          "note": "After *sans*, \"or\" is **ni**."
+        },
+        {
+          "id": "t16",
+          "en": "I know neither him nor his wife.",
+          "fr": "Je ne connais ni lui ni sa femme.",
+          "note": "Stressed pronoun after **ni**: *ni lui*."
+        },
+        {
+          "id": "t17",
+          "en": "Neither money nor fame interests him.",
+          "fr": "Ni l'argent ni la célébrité ne l'intéressent.",
+          "also": [
+            "Ni l'argent ni la célébrité ne l'intéresse."
+          ],
+          "note": "Subject **ni … ni**, then *ne*."
+        },
+        {
+          "id": "t18",
+          "en": "There's neither salt nor pepper on the table.",
+          "fr": "Il n'y a ni sel ni poivre sur la table.",
+          "note": "*Du* disappears after **ni**."
+        },
+        {
+          "id": "t19",
+          "en": "I'm neither for nor against.",
+          "fr": "Je ne suis ni pour ni contre.",
+          "note": "**Ne … ni … ni**."
+        },
+        {
+          "id": "t20",
+          "en": "They have neither children nor pets.",
+          "fr": "Ils n'ont ni enfants ni animaux.",
+          "also": [
+            "Ils n'ont ni enfant ni animal.",
+            "Elles n'ont ni enfants ni animaux.",
+            "Ils n'ont ni enfants ni animaux de compagnie."
+          ],
+          "note": "*Des* disappears after **ni**."
+        },
+        {
+          "id": "t21",
+          "en": "He's neither rich nor famous, but he's happy.",
+          "fr": "Il n'est ni riche ni célèbre, mais il est heureux.",
+          "note": "**Ne … ni … ni**, no *pas*."
+        },
+        {
+          "id": "t22",
+          "en": "We found neither a hotel nor a campsite.",
+          "fr": "Nous n'avons trouvé ni hôtel ni camping.",
+          "also": [
+            "On n'a trouvé ni hôtel ni camping."
+          ],
+          "note": "*Un* disappears after **ni**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je n'ai pas ni le temps ni l'envie.",
+          "right": "Je n'ai ni le temps ni l'envie.",
+          "why": "**Ni … ni** replaces *pas*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Mon arrière-grand-mère savait ni lire ni écrire.",
+          "right": "Mon arrière-grand-mère ne savait ni lire ni écrire.",
+          "why": "**Ni … ni** still needs *ne* before the verb in written French."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ni la radio ni la télé ont parlé de l'accident.",
+          "right": "Ni la radio ni la télé n'ont parlé de l'accident.",
+          "also": [
+            "Ni la radio ni la télé n'a parlé de l'accident."
+          ],
+          "why": "With **ni … ni** as the subject, *ne* goes before the verb."
+        },
+        {
+          "id": "f04",
+          "wrong": "Elle ne mange ni de viande ni de poisson.",
+          "right": "Elle ne mange ni viande ni poisson.",
+          "why": "After **ni**, *du* / *de la* disappear completely: no *de*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ce n'est pas ni facile ni difficile.",
+          "right": "Ce n'est ni facile ni difficile.",
+          "why": "**Ni … ni** replaces *pas*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je ne connais ni son frère ou sa sœur.",
+          "right": "Je ne connais ni son frère ni sa sœur.",
+          "why": "Each item takes **ni**, not *ou*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ni mon père ni ma mère ne parlent pas anglais.",
+          "right": "Ni mon père ni ma mère ne parlent anglais.",
+          "why": "**Ni … ni** already makes it negative: no *pas*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il est parti sans manteau et ni écharpe.",
+          "right": "Il est parti sans manteau ni écharpe.",
+          "also": [
+            "Il est parti sans manteau et sans écharpe."
+          ],
+          "why": "After *sans*, the next item takes **ni** alone."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je n'ai ni vu Paul ni Marie.",
+          "right": "Je n'ai vu ni Paul ni Marie.",
+          "why": "In a compound tense, **ni … ni** goes after the participle, before each item."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je n'ai ni des frères ni des sœurs.",
+          "right": "Je n'ai ni frères ni sœurs.",
+          "also": [
+            "Je n'ai ni frère ni sœur."
+          ],
+          "why": "*Des* disappears after **ni**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ni il ni sa femme ne veulent vendre la maison.",
+          "right": "Ni lui ni sa femme ne veulent vendre la maison.",
+          "also": [
+            "Ni lui ni sa femme ne veut vendre la maison."
+          ],
+          "why": "After **ni**, use a stressed pronoun: **ni lui**, not *ni il*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « ni … ni ».",
+          "from": "Il n'a pas de voiture. Il n'a pas de permis.",
+          "fr": "Il n'a ni voiture ni permis.",
+          "note": "*De* disappears after **ni**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « ni … ni », starting with « Ni ».",
+          "from": "Paul n'est pas venu. Léa n'est pas venue non plus.",
+          "fr": "Ni Paul ni Léa ne sont venus.",
+          "note": "Subject **ni … ni**, then *ne*."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two sentences with « ni … ni ».",
+          "from": "Elle n'aime pas le froid. Elle n'aime pas la pluie.",
+          "fr": "Elle n'aime ni le froid ni la pluie.",
+          "note": "**Le** and **la** stay."
+        },
+        {
+          "id": "r04",
+          "task": "Join the two sentences with « ni … ni ».",
+          "from": "Ce n'est pas cher. Ce n'est pas pratique.",
+          "fr": "Ce n'est ni cher ni pratique.",
+          "note": "**Ne … ni … ni**, no *pas*."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « ni … ni ».",
+          "from": "Je n'ai pas appelé mon frère. Je n'ai pas appelé ma sœur.",
+          "fr": "Je n'ai appelé ni mon frère ni ma sœur.",
+          "note": "**Ni** goes after the participle, before each item."
+        },
+        {
+          "id": "r06",
+          "task": "Join the two sentences with « ni » before the second verb.",
+          "from": "Il ne mange pas. Il ne dort pas.",
+          "fr": "Il ne mange ni ne dort.",
+          "note": "With two verbs: **ne** + verb + **ni ne** + verb."
+        }
+      ]
+    },
+    {
+      "lesson": "dropping-ne",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I don't know where he is.",
+          "hint": "casual speech",
+          "fr": "Je sais pas où il est.",
+          "also": [
+            "Je ne sais pas où il est."
+          ],
+          "note": "In speech, *ne* is usually dropped: **je sais pas**."
+        },
+        {
+          "id": "t02",
+          "en": "It's not my problem.",
+          "hint": "casual speech",
+          "fr": "C'est pas mon problème.",
+          "also": [
+            "Ce n'est pas mon problème."
+          ],
+          "note": "Spoken: **c'est pas**; written: *ce n'est pas*."
+        },
+        {
+          "id": "t03",
+          "en": "We have not yet received your payment.",
+          "hint": "formal email",
+          "fr": "Nous n'avons pas encore reçu votre paiement.",
+          "also": [
+            "Nous n'avons pas encore reçu votre règlement.",
+            "Nous n'avons toujours pas reçu votre paiement.",
+            "Nous n'avons toujours pas reçu votre règlement."
+          ],
+          "note": "Formal writing keeps **ne**."
+        },
+        {
+          "id": "t04",
+          "en": "There's nothing in the fridge.",
+          "hint": "casual speech",
+          "fr": "Y a rien dans le frigo.",
+          "also": [
+            "Il y a rien dans le frigo.",
+            "Il n'y a rien dans le frigo."
+          ],
+          "note": "Spoken: **y a rien**; written: *il n'y a rien*."
+        },
+        {
+          "id": "t05",
+          "en": "I won't be there tomorrow.",
+          "hint": "text to a friend",
+          "fr": "Je serai pas là demain.",
+          "also": [
+            "Je ne serai pas là demain.",
+            "Je vais pas être là demain.",
+            "Je ne vais pas être là demain."
+          ],
+          "note": "Casual messages often drop *ne*: **je serai pas là**."
+        },
+        {
+          "id": "t06",
+          "en": "I will not be able to attend the meeting on Monday.",
+          "hint": "formal email",
+          "fr": "Je ne pourrai pas assister à la réunion de lundi.",
+          "also": [
+            "Je ne pourrai pas assister à la réunion lundi.",
+            "Je ne pourrai pas être présent à la réunion de lundi.",
+            "Je ne pourrai pas être présente à la réunion de lundi.",
+            "Je ne vais pas pouvoir assister à la réunion de lundi."
+          ],
+          "note": "Formal writing keeps **ne**."
+        },
+        {
+          "id": "t07",
+          "en": "Don't worry, I didn't see anything.",
+          "hint": "casual speech, tu",
+          "fr": "T'inquiète, j'ai rien vu.",
+          "also": [
+            "T'inquiète pas, j'ai rien vu.",
+            "Ne t'inquiète pas, j'ai rien vu.",
+            "Ne t'inquiète pas, je n'ai rien vu."
+          ],
+          "note": "Spoken: **j'ai rien vu**; only *ne* goes, *rien* stays."
+        },
+        {
+          "id": "t08",
+          "en": "He doesn't want any more.",
+          "hint": "casual speech",
+          "fr": "Il en veut plus.",
+          "also": [
+            "Il n'en veut plus."
+          ],
+          "note": "Spoken without *ne*, **plus** is said without its *s* to mean \"no more\"."
+        },
+        {
+          "id": "t09",
+          "en": "That's not fair!",
+          "hint": "casual speech",
+          "fr": "C'est pas juste !",
+          "also": [
+            "Ce n'est pas juste !"
+          ],
+          "note": "Spoken: **c'est pas**."
+        },
+        {
+          "id": "t10",
+          "en": "You never call me.",
+          "hint": "casual speech, tu",
+          "fr": "Tu m'appelles jamais.",
+          "also": [
+            "Tu ne m'appelles jamais."
+          ],
+          "note": "Only *ne* is dropped: **jamais** stays."
+        },
+        {
+          "id": "t11",
+          "en": "This product is no longer available.",
+          "hint": "written notice",
+          "fr": "Ce produit n'est plus disponible.",
+          "note": "Written French keeps **ne**."
+        },
+        {
+          "id": "t12",
+          "en": "I've got no idea.",
+          "hint": "casual speech",
+          "fr": "J'ai aucune idée.",
+          "also": [
+            "Je n'ai aucune idée.",
+            "Aucune idée."
+          ],
+          "note": "Spoken: **j'ai aucune idée**."
+        },
+        {
+          "id": "t13",
+          "en": "Nobody came.",
+          "hint": "casual speech",
+          "fr": "Personne est venu.",
+          "also": [
+            "Personne n'est venu."
+          ],
+          "note": "Even after *personne*, speech often drops *ne*."
+        },
+        {
+          "id": "t14",
+          "en": "Please do not hesitate to contact me.",
+          "hint": "formal email",
+          "fr": "N'hésitez pas à me contacter.",
+          "also": [
+            "Je vous prie de ne pas hésiter à me contacter.",
+            "N'hésitez pas à prendre contact avec moi."
+          ],
+          "note": "Formal writing keeps **ne**."
+        },
+        {
+          "id": "t15",
+          "en": "I don't feel like it.",
+          "hint": "casual speech",
+          "fr": "J'ai pas envie.",
+          "also": [
+            "Je n'ai pas envie.",
+            "J'en ai pas envie.",
+            "Je n'en ai pas envie."
+          ],
+          "note": "Spoken: **j'ai pas envie**."
+        },
+        {
+          "id": "t16",
+          "en": "We're not going out tonight; we're too tired.",
+          "hint": "casual speech",
+          "fr": "On sort pas ce soir, on est trop fatigués.",
+          "also": [
+            "On ne sort pas ce soir, on est trop fatigués.",
+            "On sort pas ce soir, on est trop crevés."
+          ],
+          "note": "Spoken: **on sort pas**."
+        },
+        {
+          "id": "t17",
+          "en": "The applicant does not meet the criteria.",
+          "hint": "formal report",
+          "fr": "Le candidat ne remplit pas les critères.",
+          "also": [
+            "Le candidat ne répond pas aux critères.",
+            "La candidate ne remplit pas les critères.",
+            "La candidate ne répond pas aux critères."
+          ],
+          "note": "Formal writing keeps **ne**."
+        },
+        {
+          "id": "t18",
+          "en": "There are no more trains tonight.",
+          "hint": "casual speech",
+          "fr": "Y a plus de train ce soir.",
+          "also": [
+            "Y a plus de trains ce soir.",
+            "Il y a plus de train ce soir.",
+            "Il n'y a plus de train ce soir.",
+            "Il n'y a plus de trains ce soir."
+          ],
+          "note": "Spoken: **y a plus de**, said without the *s* of *plus*."
+        },
+        {
+          "id": "t19",
+          "en": "I haven't finished yet.",
+          "hint": "casual speech",
+          "fr": "J'ai pas encore fini.",
+          "also": [
+            "Je n'ai pas encore fini."
+          ],
+          "note": "Spoken: **j'ai pas**."
+        },
+        {
+          "id": "t20",
+          "en": "We regret that we are unable to accept your request.",
+          "hint": "formal letter",
+          "fr": "Nous regrettons de ne pas pouvoir accepter votre demande.",
+          "also": [
+            "Nous regrettons de ne pouvoir accepter votre demande.",
+            "Nous sommes au regret de ne pas pouvoir accepter votre demande.",
+            "Nous sommes au regret de ne pouvoir accepter votre demande."
+          ],
+          "note": "Formal writing keeps **ne**, here before the infinitive."
+        },
+        {
+          "id": "t21",
+          "en": "Don't touch that!",
+          "hint": "casual speech, tu",
+          "fr": "Touche pas à ça !",
+          "also": [
+            "Ne touche pas à ça !"
+          ],
+          "note": "Commands drop *ne* in speech too: **touche pas**."
+        },
+        {
+          "id": "t22",
+          "en": "I never said that.",
+          "hint": "casual speech",
+          "fr": "J'ai jamais dit ça.",
+          "also": [
+            "Je n'ai jamais dit ça."
+          ],
+          "note": "Spoken: **j'ai jamais**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Monsieur, je peux pas accepter votre proposition.",
+          "right": "Monsieur, je ne peux pas accepter votre proposition.",
+          "why": "A formal message keeps **ne**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Madame, nous avons jamais reçu votre facture.",
+          "right": "Madame, nous n'avons jamais reçu votre facture.",
+          "why": "A formal message keeps **ne**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Désolé, je ne comprends.",
+          "right": "Désolé, je ne comprends pas.",
+          "why": "Only *ne* can be dropped; **pas** always stays."
+        },
+        {
+          "id": "f04",
+          "wrong": "Cher client, votre commande est pas encore partie.",
+          "right": "Cher client, votre commande n'est pas encore partie.",
+          "why": "A written message to a customer keeps **ne**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Madame, Monsieur, j'ai jamais travaillé dans la vente, mais je suis très motivé.",
+          "right": "Madame, Monsieur, je n'ai jamais travaillé dans la vente, mais je suis très motivé.",
+          "why": "A cover letter keeps **ne**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Monsieur le Directeur, il y a plus de papier dans la photocopieuse.",
+          "right": "Monsieur le Directeur, il n'y a plus de papier dans la photocopieuse.",
+          "why": "In writing, keep **ne**: without it, *il y a plus de papier* reads as \"there's more paper\"."
+        },
+        {
+          "id": "f07",
+          "wrong": "Chers parents, la sortie scolaire aura pas lieu vendredi.",
+          "right": "Chers parents, la sortie scolaire n'aura pas lieu vendredi.",
+          "why": "A letter to parents keeps **ne**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Madame, personne a répondu à mon courriel.",
+          "right": "Madame, personne n'a répondu à mon courriel.",
+          "why": "Formal writing keeps **ne**, also after *personne*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Monsieur, je regrette de pas pouvoir venir.",
+          "right": "Monsieur, je regrette de ne pas pouvoir venir.",
+          "why": "In writing, **ne pas** stays together before the infinitive."
+        },
+        {
+          "id": "f10",
+          "wrong": "Mesdames et Messieurs, ce train dessert pas la gare de Dijon.",
+          "right": "Mesdames et Messieurs, ce train ne dessert pas la gare de Dijon.",
+          "why": "An official announcement keeps **ne**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite in careful written French.",
+          "from": "J'ai pas reçu ton message.",
+          "fr": "Je n'ai pas reçu ton message.",
+          "note": "Put **ne** back: *je n'ai pas*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in careful written French.",
+          "from": "Y a personne à l'accueil.",
+          "fr": "Il n'y a personne à l'accueil.",
+          "note": "*Y a* is *il n'y a* in writing."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite in careful written French.",
+          "from": "C'est pas possible de venir demain.",
+          "fr": "Ce n'est pas possible de venir demain.",
+          "also": [
+            "Il n'est pas possible de venir demain."
+          ],
+          "note": "*C'est pas* is **ce n'est pas** in writing."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in careful written French.",
+          "from": "On sait jamais.",
+          "fr": "On ne sait jamais.",
+          "note": "Put **ne** back: *on ne sait jamais*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as you would say it to a friend: drop « ne ».",
+          "from": "Je ne trouve plus mes clés.",
+          "fr": "Je trouve plus mes clés.",
+          "note": "Only **ne** goes; *plus* stays."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite as you would say it to a friend: drop « ne ».",
+          "from": "Il n'y a rien à faire ici.",
+          "fr": "Y a rien à faire ici.",
+          "also": [
+            "Il y a rien à faire ici."
+          ],
+          "note": "Spoken: **y a rien**."
+        }
+      ]
+    }
+  ]
+}

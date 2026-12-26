@@ -1,0 +1,1561 @@
+{
+  "topic": "relatives-advanced",
+  "lessons": [
+    {
+      "lesson": "ce-qui-ce-dont-ce-a-quoi",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Tell me what's bothering you.",
+          "hint": "tu",
+          "fr": "Dis-moi ce qui te tracasse.",
+          "also": [
+            "Dis-moi ce qui te préoccupe.",
+            "Dis-moi ce qui te dérange.",
+            "Dis-moi ce qui t'embête.",
+            "Dis-moi ce qui te gêne.",
+            "Dis-moi ce qui ne va pas."
+          ],
+          "note": "No noun to refer to, and it is the subject: **ce qui**."
+        },
+        {
+          "id": "t02",
+          "en": "I don't understand what you mean.",
+          "hint": "vous",
+          "fr": "Je ne comprends pas ce que vous voulez dire.",
+          "also": [
+            "Je ne vois pas ce que vous voulez dire."
+          ],
+          "note": "The object of *voulez dire*: **ce que**."
+        },
+        {
+          "id": "t03",
+          "en": "That's all I need.",
+          "fr": "C'est tout ce dont j'ai besoin.",
+          "also": [
+            "C'est tout ce qu'il me faut.",
+            "Voilà tout ce dont j'ai besoin."
+          ],
+          "note": "*Avoir besoin de*: **ce dont**, with *tout* in front."
+        },
+        {
+          "id": "t04",
+          "en": "He missed the train, which put him in a bad mood.",
+          "fr": "Il a raté le train, ce qui l'a mis de mauvaise humeur.",
+          "also": [
+            "Il a raté son train, ce qui l'a mis de mauvaise humeur.",
+            "Il a manqué le train, ce qui l'a mis de mauvaise humeur.",
+            "Il a manqué son train, ce qui l'a mis de mauvaise humeur."
+          ],
+          "note": "\"Which\" sums up the whole event: **ce qui**, subject of *a mis*."
+        },
+        {
+          "id": "t05",
+          "en": "The hotel was nothing like what we had expected.",
+          "fr": "L'hôtel n'avait rien à voir avec ce à quoi nous nous attendions.",
+          "also": [
+            "L'hôtel n'avait rien à voir avec ce à quoi on s'attendait.",
+            "L'hôtel n'avait rien à voir avec ce que nous attendions.",
+            "L'hôtel ne correspondait pas du tout à ce à quoi nous nous attendions.",
+            "L'hôtel n'avait rien à voir avec ce à quoi nous nous étions attendus.",
+            "L'hôtel n'avait rien à voir avec ce à quoi nous nous étions attendues."
+          ],
+          "note": "*S'attendre à*: **ce à quoi**."
+        },
+        {
+          "id": "t06",
+          "en": "Everything she says is true.",
+          "fr": "Tout ce qu'elle dit est vrai.",
+          "note": "**Tout ce que**: never *tout que*."
+        },
+        {
+          "id": "t07",
+          "en": "Write down what you remember about the accident.",
+          "hint": "vous",
+          "fr": "Notez ce dont vous vous souvenez au sujet de l'accident.",
+          "also": [
+            "Notez ce dont vous vous souvenez concernant l'accident.",
+            "Écrivez ce dont vous vous souvenez au sujet de l'accident.",
+            "Notez ce dont vous vous souvenez à propos de l'accident.",
+            "Notez ce que vous vous rappelez de l'accident."
+          ],
+          "note": "*Se souvenir de*: **ce dont**."
+        },
+        {
+          "id": "t08",
+          "en": "She passed her driving test first time, which surprised everyone.",
+          "fr": "Elle a eu son permis du premier coup, ce qui a surpris tout le monde.",
+          "also": [
+            "Elle a réussi son permis du premier coup, ce qui a surpris tout le monde.",
+            "Elle a obtenu son permis du premier coup, ce qui a surpris tout le monde.",
+            "Elle a eu son permis du premier coup, ce qui a étonné tout le monde."
+          ],
+          "note": "After a comma, **ce qui** sums up the whole fact."
+        },
+        {
+          "id": "t09",
+          "en": "That's exactly what I was complaining about.",
+          "fr": "C'est exactement ce dont je me plaignais.",
+          "also": [
+            "C'est précisément ce dont je me plaignais.",
+            "C'est justement ce dont je me plaignais."
+          ],
+          "note": "*Se plaindre de* → **ce dont**: *ce dont je me plaignais*."
+        },
+        {
+          "id": "t10",
+          "en": "He gave me everything I asked for.",
+          "fr": "Il m'a donné tout ce que je lui ai demandé.",
+          "also": [
+            "Il m'a donné tout ce que j'ai demandé.",
+            "Il m'a donné tout ce que je lui demandais.",
+            "Il m'a donné tout ce que je demandais."
+          ],
+          "note": "*Demander quelque chose*: **tout ce que**. English \"for\" disappears."
+        },
+        {
+          "id": "t11",
+          "en": "Take everything you need for the weekend.",
+          "hint": "tu",
+          "fr": "Prends tout ce dont tu as besoin pour le week-end.",
+          "also": [
+            "Prends tout ce qu'il te faut pour le week-end."
+          ],
+          "note": "**Tout ce dont** (avoir besoin de)."
+        },
+        {
+          "id": "t12",
+          "en": "What happened next is still unclear.",
+          "fr": "Ce qui s'est passé ensuite reste flou.",
+          "also": [
+            "Ce qui s'est passé ensuite n'est toujours pas clair.",
+            "Ce qui s'est passé ensuite demeure flou.",
+            "Ce qui est arrivé ensuite reste flou.",
+            "Ce qui s'est passé ensuite reste obscur."
+          ],
+          "note": "The subject of *s'est passé*: **ce qui**."
+        },
+        {
+          "id": "t13",
+          "en": "The train was cancelled, which meant we had to take a taxi.",
+          "fr": "Le train a été annulé, ce qui nous a obligés à prendre un taxi.",
+          "also": [
+            "Le train a été annulé, ce qui nous a obligées à prendre un taxi.",
+            "Le train a été annulé, ce qui nous a forcés à prendre un taxi.",
+            "Le train a été supprimé, ce qui nous a obligés à prendre un taxi.",
+            "Le train a été annulé, ce qui fait que nous avons dû prendre un taxi."
+          ],
+          "note": "**Ce qui** sums up the cancellation and is the subject of *a obligés*."
+        },
+        {
+          "id": "t14",
+          "en": "Is that what you were looking for?",
+          "hint": "tu",
+          "fr": "C'est ce que tu cherchais ?",
+          "also": [
+            "Est-ce que c'est ce que tu cherchais ?",
+            "Est-ce ce que tu cherchais ?"
+          ],
+          "note": "*Chercher quelque chose*: **ce que**, and no preposition."
+        },
+        {
+          "id": "t15",
+          "en": "That's not what we had agreed on.",
+          "fr": "Ce n'est pas ce sur quoi nous nous étions mis d'accord.",
+          "also": [
+            "Ce n'est pas ce sur quoi on s'était mis d'accord.",
+            "Ce n'est pas ce que nous avions convenu.",
+            "Ce n'est pas ce dont nous étions convenus.",
+            "Ce n'est pas ce sur quoi nous nous étions entendus.",
+            "Ce n'est pas ce sur quoi nous nous étions mises d'accord."
+          ],
+          "note": "*Se mettre d'accord sur*: **ce sur quoi**, the preposition before *quoi*."
+        },
+        {
+          "id": "t16",
+          "en": "I can't stop thinking about what you told me.",
+          "hint": "tu",
+          "fr": "Je n'arrête pas de penser à ce que tu m'as dit.",
+          "also": [
+            "Je ne peux pas m'empêcher de penser à ce que tu m'as dit.",
+            "Je ne cesse de penser à ce que tu m'as dit.",
+            "Je n'arrête pas de repenser à ce que tu m'as dit."
+          ],
+          "note": "Here *ce que* is the object of *dire*, so *à* goes before *ce*: **penser à ce que**."
+        },
+        {
+          "id": "t17",
+          "en": "He's always late, which annoys his colleagues.",
+          "fr": "Il est toujours en retard, ce qui agace ses collègues.",
+          "also": [
+            "Il est toujours en retard, ce qui énerve ses collègues.",
+            "Il arrive toujours en retard, ce qui agace ses collègues.",
+            "Il est toujours en retard, ce qui exaspère ses collègues.",
+            "Il est toujours en retard, ce qui irrite ses collègues."
+          ],
+          "note": "**Ce qui** refers to the whole habit, not to a noun."
+        },
+        {
+          "id": "t18",
+          "en": "Everything we were talking about is in the report.",
+          "fr": "Tout ce dont nous parlions est dans le rapport.",
+          "also": [
+            "Tout ce dont on parlait est dans le rapport.",
+            "Tout ce dont nous parlions figure dans le rapport.",
+            "Tout ce dont nous avons parlé est dans le rapport.",
+            "Tout ce dont nous avons parlé figure dans le rapport."
+          ],
+          "note": "*Parler de*: **tout ce dont**."
+        },
+        {
+          "id": "t19",
+          "en": "He resigned, which nobody was expecting.",
+          "fr": "Il a démissionné, ce à quoi personne ne s'attendait.",
+          "also": [
+            "Il a démissionné, ce que personne n'attendait.",
+            "Il a démissionné, ce que personne n'avait prévu."
+          ],
+          "note": "*S'attendre à*: **ce à quoi**, summing up the resignation."
+        },
+        {
+          "id": "t20",
+          "en": "Show me what you bought.",
+          "hint": "tu",
+          "fr": "Montre-moi ce que tu as acheté.",
+          "note": "The object of *acheter*: **ce que**."
+        },
+        {
+          "id": "t21",
+          "en": "Thank you for everything you've done for us.",
+          "hint": "vous",
+          "fr": "Merci pour tout ce que vous avez fait pour nous.",
+          "also": [
+            "Merci de tout ce que vous avez fait pour nous."
+          ],
+          "note": "**Tout ce que**: *tout* always needs *ce* before a relative."
+        },
+        {
+          "id": "t22",
+          "en": "That's precisely what the minister is accused of.",
+          "fr": "C'est précisément ce dont le ministre est accusé.",
+          "also": [
+            "C'est exactement ce dont le ministre est accusé.",
+            "C'est précisément ce dont on accuse le ministre.",
+            "C'est justement ce dont on accuse le ministre.",
+            "C'est précisément ce qu'on reproche au ministre."
+          ],
+          "note": "*Être accusé de*: **ce dont**."
+        },
+        {
+          "id": "t23",
+          "en": "I've found what I was looking for.",
+          "fr": "J'ai trouvé ce que je cherchais.",
+          "note": "No noun before: **ce que**."
+        },
+        {
+          "id": "t24",
+          "en": "Prices have gone up again, which is hardly surprising.",
+          "fr": "Les prix ont encore augmenté, ce qui n'a rien d'étonnant.",
+          "also": [
+            "Les prix ont encore augmenté, ce qui n'est guère étonnant.",
+            "Les prix ont encore augmenté, ce qui n'est guère surprenant.",
+            "Les prix ont encore augmenté, ce qui n'a rien de surprenant.",
+            "Les prix ont de nouveau augmenté, ce qui n'a rien d'étonnant.",
+            "Les prix ont encore augmenté, ce qui n'est pas étonnant."
+          ],
+          "note": "**Ce qui** comments on the whole previous statement."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je ne sais pas qu'il veut.",
+          "right": "Je ne sais pas ce qu'il veut.",
+          "why": "There is no noun to refer to: **ce que** (*ce qu'*)."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il a perdu ses clés, qui l'a mis en retard.",
+          "right": "Il a perdu ses clés, ce qui l'a mis en retard.",
+          "why": "\"Which\" refers to the whole event: **ce qui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "C'est tout que je sais.",
+          "right": "C'est tout ce que je sais.",
+          "why": "*Tout* is always followed by **ce** before a relative."
+        },
+        {
+          "id": "f04",
+          "wrong": "Achète ce que tu as besoin.",
+          "right": "Achète ce dont tu as besoin.",
+          "why": "*Avoir besoin de*: **ce dont** in careful French."
+        },
+        {
+          "id": "f05",
+          "wrong": "C'est ce que je réfléchissais à hier soir.",
+          "right": "C'est ce à quoi je réfléchissais hier soir.",
+          "why": "French cannot leave the preposition at the end: *réfléchir à* gives **ce à quoi**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle a souri, ce que m'a rassuré.",
+          "right": "Elle a souri, ce qui m'a rassuré.",
+          "why": "It is the subject of *a rassuré*: **ce qui**.",
+          "also": [
+            "Elle a souri, ce qui m'a rassurée."
+          ]
+        },
+        {
+          "id": "f07",
+          "wrong": "Dis-moi ce qui tu penses vraiment.",
+          "right": "Dis-moi ce que tu penses vraiment.",
+          "why": "*Tu* is the subject; the relative is the object of *penses*: **ce que**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il m'a raconté tout ce qu'il se souvenait.",
+          "right": "Il m'a raconté tout ce dont il se souvenait.",
+          "why": "*Se souvenir de*: **ce dont**."
+        },
+        {
+          "id": "f09",
+          "wrong": "C'est ce dont je m'attendais.",
+          "right": "C'est ce à quoi je m'attendais.",
+          "also": [
+            "C'est ce que j'attendais."
+          ],
+          "why": "*S'attendre à* (not *de*): **ce à quoi**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Explique-moi qu'est-ce qui s'est passé.",
+          "right": "Explique-moi ce qui s'est passé.",
+          "why": "Inside a sentence, *qu'est-ce qui* becomes **ce qui**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il a accepté notre offre, ce que nous nous réjouissons.",
+          "right": "Il a accepté notre offre, ce dont nous nous réjouissons.",
+          "why": "*Se réjouir de*: **ce dont**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the sentences with « ce qui ».",
+          "from": "Il a plu tout le week-end. Cela a gâché nos vacances.",
+          "fr": "Il a plu tout le week-end, ce qui a gâché nos vacances.",
+          "note": "*Cela* (subject) becomes **ce qui**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the sentences with « ce que ».",
+          "from": "Il est parti sans dire au revoir. Je n'ai pas apprécié cela.",
+          "fr": "Il est parti sans dire au revoir, ce que je n'ai pas apprécié.",
+          "note": "*Cela* (object) becomes **ce que**."
+        },
+        {
+          "id": "r03",
+          "task": "Join the sentences with « ce dont ».",
+          "from": "Elle a obtenu une promotion. Elle rêvait de cela depuis longtemps.",
+          "fr": "Elle a obtenu une promotion, ce dont elle rêvait depuis longtemps.",
+          "note": "*Rêver de cela* → **ce dont**."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « ce à quoi ».",
+          "from": "Il a refusé de payer. Personne ne s'attendait à cela.",
+          "fr": "Il a refusé de payer, ce à quoi personne ne s'attendait.",
+          "note": "*S'attendre à cela* → **ce à quoi**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as one sentence starting with « Tout ce dont ».",
+          "from": "Tu as besoin de certaines choses. Elles sont toutes dans le sac.",
+          "fr": "Tout ce dont tu as besoin est dans le sac.",
+          "note": "**Tout ce dont** (avoir besoin de), followed by a singular verb."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « ce qui ».",
+          "from": "Le magasin ferme à midi le samedi. Cela ne m'arrange pas.",
+          "fr": "Le magasin ferme à midi le samedi, ce qui ne m'arrange pas.",
+          "note": "**Ce qui** sums up the first sentence."
+        }
+      ]
+    },
+    {
+      "lesson": "preposition-qui-lequel",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The colleague I go to the gym with is ill.",
+          "fr": "Le collègue avec qui je vais à la salle de sport est malade.",
+          "also": [
+            "Le collègue avec lequel je vais à la salle de sport est malade.",
+            "La collègue avec qui je vais à la salle de sport est malade.",
+            "La collègue avec laquelle je vais à la salle de sport est malade."
+          ],
+          "note": "A person after a preposition: **avec qui**. The preposition cannot stay at the end."
+        },
+        {
+          "id": "t02",
+          "en": "The computer I write on is ten years old.",
+          "fr": "L'ordinateur sur lequel j'écris a dix ans.",
+          "also": [
+            "L'ordinateur avec lequel j'écris a dix ans."
+          ],
+          "note": "A thing after a preposition: **sur lequel**, never *sur qui*."
+        },
+        {
+          "id": "t03",
+          "en": "Here is the box I keep my old photos in.",
+          "hint": "« la boîte »",
+          "fr": "Voici la boîte dans laquelle je garde mes vieilles photos.",
+          "also": [
+            "Voilà la boîte dans laquelle je garde mes vieilles photos.",
+            "Voici la boîte dans laquelle je range mes vieilles photos.",
+            "Voici la boîte où je garde mes vieilles photos.",
+            "Voilà la boîte où je garde mes vieilles photos."
+          ],
+          "note": "**Dans laquelle** agrees with *la boîte*; for a place, *où* also works."
+        },
+        {
+          "id": "t04",
+          "en": "The friends I'm going on holiday with live in Nantes.",
+          "fr": "Les amis avec qui je pars en vacances habitent à Nantes.",
+          "also": [
+            "Les amis avec lesquels je pars en vacances habitent à Nantes.",
+            "Les amis avec qui je pars en vacances vivent à Nantes.",
+            "Les amis avec lesquels je pars en vacances vivent à Nantes.",
+            "Les amies avec qui je pars en vacances habitent à Nantes.",
+            "Les amies avec lesquelles je pars en vacances habitent à Nantes."
+          ],
+          "note": "People: **avec qui** (or *avec lesquels*)."
+        },
+        {
+          "id": "t05",
+          "en": "That's one of the reasons why the project failed.",
+          "fr": "C'est l'une des raisons pour lesquelles le projet a échoué.",
+          "also": [
+            "C'est une des raisons pour lesquelles le projet a échoué."
+          ],
+          "note": "\"The reason why\" = **la raison pour laquelle**; here plural, *pour lesquelles*.",
+          "hint": "« les raisons », feminine"
+        },
+        {
+          "id": "t06",
+          "en": "The candidates I spoke to were all very motivated.",
+          "fr": "Les candidats à qui j'ai parlé étaient tous très motivés.",
+          "also": [
+            "Les candidats auxquels j'ai parlé étaient tous très motivés.",
+            "Les candidates à qui j'ai parlé étaient toutes très motivées.",
+            "Les candidates auxquelles j'ai parlé étaient toutes très motivées."
+          ],
+          "note": "*Parler à*: **à qui**, or *auxquels* (à + lesquels)."
+        },
+        {
+          "id": "t07",
+          "en": "The problem I'm thinking about has no easy solution.",
+          "fr": "Le problème auquel je pense n'a pas de solution simple.",
+          "also": [
+            "Le problème auquel je réfléchis n'a pas de solution simple.",
+            "Le problème auquel je pense n'a pas de solution facile.",
+            "Le problème auquel je réfléchis n'a pas de solution facile."
+          ],
+          "note": "*Penser à* + a thing: **auquel** (à + lequel)."
+        },
+        {
+          "id": "t08",
+          "en": "It's a cause I really believe in.",
+          "hint": "« la cause »",
+          "fr": "C'est une cause à laquelle je crois vraiment.",
+          "also": [
+            "C'est une cause en laquelle je crois vraiment."
+          ],
+          "note": "*Croire à*: **à laquelle**, agreeing with *la cause*."
+        },
+        {
+          "id": "t09",
+          "en": "The people among whom he grew up were farmers.",
+          "fr": "Les gens parmi lesquels il a grandi étaient agriculteurs.",
+          "also": [
+            "Les gens parmi lesquels il a grandi étaient des agriculteurs.",
+            "Les personnes parmi lesquelles il a grandi étaient agriculteurs.",
+            "Les personnes parmi lesquelles il a grandi étaient des agriculteurs.",
+            "Les gens au milieu desquels il a grandi étaient agriculteurs."
+          ],
+          "note": "After **parmi**, always a form of *lequel*, even for people."
+        },
+        {
+          "id": "t10",
+          "en": "The desk I work at is too small.",
+          "fr": "Le bureau sur lequel je travaille est trop petit.",
+          "note": "A thing: **sur lequel**."
+        },
+        {
+          "id": "t11",
+          "en": "The company I work for has just been taken over.",
+          "hint": "« l'entreprise », feminine",
+          "fr": "L'entreprise pour laquelle je travaille vient d'être rachetée.",
+          "also": [
+            "La société pour laquelle je travaille vient d'être rachetée.",
+            "L'entreprise pour laquelle je travaille vient d'être reprise."
+          ],
+          "note": "**Pour laquelle**: the preposition goes before the pronoun."
+        },
+        {
+          "id": "t12",
+          "en": "Who's the girl you were talking to?",
+          "hint": "tu",
+          "fr": "Qui est la fille à qui tu parlais ?",
+          "also": [
+            "Qui est la fille avec qui tu parlais ?",
+            "C'est qui, la fille à qui tu parlais ?",
+            "C'est qui, la fille avec qui tu parlais ?",
+            "Qui est la fille à laquelle tu parlais ?"
+          ],
+          "note": "No preposition at the end in French: **à qui tu parlais**."
+        },
+        {
+          "id": "t13",
+          "en": "The bridge we sheltered under was very old.",
+          "fr": "Le pont sous lequel nous nous sommes abrités était très vieux.",
+          "also": [
+            "Le pont sous lequel nous nous sommes abritées était très vieux.",
+            "Le pont sous lequel on s'est abrités était très vieux.",
+            "Le pont sous lequel nous nous sommes abrités était très ancien."
+          ],
+          "note": "A thing after a preposition: **sous lequel**."
+        },
+        {
+          "id": "t14",
+          "en": "The neighbour I left my keys with is away.",
+          "fr": "Le voisin à qui j'ai laissé mes clés est absent.",
+          "also": [
+            "Le voisin chez qui j'ai laissé mes clés est absent.",
+            "Le voisin auquel j'ai laissé mes clés est absent.",
+            "La voisine à qui j'ai laissé mes clés est absente.",
+            "La voisine chez qui j'ai laissé mes clés est absente.",
+            "La voisine à laquelle j'ai laissé mes clés est absente."
+          ],
+          "note": "*Laisser quelque chose à quelqu'un*: **à qui**."
+        },
+        {
+          "id": "t15",
+          "en": "The principle on which our study is based is simple.",
+          "fr": "Le principe sur lequel repose notre étude est simple.",
+          "also": [
+            "Le principe sur lequel notre étude repose est simple.",
+            "Le principe sur lequel se fonde notre étude est simple.",
+            "Le principe sur lequel s'appuie notre étude est simple.",
+            "Le principe sur lequel est fondée notre étude est simple."
+          ],
+          "note": "Formal *reposer sur*: **sur lequel**, often with the subject after the verb."
+        },
+        {
+          "id": "t16",
+          "en": "The children this book was written for are now adults.",
+          "fr": "Les enfants pour qui ce livre a été écrit sont aujourd'hui adultes.",
+          "also": [
+            "Les enfants pour lesquels ce livre a été écrit sont aujourd'hui adultes.",
+            "Les enfants pour qui ce livre a été écrit sont maintenant adultes.",
+            "Les enfants pour lesquels ce livre a été écrit sont maintenant adultes.",
+            "Les enfants pour qui ce livre a été écrit sont désormais adultes."
+          ],
+          "note": "People: **pour qui** (or *pour lesquels*)."
+        },
+        {
+          "id": "t17",
+          "en": "The countries I've travelled in are all in Europe.",
+          "fr": "Les pays dans lesquels j'ai voyagé sont tous en Europe.",
+          "also": [
+            "Les pays où j'ai voyagé sont tous en Europe.",
+            "Les pays dans lesquels j'ai voyagé se trouvent tous en Europe.",
+            "Les pays où j'ai voyagé se trouvent tous en Europe."
+          ],
+          "note": "Things after a preposition: **dans lesquels** (or *où* for places)."
+        },
+        {
+          "id": "t18",
+          "en": "The jury had twelve members, among them three judges.",
+          "fr": "Le jury comptait douze membres, parmi lesquels trois magistrats.",
+          "also": [
+            "Le jury comptait douze membres, dont trois magistrats.",
+            "Le jury comptait douze membres, parmi lesquels trois juges.",
+            "Le jury comptait douze membres, dont trois juges.",
+            "Le jury comptait douze membres, parmi lesquels figuraient trois magistrats."
+          ],
+          "note": "**Parmi lesquels**, never *parmi qui*; *dont* also means \"including\"."
+        },
+        {
+          "id": "t19",
+          "en": "The window the burglar got in through was open.",
+          "hint": "« la fenêtre »",
+          "fr": "La fenêtre par laquelle le cambrioleur est entré était ouverte.",
+          "also": [
+            "La fenêtre par laquelle le voleur est entré était ouverte.",
+            "La fenêtre par où le cambrioleur est entré était ouverte.",
+            "La fenêtre par où le voleur est entré était ouverte."
+          ],
+          "note": "**Par laquelle**: the preposition moves to the front with the pronoun."
+        },
+        {
+          "id": "t20",
+          "en": "The person you should speak to is on holiday.",
+          "hint": "vous",
+          "fr": "La personne à qui vous devriez vous adresser est en vacances.",
+          "also": [
+            "La personne à laquelle vous devriez vous adresser est en vacances.",
+            "La personne à qui vous devriez parler est en vacances.",
+            "La personne à laquelle vous devriez parler est en vacances.",
+            "La personne avec qui vous devriez parler est en vacances."
+          ],
+          "note": "*S'adresser à* / *parler à* a person: **à qui**."
+        },
+        {
+          "id": "t21",
+          "en": "The questions I wasn't expecting were the hardest.",
+          "hint": "« les questions », feminine",
+          "fr": "Les questions auxquelles je ne m'attendais pas étaient les plus difficiles.",
+          "also": [
+            "Les questions que je n'attendais pas étaient les plus difficiles."
+          ],
+          "note": "*S'attendre à*: **auxquelles** (à + lesquelles)."
+        },
+        {
+          "id": "t22",
+          "en": "The meeting I took part in lasted three hours.",
+          "hint": "« la réunion »",
+          "fr": "La réunion à laquelle j'ai participé a duré trois heures.",
+          "also": [
+            "La réunion à laquelle j'ai assisté a duré trois heures."
+          ],
+          "note": "*Participer à*: **à laquelle**."
+        },
+        {
+          "id": "t23",
+          "en": "The man she's engaged to is a surgeon.",
+          "fr": "L'homme avec qui elle est fiancée est chirurgien.",
+          "also": [
+            "L'homme avec lequel elle est fiancée est chirurgien.",
+            "L'homme à qui elle est fiancée est chirurgien."
+          ],
+          "note": "*Être fiancé avec / à*: **avec qui**, the preposition up front."
+        },
+        {
+          "id": "t24",
+          "en": "Here are the files you'll be working on.",
+          "hint": "vous",
+          "fr": "Voici les dossiers sur lesquels vous allez travailler.",
+          "also": [
+            "Voici les dossiers sur lesquels vous travaillerez.",
+            "Voilà les dossiers sur lesquels vous allez travailler.",
+            "Voilà les dossiers sur lesquels vous travaillerez."
+          ],
+          "note": "Things: **sur lesquels**, agreeing with *les dossiers*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Le stylo avec qui j'écris ne marche plus.",
+          "right": "Le stylo avec lequel j'écris ne marche plus.",
+          "why": "A pen is a thing: after a preposition, **lequel**, not *qui*."
+        },
+        {
+          "id": "f02",
+          "wrong": "La femme que je travaille avec est italienne.",
+          "right": "La femme avec qui je travaille est italienne.",
+          "also": [
+            "La femme avec laquelle je travaille est italienne."
+          ],
+          "why": "French cannot leave the preposition at the end: **avec qui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le sujet à lequel je pense est délicat.",
+          "right": "Le sujet auquel je pense est délicat.",
+          "why": "*À* + *lequel* contracts to **auquel**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il y avait vingt invités, parmi qui mon ancien professeur.",
+          "right": "Il y avait vingt invités, parmi lesquels mon ancien professeur.",
+          "also": [
+            "Il y avait vingt invités, dont mon ancien professeur."
+          ],
+          "why": "After **parmi**, use *lesquels*, even for people."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le projet sur qui je travaille avance bien.",
+          "right": "Le projet sur lequel je travaille avance bien.",
+          "why": "A project is a thing: **sur lequel**."
+        },
+        {
+          "id": "f06",
+          "wrong": "C'est l'ami que j'ai pensé à.",
+          "right": "C'est l'ami à qui j'ai pensé.",
+          "also": [
+            "C'est l'ami auquel j'ai pensé."
+          ],
+          "why": "The preposition goes before the pronoun: **à qui**."
+        },
+        {
+          "id": "f07",
+          "wrong": "La raison pour quoi il est parti reste floue.",
+          "right": "La raison pour laquelle il est parti reste floue.",
+          "why": "After a precise noun (*la raison*), use **lequel**: *pour laquelle*, not *pour quoi*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le collègue avec que je partage mon bureau est en vacances.",
+          "right": "Le collègue avec qui je partage mon bureau est en vacances.",
+          "also": [
+            "Le collègue avec lequel je partage mon bureau est en vacances."
+          ],
+          "why": "*Que* cannot follow a preposition: **avec qui**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Le quartier que j'ai grandi a beaucoup changé.",
+          "right": "Le quartier où j'ai grandi a beaucoup changé.",
+          "also": [
+            "Le quartier dans lequel j'ai grandi a beaucoup changé."
+          ],
+          "why": "One grows up *in* a place: **où** or *dans lequel*, not *que*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le magasin à qui j'ai écrit pour me plaindre ne m'a jamais répondu.",
+          "right": "Le magasin auquel j'ai écrit pour me plaindre ne m'a jamais répondu.",
+          "why": "A shop is a thing: **auquel**, not *à qui*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the sentences with « avec » + a relative pronoun.",
+          "from": "J'ai un collègue. Je fais du covoiturage avec lui.",
+          "fr": "J'ai un collègue avec qui je fais du covoiturage.",
+          "also": [
+            "J'ai un collègue avec lequel je fais du covoiturage."
+          ],
+          "note": "*Avec lui* becomes **avec qui** (or *avec lequel*)."
+        },
+        {
+          "id": "r02",
+          "task": "Join the sentences with a preposition + « lequel ».",
+          "from": "Voici le carnet. J'ai noté son adresse dans ce carnet.",
+          "fr": "Voici le carnet dans lequel j'ai noté son adresse.",
+          "note": "*Dans ce carnet* becomes **dans lequel**. Plain *où* would also be good French, but here practise *lequel*."
+        },
+        {
+          "id": "r03",
+          "task": "Join the sentences with « auquel ».",
+          "from": "Voici le formulaire. Il faut joindre une photo à ce formulaire.",
+          "fr": "Voici le formulaire auquel il faut joindre une photo.",
+          "note": "*À ce formulaire* becomes **auquel**."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « parmi lesquels ».",
+          "from": "Il a écrit plusieurs romans. Deux d'entre eux ont été adaptés au cinéma.",
+          "fr": "Il a écrit plusieurs romans, parmi lesquels deux ont été adaptés au cinéma.",
+          "note": "**Parmi lesquels** picks out part of a group. *Dont deux…* is the shorter way to say it."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « pour » + a relative pronoun.",
+          "from": "Voici l'avocate. Je travaille pour elle depuis deux ans.",
+          "fr": "Voici l'avocate pour qui je travaille depuis deux ans.",
+          "also": [
+            "Voici l'avocate pour laquelle je travaille depuis deux ans."
+          ],
+          "note": "*Pour elle* becomes **pour qui** (or *pour laquelle*)."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « sur lequel ».",
+          "from": "C'est un sujet. Les experts ne sont pas d'accord sur ce sujet.",
+          "fr": "C'est un sujet sur lequel les experts ne sont pas d'accord.",
+          "note": "*Sur ce sujet* becomes **sur lequel**."
+        }
+      ]
+    },
+    {
+      "lesson": "dont-duquel-de-qui",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The restaurant everyone's talking about is fully booked.",
+          "fr": "Le restaurant dont tout le monde parle est complet.",
+          "also": [
+            "Le restaurant dont tout le monde parle affiche complet."
+          ],
+          "note": "*Parler de*: a plain *de*, so **dont**."
+        },
+        {
+          "id": "t02",
+          "en": "I know a writer whose novels have been translated into twenty languages.",
+          "fr": "Je connais un écrivain dont les romans ont été traduits en vingt langues.",
+          "also": [
+            "Je connais une écrivaine dont les romans ont été traduits en vingt langues.",
+            "Je connais un auteur dont les romans ont été traduits en vingt langues.",
+            "Je connais une autrice dont les romans ont été traduits en vingt langues.",
+            "Je connais une auteure dont les romans ont été traduits en vingt langues."
+          ],
+          "note": "\"Whose\" = **dont** + article: *dont les romans*."
+        },
+        {
+          "id": "t03",
+          "en": "The village we camped near was deserted.",
+          "fr": "Le village près duquel nous avons campé était désert.",
+          "also": [
+            "Le village près duquel on a campé était désert."
+          ],
+          "note": "*Près de* is a longer expression: **près duquel**, never *près dont*."
+        },
+        {
+          "id": "t04",
+          "en": "The lake on whose shore we had lunch was magnificent.",
+          "fr": "Le lac au bord duquel nous avons déjeuné était magnifique.",
+          "also": [
+            "Le lac au bord duquel on a déjeuné était magnifique.",
+            "Le lac au bord duquel nous avons pique-niqué était magnifique."
+          ],
+          "note": "**Au bord duquel**: *dont* cannot follow *au bord de*."
+        },
+        {
+          "id": "t05",
+          "en": "The couple we were sitting next to were celebrating an anniversary.",
+          "fr": "Le couple à côté duquel nous étions assis fêtait un anniversaire.",
+          "also": [
+            "Le couple à côté de qui nous étions assis fêtait un anniversaire.",
+            "Le couple à côté duquel nous étions assises fêtait un anniversaire.",
+            "Le couple à côté duquel on était assis fêtait un anniversaire.",
+            "Le couple à côté duquel nous étions installés fêtait un anniversaire."
+          ],
+          "note": "After *à côté de*: **à côté duquel** (or *de qui* for people), never *dont*."
+        },
+        {
+          "id": "t06",
+          "en": "The meeting during which the decision was taken lasted all night.",
+          "hint": "« la réunion »",
+          "fr": "La réunion au cours de laquelle la décision a été prise a duré toute la nuit.",
+          "also": [
+            "La réunion pendant laquelle la décision a été prise a duré toute la nuit.",
+            "La réunion lors de laquelle la décision a été prise a duré toute la nuit.",
+            "La réunion durant laquelle la décision a été prise a duré toute la nuit."
+          ],
+          "note": "**Au cours de laquelle**: *dont* is impossible after *au cours de*."
+        },
+        {
+          "id": "t07",
+          "en": "It's a decision whose consequences we don't know yet.",
+          "fr": "C'est une décision dont nous ne connaissons pas encore les conséquences.",
+          "also": [
+            "C'est une décision dont on ne connaît pas encore les conséquences.",
+            "C'est une décision dont nous ignorons encore les conséquences.",
+            "C'est une décision dont on ignore encore les conséquences."
+          ],
+          "note": "After **dont**, normal order and the article: *dont nous ne connaissons pas les conséquences*."
+        },
+        {
+          "id": "t08",
+          "en": "The model whose brakes failed has been recalled by the manufacturer.",
+          "fr": "Le modèle dont les freins ont lâché a été rappelé par le constructeur.",
+          "also": [
+            "Le modèle dont les freins ont cédé a été rappelé par le constructeur.",
+            "Le modèle dont les freins sont tombés en panne a été rappelé par le constructeur.",
+            "Le modèle dont les freins ont lâché a été rappelé par le fabricant."
+          ],
+          "note": "\"Whose\" = **dont les freins**."
+        },
+        {
+          "id": "t09",
+          "en": "The park I live opposite is closed at night.",
+          "fr": "Le parc en face duquel j'habite est fermé la nuit.",
+          "also": [
+            "Le parc en face duquel je vis est fermé la nuit."
+          ],
+          "note": "**En face duquel**: the whole expression comes first."
+        },
+        {
+          "id": "t10",
+          "en": "The girl whose parents I met yesterday is a friend of my son's.",
+          "fr": "La fille dont j'ai rencontré les parents hier est une amie de mon fils.",
+          "also": [
+            "La fille dont j'ai rencontré les parents hier est l'amie de mon fils."
+          ],
+          "note": "After **dont**, keep the order subject + verb + object: *dont j'ai rencontré les parents*."
+        },
+        {
+          "id": "t11",
+          "en": "The years during which he lived abroad changed him.",
+          "hint": "« les années »",
+          "fr": "Les années au cours desquelles il a vécu à l'étranger l'ont changé.",
+          "also": [
+            "Les années pendant lesquelles il a vécu à l'étranger l'ont changé.",
+            "Les années durant lesquelles il a vécu à l'étranger l'ont changé.",
+            "Les années où il a vécu à l'étranger l'ont changé."
+          ],
+          "note": "**Au cours desquelles** (de + lesquelles), agreeing with *les années*."
+        },
+        {
+          "id": "t12",
+          "en": "It's a result we're proud of.",
+          "fr": "C'est un résultat dont nous sommes fiers.",
+          "also": [
+            "C'est un résultat dont on est fiers.",
+            "C'est un résultat dont nous sommes fières."
+          ],
+          "note": "*Être fier de*: **dont**."
+        },
+        {
+          "id": "t13",
+          "en": "The museum we parked next to dates from the nineteenth century.",
+          "fr": "Le musée à côté duquel nous nous sommes garés date du XIXe siècle.",
+          "also": [
+            "Le musée à côté duquel nous nous sommes garés date du dix-neuvième siècle.",
+            "Le musée à côté duquel nous nous sommes garés date du 19e siècle.",
+            "Le musée à côté duquel on s'est garés date du XIXe siècle.",
+            "Le musée à côté duquel nous avons garé la voiture date du XIXe siècle.",
+            "Le musée à côté duquel nous nous sommes garées date du XIXe siècle."
+          ],
+          "note": "**À côté duquel**: *dont* cannot follow *à côté de*."
+        },
+        {
+          "id": "t14",
+          "en": "The project, whose cost has doubled, has been abandoned.",
+          "fr": "Le projet, dont le coût a doublé, a été abandonné.",
+          "note": "\"Whose\" = **dont le coût**."
+        },
+        {
+          "id": "t15",
+          "en": "The woman I live near paints portraits.",
+          "fr": "La femme près de qui j'habite peint des portraits.",
+          "also": [
+            "La femme près de laquelle j'habite peint des portraits.",
+            "La dame près de qui j'habite peint des portraits.",
+            "La femme près de chez qui j'habite peint des portraits."
+          ],
+          "note": "A person after *près de*: **près de qui** (or *près de laquelle*)."
+        },
+        {
+          "id": "t16",
+          "en": "Here's the plan we were talking about.",
+          "fr": "Voici le projet dont nous parlions.",
+          "also": [
+            "Voilà le projet dont nous parlions.",
+            "Voici le projet dont on parlait.",
+            "Voici le plan dont nous parlions.",
+            "Voilà le plan dont on parlait."
+          ],
+          "note": "*Parler de*: **dont**."
+        },
+        {
+          "id": "t17",
+          "en": "The river the path runs along often floods.",
+          "hint": "« la rivière »",
+          "fr": "La rivière le long de laquelle passe le sentier déborde souvent.",
+          "also": [
+            "La rivière le long de laquelle le sentier passe déborde souvent.",
+            "La rivière le long de laquelle court le sentier déborde souvent.",
+            "La rivière le long de laquelle passe le chemin déborde souvent."
+          ],
+          "note": "**Le long de laquelle**: a compound preposition, so no *dont*."
+        },
+        {
+          "id": "t18",
+          "en": "It's a film whose ending I didn't understand.",
+          "fr": "C'est un film dont je n'ai pas compris la fin.",
+          "note": "**Dont** + normal order: *dont je n'ai pas compris la fin*, not *dont la fin je n'ai pas comprise*."
+        },
+        {
+          "id": "t19",
+          "en": "She has four children, including twins.",
+          "fr": "Elle a quatre enfants, dont des jumeaux.",
+          "also": [
+            "Elle a quatre enfants, parmi lesquels des jumeaux.",
+            "Elle a quatre enfants, dont deux jumeaux.",
+            "Elle a quatre enfants, dont deux sont jumeaux."
+          ],
+          "note": "**Dont** also means \"including\", \"of whom\"."
+        },
+        {
+          "id": "t20",
+          "en": "The firm whose offer we accepted is in Lille.",
+          "fr": "L'entreprise dont nous avons accepté l'offre se trouve à Lille.",
+          "also": [
+            "La société dont nous avons accepté l'offre se trouve à Lille.",
+            "L'entreprise dont on a accepté l'offre se trouve à Lille.",
+            "L'entreprise dont nous avons retenu l'offre se trouve à Lille.",
+            "L'entreprise dont nous avons accepté l'offre est à Lille."
+          ],
+          "note": "**Dont nous avons accepté l'offre**: order kept, article kept."
+        },
+        {
+          "id": "t21",
+          "en": "We have a neighbour whose dog barks all night.",
+          "fr": "Nous avons un voisin dont le chien aboie toute la nuit.",
+          "also": [
+            "On a un voisin dont le chien aboie toute la nuit.",
+            "Nous avons une voisine dont le chien aboie toute la nuit.",
+            "On a une voisine dont le chien aboie toute la nuit."
+          ],
+          "note": "\"Whose\" = **dont le chien**."
+        },
+        {
+          "id": "t22",
+          "en": "The teacher thanks to whom I love maths has retired.",
+          "fr": "Le professeur grâce à qui j'aime les maths a pris sa retraite.",
+          "also": [
+            "Le professeur grâce auquel j'aime les maths a pris sa retraite.",
+            "La professeure grâce à qui j'aime les maths a pris sa retraite.",
+            "Le prof grâce à qui j'aime les maths a pris sa retraite.",
+            "La prof grâce à qui j'aime les maths a pris sa retraite."
+          ],
+          "note": "A person after *grâce à*: **grâce à qui**."
+        },
+        {
+          "id": "t23",
+          "en": "The man because of whom we missed the plane didn't even apologise.",
+          "fr": "L'homme à cause de qui nous avons raté l'avion ne s'est même pas excusé.",
+          "also": [
+            "L'homme à cause duquel nous avons raté l'avion ne s'est même pas excusé.",
+            "L'homme à cause de qui on a raté l'avion ne s'est même pas excusé.",
+            "L'homme à cause de qui nous avons manqué l'avion ne s'est même pas excusé."
+          ],
+          "note": "After *à cause de*: **de qui** or *duquel*, never *dont*."
+        },
+        {
+          "id": "t24",
+          "en": "The storm, during which thousands of homes lost power, lasted two days.",
+          "hint": "« la tempête »",
+          "fr": "La tempête, au cours de laquelle des milliers de foyers ont été privés d'électricité, a duré deux jours.",
+          "also": [
+            "La tempête, pendant laquelle des milliers de foyers ont été privés d'électricité, a duré deux jours.",
+            "La tempête, lors de laquelle des milliers de foyers ont été privés d'électricité, a duré deux jours.",
+            "La tempête, au cours de laquelle des milliers de foyers ont été privés de courant, a duré deux jours."
+          ],
+          "note": "News style: **au cours de laquelle**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Le parc près dont j'habite est magnifique.",
+          "right": "Le parc près duquel j'habite est magnifique.",
+          "why": "*Dont* cannot follow *près de*: **près duquel**."
+        },
+        {
+          "id": "f02",
+          "wrong": "C'est un auteur dont j'ai lu tous ses livres.",
+          "right": "C'est un auteur dont j'ai lu tous les livres.",
+          "why": "After **dont**, use the article, not a possessive: *tous les livres*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le film dont je t'ai parlé de est sorti.",
+          "right": "Le film dont je t'ai parlé est sorti.",
+          "why": "**Dont** already contains *de*: do not repeat it at the end."
+        },
+        {
+          "id": "f04",
+          "wrong": "C'est un sujet que je ne sais rien.",
+          "right": "C'est un sujet dont je ne sais rien.",
+          "why": "*Ne rien savoir de quelque chose*: **dont**."
+        },
+        {
+          "id": "f05",
+          "wrong": "L'homme à côté dont j'étais assis ronflait.",
+          "right": "L'homme à côté de qui j'étais assis ronflait.",
+          "also": [
+            "L'homme à côté duquel j'étais assis ronflait.",
+            "L'homme à côté de qui j'étais assise ronflait.",
+            "L'homme à côté duquel j'étais assise ronflait."
+          ],
+          "why": "After *à côté de*, a person: **de qui** or *duquel*, not *dont*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Le voyage au cours dont nous nous sommes rencontrés était en Grèce.",
+          "right": "Le voyage au cours duquel nous nous sommes rencontrés était en Grèce.",
+          "why": "*Dont* cannot follow *au cours de*: **au cours duquel**.",
+          "also": [
+            "Le voyage au cours duquel nous nous sommes rencontrées était en Grèce."
+          ]
+        },
+        {
+          "id": "f07",
+          "wrong": "J'ai une amie dont sa mère est médecin.",
+          "right": "J'ai une amie dont la mère est médecin.",
+          "why": "**Dont** already means \"whose\": use *la*, not *sa*."
+        },
+        {
+          "id": "f08",
+          "wrong": "C'est une collègue dont le nom j'oublie toujours.",
+          "right": "C'est une collègue dont j'oublie toujours le nom.",
+          "why": "After **dont**, keep the normal order, subject + verb + object: *dont j'oublie toujours le nom*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Le collègue que je t'ai parlé est absent.",
+          "right": "Le collègue dont je t'ai parlé est absent.",
+          "why": "*Parler de quelqu'un*: **dont**, not *que*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le cinéma en face dont j'habite ferme le lundi.",
+          "right": "Le cinéma en face duquel j'habite ferme le lundi.",
+          "why": "*Dont* cannot follow *en face de*: **en face duquel**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the sentences with « dont ».",
+          "from": "J'ai acheté un livre. L'auteur de ce livre est québécois.",
+          "fr": "J'ai acheté un livre dont l'auteur est québécois.",
+          "note": "*L'auteur de ce livre* → **dont l'auteur**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the sentences with « près duquel ».",
+          "from": "Il y a un vieux moulin. Nous avons pique-niqué près de ce moulin.",
+          "fr": "Il y a un vieux moulin près duquel nous avons pique-niqué.",
+          "note": "*Près de ce moulin* → **près duquel**."
+        },
+        {
+          "id": "r03",
+          "task": "Join the sentences with « dont ».",
+          "from": "C'est un musée. Je connais bien les collections de ce musée.",
+          "fr": "C'est un musée dont je connais bien les collections.",
+          "note": "**Dont** + normal order, keeping *les collections* after the verb."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « au cours duquel ».",
+          "from": "Nous avons fait un voyage. Au cours de ce voyage, nous avons appris l'italien.",
+          "fr": "Nous avons fait un voyage au cours duquel nous avons appris l'italien.",
+          "note": "*Au cours de ce voyage* → **au cours duquel**."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « à côté de » + a relative pronoun.",
+          "from": "Voici mon collègue. Je travaille à côté de lui.",
+          "fr": "Voici mon collègue à côté de qui je travaille.",
+          "also": [
+            "Voici mon collègue à côté duquel je travaille."
+          ],
+          "note": "A person after *à côté de*: **à côté de qui** (or *à côté duquel*), never *dont*."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « dont ».",
+          "from": "J'ai rencontré une femme. Son mari travaille avec moi.",
+          "fr": "J'ai rencontré une femme dont le mari travaille avec moi.",
+          "note": "*Son mari* → **dont le mari**."
+        }
+      ]
+    },
+    {
+      "lesson": "quoi-et-ou",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Hurry up, otherwise we'll miss the start.",
+          "hint": "tu",
+          "fr": "Dépêche-toi, sans quoi on va rater le début.",
+          "also": [
+            "Dépêche-toi, sans quoi nous allons rater le début.",
+            "Dépêche-toi, sans quoi on va manquer le début.",
+            "Dépêche-toi, sans quoi nous raterons le début.",
+            "Dépêche-toi, sinon on va rater le début."
+          ],
+          "note": "**Sans quoi** = otherwise (a little more formal than *sinon*)."
+        },
+        {
+          "id": "t02",
+          "en": "I still remember the day the Berlin Wall fell.",
+          "fr": "Je me souviens encore du jour où le mur de Berlin est tombé.",
+          "also": [
+            "Je me rappelle encore le jour où le mur de Berlin est tombé.",
+            "Je me souviens encore du jour où le mur de Berlin s'est effondré.",
+            "Je me rappelle encore le jour où le mur de Berlin s'est effondré."
+          ],
+          "note": "After a noun of time: **le jour où**, never *quand*."
+        },
+        {
+          "id": "t03",
+          "en": "There's enough food for everyone.",
+          "fr": "Il y a de quoi manger pour tout le monde.",
+          "also": [
+            "Il y a assez à manger pour tout le monde."
+          ],
+          "note": "**De quoi** + infinitive = enough to, something to."
+        },
+        {
+          "id": "t04",
+          "en": "The moment I opened the door, the alarm went off.",
+          "fr": "Au moment où j'ai ouvert la porte, l'alarme s'est déclenchée.",
+          "also": [
+            "Au moment où j'ai ouvert la porte, l'alarme a sonné.",
+            "À l'instant où j'ai ouvert la porte, l'alarme s'est déclenchée.",
+            "Dès que j'ai ouvert la porte, l'alarme s'est déclenchée."
+          ],
+          "note": "**Au moment où**: *où* after a noun of time."
+        },
+        {
+          "id": "t05",
+          "en": "The year we got married, it snowed in May.",
+          "fr": "L'année où nous nous sommes mariés, il a neigé en mai.",
+          "also": [
+            "L'année où on s'est mariés, il a neigé en mai.",
+            "L'année où nous nous sommes mariées, il a neigé en mai.",
+            "L'année où on s'est mariées, il a neigé en mai."
+          ],
+          "note": "**L'année où**, not *l'année quand*."
+        },
+        {
+          "id": "t06",
+          "en": "There's no need to panic, it's only a drill.",
+          "fr": "Il n'y a pas de quoi paniquer, ce n'est qu'un exercice.",
+          "also": [
+            "Il n'y a pas lieu de paniquer, ce n'est qu'un exercice.",
+            "Il n'y a pas de raison de paniquer, ce n'est qu'un exercice."
+          ],
+          "note": "**Il n'y a pas de quoi** + infinitive = there's no reason to."
+        },
+        {
+          "id": "t07",
+          "en": "He signed the contract, after which he left without a word.",
+          "fr": "Il a signé le contrat, après quoi il est parti sans un mot.",
+          "also": [
+            "Il a signé le contrat, après quoi il est parti sans dire un mot.",
+            "Il a signé le contrat, après quoi il est reparti sans un mot."
+          ],
+          "note": "**Après quoi** refers back to the whole action."
+        },
+        {
+          "id": "t08",
+          "en": "There's something I'd like to draw your attention to.",
+          "fr": "Il y a quelque chose sur quoi j'aimerais attirer votre attention.",
+          "also": [
+            "Il y a une chose sur laquelle j'aimerais attirer votre attention.",
+            "Il y a quelque chose sur quoi je voudrais attirer votre attention.",
+            "Il y a une chose sur laquelle je voudrais attirer votre attention."
+          ],
+          "note": "After *quelque chose*, use **quoi**: *attirer l'attention sur* → *sur quoi*.",
+          "hint": "vous"
+        },
+        {
+          "id": "t09",
+          "en": "There's nothing we agree on.",
+          "fr": "Il n'y a rien sur quoi nous soyons d'accord.",
+          "also": [
+            "Il n'y a rien sur quoi nous sommes d'accord.",
+            "Il n'y a rien sur quoi on soit d'accord.",
+            "Il n'y a rien sur quoi on est d'accord."
+          ],
+          "note": "After *rien*, **quoi**: *sur quoi*. (The subjunctive is the careful choice after *rien*.)"
+        },
+        {
+          "id": "t10",
+          "en": "She worked every evening, thanks to which she finished her thesis on time.",
+          "fr": "Elle a travaillé tous les soirs, grâce à quoi elle a fini sa thèse à temps.",
+          "also": [
+            "Elle a travaillé tous les soirs, grâce à quoi elle a terminé sa thèse à temps.",
+            "Elle a travaillé tous les soirs, grâce à quoi elle a fini sa thèse dans les temps.",
+            "Elle a travaillé tous les soirs, grâce à quoi elle a terminé sa thèse dans les temps."
+          ],
+          "note": "**Grâce à quoi** points back to a whole idea, not to one noun."
+        },
+        {
+          "id": "t11",
+          "en": "The evening the power went off, we played cards by candlelight.",
+          "fr": "Le soir où le courant a été coupé, nous avons joué aux cartes à la bougie.",
+          "also": [
+            "Le soir où le courant a été coupé, on a joué aux cartes à la bougie.",
+            "Le soir où l'électricité a été coupée, nous avons joué aux cartes à la bougie.",
+            "Le soir où il y a eu une coupure de courant, nous avons joué aux cartes à la bougie.",
+            "Le soir où le courant a été coupé, nous avons joué aux cartes aux chandelles.",
+            "Le soir où il y a eu une panne de courant, nous avons joué aux cartes à la bougie."
+          ],
+          "note": "**Le soir où**: *où* after a noun of time."
+        },
+        {
+          "id": "t12",
+          "en": "These families barely have enough to feed their children.",
+          "fr": "Ces familles ont à peine de quoi nourrir leurs enfants.",
+          "also": [
+            "Ces familles ont tout juste de quoi nourrir leurs enfants."
+          ],
+          "note": "**De quoi** + infinitive: enough to."
+        },
+        {
+          "id": "t13",
+          "en": "Read the instructions carefully, otherwise the machine won't work.",
+          "hint": "vous",
+          "fr": "Lisez attentivement la notice, sans quoi l'appareil ne fonctionnera pas.",
+          "also": [
+            "Lisez bien la notice, sans quoi l'appareil ne fonctionnera pas.",
+            "Lisez attentivement le mode d'emploi, sans quoi l'appareil ne fonctionnera pas.",
+            "Lisez attentivement la notice, faute de quoi l'appareil ne fonctionnera pas.",
+            "Lisez attentivement la notice, sinon l'appareil ne fonctionnera pas.",
+            "Lisez attentivement la notice, sans quoi l'appareil ne marchera pas."
+          ],
+          "note": "**Sans quoi** (or formal *faute de quoi*) = otherwise."
+        },
+        {
+          "id": "t14",
+          "en": "Just as I was about to leave, the phone rang.",
+          "fr": "Au moment où j'allais partir, le téléphone a sonné.",
+          "also": [
+            "Juste au moment où j'allais partir, le téléphone a sonné.",
+            "Au moment où j'allais sortir, le téléphone a sonné.",
+            "Au moment où j'étais sur le point de partir, le téléphone a sonné.",
+            "Juste au moment où j'allais sortir, le téléphone a sonné."
+          ],
+          "note": "**Au moment où** + imperfect for what was about to happen."
+        },
+        {
+          "id": "t15",
+          "en": "Has anyone got something to cut this rope with?",
+          "fr": "Quelqu'un a de quoi couper cette corde ?",
+          "also": [
+            "Est-ce que quelqu'un a de quoi couper cette corde ?",
+            "Quelqu'un a-t-il de quoi couper cette corde ?",
+            "Quelqu'un a quelque chose pour couper cette corde ?"
+          ],
+          "note": "**De quoi couper**: something to cut with, no extra preposition."
+        },
+        {
+          "id": "t16",
+          "en": "In the days when there was no internet, people wrote letters.",
+          "fr": "À l'époque où internet n'existait pas, on écrivait des lettres.",
+          "also": [
+            "À l'époque où internet n'existait pas, les gens écrivaient des lettres.",
+            "À l'époque où il n'y avait pas internet, les gens écrivaient des lettres.",
+            "À l'époque où il n'y avait pas internet, on écrivait des lettres.",
+            "À l'époque où il n'y avait pas d'internet, on écrivait des lettres."
+          ],
+          "note": "**À l'époque où**: *où* after a noun of time."
+        },
+        {
+          "id": "t17",
+          "en": "It's a point on which we disagree.",
+          "fr": "C'est un point sur lequel nous ne sommes pas d'accord.",
+          "also": [
+            "C'est un point sur lequel on n'est pas d'accord.",
+            "C'est un point sur lequel nous sommes en désaccord."
+          ],
+          "note": "A precise noun (*un point*) takes **lequel**, not *quoi*."
+        },
+        {
+          "id": "t18",
+          "en": "We'll have dinner, after which we can go for a walk.",
+          "fr": "Nous dînerons, après quoi nous pourrons aller nous promener.",
+          "also": [
+            "On dînera, après quoi on pourra aller se promener.",
+            "Nous allons dîner, après quoi nous pourrons aller nous promener.",
+            "Nous dînerons, après quoi nous pourrons faire une promenade.",
+            "Nous dînerons, après quoi nous pourrons aller faire un tour."
+          ],
+          "note": "**Après quoi** = after which (after the dinner as an event)."
+        },
+        {
+          "id": "t19",
+          "en": "From the moment she saw him, she knew.",
+          "fr": "Dès l'instant où elle l'a vu, elle a su.",
+          "also": [
+            "Dès le moment où elle l'a vu, elle a su.",
+            "À l'instant où elle l'a vu, elle a su.",
+            "Au moment où elle l'a vu, elle a su."
+          ],
+          "note": "**Dès l'instant où**: *où*, not *quand*."
+        },
+        {
+          "id": "t20",
+          "en": "There's plenty here to keep the children busy.",
+          "fr": "Il y a largement de quoi occuper les enfants ici.",
+          "also": [
+            "Il y a de quoi occuper les enfants ici.",
+            "Ici, il y a largement de quoi occuper les enfants.",
+            "Ici, il y a de quoi occuper les enfants."
+          ],
+          "note": "**De quoi** + infinitive: what it takes to keep them busy."
+        },
+        {
+          "id": "t21",
+          "en": "The week the exams take place, the library is open at night.",
+          "fr": "La semaine où ont lieu les examens, la bibliothèque est ouverte la nuit.",
+          "also": [
+            "La semaine où les examens ont lieu, la bibliothèque est ouverte la nuit.",
+            "La semaine des examens, la bibliothèque est ouverte la nuit.",
+            "Pendant la semaine des examens, la bibliothèque est ouverte la nuit."
+          ],
+          "note": "**La semaine où**: *où* links the clause to a noun of time."
+        },
+        {
+          "id": "t22",
+          "en": "Give me something to read.",
+          "hint": "tu",
+          "fr": "Donne-moi de quoi lire.",
+          "also": [
+            "Donne-moi quelque chose à lire."
+          ],
+          "note": "**De quoi lire**: something to read."
+        },
+        {
+          "id": "t23",
+          "en": "One evening when it was snowing, she knocked at our door.",
+          "hint": "careful style, with « que »",
+          "fr": "Un soir qu'il neigeait, elle a frappé à notre porte.",
+          "also": [
+            "Un soir où il neigeait, elle a frappé à notre porte."
+          ],
+          "note": "After *un soir*, careful French may use **que**: *un soir qu'il neigeait*."
+        },
+        {
+          "id": "t24",
+          "en": "You must pay by Friday, failing which your booking will be cancelled.",
+          "hint": "vous",
+          "fr": "Vous devez payer avant vendredi, faute de quoi votre réservation sera annulée.",
+          "also": [
+            "Vous devez régler avant vendredi, faute de quoi votre réservation sera annulée.",
+            "Vous devez payer avant vendredi, sans quoi votre réservation sera annulée.",
+            "Vous devez régler avant vendredi, sans quoi votre réservation sera annulée.",
+            "Vous devez payer d'ici vendredi, faute de quoi votre réservation sera annulée.",
+            "Vous devez payer avant vendredi, sinon votre réservation sera annulée."
+          ],
+          "note": "Formal **faute de quoi** (failing which), like *sans quoi*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je n'oublierai jamais le soir quand nous avons appris la nouvelle.",
+          "right": "Je n'oublierai jamais le soir où nous avons appris la nouvelle.",
+          "why": "After *le soir*, use **où**, not *quand*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Au moment quand le maire a pris la parole, une partie du public a quitté la salle.",
+          "right": "Au moment où le maire a pris la parole, une partie du public a quitté la salle.",
+          "why": "After *au moment*, use **où**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Mets le lait au frais, sans lequel il va tourner.",
+          "right": "Mets le lait au frais, sans quoi il va tourner.",
+          "also": [
+            "Mets le lait au frais, sinon il va tourner."
+          ],
+          "why": "\"Otherwise\" refers to a whole idea: **sans quoi**, not *sans lequel*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il n'y a rien sur lequel on puisse compter.",
+          "right": "Il n'y a rien sur quoi on puisse compter.",
+          "why": "After *rien*, use **quoi**, not *lequel*."
+        },
+        {
+          "id": "f05",
+          "wrong": "C'est un sujet sur quoi nous travaillons depuis des années.",
+          "right": "C'est un sujet sur lequel nous travaillons depuis des années.",
+          "why": "A precise noun (*un sujet*) takes **lequel**; *quoi* is for vague words like *rien*, *ce*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Emporte de quoi à boire, il va faire chaud.",
+          "right": "Emporte de quoi boire, il va faire chaud.",
+          "why": "Either **de quoi boire** or *quelque chose à boire*: no *à* after *de quoi*."
+        },
+        {
+          "id": "f07",
+          "wrong": "À l'époque quand j'étais étudiant, je travaillais le soir.",
+          "right": "À l'époque où j'étais étudiant, je travaillais le soir.",
+          "why": "After a noun of time (*l'époque*), use **où**.",
+          "also": [
+            "À l'époque où j'étais étudiante, je travaillais le soir."
+          ]
+        },
+        {
+          "id": "f08",
+          "wrong": "Couvre-toi bien, sans que tu vas attraper froid.",
+          "right": "Couvre-toi bien, sans quoi tu vas attraper froid.",
+          "also": [
+            "Couvre-toi bien, sinon tu vas attraper froid."
+          ],
+          "why": "\"Otherwise\" is **sans quoi**; *sans que* means \"without\" and takes the subjunctive."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il n'y a pas quoi s'énerver.",
+          "right": "Il n'y a pas de quoi s'énerver.",
+          "why": "The expression is **il n'y a pas de quoi** + infinitive."
+        },
+        {
+          "id": "f10",
+          "wrong": "C'est ce sur lequel je voulais insister.",
+          "right": "C'est ce sur quoi je voulais insister.",
+          "why": "After *ce*, use **quoi**: *ce sur quoi*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the sentences with « la nuit où ».",
+          "from": "La chaudière est tombée en panne une nuit. Cette nuit-là, il faisait moins dix degrés.",
+          "fr": "La nuit où la chaudière est tombée en panne, il faisait moins dix degrés.",
+          "also": [
+            "Il faisait moins dix degrés la nuit où la chaudière est tombée en panne."
+          ],
+          "note": "*Cette nuit-là* → **la nuit où**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the sentences with « au moment où ».",
+          "from": "Le train allait partir. À ce moment-là, une femme a tiré le signal d'alarme.",
+          "fr": "Au moment où le train allait partir, une femme a tiré le signal d'alarme.",
+          "also": [
+            "Une femme a tiré le signal d'alarme au moment où le train allait partir."
+          ],
+          "note": "**Au moment où** + imperfect for what was about to happen."
+        },
+        {
+          "id": "r03",
+          "task": "Join the sentences with « après quoi ».",
+          "from": "Le ministre a lu une courte déclaration. Ensuite, il a quitté la salle sans répondre aux questions.",
+          "fr": "Le ministre a lu une courte déclaration, après quoi il a quitté la salle sans répondre aux questions.",
+          "note": "**Après quoi** replaces *ensuite* and links the two actions."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « sans quoi ».",
+          "from": "Il faut s'inscrire avant lundi. Sinon, on ne pourra pas participer.",
+          "fr": "Il faut s'inscrire avant lundi, sans quoi on ne pourra pas participer.",
+          "note": "**Sans quoi** = otherwise."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « où ».",
+          "from": "Je te parle d'une époque. À cette époque, tout le monde fumait au bureau.",
+          "fr": "Je te parle d'une époque où tout le monde fumait au bureau.",
+          "note": "**L'époque où**: *où* after a noun of time."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « de quoi ».",
+          "from": "Il a assez d'argent pour s'acheter une voiture.",
+          "fr": "Il a de quoi s'acheter une voiture.",
+          "note": "**De quoi** + infinitive = enough (money) to."
+        }
+      ]
+    }
+  ]
+}

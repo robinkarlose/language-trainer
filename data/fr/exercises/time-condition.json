@@ -1,0 +1,1856 @@
+{
+  "topic": "time-condition",
+  "lessons": [
+    {
+      "lesson": "future-after-quand",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "When you get home, send me a message.",
+          "hint": "tu",
+          "fr": "Quand tu rentreras, envoie-moi un message.",
+          "also": [
+            "Envoie-moi un message quand tu rentreras.",
+            "Quand tu arriveras chez toi, envoie-moi un message.",
+            "Envoie-moi un message quand tu arriveras chez toi.",
+            "Quand tu seras rentré, envoie-moi un message.",
+            "Quand tu seras rentrée, envoie-moi un message.",
+            "Quand tu rentreras chez toi, envoie-moi un message.",
+            "Quand tu seras chez toi, envoie-moi un message."
+          ],
+          "note": "A future event after **quand** takes the future: *tu rentreras*, where English says \"you get\"."
+        },
+        {
+          "id": "t02",
+          "en": "We'll talk about it when I see you.",
+          "hint": "tu",
+          "fr": "On en parlera quand je te verrai.",
+          "also": [
+            "Nous en parlerons quand je te verrai.",
+            "Quand je te verrai, on en parlera.",
+            "Quand je te verrai, nous en parlerons.",
+            "On en reparlera quand je te verrai."
+          ],
+          "note": "Both halves in the future: *on en parlera* **quand je te verrai**."
+        },
+        {
+          "id": "t03",
+          "en": "As soon as I've saved enough money, I'll buy myself a motorbike.",
+          "fr": "Dès que j'aurai économisé assez d'argent, je m'achèterai une moto.",
+          "also": [
+            "Dès que j'aurai mis assez d'argent de côté, je m'achèterai une moto.",
+            "Dès que j'aurai économisé suffisamment d'argent, je m'achèterai une moto.",
+            "Je m'achèterai une moto dès que j'aurai économisé assez d'argent.",
+            "Aussitôt que j'aurai économisé assez d'argent, je m'achèterai une moto.",
+            "Dès que j'aurai assez économisé, je m'achèterai une moto."
+          ],
+          "note": "The saving must come first: futur antérieur, **dès que j'aurai économisé**."
+        },
+        {
+          "id": "t04",
+          "en": "Once the guests have left, we'll tidy up.",
+          "fr": "Une fois que les invités seront partis, nous rangerons.",
+          "also": [
+            "Une fois que les invités seront partis, on rangera.",
+            "Quand les invités seront partis, nous rangerons.",
+            "Quand les invités seront partis, on rangera.",
+            "Une fois les invités partis, nous rangerons.",
+            "Une fois les invités partis, on rangera."
+          ],
+          "note": "English \"have left\" is a futur antérieur in French: **seront partis**."
+        },
+        {
+          "id": "t05",
+          "en": "When I finish work, I usually go for a run.",
+          "fr": "Quand je finis le travail, je vais généralement courir.",
+          "also": [
+            "Quand je finis le travail, je vais d'habitude courir.",
+            "Quand j'ai fini le travail, je vais généralement courir.",
+            "Quand je sors du travail, je vais généralement courir.",
+            "En général, quand je finis le travail, je vais courir.",
+            "Quand je finis de travailler, je vais généralement courir.",
+            "Quand j'ai fini de travailler, je vais généralement courir."
+          ],
+          "note": "A habit, not a future event: the present after **quand**, no future."
+        },
+        {
+          "id": "t06",
+          "en": "If it's sunny tomorrow, we'll go to the beach.",
+          "fr": "S'il fait beau demain, nous irons à la plage.",
+          "also": [
+            "S'il fait beau demain, on ira à la plage.",
+            "S'il fait beau demain, on va aller à la plage.",
+            "Nous irons à la plage s'il fait beau demain.",
+            "On ira à la plage s'il fait beau demain."
+          ],
+          "note": "**Si** (if) never takes the future: *s'il fait beau*. Only *quand* does."
+        },
+        {
+          "id": "t07",
+          "en": "When I'm retired, I'll travel all over the world.",
+          "fr": "Quand je serai à la retraite, je voyagerai dans le monde entier.",
+          "also": [
+            "Quand je serai à la retraite, je voyagerai partout dans le monde.",
+            "Lorsque je serai à la retraite, je voyagerai dans le monde entier.",
+            "Quand je serai retraité, je voyagerai dans le monde entier.",
+            "Quand je serai retraitée, je voyagerai dans le monde entier.",
+            "Quand je serai à la retraite, je voyagerai à travers le monde."
+          ],
+          "note": "**Quand** + future: *quand je serai*, where English says \"when I'm\"."
+        },
+        {
+          "id": "t08",
+          "en": "Let me know as soon as you hear anything.",
+          "hint": "vous",
+          "fr": "Prévenez-moi dès que vous aurez des nouvelles.",
+          "also": [
+            "Prévenez-moi dès que vous saurez quelque chose.",
+            "Tenez-moi au courant dès que vous aurez des nouvelles.",
+            "Prévenez-moi dès que vous apprendrez quelque chose.",
+            "Dites-moi dès que vous saurez quelque chose.",
+            "Prévenez-moi dès que vous aurez du nouveau.",
+            "Tenez-moi au courant dès que vous saurez quelque chose."
+          ],
+          "note": "Imperative + **dès que** + future: *dès que vous aurez*."
+        },
+        {
+          "id": "t09",
+          "en": "When the baby is asleep, we'll be able to have dinner in peace.",
+          "fr": "Quand le bébé dormira, nous pourrons dîner tranquillement.",
+          "also": [
+            "Quand le bébé dormira, on pourra dîner tranquillement.",
+            "Quand le bébé sera endormi, nous pourrons dîner tranquillement.",
+            "Quand le bébé sera endormi, on pourra dîner tranquillement.",
+            "Quand le bébé dormira, nous pourrons dîner au calme.",
+            "Quand le bébé dormira, on pourra dîner tranquilles."
+          ],
+          "note": "**Quand** + future: *quand le bébé dormira* (or *sera endormi*)."
+        },
+        {
+          "id": "t10",
+          "en": "When you've read the report, you'll understand why I'm worried.",
+          "hint": "tu",
+          "fr": "Quand tu auras lu le rapport, tu comprendras pourquoi je m'inquiète.",
+          "also": [
+            "Quand tu auras lu le rapport, tu comprendras pourquoi je suis inquiet.",
+            "Quand tu auras lu le rapport, tu comprendras pourquoi je suis inquiète.",
+            "Une fois que tu auras lu le rapport, tu comprendras pourquoi je m'inquiète.",
+            "Lorsque tu auras lu le rapport, tu comprendras pourquoi je m'inquiète.",
+            "Tu comprendras pourquoi je m'inquiète quand tu auras lu le rapport."
+          ],
+          "note": "The reading comes first: futur antérieur, **quand tu auras lu**."
+        },
+        {
+          "id": "t11",
+          "en": "As soon as the results are published, they will be sent to all candidates.",
+          "fr": "Dès que les résultats seront publiés, ils seront envoyés à tous les candidats.",
+          "also": [
+            "Aussitôt que les résultats seront publiés, ils seront envoyés à tous les candidats.",
+            "Dès que les résultats auront été publiés, ils seront envoyés à tous les candidats.",
+            "Dès que les résultats seront publiés, ils seront communiqués à tous les candidats.",
+            "Aussitôt que les résultats seront publiés, ils seront communiqués à tous les candidats."
+          ],
+          "note": "Formal French keeps the future after **dès que** / **aussitôt que**: *seront publiés*."
+        },
+        {
+          "id": "t12",
+          "en": "Whenever it snowed, we went sledging behind the house.",
+          "fr": "Quand il neigeait, nous faisions de la luge derrière la maison.",
+          "also": [
+            "Quand il neigeait, on faisait de la luge derrière la maison.",
+            "Chaque fois qu'il neigeait, nous faisions de la luge derrière la maison.",
+            "Chaque fois qu'il neigeait, on faisait de la luge derrière la maison.",
+            "Quand il neigeait, nous allions faire de la luge derrière la maison.",
+            "Quand il neigeait, on allait faire de la luge derrière la maison."
+          ],
+          "note": "A past habit: the imperfect in both halves, **quand il neigeait**, no future."
+        },
+        {
+          "id": "t13",
+          "en": "I'll call you back when I've finished my meeting.",
+          "hint": "tu",
+          "fr": "Je te rappellerai quand j'aurai fini ma réunion.",
+          "also": [
+            "Je te rappellerai quand j'aurai terminé ma réunion.",
+            "Je te rappellerai quand ma réunion sera finie.",
+            "Je te rappellerai quand ma réunion sera terminée.",
+            "Je te rappellerai une fois que j'aurai fini ma réunion.",
+            "Je te rappellerai une fois ma réunion terminée."
+          ],
+          "note": "English \"when I've finished\" is a futur antérieur: **quand j'aurai fini**."
+        },
+        {
+          "id": "t14",
+          "en": "You'll see, when you have children, you'll understand.",
+          "hint": "tu",
+          "fr": "Tu verras, quand tu auras des enfants, tu comprendras.",
+          "also": [
+            "Quand tu auras des enfants, tu comprendras, tu verras."
+          ],
+          "note": "**Quand tu auras** (future), not *quand tu as*: the children are still to come."
+        },
+        {
+          "id": "t15",
+          "en": "When the lease runs out, we'll move to the countryside.",
+          "fr": "Quand le bail arrivera à échéance, nous déménagerons à la campagne.",
+          "also": [
+            "Quand le bail se terminera, nous déménagerons à la campagne.",
+            "Quand le bail prendra fin, nous déménagerons à la campagne.",
+            "Quand le bail arrivera à échéance, on déménagera à la campagne.",
+            "Quand le bail se terminera, on déménagera à la campagne.",
+            "Lorsque le bail arrivera à échéance, nous déménagerons à la campagne.",
+            "Quand le bail prendra fin, nous partirons vivre à la campagne."
+          ],
+          "note": "**Quand** + future: *arrivera à échéance* (to run out, for a contract)."
+        },
+        {
+          "id": "t16",
+          "en": "When the plane has come to a complete stop, passengers may unfasten their seat belts.",
+          "fr": "Lorsque l'avion se sera complètement immobilisé, les passagers pourront détacher leur ceinture.",
+          "also": [
+            "Quand l'avion se sera complètement immobilisé, les passagers pourront détacher leur ceinture.",
+            "Lorsque l'avion sera complètement arrêté, les passagers pourront détacher leur ceinture.",
+            "Lorsque l'avion se sera immobilisé complètement, les passagers pourront détacher leur ceinture.",
+            "Lorsque l'avion se sera complètement immobilisé, les passagers pourront détacher leurs ceintures.",
+            "Lorsque l'avion se sera arrêté complètement, les passagers pourront détacher leur ceinture."
+          ],
+          "note": "Formal **lorsque** + futur antérieur for what must happen first: *se sera immobilisé*."
+        },
+        {
+          "id": "t17",
+          "en": "What will you do when you've finished your studies?",
+          "hint": "tu",
+          "fr": "Qu'est-ce que tu feras quand tu auras fini tes études ?",
+          "also": [
+            "Que feras-tu quand tu auras fini tes études ?",
+            "Qu'est-ce que tu feras quand tu auras terminé tes études ?",
+            "Que feras-tu quand tu auras terminé tes études ?",
+            "Qu'est-ce que tu vas faire quand tu auras fini tes études ?",
+            "Tu feras quoi quand tu auras fini tes études ?",
+            "Que feras-tu une fois que tu auras fini tes études ?"
+          ],
+          "note": "**Quand tu auras fini** (futur antérieur): the studies end before the next step."
+        },
+        {
+          "id": "t18",
+          "en": "As soon as he gets paid, he spends everything.",
+          "fr": "Dès qu'il est payé, il dépense tout.",
+          "also": [
+            "Dès qu'il touche son salaire, il dépense tout.",
+            "Dès qu'il reçoit sa paie, il dépense tout.",
+            "Aussitôt qu'il est payé, il dépense tout.",
+            "Dès qu'il est payé, il dépense tout son argent.",
+            "Dès qu'il touche sa paie, il dépense tout."
+          ],
+          "note": "A habit, not a single future event: the present after **dès que**."
+        },
+        {
+          "id": "t19",
+          "en": "I'll believe it when I see it.",
+          "fr": "Je le croirai quand je le verrai.",
+          "also": [
+            "J'y croirai quand je le verrai."
+          ],
+          "note": "Both halves in the future: **quand je le verrai**."
+        },
+        {
+          "id": "t20",
+          "en": "Once the contract is signed, the work can begin.",
+          "fr": "Une fois que le contrat sera signé, les travaux pourront commencer.",
+          "also": [
+            "Une fois le contrat signé, les travaux pourront commencer.",
+            "Quand le contrat sera signé, les travaux pourront commencer.",
+            "Une fois que le contrat aura été signé, les travaux pourront commencer.",
+            "Dès que le contrat sera signé, les travaux pourront commencer.",
+            "Lorsque le contrat sera signé, les travaux pourront commencer."
+          ],
+          "note": "**Une fois que** + future, and the main verb in the future too: *pourront*."
+        },
+        {
+          "id": "t21",
+          "en": "When I have more time, I'll learn to play the guitar.",
+          "fr": "Quand j'aurai plus de temps, j'apprendrai à jouer de la guitare.",
+          "also": [
+            "Quand j'aurai plus de temps, j'apprendrai la guitare.",
+            "Quand j'aurai davantage de temps, j'apprendrai à jouer de la guitare.",
+            "Lorsque j'aurai plus de temps, j'apprendrai à jouer de la guitare.",
+            "J'apprendrai à jouer de la guitare quand j'aurai plus de temps.",
+            "Quand j'aurai plus de temps, je vais apprendre à jouer de la guitare."
+          ],
+          "note": "**Quand j'aurai** (future), not *quand j'ai*: English hides the future, French shows it."
+        },
+        {
+          "id": "t22",
+          "en": "As soon as the new director has taken up her post, she will have to deal with the budget.",
+          "fr": "Dès que la nouvelle directrice aura pris ses fonctions, elle devra s'occuper du budget.",
+          "also": [
+            "Dès que la nouvelle directrice prendra ses fonctions, elle devra s'occuper du budget.",
+            "Aussitôt que la nouvelle directrice aura pris ses fonctions, elle devra s'occuper du budget.",
+            "Dès que la nouvelle directrice aura pris ses fonctions, elle devra gérer le budget.",
+            "Dès que la nouvelle directrice aura pris ses fonctions, elle devra se charger du budget."
+          ],
+          "note": "Futur antérieur for the first step: **dès qu'elle aura pris ses fonctions**."
+        },
+        {
+          "id": "t23",
+          "en": "We'll leave when it stops raining.",
+          "fr": "Nous partirons quand il arrêtera de pleuvoir.",
+          "also": [
+            "On partira quand il arrêtera de pleuvoir.",
+            "Nous partirons quand il aura cessé de pleuvoir.",
+            "Nous partirons quand il cessera de pleuvoir.",
+            "Nous partirons quand la pluie s'arrêtera.",
+            "On partira quand la pluie s'arrêtera.",
+            "Nous partirons quand il aura arrêté de pleuvoir."
+          ],
+          "note": "**Quand** + future: *quand il arrêtera de pleuvoir*, not *quand il arrête*."
+        },
+        {
+          "id": "t24",
+          "en": "Tell her the truth when she asks you.",
+          "hint": "tu",
+          "fr": "Dis-lui la vérité quand elle te le demandera.",
+          "also": [
+            "Dis-lui la vérité quand elle te posera la question.",
+            "Quand elle te le demandera, dis-lui la vérité."
+          ],
+          "note": "Imperative + **quand** + future: *quand elle te le demandera*."
+        },
+        {
+          "id": "t25",
+          "en": "The day you need help, you can count on me.",
+          "hint": "tu",
+          "fr": "Le jour où tu auras besoin d'aide, tu pourras compter sur moi.",
+          "also": [
+            "Le jour où tu auras besoin d'aide, tu peux compter sur moi."
+          ],
+          "note": "**Le jour où**, like *quand*, takes the future for a future event: *tu auras besoin*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je te le dirai quand je connais la date.",
+          "right": "Je te le dirai quand je connaîtrai la date.",
+          "why": "A future event after **quand** takes the future: *je connaîtrai*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Quand tu as fini tes devoirs, tu pourras jouer.",
+          "right": "Quand tu auras fini tes devoirs, tu pourras jouer.",
+          "why": "The homework comes first, in the future: futur antérieur, **tu auras fini**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Dès qu'il arrive, nous passerons à table.",
+          "right": "Dès qu'il arrivera, nous passerons à table.",
+          "also": [
+            "Dès qu'il sera arrivé, nous passerons à table."
+          ],
+          "why": "A future event after **dès que** takes the future, like the main clause."
+        },
+        {
+          "id": "f04",
+          "wrong": "Si tu viendras demain, apporte ton ordinateur.",
+          "right": "Si tu viens demain, apporte ton ordinateur.",
+          "why": "**Si** never takes the future: *si tu viens*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Une fois que vous avez reçu votre badge, vous pourrez entrer dans le bâtiment.",
+          "right": "Une fois que vous aurez reçu votre badge, vous pourrez entrer dans le bâtiment.",
+          "why": "The badge comes first, in the future: futur antérieur, **vous aurez reçu**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Lorsque la réunion se termine, je vous enverrai le compte rendu.",
+          "right": "Lorsque la réunion se terminera, je vous enverrai le compte rendu.",
+          "also": [
+            "Lorsque la réunion sera terminée, je vous enverrai le compte rendu."
+          ],
+          "why": "A future event after **lorsque** takes the future."
+        },
+        {
+          "id": "f07",
+          "wrong": "Quand mon père rentrera du travail, il lisait toujours le journal.",
+          "right": "Quand mon père rentrait du travail, il lisait toujours le journal.",
+          "why": "A past habit: the imperfect after **quand**, like the main clause."
+        },
+        {
+          "id": "f08",
+          "wrong": "Appelle-moi aussitôt que tu atterris.",
+          "right": "Appelle-moi aussitôt que tu auras atterri.",
+          "also": [
+            "Appelle-moi aussitôt que tu atterriras."
+          ],
+          "why": "A future event after **aussitôt que** takes the future (or the futur antérieur)."
+        },
+        {
+          "id": "f09",
+          "wrong": "Nous visiterons le château quand nous sommes à Blois.",
+          "right": "Nous visiterons le château quand nous serons à Blois.",
+          "why": "**Quand** + future for a future event: *nous serons*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je vous rembourserai dès que je touche mon salaire.",
+          "right": "Je vous rembourserai dès que je toucherai mon salaire.",
+          "also": [
+            "Je vous rembourserai dès que j'aurai touché mon salaire."
+          ],
+          "why": "A future event after **dès que** takes the future: *je toucherai*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Une fois que vous êtes installés, envoyez-nous votre nouvelle adresse.",
+          "right": "Une fois que vous serez installés, envoyez-nous votre nouvelle adresse.",
+          "also": [
+            "Une fois installés, envoyez-nous votre nouvelle adresse."
+          ],
+          "why": "A future event after **une fois que** takes the future: *vous serez installés*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Je partirai en vacances quand j'ai fini mes examens.",
+          "right": "Je partirai en vacances quand j'aurai fini mes examens.",
+          "why": "The exams come first, in the future: futur antérieur, **j'aurai fini**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Make it a plan for tomorrow: start with « Demain, quand ».",
+          "from": "Hier, quand Paul est arrivé, nous avons mangé.",
+          "fr": "Demain, quand Paul arrivera, nous mangerons.",
+          "also": [
+            "Demain, quand Paul sera arrivé, nous mangerons."
+          ],
+          "note": "For a future event, both halves go into the future: **quand Paul arrivera**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « dès que »: the first action is finished before the second.",
+          "from": "Je rangerai la cuisine. Ensuite, je viendrai t'aider.",
+          "fr": "Dès que j'aurai rangé la cuisine, je viendrai t'aider.",
+          "also": [
+            "Je viendrai t'aider dès que j'aurai rangé la cuisine."
+          ],
+          "note": "The action finished first takes the futur antérieur: **j'aurai rangé**."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two sentences with « une fois que ».",
+          "from": "Vous lirez les consignes. Ensuite, vous pourrez commencer l'examen.",
+          "fr": "Une fois que vous aurez lu les consignes, vous pourrez commencer l'examen.",
+          "also": [
+            "Vous pourrez commencer l'examen une fois que vous aurez lu les consignes."
+          ],
+          "note": "**Une fois que** + futur antérieur: *vous aurez lu*."
+        },
+        {
+          "id": "r04",
+          "task": "Make it a plan: start with « L'été prochain, quand ».",
+          "from": "L'été dernier, quand nous étions en Bretagne, nous faisions du vélo tous les jours.",
+          "fr": "L'été prochain, quand nous serons en Bretagne, nous ferons du vélo tous les jours.",
+          "note": "Past habit in the imperfect becomes a future plan: **quand nous serons**, *nous ferons*."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « Si » with « Quand » and change the verb as needed.",
+          "from": "Si tu as ton diplôme, tu chercheras du travail à l'étranger.",
+          "fr": "Quand tu auras ton diplôme, tu chercheras du travail à l'étranger.",
+          "note": "**Si** takes the present, **quand** the future: *tu as* becomes *tu auras*."
+        },
+        {
+          "id": "r06",
+          "task": "Join the sentences with « lorsque » and the futur antérieur.",
+          "from": "Le jury délibérera, puis il annoncera les résultats.",
+          "fr": "Lorsque le jury aura délibéré, il annoncera les résultats.",
+          "also": [
+            "Le jury annoncera les résultats lorsqu'il aura délibéré."
+          ],
+          "note": "**Lorsque** + futur antérieur for the step that comes first: *aura délibéré*."
+        }
+      ]
+    },
+    {
+      "lesson": "before-after-until",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Let's go before it starts raining.",
+          "fr": "Partons avant qu'il commence à pleuvoir.",
+          "also": [
+            "Partons avant qu'il ne commence à pleuvoir.",
+            "Partons avant qu'il se mette à pleuvoir.",
+            "Partons avant qu'il ne se mette à pleuvoir.",
+            "Allons-y avant qu'il commence à pleuvoir.",
+            "Allons-y avant qu'il ne commence à pleuvoir.",
+            "Allons-y avant qu'il se mette à pleuvoir."
+          ],
+          "note": "**Avant que** + subjunctive; the *ne* is optional and does not negate."
+        },
+        {
+          "id": "t02",
+          "en": "I always read for a bit before going to sleep.",
+          "fr": "Je lis toujours un peu avant de m'endormir.",
+          "also": [
+            "Je lis toujours un peu avant de dormir.",
+            "Je lis toujours un peu avant de me coucher.",
+            "Je lis toujours un moment avant de m'endormir.",
+            "Je lis toujours un moment avant de dormir."
+          ],
+          "note": "Same subject: **avant de** + infinitive."
+        },
+        {
+          "id": "t03",
+          "en": "After finishing his studies, he moved to Montreal.",
+          "fr": "Après avoir terminé ses études, il s'est installé à Montréal.",
+          "also": [
+            "Après avoir fini ses études, il s'est installé à Montréal.",
+            "Après avoir terminé ses études, il est parti vivre à Montréal.",
+            "Après avoir fini ses études, il est parti vivre à Montréal.",
+            "Après avoir terminé ses études, il a déménagé à Montréal.",
+            "Après avoir fini ses études, il a déménagé à Montréal."
+          ],
+          "note": "Same subject: **après** + past infinitive, *après avoir terminé*, never *après terminer*."
+        },
+        {
+          "id": "t04",
+          "en": "After getting home, she called her mother.",
+          "fr": "Après être rentrée, elle a appelé sa mère.",
+          "also": [
+            "Après être rentrée chez elle, elle a appelé sa mère.",
+            "Après être rentrée, elle a téléphoné à sa mère.",
+            "Après être rentrée chez elle, elle a téléphoné à sa mère.",
+            "Une fois rentrée, elle a appelé sa mère.",
+            "Une fois rentrée chez elle, elle a appelé sa mère."
+          ],
+          "note": "A verb with *être*: **après être rentrée**, and the participle agrees with *elle*."
+        },
+        {
+          "id": "t05",
+          "en": "We'll wait here until the rain stops.",
+          "fr": "Nous attendrons ici jusqu'à ce que la pluie s'arrête.",
+          "also": [
+            "On attendra ici jusqu'à ce que la pluie s'arrête.",
+            "Nous attendrons ici jusqu'à ce qu'il arrête de pleuvoir.",
+            "On attendra ici jusqu'à ce qu'il arrête de pleuvoir.",
+            "Nous attendrons ici que la pluie s'arrête.",
+            "On attendra ici que la pluie s'arrête.",
+            "Nous attendrons ici jusqu'à ce que la pluie cesse."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive (or simply *attendre que* + subjunctive)."
+        },
+        {
+          "id": "t06",
+          "en": "Keep stirring until the sauce thickens.",
+          "hint": "vous",
+          "fr": "Continuez à remuer jusqu'à ce que la sauce épaississe.",
+          "also": [
+            "Continuez de remuer jusqu'à ce que la sauce épaississe.",
+            "Continuez à mélanger jusqu'à ce que la sauce épaississe.",
+            "Continuez de mélanger jusqu'à ce que la sauce épaississe.",
+            "Remuez jusqu'à ce que la sauce épaississe.",
+            "Mélangez jusqu'à ce que la sauce épaississe."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive: *épaississe* (épaissir)."
+        },
+        {
+          "id": "t07",
+          "en": "Let's have a coffee while we wait for the others to arrive.",
+          "fr": "Prenons un café en attendant que les autres arrivent.",
+          "also": [
+            "Prenons un café en attendant l'arrivée des autres.",
+            "Buvons un café en attendant que les autres arrivent.",
+            "Allons prendre un café en attendant que les autres arrivent.",
+            "On prend un café en attendant que les autres arrivent ?"
+          ],
+          "note": "**En attendant que** + subjunctive when the subjects differ."
+        },
+        {
+          "id": "t08",
+          "en": "Until he finds a flat, he's staying at his sister's.",
+          "fr": "En attendant de trouver un appartement, il loge chez sa sœur.",
+          "also": [
+            "En attendant de trouver un appartement, il habite chez sa sœur.",
+            "En attendant de trouver un logement, il loge chez sa sœur.",
+            "En attendant de trouver un appartement, il est hébergé chez sa sœur.",
+            "Il loge chez sa sœur en attendant de trouver un appartement.",
+            "En attendant de trouver un appartement, il dort chez sa sœur.",
+            "En attendant de trouver un appart, il loge chez sa sœur."
+          ],
+          "note": "Same subject: **en attendant de** + infinitive, not *en attendant qu'il trouve*."
+        },
+        {
+          "id": "t09",
+          "en": "The meeting will start after Mr Durand has arrived.",
+          "fr": "La réunion commencera après que M. Durand sera arrivé.",
+          "also": [
+            "La réunion commencera après l'arrivée de M. Durand.",
+            "La réunion commencera quand M. Durand sera arrivé.",
+            "La réunion commencera une fois que M. Durand sera arrivé.",
+            "La réunion commencera lorsque M. Durand sera arrivé.",
+            "La réunion commencera après que monsieur Durand sera arrivé.",
+            "La réunion commencera après que M. Durand soit arrivé."
+          ],
+          "note": "**Après que** + indicative in careful French, here the futur antérieur: *sera arrivé*. The subjunctive *soit arrivé* is very common too, though criticised."
+        },
+        {
+          "id": "t10",
+          "en": "He left after everyone had fallen asleep.",
+          "fr": "Il est parti après que tout le monde s'était endormi.",
+          "also": [
+            "Il est parti une fois que tout le monde s'était endormi.",
+            "Il est parti quand tout le monde s'était endormi.",
+            "Il est parti après que tout le monde se fut endormi.",
+            "Il est parti après que tout le monde se soit endormi."
+          ],
+          "note": "**Après que** + indicative in careful French: *s'était endormi*. The subjunctive *se soit endormi* is very common too, though criticised."
+        },
+        {
+          "id": "t11",
+          "en": "Think carefully before you answer.",
+          "hint": "tu",
+          "fr": "Réfléchis bien avant de répondre.",
+          "also": [
+            "Réfléchis bien avant de donner ta réponse.",
+            "Réfléchis soigneusement avant de répondre.",
+            "Réfléchis bien avant de me répondre."
+          ],
+          "note": "The one thinking and the one answering are the same: **avant de** + infinitive."
+        },
+        {
+          "id": "t12",
+          "en": "Could you buy some bread before the bakery closes?",
+          "hint": "tu",
+          "fr": "Tu pourrais acheter du pain avant que la boulangerie ferme ?",
+          "also": [
+            "Tu pourrais acheter du pain avant que la boulangerie ne ferme ?",
+            "Pourrais-tu acheter du pain avant que la boulangerie ferme ?",
+            "Pourrais-tu acheter du pain avant que la boulangerie ne ferme ?",
+            "Tu pourrais acheter du pain avant la fermeture de la boulangerie ?",
+            "Est-ce que tu pourrais acheter du pain avant que la boulangerie ferme ?",
+            "Tu peux acheter du pain avant que la boulangerie ferme ?"
+          ],
+          "note": "Two subjects: **avant que** + subjunctive (*ferme*), or a noun, *avant la fermeture*."
+        },
+        {
+          "id": "t13",
+          "en": "After doing the dishes, he collapsed on the sofa.",
+          "fr": "Après avoir fait la vaisselle, il s'est effondré sur le canapé.",
+          "also": [
+            "Après avoir fait la vaisselle, il s'est écroulé sur le canapé.",
+            "Après avoir fait la vaisselle, il s'est affalé sur le canapé.",
+            "Après avoir fait la vaisselle, il s'est effondré dans le canapé.",
+            "Après avoir fait la vaisselle, il s'est écroulé dans le canapé."
+          ],
+          "note": "Same subject: **après avoir** + past participle."
+        },
+        {
+          "id": "t14",
+          "en": "Don't touch anything until the police arrive.",
+          "hint": "vous",
+          "fr": "Ne touchez à rien jusqu'à ce que la police arrive.",
+          "also": [
+            "Ne touchez à rien avant que la police arrive.",
+            "Ne touchez à rien avant que la police n'arrive.",
+            "Ne touchez à rien avant l'arrivée de la police.",
+            "Ne touchez à rien en attendant que la police arrive.",
+            "Ne touchez à rien jusqu'à l'arrivée de la police."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive; *avant que* or a noun (*jusqu'à l'arrivée de*) work too."
+        },
+        {
+          "id": "t15",
+          "en": "The baby cried until his mother picked him up.",
+          "fr": "Le bébé a pleuré jusqu'à ce que sa mère le prenne dans ses bras.",
+          "also": [
+            "Le bébé a pleuré jusqu'à ce que sa mère le prenne dans les bras.",
+            "Le bébé a pleuré jusqu'à ce que sa maman le prenne dans ses bras."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive even in a past story: *prenne*."
+        },
+        {
+          "id": "t16",
+          "en": "Before the guests arrive, I need to have a shower.",
+          "fr": "Avant que les invités arrivent, il faut que je prenne une douche.",
+          "also": [
+            "Avant que les invités n'arrivent, il faut que je prenne une douche.",
+            "Avant l'arrivée des invités, il faut que je prenne une douche.",
+            "Avant que les invités arrivent, je dois prendre une douche.",
+            "Avant que les invités n'arrivent, je dois prendre une douche.",
+            "Avant l'arrivée des invités, je dois prendre une douche.",
+            "Il faut que je prenne une douche avant que les invités arrivent."
+          ],
+          "note": "Two subjects (the guests, I): **avant que** + subjunctive, not *avant de*."
+        },
+        {
+          "id": "t17",
+          "en": "She always goes for a walk after the children have left for school.",
+          "fr": "Elle va toujours se promener après que les enfants sont partis à l'école.",
+          "also": [
+            "Elle va toujours se promener après que les enfants sont partis pour l'école.",
+            "Elle va toujours se promener après le départ des enfants pour l'école.",
+            "Elle va toujours marcher après que les enfants sont partis à l'école.",
+            "Elle se promène toujours après que les enfants sont partis à l'école.",
+            "Elle va toujours se promener une fois que les enfants sont partis à l'école.",
+            "Elle va toujours se promener après que les enfants soient partis à l'école."
+          ],
+          "note": "**Après que** + indicative in careful French: *sont partis*. The subjunctive *soient partis* is very common too, though criticised."
+        },
+        {
+          "id": "t18",
+          "en": "I'll stay with you until you fall asleep.",
+          "hint": "tu",
+          "fr": "Je resterai avec toi jusqu'à ce que tu t'endormes.",
+          "also": [
+            "Je reste avec toi jusqu'à ce que tu t'endormes.",
+            "Je vais rester avec toi jusqu'à ce que tu t'endormes.",
+            "Je resterai près de toi jusqu'à ce que tu t'endormes.",
+            "Je reste près de toi jusqu'à ce que tu t'endormes."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive: *tu t'endormes*."
+        },
+        {
+          "id": "t19",
+          "en": "Before leaving the office, check that the windows are closed.",
+          "hint": "vous",
+          "fr": "Avant de quitter le bureau, vérifiez que les fenêtres sont fermées.",
+          "also": [
+            "Vérifiez que les fenêtres sont fermées avant de quitter le bureau.",
+            "Avant de quitter le bureau, vérifiez que les fenêtres sont bien fermées.",
+            "Avant de partir du bureau, vérifiez que les fenêtres sont fermées.",
+            "Vérifiez que les fenêtres sont bien fermées avant de quitter le bureau."
+          ],
+          "note": "Same subject: **avant de** + infinitive. (*Vérifier que* takes the indicative.)"
+        },
+        {
+          "id": "t20",
+          "en": "After falling, she got straight back up.",
+          "fr": "Après être tombée, elle s'est tout de suite relevée.",
+          "also": [
+            "Après être tombée, elle s'est relevée tout de suite.",
+            "Après être tombée, elle s'est immédiatement relevée.",
+            "Après être tombée, elle s'est relevée immédiatement.",
+            "Après sa chute, elle s'est tout de suite relevée."
+          ],
+          "note": "**Après être tombée**: *tomber* takes *être*, so the past infinitive does too, with agreement."
+        },
+        {
+          "id": "t21",
+          "en": "The children went to bed after brushing their teeth.",
+          "fr": "Les enfants sont allés se coucher après s'être brossé les dents.",
+          "also": [
+            "Les enfants se sont couchés après s'être brossé les dents.",
+            "Les enfants sont allés au lit après s'être brossé les dents.",
+            "Les enfants sont allés se coucher après s'être lavé les dents.",
+            "Les enfants se sont couchés après s'être lavé les dents."
+          ],
+          "note": "Past infinitive of a pronominal verb: **après s'être brossé les dents** (no agreement: the object *les dents* follows)."
+        },
+        {
+          "id": "t22",
+          "en": "Let's wait until everyone is here before we start.",
+          "fr": "Attendons que tout le monde soit là pour commencer.",
+          "also": [
+            "Attendons que tout le monde soit là avant de commencer.",
+            "Attendons que tout le monde soit arrivé pour commencer.",
+            "Attendons que tout le monde soit arrivé avant de commencer.",
+            "Attendons jusqu'à ce que tout le monde soit là pour commencer.",
+            "Attendons jusqu'à ce que tout le monde soit là avant de commencer."
+          ],
+          "note": "**Attendre que** + subjunctive: *soit là*; then same subject, *avant de* / *pour* + infinitive."
+        },
+        {
+          "id": "t23",
+          "en": "Before it gets dark, we need to find somewhere to sleep.",
+          "fr": "Avant qu'il fasse nuit, nous devons trouver un endroit où dormir.",
+          "also": [
+            "Avant qu'il ne fasse nuit, nous devons trouver un endroit où dormir.",
+            "Avant qu'il fasse nuit, il faut que nous trouvions un endroit où dormir.",
+            "Avant qu'il fasse nuit, on doit trouver un endroit où dormir.",
+            "Avant qu'il fasse nuit, il faut qu'on trouve un endroit où dormir.",
+            "Avant la nuit, nous devons trouver un endroit où dormir.",
+            "Avant la tombée de la nuit, nous devons trouver un endroit où dormir."
+          ],
+          "note": "**Avant que** + subjunctive: *qu'il fasse nuit*."
+        },
+        {
+          "id": "t24",
+          "en": "After the two leaders had signed the agreement, they held a press conference.",
+          "fr": "Après avoir signé l'accord, les deux dirigeants ont tenu une conférence de presse.",
+          "also": [
+            "Après avoir signé l'accord, les deux responsables ont tenu une conférence de presse.",
+            "Après avoir signé l'accord, les deux dirigeants ont donné une conférence de presse.",
+            "Après la signature de l'accord, les deux dirigeants ont tenu une conférence de presse.",
+            "Une fois l'accord signé, les deux dirigeants ont tenu une conférence de presse.",
+            "Après que les deux dirigeants ont signé l'accord, ils ont tenu une conférence de presse.",
+            "Après que les deux dirigeants avaient signé l'accord, ils ont tenu une conférence de presse.",
+            "Après que les deux dirigeants aient signé l'accord, ils ont tenu une conférence de presse."
+          ],
+          "note": "The leaders do both actions: **après avoir signé** is lighter than *après qu'ils avaient signé*."
+        },
+        {
+          "id": "t25",
+          "en": "I'd like to visit the exhibition before it closes.",
+          "fr": "J'aimerais voir l'exposition avant qu'elle ferme.",
+          "also": [
+            "J'aimerais voir l'exposition avant qu'elle ne ferme.",
+            "J'aimerais visiter l'exposition avant qu'elle ferme.",
+            "J'aimerais visiter l'exposition avant qu'elle ne ferme.",
+            "J'aimerais voir l'exposition avant sa fermeture.",
+            "Je voudrais voir l'exposition avant qu'elle ferme.",
+            "J'aimerais voir l'exposition avant qu'elle se termine."
+          ],
+          "note": "Two subjects (I, the exhibition): **avant que** + subjunctive, or a noun, *avant sa fermeture*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je voudrais finir ce dossier avant que je parte en vacances.",
+          "right": "Je voudrais finir ce dossier avant de partir en vacances.",
+          "why": "Same subject: **avant de** + infinitive, not *avant que je*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Après s'avoir reposés, les randonneurs ont repris la route.",
+          "right": "Après s'être reposés, les randonneurs ont repris la route.",
+          "why": "A pronominal verb takes *être*, so its past infinitive is **s'être reposés** (agreeing with *les randonneurs*)."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous resterons ici jusqu'à ce que la tempête se calmera.",
+          "right": "Nous resterons ici jusqu'à ce que la tempête se calme.",
+          "why": "**Jusqu'à ce que** takes the subjunctive, never the future."
+        },
+        {
+          "id": "f04",
+          "wrong": "Avant que nous partions, nous devons vérifier les pneus.",
+          "right": "Avant de partir, nous devons vérifier les pneus.",
+          "why": "Same subject (*nous*): **avant de** + infinitive."
+        },
+        {
+          "id": "f05",
+          "wrong": "Après finir mon travail, je vais au cinéma.",
+          "right": "Après avoir fini mon travail, je vais au cinéma.",
+          "why": "**Après** takes the past infinitive: *après avoir fini*."
+        },
+        {
+          "id": "f06",
+          "wrong": "En attendant que le taxi arrivera, prenons un verre.",
+          "right": "En attendant que le taxi arrive, prenons un verre.",
+          "why": "**En attendant que** takes the subjunctive: *arrive*, not the future."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le chef a attendu jusqu'à ce que tout le monde se tait.",
+          "right": "Le chef a attendu jusqu'à ce que tout le monde se taise.",
+          "why": "**Jusqu'à ce que** takes the subjunctive: *se taise* (se taire)."
+        },
+        {
+          "id": "f08",
+          "wrong": "Avant qu'il fait nuit, rentrez les chaises.",
+          "right": "Avant qu'il fasse nuit, rentrez les chaises.",
+          "also": [
+            "Avant qu'il ne fasse nuit, rentrez les chaises."
+          ],
+          "why": "**Avant que** takes the subjunctive: *fasse*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Après avoir arrivé à Lyon, il m'a appelé.",
+          "right": "Après être arrivé à Lyon, il m'a appelé.",
+          "why": "*Arriver* takes *être*, so its past infinitive is **être arrivé**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Avant partir en voyage, pensez à vérifier votre passeport.",
+          "right": "Avant de partir en voyage, pensez à vérifier votre passeport.",
+          "why": "Before an infinitive, *avant* needs **de**: *avant de partir*."
+        },
+        {
+          "id": "f11",
+          "wrong": "En attendant que je trouve un emploi, je fais du bénévolat.",
+          "right": "En attendant de trouver un emploi, je fais du bénévolat.",
+          "why": "Same subject (*je*): **en attendant de** + infinitive, not *en attendant que je*."
+        },
+        {
+          "id": "f12",
+          "wrong": "Range tes jouets avant que ton père rentrera.",
+          "right": "Range tes jouets avant que ton père rentre.",
+          "also": [
+            "Range tes jouets avant que ton père ne rentre."
+          ],
+          "why": "**Avant que** takes the subjunctive, even for a certain future event."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the sentences with « après » + past infinitive.",
+          "from": "Elle a pris une douche, puis elle s'est habillée.",
+          "fr": "Après avoir pris une douche, elle s'est habillée.",
+          "also": [
+            "Elle s'est habillée après avoir pris une douche."
+          ],
+          "note": "Same subject: **après avoir pris**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the sentences with « après » + past infinitive.",
+          "from": "Ils sont rentrés de vacances, puis ils ont repeint la cuisine.",
+          "fr": "Après être rentrés de vacances, ils ont repeint la cuisine.",
+          "also": [
+            "Ils ont repeint la cuisine après être rentrés de vacances."
+          ],
+          "note": "*Rentrer* takes *être*: **après être rentrés**, agreeing with *ils*."
+        },
+        {
+          "id": "r03",
+          "task": "Join the sentences with « avant que ».",
+          "from": "Rentrons les vélos. L'orage va éclater.",
+          "fr": "Rentrons les vélos avant que l'orage éclate.",
+          "also": [
+            "Rentrons les vélos avant que l'orage n'éclate."
+          ],
+          "note": "**Avant que** + subjunctive (optional *ne*)."
+        },
+        {
+          "id": "r04",
+          "task": "Join the sentences with « jusqu'à ce que ».",
+          "from": "Le chien a aboyé sans arrêt. Ensuite, son maître est rentré.",
+          "fr": "Le chien a aboyé sans arrêt jusqu'à ce que son maître rentre.",
+          "also": [
+            "Le chien a aboyé sans arrêt jusqu'à ce que son maître soit rentré."
+          ],
+          "note": "**Jusqu'à ce que** + subjunctive, even about the past."
+        },
+        {
+          "id": "r05",
+          "task": "Join the sentences with « en attendant de ».",
+          "from": "Elle fait des petits boulots. Elle veut reprendre ses études à la rentrée.",
+          "fr": "Elle fait des petits boulots en attendant de reprendre ses études à la rentrée.",
+          "note": "Same subject: **en attendant de** + infinitive."
+        },
+        {
+          "id": "r06",
+          "task": "Replace the « après que » clause with a noun.",
+          "from": "Après que le match s'est terminé, les supporters ont envahi le terrain.",
+          "fr": "Après le match, les supporters ont envahi le terrain.",
+          "also": [
+            "Après la fin du match, les supporters ont envahi le terrain.",
+            "À la fin du match, les supporters ont envahi le terrain."
+          ],
+          "note": "A noun is often lighter than a clause: **après le match**."
+        },
+        {
+          "id": "r07",
+          "task": "Join the two sentences with « avant de ».",
+          "from": "Nous relirons le contrat. Ensuite, nous signerons.",
+          "fr": "Nous relirons le contrat avant de signer.",
+          "also": [
+            "Avant de signer, nous relirons le contrat."
+          ],
+          "note": "Same subject: **avant de** + infinitive."
+        }
+      ]
+    },
+    {
+      "lesson": "conditions",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "You can sleep at our place, as long as you're not allergic to cats.",
+          "hint": "tu",
+          "fr": "Tu peux dormir chez nous, à condition de ne pas être allergique aux chats.",
+          "also": [
+            "Tu peux dormir chez nous à condition que tu ne sois pas allergique aux chats.",
+            "Tu peux rester chez nous à condition de ne pas être allergique aux chats.",
+            "Tu peux loger chez nous à condition de ne pas être allergique aux chats.",
+            "Tu peux dormir à la maison à condition de ne pas être allergique aux chats.",
+            "Tu peux dormir chez nous pourvu que tu ne sois pas allergique aux chats."
+          ],
+          "note": "One subject (*tu*): **à condition de** + infinitive is the lighter choice; *à condition que tu ne sois pas* is also right."
+        },
+        {
+          "id": "t02",
+          "en": "The party will be in the garden unless it rains.",
+          "fr": "La fête aura lieu dans le jardin, à moins qu'il pleuve.",
+          "also": [
+            "La fête aura lieu dans le jardin, à moins qu'il ne pleuve.",
+            "La fête se fera dans le jardin, à moins qu'il pleuve.",
+            "La fête se fera dans le jardin, à moins qu'il ne pleuve.",
+            "La fête sera dans le jardin, à moins qu'il pleuve.",
+            "La fête sera dans le jardin, à moins qu'il ne pleuve.",
+            "La fête aura lieu dans le jardin, sauf s'il pleut."
+          ],
+          "note": "**À moins que** + subjunctive: *qu'il pleuve*. The optional *ne* is common in careful French."
+        },
+        {
+          "id": "t03",
+          "en": "Leave me your number in case there's a problem with the delivery.",
+          "hint": "vous",
+          "fr": "Laissez-moi votre numéro au cas où il y aurait un problème avec la livraison.",
+          "also": [
+            "Laissez-moi votre numéro au cas où il y aurait un souci avec la livraison.",
+            "Laissez-moi votre numéro de téléphone au cas où il y aurait un problème avec la livraison.",
+            "Laissez-moi votre numéro au cas où il y aurait un problème de livraison.",
+            "Laissez-moi votre numéro au cas où il y aurait un problème lors de la livraison."
+          ],
+          "note": "**Au cas où** + conditional: *il y aurait*, where English uses the present."
+        },
+        {
+          "id": "t04",
+          "en": "If you ever come to Marseille, give me a call.",
+          "hint": "tu",
+          "fr": "Si jamais tu viens à Marseille, appelle-moi.",
+          "also": [
+            "Si jamais tu passes par Marseille, appelle-moi.",
+            "Si jamais tu passes à Marseille, appelle-moi.",
+            "Si jamais tu viens à Marseille, passe-moi un coup de fil.",
+            "Si jamais tu viens à Marseille, fais-moi signe.",
+            "Si jamais tu viens à Marseille, téléphone-moi."
+          ],
+          "note": "**Si jamais** follows the rules of *si*: present, never the future."
+        },
+        {
+          "id": "t05",
+          "en": "Let's hope the plane isn't delayed!",
+          "fr": "Pourvu que l'avion n'ait pas de retard !",
+          "also": [
+            "Pourvu que l'avion ne soit pas en retard !",
+            "Pourvu que l'avion ne soit pas retardé !",
+            "Pourvu que le vol n'ait pas de retard !",
+            "Pourvu que le vol ne soit pas retardé !"
+          ],
+          "note": "**Pourvu que** on its own opens a wish, with the subjunctive: *n'ait pas*."
+        },
+        {
+          "id": "t06",
+          "en": "He'll accept the offer unless they ask him to move.",
+          "fr": "Il acceptera l'offre, à moins qu'on lui demande de déménager.",
+          "also": [
+            "Il acceptera l'offre, à moins qu'on ne lui demande de déménager.",
+            "Il acceptera la proposition, à moins qu'on lui demande de déménager.",
+            "Il acceptera la proposition, à moins qu'on ne lui demande de déménager.",
+            "Il acceptera l'offre, sauf si on lui demande de déménager."
+          ],
+          "note": "**À moins que** + subjunctive; the vague \"they\" is *on*."
+        },
+        {
+          "id": "t07",
+          "en": "We can take on the contract provided we hire two more engineers.",
+          "fr": "Nous pouvons accepter le contrat à condition d'embaucher deux ingénieurs de plus.",
+          "also": [
+            "Nous pouvons accepter le contrat à condition d'embaucher deux ingénieurs supplémentaires.",
+            "Nous pouvons accepter le contrat à condition de recruter deux ingénieurs de plus.",
+            "Nous pouvons accepter le contrat à condition de recruter deux ingénieurs supplémentaires.",
+            "On peut accepter le contrat à condition d'embaucher deux ingénieurs de plus.",
+            "Nous pouvons prendre le contrat à condition d'embaucher deux ingénieurs de plus."
+          ],
+          "note": "Same subject (*nous*): **à condition de** + infinitive."
+        },
+        {
+          "id": "t08",
+          "en": "Unless I'm mistaken, the shop closes at seven.",
+          "fr": "À moins que je ne me trompe, le magasin ferme à sept heures.",
+          "also": [
+            "À moins que je me trompe, le magasin ferme à sept heures.",
+            "À moins que je ne me trompe, le magasin ferme à 19 heures.",
+            "À moins que je me trompe, le magasin ferme à 19 heures.",
+            "Sauf erreur de ma part, le magasin ferme à sept heures.",
+            "À moins que je ne me trompe, le magasin ferme à 19 h."
+          ],
+          "note": "**À moins que je ne me trompe** is a fixed polite formula, usually with the optional *ne*."
+        },
+        {
+          "id": "t09",
+          "en": "In case you didn't get my message, the meeting has been moved to Thursday.",
+          "hint": "vous",
+          "fr": "Au cas où vous n'auriez pas reçu mon message, la réunion a été déplacée à jeudi.",
+          "also": [
+            "Au cas où vous n'auriez pas reçu mon message, la réunion a été reportée à jeudi.",
+            "Au cas où vous n'auriez pas reçu mon message, la réunion a été décalée à jeudi.",
+            "Au cas où vous n'auriez pas eu mon message, la réunion a été déplacée à jeudi.",
+            "Au cas où vous n'auriez pas eu mon message, la réunion a été reportée à jeudi."
+          ],
+          "note": "**Au cas où** + past conditional for something that may already have happened: *n'auriez pas reçu*."
+        },
+        {
+          "id": "t10",
+          "en": "If by any chance you find my glasses, put them aside for me.",
+          "hint": "tu",
+          "fr": "Si jamais tu trouves mes lunettes, mets-les de côté pour moi.",
+          "also": [
+            "Si jamais tu retrouves mes lunettes, mets-les de côté pour moi.",
+            "Si jamais tu trouves mes lunettes, mets-les-moi de côté.",
+            "Si jamais tu retrouves mes lunettes, mets-les-moi de côté.",
+            "Si jamais tu trouves mes lunettes, garde-les-moi.",
+            "Si jamais tu retrouves mes lunettes, garde-les-moi."
+          ],
+          "note": "**Si jamais** (if by any chance) + present: *tu trouves*."
+        },
+        {
+          "id": "t11",
+          "en": "If the alarm ever went off, you would have to leave the building immediately.",
+          "fr": "Si jamais l'alarme se déclenchait, il faudrait quitter le bâtiment immédiatement.",
+          "also": [
+            "Si jamais l'alarme se déclenchait, il faudrait quitter immédiatement le bâtiment.",
+            "Si jamais l'alarme se déclenchait, vous devriez quitter le bâtiment immédiatement.",
+            "Si jamais l'alarme se déclenchait, vous devriez quitter immédiatement le bâtiment.",
+            "Si jamais l'alarme sonnait, il faudrait quitter le bâtiment immédiatement.",
+            "Si jamais l'alarme se déclenchait, il faudrait sortir du bâtiment immédiatement.",
+            "Si jamais l'alarme se déclenchait, tu devrais quitter le bâtiment immédiatement."
+          ],
+          "note": "**Si jamais** + imperfect, then the conditional, as with *si*: never *si jamais elle se déclencherait*."
+        },
+        {
+          "id": "t12",
+          "en": "I'll do it, provided nobody else finds out.",
+          "fr": "Je le ferai, pourvu que personne d'autre ne le sache.",
+          "also": [
+            "Je le ferai, à condition que personne d'autre ne le sache.",
+            "Je le ferai, pourvu que personne d'autre ne soit au courant.",
+            "Je le ferai, à condition que personne d'autre ne soit au courant.",
+            "Je le ferai, à condition que personne d'autre ne l'apprenne.",
+            "Je le ferai, pourvu que personne d'autre ne l'apprenne."
+          ],
+          "note": "**Pourvu que** / *à condition que* + subjunctive: *ne le sache*."
+        },
+        {
+          "id": "t13",
+          "en": "We won't be able to come unless Paul lends us his car.",
+          "fr": "Nous ne pourrons pas venir, à moins que Paul nous prête sa voiture.",
+          "also": [
+            "Nous ne pourrons pas venir, à moins que Paul ne nous prête sa voiture.",
+            "On ne pourra pas venir, à moins que Paul nous prête sa voiture.",
+            "On ne pourra pas venir, à moins que Paul ne nous prête sa voiture.",
+            "Nous ne pourrons pas venir, sauf si Paul nous prête sa voiture.",
+            "On ne pourra pas venir, sauf si Paul nous prête sa voiture."
+          ],
+          "note": "**À moins que** + subjunctive: *prête* (same form as the present here)."
+        },
+        {
+          "id": "t14",
+          "en": "Take a book in case the wait is long.",
+          "hint": "tu",
+          "fr": "Prends un livre au cas où l'attente serait longue.",
+          "also": [
+            "Emporte un livre au cas où l'attente serait longue.",
+            "Apporte un livre au cas où l'attente serait longue.",
+            "Prends un livre au cas où il faudrait attendre longtemps.",
+            "Emporte un livre au cas où il faudrait attendre longtemps."
+          ],
+          "note": "**Au cas où** + conditional: *serait*, not *est*."
+        },
+        {
+          "id": "t15",
+          "en": "The trip will go ahead as long as there are at least ten participants.",
+          "fr": "Le voyage aura lieu à condition qu'il y ait au moins dix participants.",
+          "also": [
+            "Le voyage aura lieu pourvu qu'il y ait au moins dix participants.",
+            "Le voyage sera maintenu à condition qu'il y ait au moins dix participants.",
+            "Le voyage aura lieu à condition qu'il y ait au minimum dix participants.",
+            "L'excursion aura lieu à condition qu'il y ait au moins dix participants.",
+            "Le séjour aura lieu à condition qu'il y ait au moins dix participants."
+          ],
+          "note": "\"As long as\" in the sense of \"provided\": **à condition que** + subjunctive, *qu'il y ait*."
+        },
+        {
+          "id": "t16",
+          "en": "Unless you object, I'll send the file to the whole team.",
+          "hint": "vous",
+          "fr": "À moins que vous ne vous y opposiez, j'enverrai le dossier à toute l'équipe.",
+          "also": [
+            "À moins que vous vous y opposiez, j'enverrai le dossier à toute l'équipe.",
+            "À moins que vous ne vous y opposiez, j'enverrai le fichier à toute l'équipe.",
+            "À moins que vous vous y opposiez, j'enverrai le fichier à toute l'équipe.",
+            "À moins que vous n'y voyiez un inconvénient, j'enverrai le dossier à toute l'équipe.",
+            "Sauf objection de votre part, j'enverrai le dossier à toute l'équipe."
+          ],
+          "note": "A formal email: **à moins que vous ne vous y opposiez** (subjunctive, optional *ne*)."
+        },
+        {
+          "id": "t17",
+          "en": "I'll call you tonight, unless it's too late when I get home.",
+          "hint": "tu",
+          "fr": "Je t'appellerai ce soir, à moins qu'il soit trop tard quand je rentrerai.",
+          "also": [
+            "Je t'appellerai ce soir, à moins qu'il ne soit trop tard quand je rentrerai.",
+            "Je t'appelle ce soir, à moins qu'il soit trop tard quand je rentrerai.",
+            "Je t'appelle ce soir, à moins qu'il ne soit trop tard quand je rentrerai.",
+            "Je t'appellerai ce soir, sauf s'il est trop tard quand je rentrerai.",
+            "Je t'appellerai ce soir, à moins qu'il soit trop tard quand je rentrerai chez moi."
+          ],
+          "note": "**À moins que** + subjunctive (*soit*), and *quand* + future (*je rentrerai*)."
+        },
+        {
+          "id": "t18",
+          "en": "Let's hope she gets the job!",
+          "fr": "Pourvu qu'elle obtienne le poste !",
+          "also": [
+            "Pourvu qu'elle ait le poste !",
+            "Pourvu qu'elle décroche le poste !",
+            "Pourvu qu'elle obtienne ce poste !",
+            "Pourvu qu'elle soit prise !",
+            "Pourvu qu'elle décroche ce poste !"
+          ],
+          "note": "**Pourvu que** + subjunctive on its own: a wish, *qu'elle obtienne*."
+        },
+        {
+          "id": "t19",
+          "en": "In case of fire, do not use the lift.",
+          "fr": "En cas d'incendie, n'utilisez pas l'ascenseur.",
+          "also": [
+            "En cas d'incendie, ne prenez pas l'ascenseur.",
+            "En cas d'incendie, ne pas utiliser l'ascenseur.",
+            "En cas d'incendie, ne pas prendre l'ascenseur.",
+            "Au cas où il y aurait un incendie, n'utilisez pas l'ascenseur.",
+            "Au cas où il y aurait un incendie, ne prenez pas l'ascenseur."
+          ],
+          "note": "Before a noun, **en cas de**; *au cas où* + conditional introduces a whole clause (*au cas où il y aurait un incendie*)."
+        },
+        {
+          "id": "t20",
+          "en": "I'm keeping the receipt in case the printer doesn't work.",
+          "fr": "Je garde le ticket de caisse au cas où l'imprimante ne marcherait pas.",
+          "also": [
+            "Je garde le ticket au cas où l'imprimante ne marcherait pas.",
+            "Je garde le ticket de caisse au cas où l'imprimante ne fonctionnerait pas.",
+            "Je garde le ticket au cas où l'imprimante ne fonctionnerait pas.",
+            "Je conserve le ticket de caisse au cas où l'imprimante ne fonctionnerait pas.",
+            "Je garde le reçu au cas où l'imprimante ne marcherait pas."
+          ],
+          "note": "**Au cas où** + conditional: *ne marcherait pas*."
+        },
+        {
+          "id": "t21",
+          "en": "Unless there's a last-minute problem, the new bridge will open in June.",
+          "fr": "À moins qu'il y ait un problème de dernière minute, le nouveau pont ouvrira en juin.",
+          "also": [
+            "À moins qu'il n'y ait un problème de dernière minute, le nouveau pont ouvrira en juin.",
+            "À moins d'un problème de dernière minute, le nouveau pont ouvrira en juin.",
+            "Sauf problème de dernière minute, le nouveau pont ouvrira en juin.",
+            "À moins qu'il y ait un problème de dernière minute, le nouveau pont sera ouvert en juin.",
+            "À moins qu'il n'y ait un problème de dernière minute, le nouveau pont sera ouvert en juin."
+          ],
+          "note": "**À moins qu'il (n')y ait** + subjunctive; with a noun, *à moins d'un problème*."
+        },
+        {
+          "id": "t22",
+          "en": "You can come with us as long as you don't complain the whole time.",
+          "hint": "tu",
+          "fr": "Tu peux venir avec nous, à condition de ne pas te plaindre tout le temps.",
+          "also": [
+            "Tu peux venir avec nous à condition que tu ne te plaignes pas tout le temps.",
+            "Tu peux venir avec nous pourvu que tu ne te plaignes pas tout le temps.",
+            "Tu peux venir avec nous à condition de ne pas te plaindre sans arrêt.",
+            "Tu peux venir avec nous à condition de ne pas râler tout le temps.",
+            "Tu peux venir avec nous à condition que tu ne râles pas tout le temps."
+          ],
+          "note": "Same subject: **à condition de ne pas** + infinitive (*ne pas* goes before the infinitive)."
+        },
+        {
+          "id": "t23",
+          "en": "Should you have any questions, please do not hesitate to contact me.",
+          "hint": "vous",
+          "fr": "Au cas où vous auriez des questions, n'hésitez pas à me contacter.",
+          "also": [
+            "Si jamais vous avez des questions, n'hésitez pas à me contacter.",
+            "Si vous aviez des questions, n'hésitez pas à me contacter.",
+            "Si jamais vous aviez des questions, n'hésitez pas à me contacter.",
+            "Au cas où vous auriez des questions, n'hésitez pas à me joindre.",
+            "Au cas où vous auriez la moindre question, n'hésitez pas à me contacter.",
+            "Si vous avez des questions, n'hésitez pas à me contacter."
+          ],
+          "note": "A classic email line: **au cas où** + conditional, or *si jamais* + present or imperfect."
+        },
+        {
+          "id": "t24",
+          "en": "The buyers will sign provided the bank grants them the loan.",
+          "fr": "Les acheteurs signeront à condition que la banque leur accorde le prêt.",
+          "also": [
+            "Les acheteurs signeront pourvu que la banque leur accorde le prêt.",
+            "Les acheteurs signeront à condition que la banque leur accorde le crédit.",
+            "Les acquéreurs signeront à condition que la banque leur accorde le prêt.",
+            "Les acheteurs signeront à condition que la banque leur octroie le prêt."
+          ],
+          "note": "**À condition que** + subjunctive: *accorde* (the same form as the present for this verb)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "On partira samedi à condition que la voiture est réparée.",
+          "right": "On partira samedi à condition que la voiture soit réparée.",
+          "why": "**À condition que** takes the subjunctive: *soit*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Notez mon adresse au cas où vous vous perdez.",
+          "right": "Notez mon adresse au cas où vous vous perdriez.",
+          "why": "**Au cas où** takes the conditional: *vous vous perdriez*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Si jamais il pleuvra, le concert aura lieu dans la salle des fêtes.",
+          "right": "Si jamais il pleut, le concert aura lieu dans la salle des fêtes.",
+          "why": "**Si jamais** follows the rules of *si*: never the future."
+        },
+        {
+          "id": "f04",
+          "wrong": "Le vol partira à l'heure, à moins que le brouillard est trop épais.",
+          "right": "Le vol partira à l'heure, à moins que le brouillard soit trop épais.",
+          "also": [
+            "Le vol partira à l'heure, à moins que le brouillard ne soit trop épais."
+          ],
+          "why": "**À moins que** takes the subjunctive: *soit*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Pourvu qu'il fait beau pour le mariage !",
+          "right": "Pourvu qu'il fasse beau pour le mariage !",
+          "why": "**Pourvu que** takes the subjunctive: *fasse*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Au cas où il pleuve, nous resterons à la maison.",
+          "right": "Au cas où il pleuvrait, nous resterons à la maison.",
+          "why": "**Au cas où** takes the conditional, not the subjunctive: *pleuvrait*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Si jamais vous auriez un problème, appelez ce numéro.",
+          "right": "Si jamais vous avez un problème, appelez ce numéro.",
+          "why": "**Si jamais** never takes the conditional: *vous avez*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je te pardonne, à condition que tu me dis la vérité.",
+          "right": "Je te pardonne, à condition que tu me dises la vérité.",
+          "why": "**À condition que** takes the subjunctive: *dises*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Elle sortira avec nous, à moins qu'elle a trop de travail.",
+          "right": "Elle sortira avec nous, à moins qu'elle ait trop de travail.",
+          "also": [
+            "Elle sortira avec nous, à moins qu'elle n'ait trop de travail.",
+            "Elle sortira avec nous, à moins d'avoir trop de travail."
+          ],
+          "why": "**À moins que** takes the subjunctive: *ait*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je vous laisse mon numéro au cas où vous aurez des questions.",
+          "right": "Je vous laisse mon numéro au cas où vous auriez des questions.",
+          "why": "**Au cas où** takes the conditional (*auriez*), not the future (*aurez*)."
+        },
+        {
+          "id": "f11",
+          "wrong": "Le pique-nique est maintenu pourvu qu'il ne pleut pas.",
+          "right": "Le pique-nique est maintenu pourvu qu'il ne pleuve pas.",
+          "why": "**Pourvu que** takes the subjunctive: *pleuve*."
+        },
+        {
+          "id": "f12",
+          "wrong": "À moins que tu as une meilleure idée, on commande des pizzas.",
+          "right": "À moins que tu aies une meilleure idée, on commande des pizzas.",
+          "also": [
+            "À moins que tu n'aies une meilleure idée, on commande des pizzas."
+          ],
+          "why": "**À moins que** takes the subjunctive: *aies*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « si » with « à condition de »: the subject is the same.",
+          "from": "Tu peux emprunter mes notes si tu me les rends demain.",
+          "fr": "Tu peux emprunter mes notes à condition de me les rendre demain.",
+          "note": "One subject: **à condition de** + infinitive; the pronouns go before the infinitive."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « sauf si » with « à moins que » and change the verb as needed.",
+          "from": "Nous partirons à huit heures, sauf s'il y a des embouteillages.",
+          "fr": "Nous partirons à huit heures, à moins qu'il y ait des embouteillages.",
+          "also": [
+            "Nous partirons à huit heures, à moins qu'il n'y ait des embouteillages."
+          ],
+          "note": "*Sauf si* takes the indicative, **à moins que** the subjunctive: *il y a* becomes *il y ait*."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « Si » with « Au cas où » and change the verb as needed.",
+          "from": "Si tu as un empêchement, préviens-moi.",
+          "fr": "Au cas où tu aurais un empêchement, préviens-moi.",
+          "note": "**Au cas où** + conditional: *tu as* becomes *tu aurais*."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « si » with « pourvu que » and change the verb as needed.",
+          "from": "Il viendra s'il n'est pas trop fatigué.",
+          "fr": "Il viendra pourvu qu'il ne soit pas trop fatigué.",
+          "note": "**Pourvu que** + subjunctive: *il n'est pas* becomes *il ne soit pas*."
+        },
+        {
+          "id": "r05",
+          "task": "Turn the hope into a wish starting with « Pourvu que ».",
+          "from": "J'espère que le train ne sera pas en retard.",
+          "fr": "Pourvu que le train ne soit pas en retard !",
+          "also": [
+            "Pourvu que le train n'ait pas de retard !"
+          ],
+          "note": "*Espérer que* takes the future, **pourvu que** the subjunctive: *ne soit pas*."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « sauf si » with « à moins de » + infinitive.",
+          "from": "Je ne finirai pas ce soir, sauf si je travaille toute la nuit.",
+          "fr": "Je ne finirai pas ce soir, à moins de travailler toute la nuit.",
+          "note": "Same subject: **à moins de** + infinitive."
+        }
+      ]
+    },
+    {
+      "lesson": "conditional-news-and-future-in-past",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The fire was reportedly started deliberately.",
+          "fr": "L'incendie aurait été allumé volontairement.",
+          "also": [
+            "L'incendie aurait été déclenché volontairement.",
+            "L'incendie aurait été provoqué volontairement.",
+            "L'incendie aurait été allumé délibérément.",
+            "L'incendie aurait été déclenché délibérément.",
+            "L'incendie aurait été provoqué délibérément."
+          ],
+          "note": "Unconfirmed past news: past conditional, **aurait été allumé**."
+        },
+        {
+          "id": "t02",
+          "en": "The company is reportedly planning to move its headquarters to Lyon.",
+          "fr": "L'entreprise envisagerait de transférer son siège à Lyon.",
+          "also": [
+            "L'entreprise prévoirait de transférer son siège à Lyon.",
+            "L'entreprise envisagerait de déménager son siège à Lyon.",
+            "La société envisagerait de transférer son siège à Lyon.",
+            "L'entreprise envisagerait de transférer son siège social à Lyon.",
+            "L'entreprise projetterait de transférer son siège à Lyon."
+          ],
+          "note": "Unconfirmed present news: present conditional, **envisagerait**. \"Reportedly\" is not translated: the conditional carries it."
+        },
+        {
+          "id": "t03",
+          "en": "She said she would call me back.",
+          "fr": "Elle a dit qu'elle me rappellerait.",
+          "also": [
+            "Elle m'a dit qu'elle me rappellerait.",
+            "Elle a dit qu'elle allait me rappeler.",
+            "Elle m'a dit qu'elle allait me rappeler."
+          ],
+          "note": "After a past reporting verb, the future becomes the conditional: **me rappellerait**."
+        },
+        {
+          "id": "t04",
+          "en": "He promised he would have finished the report by Monday.",
+          "fr": "Il a promis qu'il aurait fini le rapport pour lundi.",
+          "also": [
+            "Il a promis qu'il aurait terminé le rapport pour lundi.",
+            "Il a promis qu'il aurait fini le rapport d'ici lundi.",
+            "Il a promis qu'il aurait terminé le rapport d'ici lundi.",
+            "Il a promis qu'il aurait fini le rapport avant lundi."
+          ],
+          "note": "The futur antérieur (« j'aurai fini ») becomes the past conditional: **il aurait fini**."
+        },
+        {
+          "id": "t05",
+          "en": "The suspect is said to have fled abroad.",
+          "fr": "Le suspect se serait enfui à l'étranger.",
+          "also": [
+            "Le suspect aurait fui à l'étranger.",
+            "Le suspect se serait réfugié à l'étranger."
+          ],
+          "note": "\"Is said to have\" = past conditional: **se serait enfui**."
+        },
+        {
+          "id": "t06",
+          "en": "According to early estimates, the storm caused millions of euros' worth of damage.",
+          "fr": "D'après les premières estimations, la tempête aurait causé des millions d'euros de dégâts.",
+          "also": [
+            "Selon les premières estimations, la tempête aurait causé des millions d'euros de dégâts.",
+            "D'après les premières estimations, la tempête aurait fait des millions d'euros de dégâts.",
+            "Selon les premières estimations, la tempête aurait fait des millions d'euros de dégâts.",
+            "D'après les premières estimations, la tempête aurait provoqué des millions d'euros de dégâts.",
+            "Selon les premières estimations, la tempête aurait provoqué des millions d'euros de dégâts."
+          ],
+          "note": "News French pairs **d'après** / *selon* with the conditional: *aurait causé*."
+        },
+        {
+          "id": "t07",
+          "en": "We knew the journey would be long.",
+          "fr": "Nous savions que le voyage serait long.",
+          "also": [
+            "On savait que le voyage serait long.",
+            "Nous savions que le trajet serait long.",
+            "On savait que le trajet serait long.",
+            "Nous savions que le voyage allait être long.",
+            "On savait que le voyage allait être long."
+          ],
+          "note": "The future seen from the past: present conditional, **serait**."
+        },
+        {
+          "id": "t08",
+          "en": "I thought you'd like the surprise.",
+          "hint": "tu",
+          "fr": "Je pensais que la surprise te plairait.",
+          "also": [
+            "Je pensais que tu aimerais la surprise.",
+            "Je croyais que la surprise te plairait.",
+            "Je croyais que tu aimerais la surprise.",
+            "Je pensais que la surprise allait te plaire.",
+            "Je croyais que la surprise allait te plaire."
+          ],
+          "note": "Future in the past: **plairait** (plaire), after *je pensais*."
+        },
+        {
+          "id": "t09",
+          "en": "The club's chairman is believed to be about to resign.",
+          "fr": "Le président du club serait sur le point de démissionner.",
+          "also": [
+            "Le président du club s'apprêterait à démissionner.",
+            "Le président du club serait sur le point de quitter ses fonctions."
+          ],
+          "note": "Unconfirmed present news: present conditional, **serait sur le point de**."
+        },
+        {
+          "id": "t10",
+          "en": "Two people are reported to have been injured in the accident.",
+          "fr": "Deux personnes auraient été blessées dans l'accident.",
+          "also": [
+            "Deux personnes auraient été blessées lors de l'accident.",
+            "L'accident aurait fait deux blessés.",
+            "Deux personnes auraient été blessées au cours de l'accident."
+          ],
+          "note": "Past conditional of a passive: **auraient été blessées**."
+        },
+        {
+          "id": "t11",
+          "en": "They told us the shop would reopen in March.",
+          "fr": "On nous a dit que le magasin rouvrirait en mars.",
+          "also": [
+            "Ils nous ont dit que le magasin rouvrirait en mars.",
+            "On nous a dit que le magasin allait rouvrir en mars.",
+            "Ils nous ont dit que le magasin allait rouvrir en mars.",
+            "On nous a dit que la boutique rouvrirait en mars."
+          ],
+          "note": "Future in the past: **rouvrirait**."
+        },
+        {
+          "id": "t12",
+          "en": "He swore he would never do it again.",
+          "fr": "Il a juré qu'il ne recommencerait jamais.",
+          "also": [
+            "Il a juré qu'il ne recommencerait plus jamais.",
+            "Il a juré qu'il ne le referait jamais.",
+            "Il a juré qu'il ne le referait plus jamais.",
+            "Il a juré qu'il ne le ferait plus jamais."
+          ],
+          "note": "« Je ne recommencerai jamais » reported in the past: **il ne recommencerait jamais**."
+        },
+        {
+          "id": "t13",
+          "en": "She hoped that by the time we arrived, the rain would have stopped.",
+          "fr": "Elle espérait que, quand nous arriverions, la pluie se serait arrêtée.",
+          "also": [
+            "Elle espérait que la pluie se serait arrêtée quand nous arriverions.",
+            "Elle espérait qu'au moment où nous arriverions, la pluie se serait arrêtée.",
+            "Elle espérait que la pluie aurait cessé quand nous arriverions.",
+            "Elle espérait que, quand on arriverait, la pluie se serait arrêtée.",
+            "Elle espérait que la pluie se serait arrêtée à notre arrivée."
+          ],
+          "note": "Both shift: future → **arriverions**, futur antérieur → **se serait arrêtée**."
+        },
+        {
+          "id": "t14",
+          "en": "The two companies are said to have reached an agreement.",
+          "fr": "Les deux entreprises seraient parvenues à un accord.",
+          "also": [
+            "Les deux entreprises auraient trouvé un accord.",
+            "Les deux sociétés seraient parvenues à un accord.",
+            "Les deux entreprises seraient arrivées à un accord.",
+            "Les deux entreprises auraient conclu un accord.",
+            "Les deux sociétés auraient trouvé un accord."
+          ],
+          "note": "Unconfirmed past news: **seraient parvenues** (parvenir takes *être*)."
+        },
+        {
+          "id": "t15",
+          "en": "I was sure you would forget.",
+          "hint": "tu",
+          "fr": "J'étais sûr que tu oublierais.",
+          "also": [
+            "J'étais sûre que tu oublierais.",
+            "J'étais sûr que tu allais oublier.",
+            "J'étais sûre que tu allais oublier.",
+            "J'étais certain que tu oublierais.",
+            "J'étais certaine que tu oublierais."
+          ],
+          "note": "Future seen from the past: **tu oublierais**."
+        },
+        {
+          "id": "t16",
+          "en": "The organisers announced that the winner would be named once all the votes had been counted.",
+          "fr": "Les organisateurs ont annoncé que le gagnant serait désigné une fois que tous les votes auraient été comptés.",
+          "also": [
+            "Les organisateurs ont annoncé que le vainqueur serait désigné une fois que tous les votes auraient été comptés.",
+            "Les organisateurs ont annoncé que le gagnant serait désigné quand tous les votes auraient été comptés.",
+            "Les organisateurs ont annoncé que le gagnant serait désigné une fois que tous les votes auraient été dépouillés.",
+            "Les organisateurs ont annoncé que le gagnant serait connu une fois que tous les votes auraient été comptés.",
+            "Les organisateurs ont annoncé que le gagnant serait désigné une fois tous les votes comptés."
+          ],
+          "note": "Future → **serait désigné**; futur antérieur → **auraient été comptés**."
+        },
+        {
+          "id": "t17",
+          "en": "The burglars allegedly used a stolen van.",
+          "fr": "Les cambrioleurs auraient utilisé une camionnette volée.",
+          "also": [
+            "Les cambrioleurs se seraient servis d'une camionnette volée.",
+            "Les voleurs auraient utilisé une camionnette volée.",
+            "Les voleurs se seraient servis d'une camionnette volée.",
+            "Les cambrioleurs auraient utilisé un utilitaire volé."
+          ],
+          "note": "\"Allegedly\" = the conditional: **auraient utilisé**."
+        },
+        {
+          "id": "t18",
+          "en": "He told me he was going to quit his job.",
+          "fr": "Il m'a dit qu'il allait quitter son travail.",
+          "also": [
+            "Il m'a dit qu'il allait quitter son emploi.",
+            "Il m'a dit qu'il allait quitter son boulot.",
+            "Il m'a dit qu'il allait démissionner.",
+            "Il m'a dit qu'il quitterait son travail.",
+            "Il m'a dit qu'il allait quitter son poste."
+          ],
+          "note": "Speech often uses **allait** + infinitive for the future in the past."
+        },
+        {
+          "id": "t19",
+          "en": "According to experts, the painting may be worth several million euros.",
+          "fr": "Selon les experts, le tableau vaudrait plusieurs millions d'euros.",
+          "also": [
+            "D'après les experts, le tableau vaudrait plusieurs millions d'euros.",
+            "Selon les experts, le tableau pourrait valoir plusieurs millions d'euros.",
+            "D'après les experts, le tableau pourrait valoir plusieurs millions d'euros.",
+            "Selon les experts, la toile vaudrait plusieurs millions d'euros."
+          ],
+          "note": "Present conditional for an unconfirmed estimate: **vaudrait** (valoir)."
+        },
+        {
+          "id": "t20",
+          "en": "We didn't know whether the bank would agree.",
+          "fr": "Nous ne savions pas si la banque accepterait.",
+          "also": [
+            "On ne savait pas si la banque accepterait.",
+            "Nous ne savions pas si la banque serait d'accord.",
+            "On ne savait pas si la banque serait d'accord.",
+            "Nous ne savions pas si la banque allait accepter.",
+            "On ne savait pas si la banque allait accepter."
+          ],
+          "note": "This *si* means \"whether\", so the future in the past is fine: **accepterait**."
+        },
+        {
+          "id": "t21",
+          "en": "The hostages are reportedly in good health.",
+          "fr": "Les otages seraient en bonne santé.",
+          "also": [
+            "Les otages se porteraient bien."
+          ],
+          "note": "Unconfirmed present fact: present conditional, **seraient**."
+        },
+        {
+          "id": "t22",
+          "en": "She had assured us that everything would be ready by eight.",
+          "fr": "Elle nous avait assuré que tout serait prêt pour huit heures.",
+          "also": [
+            "Elle nous avait assuré que tout serait prêt à huit heures.",
+            "Elle nous avait assuré que tout serait prêt d'ici huit heures.",
+            "Elle nous avait assuré que tout serait prêt avant huit heures.",
+            "Elle nous avait assuré que tout serait prêt pour 20 heures."
+          ],
+          "note": "After a past verb (here the pluperfect), the future becomes the conditional: **serait prêt**."
+        },
+        {
+          "id": "t23",
+          "en": "Rumour has it that the restaurant will close at the end of the year.",
+          "fr": "D'après la rumeur, le restaurant fermerait à la fin de l'année.",
+          "also": [
+            "Selon la rumeur, le restaurant fermerait à la fin de l'année.",
+            "D'après les rumeurs, le restaurant fermerait à la fin de l'année.",
+            "Selon les rumeurs, le restaurant fermerait à la fin de l'année.",
+            "D'après la rumeur, le restaurant fermerait ses portes à la fin de l'année.",
+            "Selon la rumeur, le restaurant fermerait ses portes à la fin de l'année."
+          ],
+          "note": "A rumour is not vouched for: present conditional, **fermerait**."
+        },
+        {
+          "id": "t24",
+          "en": "I told you it would end badly!",
+          "hint": "tu",
+          "fr": "Je t'avais dit que ça finirait mal !",
+          "also": [
+            "Je t'ai dit que ça finirait mal !",
+            "Je t'avais bien dit que ça finirait mal !",
+            "Je t'avais dit que ça allait mal finir !",
+            "Je t'avais dit que cela finirait mal !",
+            "Je t'avais dit que ça se terminerait mal !"
+          ],
+          "note": "Future in the past: **finirait**. French often uses the pluperfect *je t'avais dit* for \"I told you so\"."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il m'avait promis qu'il m'aidera à déménager, mais il n'est jamais venu.",
+          "right": "Il m'avait promis qu'il m'aiderait à déménager, mais il n'est jamais venu.",
+          "why": "The move is in the past: after a past reporting verb, the future becomes the conditional, **aiderait**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle pensait que le film sera plus drôle.",
+          "right": "Elle pensait que le film serait plus drôle.",
+          "why": "Future seen from the past: conditional, **serait**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Selon plusieurs témoins, le conducteur roulerait trop vite au moment de l'accident.",
+          "right": "Selon plusieurs témoins, le conducteur aurait roulé trop vite au moment de l'accident.",
+          "why": "Unconfirmed news about a past event takes the past conditional: **aurait roulé**."
+        },
+        {
+          "id": "f04",
+          "wrong": "D'après les enquêteurs, l'incendie soit parti d'une cigarette mal éteinte.",
+          "right": "D'après les enquêteurs, l'incendie serait parti d'une cigarette mal éteinte.",
+          "why": "Unconfirmed news takes the conditional, here the past conditional **serait parti**. A subjunctive cannot stand alone in a main clause like this."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je savais que tu vas réussir !",
+          "right": "Je savais que tu réussirais !",
+          "also": [
+            "Je savais que tu allais réussir !"
+          ],
+          "why": "After a past verb, the future seen from then is the conditional (or *allais* + infinitive)."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle a annoncé qu'elle partira dès qu'elle aurait trouvé un remplaçant.",
+          "right": "Elle a annoncé qu'elle partirait dès qu'elle aurait trouvé un remplaçant.",
+          "why": "Both verbs shift after a past reporting verb: future → **partirait**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ils nous avaient dit que les travaux seront terminés en mai.",
+          "right": "Ils nous avaient dit que les travaux seraient terminés en mai.",
+          "why": "After a past reporting verb, the future becomes the conditional: **seraient**."
+        },
+        {
+          "id": "f08",
+          "wrong": "On m'avait assuré que le colis arrivera avant Noël, mais il est arrivé en janvier.",
+          "right": "On m'avait assuré que le colis arriverait avant Noël, mais il est arrivé en janvier.",
+          "why": "The promise and the event are both past: conditional, **arriverait**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il pensait qu'il aura fini avant midi, mais il a travaillé jusqu'au soir.",
+          "right": "Il pensait qu'il aurait fini avant midi, mais il a travaillé jusqu'au soir.",
+          "why": "The futur antérieur seen from the past becomes the past conditional: **aurait fini**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Nous ne savions pas si le train partira à l'heure.",
+          "right": "Nous ne savions pas si le train partirait à l'heure.",
+          "also": [
+            "Nous ne savions pas si le train allait partir à l'heure."
+          ],
+          "why": "Future seen from the past: **partirait** (this *si* means whether)."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il m'a juré qu'il ne mentira plus jamais, et il a menti le lendemain.",
+          "right": "Il m'a juré qu'il ne mentirait plus jamais, et il a menti le lendemain.",
+          "why": "A past promise: the future becomes the conditional, **mentirait**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Elle était persuadée que ses parents seront fiers d'elle, mais ils n'ont rien dit.",
+          "right": "Elle était persuadée que ses parents seraient fiers d'elle, mais ils n'ont rien dit.",
+          "why": "Future seen from the past: conditional, **seraient**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Report it in the past: start with « Il m'a dit qu'il ».",
+          "from": "« Je te rembourserai. »",
+          "fr": "Il m'a dit qu'il me rembourserait.",
+          "also": [
+            "Il m'a dit qu'il allait me rembourser."
+          ],
+          "note": "Future → present conditional: **rembourserait**."
+        },
+        {
+          "id": "r02",
+          "task": "Report it in the past: start with « Elle nous a promis qu'elle ».",
+          "from": "« J'aurai tout rangé avant votre retour. »",
+          "fr": "Elle nous a promis qu'elle aurait tout rangé avant notre retour.",
+          "note": "Futur antérieur → past conditional: **aurait rangé**."
+        },
+        {
+          "id": "r03",
+          "task": "Present the news as unconfirmed, using the conditional.",
+          "from": "Le musée a reçu une donation exceptionnelle.",
+          "fr": "Le musée aurait reçu une donation exceptionnelle.",
+          "note": "A past event, not confirmed: past conditional, **aurait reçu**."
+        },
+        {
+          "id": "r04",
+          "task": "Present the news as unconfirmed, using the conditional.",
+          "from": "Les négociations sont dans l'impasse.",
+          "fr": "Les négociations seraient dans l'impasse.",
+          "note": "A present situation, not confirmed: present conditional, **seraient**."
+        },
+        {
+          "id": "r05",
+          "task": "Present the news as unconfirmed, using the conditional.",
+          "from": "Plusieurs familles ont été évacuées.",
+          "fr": "Plusieurs familles auraient été évacuées.",
+          "note": "Past conditional of a passive: **auraient été évacuées**."
+        },
+        {
+          "id": "r06",
+          "task": "Report it in the past: start with « Ils pensaient que ».",
+          "from": "« Le voyage coûtera moins cher en train. »",
+          "fr": "Ils pensaient que le voyage coûterait moins cher en train.",
+          "note": "Future → present conditional: **coûterait**."
+        },
+        {
+          "id": "r07",
+          "task": "Report it in the past: start with « Le guide nous a expliqué que ».",
+          "from": "« Nous partirons quand tout le monde sera arrivé. »",
+          "fr": "Le guide nous a expliqué que nous partirions quand tout le monde serait arrivé.",
+          "also": [
+            "Le guide nous a expliqué qu'on partirait quand tout le monde serait arrivé."
+          ],
+          "note": "Both verbs shift: **partirions** (future) and **serait arrivé** (futur antérieur)."
+        }
+      ]
+    }
+  ]
+}

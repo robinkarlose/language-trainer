@@ -1,0 +1,2461 @@
+{
+  "topic": "pronouns",
+  "lessons": [
+    {
+      "lesson": "le-la-les-lui-leur",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My brother? I phoned him yesterday, but he didn't answer.",
+          "fr": "Mon frère ? Je lui ai téléphoné hier, mais il n'a pas répondu.",
+          "also": [
+            "Mon frère ? Je l'ai appelé hier, mais il n'a pas répondu.",
+            "Mon frère ? Je lui ai téléphoné hier, mais il n'a pas décroché.",
+            "Mon frère ? Je l'ai appelé hier, mais il n'a pas décroché."
+          ],
+          "note": "**Téléphoner à** gives **lui**; *appeler quelqu'un* would give *l'*."
+        },
+        {
+          "id": "t02",
+          "en": "Your friends are late; are you still waiting for them?",
+          "hint": "tu",
+          "fr": "Tes amis sont en retard ; tu les attends encore ?",
+          "also": [
+            "Tes amis sont en retard ; tu les attends toujours ?",
+            "Tes amis sont en retard ; est-ce que tu les attends encore ?",
+            "Tes amis sont en retard ; est-ce que tu les attends toujours ?",
+            "Tes amis sont en retard ; les attends-tu encore ?",
+            "Tes amis sont en retard ; les attends-tu toujours ?"
+          ],
+          "note": "**Attendre quelqu'un** has no preposition, so \"for them\" is **les**."
+        },
+        {
+          "id": "t03",
+          "en": "If your grandmother writes to you, answer her!",
+          "hint": "tu",
+          "fr": "Si ta grand-mère t'écrit, réponds-lui !",
+          "note": "**Répondre à** quelqu'un gives **lui**; in a command it goes after the verb."
+        },
+        {
+          "id": "t04",
+          "en": "These songs? I listen to them all the time.",
+          "fr": "Ces chansons ? Je les écoute tout le temps.",
+          "note": "**Écouter** has no preposition in French: **les**, not *leur*."
+        },
+        {
+          "id": "t05",
+          "en": "I gave her my number.",
+          "fr": "Je lui ai donné mon numéro.",
+          "note": "**Donner quelque chose à quelqu'un**: the person is **lui**."
+        },
+        {
+          "id": "t06",
+          "en": "Julie? I bumped into her at the station.",
+          "fr": "Julie ? Je l'ai croisée à la gare.",
+          "note": "**Croiser quelqu'un** is direct: **l'**, and the participle agrees with Julie."
+        },
+        {
+          "id": "t07",
+          "en": "My grandparents love getting letters, so I write to them every month.",
+          "fr": "Mes grands-parents adorent recevoir des lettres, alors je leur écris tous les mois.",
+          "also": [
+            "Mes grands-parents adorent recevoir des lettres, donc je leur écris tous les mois.",
+            "Mes grands-parents adorent recevoir du courrier, alors je leur écris tous les mois.",
+            "Mes grands-parents adorent recevoir du courrier, donc je leur écris tous les mois."
+          ],
+          "note": "**Écrire à** quelqu'un: \"to them\" is **leur**."
+        },
+        {
+          "id": "t08",
+          "en": "The tickets? I've already printed them.",
+          "fr": "Les billets ? Je les ai déjà imprimés.",
+          "note": "Direct object **les** before the verb; the participle agrees: *imprimés*."
+        },
+        {
+          "id": "t09",
+          "en": "The waiter is over there; ask him for the bill.",
+          "hint": "tu",
+          "fr": "Le serveur est là-bas ; demande-lui l'addition.",
+          "note": "**Demander quelque chose à quelqu'un**: \"ask him\" is **demande-lui**."
+        },
+        {
+          "id": "t10",
+          "en": "My clients want an answer; I'll send them the quote tomorrow.",
+          "fr": "Mes clients veulent une réponse ; je leur enverrai le devis demain.",
+          "also": [
+            "Mes clients veulent une réponse ; je vais leur envoyer le devis demain.",
+            "Mes clients veulent une réponse ; je leur envoie le devis demain."
+          ],
+          "note": "**Envoyer quelque chose à quelqu'un**: \"them\" is **leur**."
+        },
+        {
+          "id": "t11",
+          "en": "Your mother looks tired; you should help her more.",
+          "hint": "tu",
+          "fr": "Ta mère a l'air fatiguée ; tu devrais l'aider plus.",
+          "also": [
+            "Ta mère a l'air fatiguée ; tu devrais l'aider davantage.",
+            "Ta mère a l'air fatigué ; tu devrais l'aider plus.",
+            "Ta mère a l'air fatigué ; tu devrais l'aider davantage."
+          ],
+          "note": "**Aider quelqu'un** is direct (**l'**), placed before the infinitive."
+        },
+        {
+          "id": "t12",
+          "en": "Don't tell him anything!",
+          "hint": "tu",
+          "fr": "Ne lui dis rien !",
+          "note": "**Dire à** quelqu'un gives **lui**; in a negative command it stays before the verb."
+        },
+        {
+          "id": "t13",
+          "en": "Thomas isn't answering; I've been trying to reach him since this morning.",
+          "fr": "Thomas ne répond pas ; j'essaie de le joindre depuis ce matin.",
+          "also": [
+            "Thomas ne répond pas ; j'essaye de le joindre depuis ce matin.",
+            "Thomas ne répond pas ; j'essaie de l'appeler depuis ce matin.",
+            "Thomas ne répond pas ; j'essaye de l'appeler depuis ce matin."
+          ],
+          "note": "**Joindre quelqu'un** is direct: **le**, just before the infinitive."
+        },
+        {
+          "id": "t14",
+          "en": "My grandmother? I think about her every day.",
+          "fr": "Ma grand-mère ? Je pense à elle tous les jours.",
+          "note": "**Penser à** keeps *à* + **elle**: not *je lui pense*."
+        },
+        {
+          "id": "t15",
+          "en": "The kids are asleep; don't wake them up!",
+          "hint": "tu",
+          "fr": "Les enfants dorment ; ne les réveille pas !",
+          "note": "**Réveiller quelqu'un** is direct: **les**."
+        },
+        {
+          "id": "t16",
+          "en": "I lent them my car for the weekend.",
+          "fr": "Je leur ai prêté ma voiture pour le week-end.",
+          "note": "**Prêter quelque chose à quelqu'un**: \"them\" is **leur**, which never takes an -s."
+        },
+        {
+          "id": "t17",
+          "en": "Your neighbours? I've never spoken to them.",
+          "hint": "tu",
+          "fr": "Tes voisins ? Je ne leur ai jamais parlé.",
+          "note": "**Parler à** gives **leur**, before the auxiliary."
+        },
+        {
+          "id": "t18",
+          "en": "I don't know your colleague well, but I find him very nice.",
+          "hint": "tu",
+          "fr": "Je ne connais pas bien ton collègue, mais je le trouve très sympa.",
+          "also": [
+            "Je ne connais pas bien ton collègue, mais je le trouve très sympathique.",
+            "Je ne connais pas bien ton collègue, mais je le trouve très gentil."
+          ],
+          "note": "**Trouver quelqu'un** + adjective: direct, **le**."
+        },
+        {
+          "id": "t19",
+          "en": "Léa is turning thirty: what are we going to give her?",
+          "fr": "Léa va avoir trente ans : qu'est-ce qu'on va lui offrir ?",
+          "also": [
+            "Léa va avoir trente ans : qu'est-ce qu'on lui offre ?",
+            "Léa va avoir trente ans : qu'est-ce que nous allons lui offrir ?",
+            "Léa va avoir trente ans : qu'allons-nous lui offrir ?",
+            "Léa va avoir trente ans : on va lui offrir quoi ?",
+            "Léa va avoir trente ans : qu'est-ce qu'on va lui donner ?"
+          ],
+          "note": "**Offrir quelque chose à quelqu'un**: \"her\" is **lui**."
+        },
+        {
+          "id": "t20",
+          "en": "My son is afraid of the dark, so I read him a story every night.",
+          "fr": "Mon fils a peur du noir, alors je lui lis une histoire tous les soirs.",
+          "also": [
+            "Mon fils a peur du noir, donc je lui lis une histoire tous les soirs."
+          ],
+          "note": "**Lire une histoire à quelqu'un**: \"him\" is **lui**."
+        },
+        {
+          "id": "t21",
+          "en": "These plants need water: don't forget to water them.",
+          "hint": "tu",
+          "fr": "Ces plantes ont besoin d'eau : n'oublie pas de les arroser.",
+          "note": "**Les** goes just before the infinitive it belongs to."
+        },
+        {
+          "id": "t22",
+          "en": "If you see Marc, tell him I'll be late.",
+          "hint": "tu",
+          "fr": "Si tu vois Marc, dis-lui que je serai en retard.",
+          "also": [
+            "Si tu vois Marc, dis-lui que je vais être en retard."
+          ],
+          "note": "**Dire à** quelqu'un: **dis-lui**."
+        },
+        {
+          "id": "t23",
+          "en": "The teacher congratulated the pupils and handed them back their tests.",
+          "fr": "Le professeur a félicité les élèves et leur a rendu leurs copies.",
+          "also": [
+            "La professeure a félicité les élèves et leur a rendu leurs copies.",
+            "Le prof a félicité les élèves et leur a rendu leurs copies.",
+            "La prof a félicité les élèves et leur a rendu leurs copies.",
+            "Le professeur a félicité les élèves et leur a rendu leurs contrôles.",
+            "La professeure a félicité les élèves et leur a rendu leurs contrôles."
+          ],
+          "note": "**Féliciter** is direct, **rendre à** is indirect: **leur** (pronoun, no -s), then **leurs** (possessive)."
+        },
+        {
+          "id": "t24",
+          "en": "Nobody believes him.",
+          "fr": "Personne ne le croit.",
+          "note": "**Croire quelqu'un** is direct: **le**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je lui attends depuis vingt minutes.",
+          "right": "Je l'attends depuis vingt minutes.",
+          "why": "**Attendre quelqu'un** has no preposition, so the pronoun is direct: **l'**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Tu peux le demander de venir plus tôt ?",
+          "right": "Tu peux lui demander de venir plus tôt ?",
+          "why": "**Demander à quelqu'un de**: the person is indirect, **lui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Mes parents ? Je les téléphone tous les dimanches.",
+          "right": "Mes parents ? Je leur téléphone tous les dimanches.",
+          "why": "**Téléphoner à** quelqu'un: \"them\" is **leur**."
+        },
+        {
+          "id": "f04",
+          "wrong": "J'ai écrit à Claire et je l'ai expliqué le problème.",
+          "right": "J'ai écrit à Claire et je lui ai expliqué le problème.",
+          "why": "**Expliquer quelque chose à quelqu'un**: the person is **lui**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je lui vais écrire demain.",
+          "right": "Je vais lui écrire demain.",
+          "why": "The pronoun goes before the verb it belongs to: the infinitive **écrire**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Mon voisin est âgé, alors je lui aide à porter ses courses.",
+          "right": "Mon voisin est âgé, alors je l'aide à porter ses courses.",
+          "why": "**Aider quelqu'un** is direct: **l'**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je leurs ai envoyé une carte postale.",
+          "right": "Je leur ai envoyé une carte postale.",
+          "why": "The pronoun **leur** never takes an -s; only the possessive *leurs* does."
+        },
+        {
+          "id": "f08",
+          "wrong": "Mon chef ? Je ne le réponds jamais le week-end.",
+          "right": "Mon chef ? Je ne lui réponds jamais le week-end.",
+          "why": "**Répondre à** quelqu'un: the pronoun is **lui**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ton frère est sympa ; je lui trouve très drôle.",
+          "right": "Ton frère est sympa ; je le trouve très drôle.",
+          "why": "**Trouver quelqu'un** + adjective is direct: **le**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Mon grand-père me manque, je lui pense souvent.",
+          "right": "Mon grand-père me manque, je pense souvent à lui.",
+          "why": "**Penser à** keeps *à* + a stressed pronoun: **à lui**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ne le dis pas que je suis là !",
+          "right": "Ne lui dis pas que je suis là !",
+          "why": "**Dire à** quelqu'un: the person is **lui**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Les invités arrivent : tu peux les ouvrir la porte ?",
+          "right": "Les invités arrivent : tu peux leur ouvrir la porte ?",
+          "why": "**Ouvrir la porte à** quelqu'un: \"for them\" is **leur**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « à ma grand-mère » with a pronoun.",
+          "from": "J'écris une lettre à ma grand-mère.",
+          "fr": "Je lui écris une lettre.",
+          "note": "*À* + a person becomes **lui**, before the verb."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « les voisins » with a pronoun.",
+          "from": "Nous avons invité les voisins samedi.",
+          "fr": "Nous les avons invités samedi.",
+          "note": "Direct object: **les**, before *avons*; the participle now agrees: *invités*."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « à tes amis » with a pronoun.",
+          "from": "Tu dois répondre à tes amis.",
+          "fr": "Tu dois leur répondre.",
+          "note": "**Leur**, placed before the infinitive."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « Julie » with a pronoun.",
+          "from": "Je vais appeler Julie ce soir.",
+          "fr": "Je vais l'appeler ce soir.",
+          "note": "**Appeler quelqu'un** is direct: **l'**, before the infinitive."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « à mon père » with a pronoun.",
+          "from": "Je n'ai pas encore parlé à mon père.",
+          "fr": "Je ne lui ai pas encore parlé.",
+          "note": "**Lui** goes between *ne* and the auxiliary."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « à mon frère » with a pronoun.",
+          "from": "Je pense souvent à mon frère.",
+          "fr": "Je pense souvent à lui.",
+          "note": "**Penser à** keeps *à* + a stressed pronoun: **à lui**."
+        }
+      ]
+    },
+    {
+      "lesson": "y-and-en",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Canada? My parents went there last year.",
+          "fr": "Le Canada ? Mes parents y sont allés l'année dernière.",
+          "also": [
+            "Le Canada ? Mes parents y sont allés l'an dernier.",
+            "Le Canada ? Mes parents y sont allés l'année passée.",
+            "Le Canada ? Mes parents y sont allés l'an passé."
+          ],
+          "note": "A place already named: **y**, before the auxiliary."
+        },
+        {
+          "id": "t02",
+          "en": "We ordered pizzas: there are three left.",
+          "fr": "On a commandé des pizzas : il en reste trois.",
+          "also": [
+            "Nous avons commandé des pizzas : il en reste trois."
+          ],
+          "note": "With a number on its own, **en** is compulsory: *il en reste trois*."
+        },
+        {
+          "id": "t03",
+          "en": "Your offer? I'll think about it.",
+          "hint": "tu",
+          "fr": "Ta proposition ? Je vais y réfléchir.",
+          "also": [
+            "Ta proposition ? J'y réfléchirai.",
+            "Ta proposition ? Je vais y penser.",
+            "Ta proposition ? J'y penserai.",
+            "Ton offre ? Je vais y réfléchir.",
+            "Ton offre ? J'y réfléchirai."
+          ],
+          "note": "**Réfléchir à** / **penser à** + a thing: **y**."
+        },
+        {
+          "id": "t04",
+          "en": "There's no coffee left; can you buy some?",
+          "hint": "tu",
+          "fr": "Il n'y a plus de café ; tu peux en acheter ?",
+          "also": [
+            "Il n'y a plus de café ; tu peux en racheter ?",
+            "Il n'y a plus de café ; peux-tu en acheter ?",
+            "Il n'y a plus de café ; est-ce que tu peux en acheter ?",
+            "Il n'y a plus de café ; tu pourrais en acheter ?"
+          ],
+          "note": "\"Some\" standing for *du café*: **en**, before the infinitive."
+        },
+        {
+          "id": "t05",
+          "en": "His accident? He doesn't like talking about it.",
+          "fr": "Son accident ? Il n'aime pas en parler.",
+          "note": "**Parler de** + a thing: **en**, just before the infinitive."
+        },
+        {
+          "id": "t06",
+          "en": "My grandparents' village? I haven't been back there for years.",
+          "fr": "Le village de mes grands-parents ? Je n'y suis pas retourné depuis des années.",
+          "also": [
+            "Le village de mes grands-parents ? Je n'y suis pas retournée depuis des années.",
+            "Le village de mes grands-parents ? Je n'y suis plus retourné depuis des années.",
+            "Le village de mes grands-parents ? Je n'y suis plus retournée depuis des années.",
+            "Le village de mes grands-parents ? Je n'y suis pas allé depuis des années.",
+            "Le village de mes grands-parents ? Je n'y suis pas allée depuis des années."
+          ],
+          "note": "**Y** for the place, placed between *ne* and the auxiliary."
+        },
+        {
+          "id": "t07",
+          "en": "I've made too much soup; would you like some?",
+          "hint": "tu",
+          "fr": "J'ai fait trop de soupe ; tu en veux ?",
+          "also": [
+            "J'ai fait trop de soupe ; tu en veux un peu ?",
+            "J'ai fait trop de soupe ; en veux-tu ?",
+            "J'ai fait trop de soupe ; est-ce que tu en veux ?",
+            "J'ai fait trop de soupe ; tu en voudrais ?",
+            "J'ai fait trop de soupe ; tu en voudrais un peu ?"
+          ],
+          "note": "\"Some\" = **en**: French cannot leave it out."
+        },
+        {
+          "id": "t08",
+          "en": "Patience? You need a lot of it with teenagers.",
+          "fr": "De la patience ? Il en faut beaucoup avec les ados.",
+          "also": [
+            "De la patience ? Il en faut beaucoup avec des ados.",
+            "De la patience ? Il en faut beaucoup avec les adolescents.",
+            "De la patience ? Il en faut beaucoup avec des adolescents.",
+            "La patience ? Il en faut beaucoup avec les ados.",
+            "La patience ? Il en faut beaucoup avec les adolescents."
+          ],
+          "note": "A quantity of something: **en** + *beaucoup*."
+        },
+        {
+          "id": "t09",
+          "en": "The party at Karim's? I'm not going, I'm too tired.",
+          "fr": "La fête chez Karim ? Je n'y vais pas, je suis trop fatigué.",
+          "also": [
+            "La fête chez Karim ? Je n'y vais pas, je suis trop fatiguée."
+          ],
+          "note": "**Y** for the place; in the negative it sits between *ne* and the verb."
+        },
+        {
+          "id": "t10",
+          "en": "The post office is closed; I'll go tomorrow.",
+          "fr": "La poste est fermée ; j'irai demain.",
+          "also": [
+            "La poste est fermée ; je vais y aller demain.",
+            "La poste est fermée ; j'y vais demain."
+          ],
+          "note": "With the future of *aller*, **y** is dropped: **j'irai**, never *j'y irai*."
+        },
+        {
+          "id": "t11",
+          "en": "Apples? Take as many as you like.",
+          "hint": "tu",
+          "fr": "Des pommes ? Prends-en autant que tu veux.",
+          "also": [
+            "Des pommes ? Prends-en autant que tu en veux.",
+            "Des pommes ? Prends-en autant que tu voudras."
+          ],
+          "note": "In a positive command, **en** follows the verb: **prends-en**."
+        },
+        {
+          "id": "t12",
+          "en": "He'll pass, I'm sure of it.",
+          "fr": "Il va réussir, j'en suis sûr.",
+          "also": [
+            "Il va réussir, j'en suis sûre.",
+            "Il réussira, j'en suis sûr.",
+            "Il réussira, j'en suis sûre.",
+            "Il va réussir, j'en suis certain.",
+            "Il va réussir, j'en suis certaine."
+          ],
+          "note": "**Être sûr de** quelque chose: **j'en suis sûr**."
+        },
+        {
+          "id": "t13",
+          "en": "That trip to Rome? I remember it very well.",
+          "fr": "Ce voyage à Rome ? Je m'en souviens très bien.",
+          "note": "**Se souvenir de**: \"it\" is **en**, after the reflexive pronoun."
+        },
+        {
+          "id": "t14",
+          "en": "Lyon? She still goes back there often.",
+          "fr": "Lyon ? Elle y retourne encore souvent.",
+          "note": "A town already named: **y**."
+        },
+        {
+          "id": "t15",
+          "en": "Is there any bread left? — Yes, there's a little.",
+          "fr": "Il reste du pain ? — Oui, il en reste un peu.",
+          "also": [
+            "Est-ce qu'il reste du pain ? — Oui, il en reste un peu.",
+            "Il reste du pain ? — Oui, il y en a encore un peu.",
+            "Est-ce qu'il reste du pain ? — Oui, il y en a encore un peu."
+          ],
+          "note": "A quantity (*un peu*) needs **en**."
+        },
+        {
+          "id": "t16",
+          "en": "Politics? I've never been interested in it.",
+          "fr": "La politique ? Je ne m'y suis jamais intéressé.",
+          "also": [
+            "La politique ? Je ne m'y suis jamais intéressée."
+          ],
+          "note": "**S'intéresser à** + a thing: **y**, after the reflexive pronoun."
+        },
+        {
+          "id": "t17",
+          "en": "This novel has fifty chapters, and I've read ten of them.",
+          "fr": "Ce roman a cinquante chapitres, et j'en ai lu dix.",
+          "also": [
+            "Ce roman compte cinquante chapitres, et j'en ai lu dix."
+          ],
+          "note": "\"Ten of them\" = **en** … *dix*."
+        },
+        {
+          "id": "t18",
+          "en": "Emma? I often talk about her.",
+          "fr": "Emma ? Je parle souvent d'elle.",
+          "note": "For a person after *de*, standard French keeps **d'elle** (*j'en parle* is only heard in speech)."
+        },
+        {
+          "id": "t19",
+          "en": "Here's my new haircut: what do you think of it?",
+          "hint": "tu",
+          "fr": "Voilà ma nouvelle coupe : qu'est-ce que tu en penses ?",
+          "also": [
+            "Voilà ma nouvelle coupe : qu'en penses-tu ?",
+            "Voilà ma nouvelle coupe : tu en penses quoi ?",
+            "Voici ma nouvelle coupe : qu'est-ce que tu en penses ?",
+            "Voici ma nouvelle coupe : qu'en penses-tu ?",
+            "Voici ma nouvelle coupe : tu en penses quoi ?"
+          ],
+          "note": "**Penser de** quelque chose (have an opinion): **en**."
+        },
+        {
+          "id": "t20",
+          "en": "The market? We've just come back from it.",
+          "fr": "Le marché ? Nous venons d'en revenir.",
+          "also": [
+            "Le marché ? On vient d'en revenir.",
+            "Le marché ? Nous en revenons.",
+            "Le marché ? On en revient.",
+            "Le marché ? Nous venons d'en rentrer.",
+            "Le marché ? On vient d'en rentrer."
+          ],
+          "note": "From a place already named: **en**."
+        },
+        {
+          "id": "t21",
+          "en": "Don't worry, I'll take care of it.",
+          "hint": "tu",
+          "fr": "Ne t'inquiète pas, je m'en occupe.",
+          "also": [
+            "Ne t'en fais pas, je m'en occupe.",
+            "Ne t'inquiète pas, je vais m'en occuper.",
+            "Ne t'en fais pas, je vais m'en occuper.",
+            "Ne t'inquiète pas, je m'en occuperai.",
+            "Ne t'en fais pas, je m'en occuperai."
+          ],
+          "note": "**S'occuper de** quelque chose: **je m'en occupe**."
+        },
+        {
+          "id": "t22",
+          "en": "Mushrooms? I picked a whole basket of them.",
+          "fr": "Des champignons ? J'en ai cueilli tout un panier.",
+          "also": [
+            "Des champignons ? J'en ai ramassé tout un panier.",
+            "Des champignons ? J'en ai cueilli un panier entier.",
+            "Des champignons ? J'en ai ramassé un panier entier."
+          ],
+          "note": "A quantity (*tout un panier*) needs **en**."
+        },
+        {
+          "id": "t23",
+          "en": "Will you be at home tonight? — Yes, I'll be there.",
+          "hint": "tu",
+          "fr": "Tu seras chez toi ce soir ? — Oui, j'y serai.",
+          "also": [
+            "Seras-tu chez toi ce soir ? — Oui, j'y serai.",
+            "Est-ce que tu seras chez toi ce soir ? — Oui, j'y serai.",
+            "Tu seras à la maison ce soir ? — Oui, j'y serai.",
+            "Est-ce que tu seras à la maison ce soir ? — Oui, j'y serai.",
+            "Tu vas être chez toi ce soir ? — Oui, j'y serai."
+          ],
+          "note": "**Y** replaces *chez* + place too."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il a acheté des œufs ? — Oui, il a acheté six.",
+          "right": "Il a acheté des œufs ? — Oui, il en a acheté six.",
+          "why": "A number on its own needs **en**: six of what."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je pense à mon examen ; j'en pense tout le temps.",
+          "right": "Je pense à mon examen ; j'y pense tout le temps.",
+          "why": "**Penser à** + a thing gives **y**, not *en*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous avons besoin de ta voiture ; nous y avons besoin demain.",
+          "right": "Nous avons besoin de ta voiture ; nous en avons besoin demain.",
+          "why": "**Avoir besoin de** gives **en**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Le cinéma ? J'y irai demain.",
+          "right": "Le cinéma ? J'irai demain.",
+          "why": "With the future (and conditional) of *aller*, **y** is dropped: **j'irai**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ma tante ? J'y pense souvent.",
+          "right": "Ma tante ? Je pense souvent à elle.",
+          "why": "**Y** is for things; for a person after *penser à*, keep **à elle**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Tu bois du café ? — Oui, je bois beaucoup.",
+          "right": "Tu bois du café ? — Oui, j'en bois beaucoup.",
+          "why": "A quantity word on its own (*beaucoup*) needs **en**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ses vacances ? Il y parle sans arrêt.",
+          "right": "Ses vacances ? Il en parle sans arrêt.",
+          "why": "**Parler de** + a thing gives **en**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Tu es allé à la banque ? — Oui, je suis allé.",
+          "right": "Tu es allé à la banque ? — Oui, j'y suis allé.",
+          "why": "French cannot drop the place: \"I went\" there is **j'y suis allé**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ce problème ? Je m'y occupe demain.",
+          "right": "Ce problème ? Je m'en occupe demain.",
+          "why": "**S'occuper de** gives **en**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ce film ? Je ne me souviens plus.",
+          "right": "Ce film ? Je ne m'en souviens plus.",
+          "why": "**Se souvenir de** needs **en** for \"it\": French does not leave it out."
+        },
+        {
+          "id": "f11",
+          "wrong": "Tu as réfléchi à ma proposition ? — Oui, j'en ai réfléchi.",
+          "right": "Tu as réfléchi à ma proposition ? — Oui, j'y ai réfléchi.",
+          "why": "**Réfléchir à** gives **y**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Tu as peur des chiens ? — Oui, j'y ai très peur.",
+          "right": "Tu as peur des chiens ? — Oui, j'en ai très peur.",
+          "why": "**Avoir peur de** gives **en**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « à la piscine » with a pronoun.",
+          "from": "Nous allons à la piscine le samedi.",
+          "fr": "Nous y allons le samedi.",
+          "note": "A place after *à*: **y**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « de la confiture » with a pronoun.",
+          "from": "Elle achète de la confiture au marché.",
+          "fr": "Elle en achète au marché.",
+          "note": "*Du*, *de la*, *des* + noun: **en**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « chocolats » with a pronoun, keeping the number.",
+          "from": "J'ai mangé trois chocolats.",
+          "fr": "J'en ai mangé trois.",
+          "note": "**En** before the verb, the number stays after it."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « à ce problème » with a pronoun.",
+          "from": "Je n'ai pas encore réfléchi à ce problème.",
+          "fr": "Je n'y ai pas encore réfléchi.",
+          "note": "**Réfléchir à** + a thing: **y**, between *ne* and the auxiliary."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « de son voyage au Japon » with a pronoun.",
+          "from": "Il parle souvent de son voyage au Japon.",
+          "fr": "Il en parle souvent.",
+          "note": "**Parler de** + a thing: **en**."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « de Paris » with a pronoun.",
+          "from": "Mes cousins reviennent de Paris ce soir.",
+          "fr": "Mes cousins en reviennent ce soir.",
+          "note": "From a place: **en**."
+        }
+      ]
+    },
+    {
+      "lesson": "pronoun-order",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Your book? I lent it to him.",
+          "hint": "tu",
+          "fr": "Ton livre ? Je le lui ai prêté.",
+          "note": "With **lui**, the direct pronoun comes first: **le lui**."
+        },
+        {
+          "id": "t02",
+          "en": "If you need my car, I'll lend it to you.",
+          "hint": "tu",
+          "fr": "Si tu as besoin de ma voiture, je te la prête.",
+          "also": [
+            "Si tu as besoin de ma voiture, je te la prêterai.",
+            "Si tu as besoin de ma voiture, je peux te la prêter."
+          ],
+          "note": "**Te** comes before **la**."
+        },
+        {
+          "id": "t03",
+          "en": "The remote? Give it to me!",
+          "hint": "tu",
+          "fr": "La télécommande ? Donne-la-moi !",
+          "note": "Positive command: verb, then direct pronoun, then **moi**: **donne-la-moi**."
+        },
+        {
+          "id": "t04",
+          "en": "These sweets? Don't give them to him before dinner!",
+          "hint": "tu",
+          "fr": "Ces bonbons ? Ne les lui donne pas avant le dîner !",
+          "note": "A negative command keeps the usual order: **ne les lui donne pas**."
+        },
+        {
+          "id": "t05",
+          "en": "Are there any tickets left? — Yes, there are still a few.",
+          "fr": "Il reste des billets ? — Oui, il y en a encore quelques-uns.",
+          "also": [
+            "Est-ce qu'il reste des billets ? — Oui, il y en a encore quelques-uns.",
+            "Il reste des places ? — Oui, il y en a encore quelques-unes.",
+            "Est-ce qu'il reste des places ? — Oui, il y en a encore quelques-unes."
+          ],
+          "note": "**Y** before **en**: **il y en a**."
+        },
+        {
+          "id": "t06",
+          "en": "I'll tell you about it tomorrow.",
+          "hint": "tu",
+          "fr": "Je t'en parlerai demain.",
+          "also": [
+            "Je vais t'en parler demain.",
+            "Je t'en parle demain."
+          ],
+          "note": "**Te** + **en**: **je t'en parlerai**."
+        },
+        {
+          "id": "t07",
+          "en": "My parents want the recipe; I'll send it to them tonight.",
+          "fr": "Mes parents veulent la recette ; je la leur enverrai ce soir.",
+          "also": [
+            "Mes parents veulent la recette ; je vais la leur envoyer ce soir.",
+            "Mes parents veulent la recette ; je la leur envoie ce soir."
+          ],
+          "note": "With **leur**, the direct pronoun comes first: **la leur**."
+        },
+        {
+          "id": "t08",
+          "en": "Her new flat? She showed it to us on Sunday.",
+          "fr": "Son nouvel appartement ? Elle nous l'a montré dimanche.",
+          "note": "**Nous** comes before **le** (here *l'*)."
+        },
+        {
+          "id": "t09",
+          "en": "I didn't understand the rule; can you explain it to me again?",
+          "hint": "tu",
+          "fr": "Je n'ai pas compris la règle ; tu peux me la réexpliquer ?",
+          "also": [
+            "Je n'ai pas compris la règle ; peux-tu me la réexpliquer ?",
+            "Je n'ai pas compris la règle ; est-ce que tu peux me la réexpliquer ?",
+            "Je n'ai pas compris la règle ; tu peux me l'expliquer encore une fois ?",
+            "Je n'ai pas compris la règle ; peux-tu me l'expliquer encore une fois ?",
+            "Je n'ai pas compris la règle ; tu peux me l'expliquer à nouveau ?",
+            "Je n'ai pas compris la règle ; tu peux me la réexpliquer, s'il te plaît ?"
+          ],
+          "note": "**Me** before **la**, both before the infinitive."
+        },
+        {
+          "id": "t10",
+          "en": "He asked me for some money, and I gave him some.",
+          "fr": "Il m'a demandé de l'argent, et je lui en ai donné.",
+          "note": "**Lui** before **en**: **je lui en ai donné**."
+        },
+        {
+          "id": "t11",
+          "en": "Don't talk to me about it any more!",
+          "hint": "tu",
+          "fr": "Ne m'en parle plus !",
+          "note": "Negative command, usual order: **ne m'en parle plus**."
+        },
+        {
+          "id": "t12",
+          "en": "The documents? Bring them to us tomorrow.",
+          "hint": "vous",
+          "fr": "Les documents ? Apportez-les-nous demain.",
+          "note": "Positive command: **apportez-les-nous**, direct pronoun first."
+        },
+        {
+          "id": "t13",
+          "en": "I've already told you so.",
+          "hint": "tu",
+          "fr": "Je te l'ai déjà dit.",
+          "note": "**Te** before **le**: **je te l'ai dit**."
+        },
+        {
+          "id": "t14",
+          "en": "There's some tart left: shall I cut you a slice?",
+          "hint": "tu",
+          "fr": "Il reste de la tarte : je t'en coupe une part ?",
+          "also": [
+            "Il reste de la tarte : je t'en coupe un morceau ?",
+            "Il reste de la tarte : je t'en sers une part ?",
+            "Il reste de la tarte : je t'en coupe une tranche ?",
+            "Est-ce que je t'en coupe une part ?"
+          ],
+          "note": "**Te** before **en**: **je t'en coupe une part**."
+        },
+        {
+          "id": "t15",
+          "en": "Your new card? We'll send it to you by post.",
+          "hint": "vous",
+          "fr": "Votre nouvelle carte ? Nous vous l'enverrons par la poste.",
+          "also": [
+            "Votre nouvelle carte ? On vous l'enverra par la poste.",
+            "Votre nouvelle carte ? Nous allons vous l'envoyer par la poste.",
+            "Votre nouvelle carte ? On va vous l'envoyer par la poste.",
+            "Votre nouvelle carte ? Nous vous l'enverrons par courrier.",
+            "Votre nouvelle carte ? On vous l'enverra par courrier."
+          ],
+          "note": "**Vous** before **la** (here *l'*)."
+        },
+        {
+          "id": "t16",
+          "en": "My brother wanted my old records, so I gave them to him.",
+          "fr": "Mon frère voulait mes vieux disques, alors je les lui ai donnés.",
+          "also": [
+            "Mon frère voulait mes vieux disques, donc je les lui ai donnés.",
+            "Mon frère voulait mes vieux vinyles, alors je les lui ai donnés.",
+            "Mon frère voulait mes vieux vinyles, donc je les lui ai donnés.",
+            "Mon frère voulait mes vieux disques, alors je les lui ai offerts."
+          ],
+          "note": "**Les lui**; the participle agrees with *les* (the records): *donnés*."
+        },
+        {
+          "id": "t17",
+          "en": "Are there any mosquitoes here? — Yes, there are loads of them.",
+          "fr": "Il y a des moustiques ici ? — Oui, il y en a plein.",
+          "also": [
+            "Est-ce qu'il y a des moustiques ici ? — Oui, il y en a plein.",
+            "Y a-t-il des moustiques ici ? — Oui, il y en a plein.",
+            "Il y a des moustiques ici ? — Oui, il y en a beaucoup.",
+            "Est-ce qu'il y a des moustiques ici ? — Oui, il y en a beaucoup."
+          ],
+          "note": "**Y en**, always in that order."
+        },
+        {
+          "id": "t18",
+          "en": "The truth? Tell it to her!",
+          "hint": "tu",
+          "fr": "La vérité ? Dis-la-lui !",
+          "note": "Positive command: direct pronoun first: **dis-la-lui**."
+        },
+        {
+          "id": "t19",
+          "en": "The station? I'll drive you there.",
+          "hint": "tu",
+          "fr": "La gare ? Je t'y emmène.",
+          "also": [
+            "La gare ? Je t'y conduis.",
+            "La gare ? Je vais t'y emmener.",
+            "La gare ? Je vais t'y conduire.",
+            "La gare ? Je t'y emmènerai.",
+            "La gare ? Je t'y conduirai.",
+            "La gare ? Je t'y dépose.",
+            "La gare ? Je vais t'y déposer."
+          ],
+          "note": "**Te** before **y**: **je t'y emmène**."
+        },
+        {
+          "id": "t20",
+          "en": "My diary? Don't show it to them!",
+          "hint": "tu",
+          "fr": "Mon journal ? Ne le leur montre pas !",
+          "note": "Negative command, usual order: **ne le leur montre pas**."
+        },
+        {
+          "id": "t21",
+          "en": "My students asked for examples, so I gave them some.",
+          "fr": "Mes élèves m'ont demandé des exemples, alors je leur en ai donné.",
+          "also": [
+            "Mes élèves m'ont demandé des exemples, donc je leur en ai donné.",
+            "Mes étudiants m'ont demandé des exemples, alors je leur en ai donné.",
+            "Mes étudiants m'ont demandé des exemples, donc je leur en ai donné."
+          ],
+          "note": "**Leur** before **en**: **je leur en ai donné**."
+        },
+        {
+          "id": "t22",
+          "en": "Can you lend me your pen? I'll give it back to you right away.",
+          "hint": "tu",
+          "fr": "Tu peux me prêter ton stylo ? Je te le rends tout de suite.",
+          "also": [
+            "Peux-tu me prêter ton stylo ? Je te le rends tout de suite.",
+            "Est-ce que tu peux me prêter ton stylo ? Je te le rends tout de suite.",
+            "Tu peux me prêter ton stylo ? Je te le rendrai tout de suite.",
+            "Peux-tu me prêter ton stylo ? Je te le rendrai tout de suite."
+          ],
+          "note": "**Te** before **le**: **je te le rends**."
+        },
+        {
+          "id": "t23",
+          "en": "Strawberries? There weren't any left at the market.",
+          "fr": "Des fraises ? Il n'y en avait plus au marché.",
+          "also": [
+            "Des fraises ? Il n'en restait plus au marché."
+          ],
+          "note": "**Y en** stay together inside *ne … plus*: **il n'y en avait plus**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ce livre, je lui l'ai offert pour Noël.",
+          "right": "Ce livre, je le lui ai offert pour Noël.",
+          "why": "When **le** and **lui** meet, **le** comes first."
+        },
+        {
+          "id": "f02",
+          "wrong": "Donne-moi-le tout de suite !",
+          "right": "Donne-le-moi tout de suite !",
+          "why": "In a positive command the direct pronoun comes first: **donne-le-moi** (*donne-moi-le* is only casual speech)."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ne donne-le-moi pas !",
+          "right": "Ne me le donne pas !",
+          "why": "A negative command goes back to the usual order, pronouns before the verb: **ne me le donne pas**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il en y a beaucoup.",
+          "right": "Il y en a beaucoup.",
+          "why": "**Y** always comes before **en**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Je leur les ai montrés hier.",
+          "right": "Je les leur ai montrés hier.",
+          "why": "With **leur**, the direct pronoun comes first: **les leur**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Elle le m'a raconté hier soir.",
+          "right": "Elle me l'a raconté hier soir.",
+          "why": "**Me** comes before **le**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Tu peux le me prêter ?",
+          "right": "Tu peux me le prêter ?",
+          "why": "**Me**, **te**, **nous**, **vous** come before **le**, **la**, **les**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ta nouvelle robe ? Montre-nous-la !",
+          "right": "Ta nouvelle robe ? Montre-la-nous !",
+          "why": "In a positive command the direct pronoun comes first: **montre-la-nous**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je vais en te parler ce soir.",
+          "right": "Je vais t'en parler ce soir.",
+          "why": "**Te** comes before **en**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ne lui le dis pas, c'est une surprise !",
+          "right": "Ne le lui dis pas, c'est une surprise !",
+          "why": "**Le** comes before **lui**, in a negative command too."
+        },
+        {
+          "id": "f11",
+          "wrong": "Donne-moi-en un peu, s'il te plaît.",
+          "right": "Donne-m'en un peu, s'il te plaît.",
+          "why": "Before **en**, *moi* becomes **m'**: **donne-m'en**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Mes clés ? Je lui les ai données.",
+          "right": "Mes clés ? Je les lui ai données.",
+          "why": "**Les** comes before **lui**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « ce livre » and « à Paul » with pronouns.",
+          "from": "J'ai prêté ce livre à Paul.",
+          "fr": "Je le lui ai prêté.",
+          "note": "**Le** before **lui**, both before the auxiliary."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « la vérité » and « à tes parents » with pronouns.",
+          "from": "Tu dois dire la vérité à tes parents.",
+          "fr": "Tu dois la leur dire.",
+          "note": "**La leur**, before the infinitive."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « les clés » with a pronoun.",
+          "from": "Donne-moi les clés !",
+          "fr": "Donne-les-moi !",
+          "note": "Positive command: **donne-les-moi**."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « pommes » with a pronoun, keeping the number.",
+          "from": "Il m'a donné trois pommes.",
+          "fr": "Il m'en a donné trois.",
+          "note": "**Me** before **en**: **il m'en a donné trois**."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « ces photos » and « à ta sœur » with pronouns.",
+          "from": "Ne montre pas ces photos à ta sœur !",
+          "fr": "Ne les lui montre pas !",
+          "note": "Negative command: **ne les lui montre pas**."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « des chaises » with a pronoun.",
+          "from": "Il y a des chaises dans la cuisine.",
+          "fr": "Il y en a dans la cuisine.",
+          "note": "**Y en**, always in that order."
+        }
+      ]
+    },
+    {
+      "lesson": "qui-que-dont-ou",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The man who lives upstairs plays the drums every evening.",
+          "fr": "L'homme qui habite au-dessus joue de la batterie tous les soirs.",
+          "also": [
+            "Le monsieur qui habite au-dessus joue de la batterie tous les soirs.",
+            "L'homme qui vit au-dessus joue de la batterie tous les soirs.",
+            "L'homme qui habite à l'étage au-dessus joue de la batterie tous les soirs.",
+            "Le monsieur qui habite à l'étage au-dessus joue de la batterie tous les soirs."
+          ],
+          "note": "**Qui** is the subject of *habite*."
+        },
+        {
+          "id": "t02",
+          "en": "The film we saw last night was really boring.",
+          "fr": "Le film qu'on a vu hier soir était vraiment ennuyeux.",
+          "also": [
+            "Le film que nous avons vu hier soir était vraiment ennuyeux.",
+            "Le film qu'on a vu hier soir était très ennuyeux.",
+            "Le film que nous avons vu hier soir était très ennuyeux."
+          ],
+          "note": "**Que** (here *qu'*) is the object; English often drops \"that\", French never drops *que*."
+        },
+        {
+          "id": "t03",
+          "en": "That's the girl I told you about.",
+          "hint": "tu",
+          "fr": "C'est la fille dont je t'ai parlé.",
+          "also": [
+            "Voilà la fille dont je t'ai parlé."
+          ],
+          "note": "**Parler de** quelqu'un: **dont**."
+        },
+        {
+          "id": "t04",
+          "en": "Do you remember the restaurant where we had dinner on our first date?",
+          "hint": "tu",
+          "fr": "Tu te souviens du restaurant où on a dîné à notre premier rendez-vous ?",
+          "also": [
+            "Tu te souviens du restaurant où nous avons dîné à notre premier rendez-vous ?",
+            "Te souviens-tu du restaurant où nous avons dîné à notre premier rendez-vous ?",
+            "Te souviens-tu du restaurant où on a dîné à notre premier rendez-vous ?",
+            "Est-ce que tu te souviens du restaurant où on a dîné à notre premier rendez-vous ?",
+            "Tu te rappelles le restaurant où on a dîné à notre premier rendez-vous ?"
+          ],
+          "note": "A place: **où**."
+        },
+        {
+          "id": "t05",
+          "en": "I'll never forget the day my daughter was born.",
+          "fr": "Je n'oublierai jamais le jour où ma fille est née.",
+          "also": [
+            "Je ne vais jamais oublier le jour où ma fille est née."
+          ],
+          "note": "A time: **où**, where English says \"when\" or nothing."
+        },
+        {
+          "id": "t06",
+          "en": "I finally found the charger you needed.",
+          "hint": "tu",
+          "fr": "J'ai enfin trouvé le chargeur dont tu avais besoin.",
+          "also": [
+            "J'ai finalement trouvé le chargeur dont tu avais besoin.",
+            "J'ai enfin trouvé le chargeur dont tu as besoin.",
+            "J'ai finalement trouvé le chargeur dont tu as besoin."
+          ],
+          "note": "**Avoir besoin de**: **dont**."
+        },
+        {
+          "id": "t07",
+          "en": "The people who came yesterday left their umbrella behind.",
+          "fr": "Les gens qui sont venus hier ont oublié leur parapluie.",
+          "also": [
+            "Les gens qui sont venus hier ont laissé leur parapluie.",
+            "Les personnes qui sont venues hier ont oublié leur parapluie.",
+            "Les personnes qui sont venues hier ont laissé leur parapluie."
+          ],
+          "note": "**Qui** is the subject of *sont venus*."
+        },
+        {
+          "id": "t08",
+          "en": "It's a job I really like.",
+          "fr": "C'est un travail que j'aime vraiment.",
+          "also": [
+            "C'est un travail que j'aime beaucoup.",
+            "C'est un métier que j'aime vraiment.",
+            "C'est un métier que j'aime beaucoup.",
+            "C'est un boulot que j'aime vraiment.",
+            "C'est un boulot que j'aime beaucoup."
+          ],
+          "note": "**Que** is the object of *j'aime*."
+        },
+        {
+          "id": "t09",
+          "en": "I have a colleague whose children go to the same school as mine.",
+          "fr": "J'ai un collègue dont les enfants vont à la même école que les miens.",
+          "also": [
+            "J'ai une collègue dont les enfants vont à la même école que les miens."
+          ],
+          "note": "\"Whose\" is **dont** + *le*, *la*, *les* + noun."
+        },
+        {
+          "id": "t10",
+          "en": "The house where we spent our holidays has been sold.",
+          "fr": "La maison où nous avons passé nos vacances a été vendue.",
+          "also": [
+            "La maison où on a passé nos vacances a été vendue."
+          ],
+          "note": "A place: **où**."
+        },
+        {
+          "id": "t11",
+          "en": "What's the name of the actor who plays the detective?",
+          "fr": "Comment s'appelle l'acteur qui joue le détective ?",
+          "also": [
+            "Comment s'appelle l'acteur qui joue le rôle du détective ?",
+            "Quel est le nom de l'acteur qui joue le détective ?",
+            "Quel est le nom de l'acteur qui joue le rôle du détective ?",
+            "Comment s'appelle l'acteur qui interprète le détective ?"
+          ],
+          "note": "**Qui** is the subject of *joue*."
+        },
+        {
+          "id": "t12",
+          "en": "The present you gave me is perfect.",
+          "hint": "tu",
+          "fr": "Le cadeau que tu m'as offert est parfait.",
+          "also": [
+            "Le cadeau que tu m'as fait est parfait.",
+            "Le cadeau que tu m'as donné est parfait."
+          ],
+          "note": "**Que** is the object of *offrir*."
+        },
+        {
+          "id": "t13",
+          "en": "It's a result she can be proud of.",
+          "fr": "C'est un résultat dont elle peut être fière.",
+          "note": "**Être fier de**: **dont**; no preposition at the end in French."
+        },
+        {
+          "id": "t14",
+          "en": "I was born the year my parents bought this house.",
+          "fr": "Je suis né l'année où mes parents ont acheté cette maison.",
+          "also": [
+            "Je suis née l'année où mes parents ont acheté cette maison."
+          ],
+          "note": "A time: **où**."
+        },
+        {
+          "id": "t15",
+          "en": "The flat we're renting is too small.",
+          "fr": "L'appartement que nous louons est trop petit.",
+          "also": [
+            "L'appartement qu'on loue est trop petit."
+          ],
+          "note": "**Que** is the object of *louer*."
+        },
+        {
+          "id": "t16",
+          "en": "Everything I need is in this bag.",
+          "fr": "Tout ce dont j'ai besoin est dans ce sac.",
+          "also": [
+            "Tout ce dont j'ai besoin se trouve dans ce sac."
+          ],
+          "note": "**Avoir besoin de**: **ce dont** for \"what\" or \"everything\"."
+        },
+        {
+          "id": "t17",
+          "en": "The colleague I replaced has retired.",
+          "fr": "Le collègue que j'ai remplacé a pris sa retraite.",
+          "also": [
+            "La collègue que j'ai remplacée a pris sa retraite.",
+            "Le collègue que j'ai remplacé est parti à la retraite.",
+            "La collègue que j'ai remplacée est partie à la retraite."
+          ],
+          "note": "**Que** is the object of *remplacer*."
+        },
+        {
+          "id": "t18",
+          "en": "Is this the bus that goes to the airport?",
+          "fr": "C'est le bus qui va à l'aéroport ?",
+          "also": [
+            "Est-ce que c'est le bus qui va à l'aéroport ?",
+            "C'est bien le bus qui va à l'aéroport ?",
+            "Est-ce le bus qui va à l'aéroport ?",
+            "C'est ce bus qui va à l'aéroport ?"
+          ],
+          "note": "**Qui** is the subject of *va*."
+        },
+        {
+          "id": "t19",
+          "en": "The noise you can hear is the neighbours' washing machine.",
+          "hint": "tu",
+          "fr": "Le bruit que tu entends, c'est la machine à laver des voisins.",
+          "also": [
+            "Le bruit que tu entends est la machine à laver des voisins.",
+            "Le bruit que tu entends, c'est le lave-linge des voisins.",
+            "Le bruit que tu entends est le lave-linge des voisins."
+          ],
+          "note": "**Que** is the object of *entendre*."
+        },
+        {
+          "id": "t20",
+          "en": "Paris is the city where my parents met.",
+          "fr": "Paris est la ville où mes parents se sont rencontrés.",
+          "also": [
+            "Paris, c'est la ville où mes parents se sont rencontrés."
+          ],
+          "note": "A place: **où**."
+        },
+        {
+          "id": "t21",
+          "en": "The illness he suffers from is very rare.",
+          "fr": "La maladie dont il souffre est très rare.",
+          "note": "**Souffrir de**: **dont**."
+        },
+        {
+          "id": "t22",
+          "en": "I've lost the umbrella you lent me.",
+          "hint": "tu",
+          "fr": "J'ai perdu le parapluie que tu m'as prêté.",
+          "note": "**Que** is the object of *prêter*."
+        },
+        {
+          "id": "t23",
+          "en": "That's exactly what I was afraid of.",
+          "fr": "C'est exactement ce dont j'avais peur.",
+          "also": [
+            "C'est justement ce dont j'avais peur.",
+            "C'est précisément ce dont j'avais peur."
+          ],
+          "note": "**Avoir peur de**: **ce dont**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Les photos dont tu m'as envoyées sont superbes.",
+          "right": "Les photos que tu m'as envoyées sont superbes.",
+          "why": "**Envoyer quelque chose** has no *de*: the object is **que**."
+        },
+        {
+          "id": "f02",
+          "wrong": "L'homme que habite en face est médecin.",
+          "right": "L'homme qui habite en face est médecin.",
+          "why": "The pronoun is the subject of *habite*: **qui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le restaurant que mes collègues parlent tant a fermé.",
+          "right": "Le restaurant dont mes collègues parlent tant a fermé.",
+          "why": "**Parler de** quelque chose: **dont**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je me souviens du jour quand on s'est rencontrés.",
+          "right": "Je me souviens du jour où on s'est rencontrés.",
+          "why": "After a word of time like *le jour*, French uses **où**, not *quand*."
+        },
+        {
+          "id": "f05",
+          "wrong": "La fille qu'est assise là-bas est ma cousine.",
+          "right": "La fille qui est assise là-bas est ma cousine.",
+          "why": "The subject pronoun **qui** never loses its i."
+        },
+        {
+          "id": "f06",
+          "wrong": "C'est un résultat que je suis fier.",
+          "right": "C'est un résultat dont je suis fier.",
+          "why": "**Être fier de** quelque chose: **dont**."
+        },
+        {
+          "id": "f07",
+          "wrong": "La ville que je suis allé l'été dernier était magnifique.",
+          "right": "La ville où je suis allé l'été dernier était magnifique.",
+          "why": "A place you go to: **où**."
+        },
+        {
+          "id": "f08",
+          "wrong": "C'est quelqu'un qui je respecte beaucoup.",
+          "right": "C'est quelqu'un que je respecte beaucoup.",
+          "why": "*Je* is the subject; the pronoun is the object of *respecte*: **que**."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai un ami que la sœur est actrice.",
+          "right": "J'ai un ami dont la sœur est actrice.",
+          "why": "\"Whose\" is **dont**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Les enfants que je m'occupe sont adorables.",
+          "right": "Les enfants dont je m'occupe sont adorables.",
+          "why": "**S'occuper de** quelqu'un: **dont**."
+        },
+        {
+          "id": "f11",
+          "wrong": "C'était l'époque que tout était moins cher.",
+          "right": "C'était l'époque où tout était moins cher.",
+          "why": "A time: **où**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « qui ».",
+          "from": "J'ai une amie. Elle parle couramment russe.",
+          "fr": "J'ai une amie qui parle couramment russe.",
+          "also": [
+            "J'ai une amie qui parle russe couramment."
+          ],
+          "note": "*Elle* is the subject, so it becomes **qui**."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with « que ».",
+          "from": "J'ai lu le roman. Tu me l'as conseillé.",
+          "fr": "J'ai lu le roman que tu m'as conseillé.",
+          "note": "*L'* is the object, so it becomes **que**."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two sentences with « dont ».",
+          "from": "Voici le collègue. Je t'ai parlé de ce collègue.",
+          "fr": "Voici le collègue dont je t'ai parlé.",
+          "note": "*De ce collègue* becomes **dont**."
+        },
+        {
+          "id": "r04",
+          "task": "Join the two sentences with « où ».",
+          "from": "C'est le café. Nous nous sommes rencontrés dans ce café.",
+          "fr": "C'est le café où nous nous sommes rencontrés.",
+          "note": "*Dans ce café* becomes **où**."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « dont ».",
+          "from": "J'ai une voisine. Son fils est pompier.",
+          "fr": "J'ai une voisine dont le fils est pompier.",
+          "note": "\"Whose son\": **dont le fils**."
+        },
+        {
+          "id": "r06",
+          "task": "Join the two sentences with « où ».",
+          "from": "Je me souviens de cet hiver. Il a neigé pendant un mois cet hiver-là.",
+          "fr": "Je me souviens de l'hiver où il a neigé pendant un mois.",
+          "also": [
+            "Je me souviens de cet hiver où il a neigé pendant un mois."
+          ],
+          "note": "A time: **où**."
+        },
+        {
+          "id": "r07",
+          "task": "Join the two sentences with « que ».",
+          "from": "La robe est trop grande. Elle l'a achetée hier.",
+          "fr": "La robe qu'elle a achetée hier est trop grande.",
+          "note": "*L'* is the object, so it becomes **que**; *achetée* still agrees with *la robe*."
+        }
+      ]
+    },
+    {
+      "lesson": "lequel",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "This is the company I work for.",
+          "fr": "C'est l'entreprise pour laquelle je travaille.",
+          "also": [
+            "Voici l'entreprise pour laquelle je travaille.",
+            "C'est la société pour laquelle je travaille.",
+            "Voici la société pour laquelle je travaille."
+          ],
+          "note": "The preposition comes first in French: **pour laquelle**, never at the end."
+        },
+        {
+          "id": "t02",
+          "en": "The chair you're sitting on is broken.",
+          "hint": "tu",
+          "fr": "La chaise sur laquelle tu es assis est cassée.",
+          "also": [
+            "La chaise sur laquelle tu es assise est cassée."
+          ],
+          "note": "**Sur laquelle** agrees with *la chaise*."
+        },
+        {
+          "id": "t03",
+          "en": "The box I put the photos in has disappeared.",
+          "fr": "La boîte dans laquelle j'ai mis les photos a disparu.",
+          "also": [
+            "La boîte où j'ai mis les photos a disparu.",
+            "La boîte dans laquelle j'avais mis les photos a disparu."
+          ],
+          "note": "**Dans laquelle**: the preposition moves to the front (*où* is also right for a place)."
+        },
+        {
+          "id": "t04",
+          "en": "These are emails I haven't answered yet.",
+          "fr": "Ce sont des mails auxquels je n'ai pas encore répondu.",
+          "also": [
+            "Ce sont des e-mails auxquels je n'ai pas encore répondu.",
+            "Ce sont des courriels auxquels je n'ai pas encore répondu.",
+            "Ce sont des messages auxquels je n'ai pas encore répondu."
+          ],
+          "note": "**Répondre à**: *à* + *lesquels* = **auxquels**."
+        },
+        {
+          "id": "t05",
+          "en": "The church we live opposite is being renovated.",
+          "fr": "L'église en face de laquelle nous habitons est en travaux.",
+          "also": [
+            "L'église en face de laquelle on habite est en travaux.",
+            "L'église en face de laquelle nous habitons est en rénovation.",
+            "L'église en face de laquelle on habite est en rénovation.",
+            "L'église en face de laquelle nous vivons est en travaux.",
+            "L'église en face de laquelle nous habitons est en cours de rénovation.",
+            "L'église en face de laquelle on habite est en cours de rénovation."
+          ],
+          "note": "After a longer preposition (*en face de*), use **de laquelle**, not *dont*."
+        },
+        {
+          "id": "t06",
+          "en": "The friend my sister went on holiday with is called Hugo.",
+          "fr": "L'ami avec qui ma sœur est partie en vacances s'appelle Hugo.",
+          "also": [
+            "L'ami avec lequel ma sœur est partie en vacances s'appelle Hugo.",
+            "Le copain avec qui ma sœur est partie en vacances s'appelle Hugo.",
+            "Le copain avec lequel ma sœur est partie en vacances s'appelle Hugo."
+          ],
+          "note": "For a person, **avec qui** is usual; *avec lequel* is also right."
+        },
+        {
+          "id": "t07",
+          "en": "It's a race in which thousands of runners take part.",
+          "fr": "C'est une course à laquelle des milliers de coureurs participent.",
+          "also": [
+            "C'est une course à laquelle participent des milliers de coureurs."
+          ],
+          "note": "**Participer à**: **à laquelle** stays two words."
+        },
+        {
+          "id": "t08",
+          "en": "The knife I cut the bread with is very sharp.",
+          "fr": "Le couteau avec lequel j'ai coupé le pain est très aiguisé.",
+          "also": [
+            "Le couteau avec lequel je coupe le pain est très aiguisé.",
+            "Le couteau avec lequel j'ai coupé le pain est très tranchant.",
+            "Le couteau avec lequel je coupe le pain est très tranchant.",
+            "Le couteau avec lequel j'ai coupé le pain coupe très bien."
+          ],
+          "note": "**Avec lequel**: the preposition comes first."
+        },
+        {
+          "id": "t09",
+          "en": "There are two flavours: which one do you want?",
+          "hint": "tu",
+          "fr": "Il y a deux parfums : lequel veux-tu ?",
+          "also": [
+            "Il y a deux parfums : lequel tu veux ?",
+            "Il y a deux parfums : tu veux lequel ?",
+            "Il y a deux parfums : lequel est-ce que tu veux ?",
+            "Il y a deux parfums : lequel voudrais-tu ?",
+            "Il y a deux parfums : lequel tu voudrais ?"
+          ],
+          "note": "On its own, **lequel ?** asks \"which one?\"."
+        },
+        {
+          "id": "t10",
+          "en": "The concerts we attended were excellent.",
+          "fr": "Les concerts auxquels nous avons assisté étaient excellents.",
+          "also": [
+            "Les concerts auxquels on a assisté étaient excellents."
+          ],
+          "note": "**Assister à**: *à* + *lesquels* = **auxquels**."
+        },
+        {
+          "id": "t11",
+          "en": "The novel she's working on will come out in March.",
+          "fr": "Le roman sur lequel elle travaille sortira en mars.",
+          "also": [
+            "Le roman sur lequel elle travaille va sortir en mars.",
+            "Le roman sur lequel elle travaille sera publié en mars.",
+            "Le roman sur lequel elle travaille va être publié en mars.",
+            "Le roman sur lequel elle travaille paraîtra en mars."
+          ],
+          "note": "**Travailler sur**: **sur lequel**."
+        },
+        {
+          "id": "t12",
+          "en": "We stayed in a hotel next to which there was a huge building site.",
+          "fr": "Nous avons logé dans un hôtel à côté duquel il y avait un immense chantier.",
+          "also": [
+            "On a logé dans un hôtel à côté duquel il y avait un immense chantier.",
+            "Nous avons séjourné dans un hôtel à côté duquel il y avait un immense chantier.",
+            "Nous avons dormi dans un hôtel à côté duquel il y avait un immense chantier.",
+            "On a dormi dans un hôtel à côté duquel il y avait un immense chantier.",
+            "Nous avons logé dans un hôtel à côté duquel il y avait un énorme chantier.",
+            "On a logé dans un hôtel à côté duquel il y avait un énorme chantier."
+          ],
+          "note": "After *à côté de*: **duquel** (*de* + *lequel*), not *dont*."
+        },
+        {
+          "id": "t13",
+          "en": "The meeting during which the decision was made lasted three hours.",
+          "fr": "La réunion au cours de laquelle la décision a été prise a duré trois heures.",
+          "also": [
+            "La réunion pendant laquelle la décision a été prise a duré trois heures.",
+            "La réunion au cours de laquelle on a pris la décision a duré trois heures.",
+            "La réunion pendant laquelle on a pris la décision a duré trois heures."
+          ],
+          "note": "**Au cours de laquelle** (or *pendant laquelle*)."
+        },
+        {
+          "id": "t14",
+          "en": "Those are the people I sold my car to.",
+          "fr": "Ce sont les gens à qui j'ai vendu ma voiture.",
+          "also": [
+            "Ce sont les gens auxquels j'ai vendu ma voiture.",
+            "Ce sont les personnes à qui j'ai vendu ma voiture.",
+            "Ce sont les personnes auxquelles j'ai vendu ma voiture."
+          ],
+          "note": "For people, **à qui** is usual (*auxquels* is also right)."
+        },
+        {
+          "id": "t15",
+          "en": "The bridge we sheltered under during the storm is very old.",
+          "fr": "Le pont sous lequel nous nous sommes abrités pendant l'orage est très vieux.",
+          "also": [
+            "Le pont sous lequel on s'est abrités pendant l'orage est très vieux.",
+            "Le pont sous lequel nous nous sommes abrités pendant l'orage est très ancien.",
+            "Le pont sous lequel on s'est abrités pendant l'orage est très ancien.",
+            "Le pont sous lequel nous nous sommes abrités pendant la tempête est très vieux."
+          ],
+          "note": "**Sous lequel**: the preposition comes first."
+        },
+        {
+          "id": "t16",
+          "en": "These are films I'm very attached to.",
+          "fr": "Ce sont des films auxquels je tiens beaucoup.",
+          "also": [
+            "Ce sont des films auxquels je suis très attaché.",
+            "Ce sont des films auxquels je suis très attachée."
+          ],
+          "note": "**Tenir à**: *à* + *lesquels* = **auxquels**."
+        },
+        {
+          "id": "t17",
+          "en": "The website I booked my tickets on has shut down.",
+          "fr": "Le site sur lequel j'ai réservé mes billets a fermé.",
+          "also": [
+            "Le site où j'ai réservé mes billets a fermé.",
+            "Le site internet sur lequel j'ai réservé mes billets a fermé.",
+            "Le site sur lequel j'avais réservé mes billets a fermé."
+          ],
+          "note": "**Sur lequel** (or *où*) for a website."
+        },
+        {
+          "id": "t18",
+          "en": "The window the burglar got in through had been left open.",
+          "fr": "La fenêtre par laquelle le cambrioleur est entré était restée ouverte.",
+          "also": [
+            "La fenêtre par laquelle le voleur est entré était restée ouverte.",
+            "La fenêtre par laquelle le cambrioleur est entré avait été laissée ouverte.",
+            "La fenêtre par laquelle le voleur est entré avait été laissée ouverte."
+          ],
+          "note": "**Par laquelle**: the preposition moves to the front."
+        },
+        {
+          "id": "t19",
+          "en": "The offices in which these employees work have no windows.",
+          "fr": "Les bureaux dans lesquels ces employés travaillent n'ont pas de fenêtres.",
+          "also": [
+            "Les bureaux dans lesquels travaillent ces employés n'ont pas de fenêtres.",
+            "Les bureaux où ces employés travaillent n'ont pas de fenêtres.",
+            "Les bureaux où travaillent ces employés n'ont pas de fenêtres.",
+            "Les bureaux dans lesquels ces employés travaillent n'ont aucune fenêtre.",
+            "Les bureaux dans lesquels ces employés travaillent n'ont pas de fenêtre."
+          ],
+          "note": "**Dans lesquels** agrees with *les bureaux* (*où* is also right for a place)."
+        },
+        {
+          "id": "t20",
+          "en": "The doctor I spoke to was very kind.",
+          "fr": "Le médecin à qui j'ai parlé était très gentil.",
+          "also": [
+            "Le médecin auquel j'ai parlé était très gentil."
+          ],
+          "note": "**Parler à** + a person: **à qui** (or *auquel*)."
+        },
+        {
+          "id": "t21",
+          "en": "Of these three restaurants, which one would you recommend?",
+          "hint": "vous",
+          "fr": "De ces trois restaurants, lequel recommanderiez-vous ?",
+          "also": [
+            "De ces trois restaurants, lequel vous recommanderiez ?",
+            "De ces trois restaurants, lequel me conseilleriez-vous ?",
+            "Parmi ces trois restaurants, lequel recommanderiez-vous ?",
+            "Parmi ces trois restaurants, lequel me conseilleriez-vous ?",
+            "De ces trois restaurants, lequel me recommanderiez-vous ?",
+            "Parmi ces trois restaurants, lequel me recommanderiez-vous ?",
+            "De ces trois restaurants, lequel est-ce que vous recommanderiez ?"
+          ],
+          "note": "**Lequel ?** = which one?"
+        },
+        {
+          "id": "t22",
+          "en": "The tree we took the photo in front of has been cut down.",
+          "fr": "L'arbre devant lequel nous avons pris la photo a été abattu.",
+          "also": [
+            "L'arbre devant lequel on a pris la photo a été abattu.",
+            "L'arbre devant lequel nous avions pris la photo a été abattu.",
+            "L'arbre devant lequel on avait pris la photo a été abattu.",
+            "L'arbre devant lequel nous avons pris la photo a été coupé.",
+            "L'arbre devant lequel on a pris la photo a été coupé."
+          ],
+          "note": "**Devant lequel**: French never leaves the preposition at the end."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "La maison dans que j'ai grandi a été vendue.",
+          "right": "La maison dans laquelle j'ai grandi a été vendue.",
+          "also": [
+            "La maison où j'ai grandi a été vendue."
+          ],
+          "why": "After a preposition, *que* is impossible: **dans laquelle** (or *où*)."
+        },
+        {
+          "id": "f02",
+          "wrong": "C'est un problème à lequel je pense souvent.",
+          "right": "C'est un problème auquel je pense souvent.",
+          "why": "*À* + *lequel* combines into **auquel**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le restaurant à côté dont je travaille ferme le lundi.",
+          "right": "Le restaurant à côté duquel je travaille ferme le lundi.",
+          "why": "After a longer preposition like *à côté de*, use **duquel**, not *dont*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Voici les dossiers sur qui il faut travailler.",
+          "right": "Voici les dossiers sur lesquels il faut travailler.",
+          "why": "*Qui* after a preposition is for people; for things, use **lesquels**."
+        },
+        {
+          "id": "f05",
+          "wrong": "La collègue avec que je travaille est en vacances.",
+          "right": "La collègue avec qui je travaille est en vacances.",
+          "also": [
+            "La collègue avec laquelle je travaille est en vacances."
+          ],
+          "why": "After a preposition, *que* is impossible; for a person, **avec qui**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce sont des sujets de lesquels on parle souvent.",
+          "right": "Ce sont des sujets dont on parle souvent.",
+          "why": "*De* + *lesquels* would be *desquels*, but with a plain *de* French prefers **dont**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Les problèmes à lesquels nous faisons face sont nombreux.",
+          "right": "Les problèmes auxquels nous faisons face sont nombreux.",
+          "why": "*À* + *lesquels* combines into **auxquels**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Quel préfères-tu, le rouge ou le bleu ?",
+          "right": "Lequel préfères-tu, le rouge ou le bleu ?",
+          "why": "*Quel* needs a noun after it; \"which one?\" on its own is **lequel**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Le stylo avec quoi j'écris est presque vide.",
+          "right": "Le stylo avec lequel j'écris est presque vide.",
+          "why": "After a preposition, a named thing takes **lequel**; *quoi* is only for a vague idea."
+        },
+        {
+          "id": "f10",
+          "wrong": "La raison pour quoi il est parti reste un mystère.",
+          "right": "La raison pour laquelle il est parti reste un mystère.",
+          "why": "After *la raison pour*, use **laquelle**."
+        },
+        {
+          "id": "f11",
+          "wrong": "C'est une association que je donne de l'argent chaque année.",
+          "right": "C'est une association à laquelle je donne de l'argent chaque année.",
+          "why": "**Donner à**: after *à*, a thing takes **à laquelle** (two words)."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Join the two sentences with « sur » and a form of « lequel ».",
+          "from": "Voici la table. J'ai posé mes clés sur cette table.",
+          "fr": "Voici la table sur laquelle j'ai posé mes clés.",
+          "note": "**Sur laquelle** agrees with *la table*."
+        },
+        {
+          "id": "r02",
+          "task": "Join the two sentences with a form of « lequel ».",
+          "from": "C'est un concours. Ma fille a participé à ce concours.",
+          "fr": "C'est un concours auquel ma fille a participé.",
+          "note": "*À ce concours* becomes **auquel**."
+        },
+        {
+          "id": "r03",
+          "task": "Join the two sentences with « dans » and a form of « lequel ».",
+          "from": "J'ai trouvé la boîte. J'avais caché la lettre dans cette boîte.",
+          "fr": "J'ai trouvé la boîte dans laquelle j'avais caché la lettre.",
+          "note": "*Dans cette boîte* becomes **dans laquelle**."
+        },
+        {
+          "id": "r04",
+          "task": "Join the two sentences with a form of « lequel ».",
+          "from": "Ce sont des questions importantes. Nous devons réfléchir à ces questions.",
+          "fr": "Ce sont des questions importantes auxquelles nous devons réfléchir.",
+          "note": "*À ces questions* becomes **auxquelles**."
+        },
+        {
+          "id": "r05",
+          "task": "Join the two sentences with « à côté de » and a form of « lequel ».",
+          "from": "C'est la boulangerie. Nous habitons à côté de cette boulangerie.",
+          "fr": "C'est la boulangerie à côté de laquelle nous habitons.",
+          "note": "After *à côté de*: **de laquelle** (two words)."
+        },
+        {
+          "id": "r06",
+          "task": "Join the two sentences with « dans » and a form of « lequel ».",
+          "from": "Voici le carnet. J'écris toutes mes idées dans ce carnet.",
+          "fr": "Voici le carnet dans lequel j'écris toutes mes idées.",
+          "note": "*Dans ce carnet* becomes **dans lequel**."
+        }
+      ]
+    },
+    {
+      "lesson": "celui-celle-ceux",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My car is at the garage, so I'm taking my wife's.",
+          "fr": "Ma voiture est au garage, alors je prends celle de ma femme.",
+          "also": [
+            "Ma voiture est au garage, donc je prends celle de ma femme."
+          ],
+          "note": "\"My wife's\" = **celle de** ma femme (for *la voiture*)."
+        },
+        {
+          "id": "t02",
+          "en": "Those who know him say he's very shy.",
+          "fr": "Ceux qui le connaissent disent qu'il est très timide.",
+          "note": "\"Those who\" (people in general) = **ceux qui**."
+        },
+        {
+          "id": "t03",
+          "en": "This coat is too big; can I try that one?",
+          "fr": "Ce manteau est trop grand ; je peux essayer celui-là ?",
+          "also": [
+            "Ce manteau est trop grand ; est-ce que je peux essayer celui-là ?",
+            "Ce manteau est trop grand ; puis-je essayer celui-là ?",
+            "Ce manteau est trop grand ; je pourrais essayer celui-là ?"
+          ],
+          "note": "\"That one\" = **celui-là**: *celui* never stands alone."
+        },
+        {
+          "id": "t04",
+          "en": "Our flat is smaller than our neighbours'.",
+          "fr": "Notre appartement est plus petit que celui de nos voisins.",
+          "note": "\"Our neighbours'\" = **celui de** nos voisins."
+        },
+        {
+          "id": "t05",
+          "en": "Which bag is yours? The one on the left?",
+          "hint": "tu",
+          "fr": "Quel sac est à toi ? Celui de gauche ?",
+          "also": [
+            "C'est lequel, ton sac ? Celui de gauche ?",
+            "Lequel est ton sac ? Celui de gauche ?",
+            "Quel est ton sac ? Celui de gauche ?",
+            "Quel sac est le tien ? Celui de gauche ?",
+            "C'est quel sac, le tien ? Celui de gauche ?"
+          ],
+          "note": "\"The one on the left\" = **celui de gauche**."
+        },
+        {
+          "id": "t06",
+          "en": "The best pupils are those who work regularly.",
+          "fr": "Les meilleurs élèves sont ceux qui travaillent régulièrement.",
+          "also": [
+            "Les meilleurs élèves, ce sont ceux qui travaillent régulièrement."
+          ],
+          "note": "**Ceux qui** + verb."
+        },
+        {
+          "id": "t07",
+          "en": "I liked his first film better than the one he made last year.",
+          "fr": "J'ai préféré son premier film à celui qu'il a fait l'année dernière.",
+          "also": [
+            "J'ai mieux aimé son premier film que celui qu'il a fait l'année dernière.",
+            "J'ai préféré son premier film à celui qu'il a fait l'an dernier.",
+            "J'ai mieux aimé son premier film que celui qu'il a fait l'an dernier.",
+            "J'ai préféré son premier film à celui qu'il a tourné l'année dernière.",
+            "J'ai mieux aimé son premier film que celui qu'il a tourné l'année dernière."
+          ],
+          "note": "**Celui que** + subject + verb."
+        },
+        {
+          "id": "t08",
+          "en": "These apricots are better than the ones from the supermarket.",
+          "fr": "Ces abricots sont meilleurs que ceux du supermarché.",
+          "note": "**Ceux de** + *le* = **ceux du**."
+        },
+        {
+          "id": "t09",
+          "en": "Of all my teachers, the one I remember best is my maths teacher.",
+          "fr": "De tous mes professeurs, celui dont je me souviens le mieux est mon prof de maths.",
+          "also": [
+            "De tous mes professeurs, celui dont je me souviens le mieux, c'est mon prof de maths.",
+            "De tous mes professeurs, celui dont je me souviens le mieux est mon professeur de maths.",
+            "De tous mes professeurs, celui dont je me souviens le mieux, c'est mon professeur de maths.",
+            "De tous mes profs, celui dont je me souviens le mieux, c'est mon prof de maths."
+          ],
+          "note": "**Se souvenir de**: **celui dont**."
+        },
+        {
+          "id": "t10",
+          "en": "Is this your umbrella or Paul's?",
+          "hint": "tu",
+          "fr": "C'est ton parapluie ou celui de Paul ?",
+          "also": [
+            "Est-ce que c'est ton parapluie ou celui de Paul ?",
+            "C'est ton parapluie ou bien celui de Paul ?",
+            "Est-ce ton parapluie ou celui de Paul ?"
+          ],
+          "note": "\"Paul's\" = **celui de Paul**."
+        },
+        {
+          "id": "t11",
+          "en": "I don't really like this restaurant; let's go to the one on the corner.",
+          "fr": "Je n'aime pas trop ce restaurant ; allons à celui du coin.",
+          "also": [
+            "Je n'aime pas trop ce restaurant ; allons plutôt à celui du coin.",
+            "Je n'aime pas trop ce restaurant ; allons dans celui du coin.",
+            "Je n'aime pas trop ce restaurant ; on va à celui du coin ?",
+            "Je n'aime pas vraiment ce restaurant ; allons à celui du coin."
+          ],
+          "note": "\"The one on the corner\" = **celui du coin**."
+        },
+        {
+          "id": "t12",
+          "en": "Anyone who has finished can leave.",
+          "fr": "Ceux qui ont fini peuvent partir.",
+          "also": [
+            "Tous ceux qui ont fini peuvent partir.",
+            "Celui qui a fini peut partir.",
+            "Ceux qui ont terminé peuvent partir.",
+            "Tous ceux qui ont terminé peuvent partir."
+          ],
+          "note": "**Ceux qui** = anyone who, those who."
+        },
+        {
+          "id": "t13",
+          "en": "Your old number? The one you gave me doesn't work any more.",
+          "hint": "tu",
+          "fr": "Ton ancien numéro ? Celui que tu m'as donné ne marche plus.",
+          "also": [
+            "Ton ancien numéro ? Celui que tu m'as donné ne fonctionne plus."
+          ],
+          "note": "**Celui que** + subject + verb."
+        },
+        {
+          "id": "t14",
+          "en": "Which jumper shall I wear: this one or that one?",
+          "fr": "Quel pull je mets : celui-ci ou celui-là ?",
+          "also": [
+            "Quel pull est-ce que je mets : celui-ci ou celui-là ?",
+            "Quel pull dois-je mettre : celui-ci ou celui-là ?",
+            "Je mets quel pull : celui-ci ou celui-là ?",
+            "Quel pull mettre : celui-ci ou celui-là ?"
+          ],
+          "note": "**Celui-ci** and **celui-là** contrast two things."
+        },
+        {
+          "id": "t15",
+          "en": "The offices on the first floor are bigger than the ones on the ground floor.",
+          "fr": "Les bureaux du premier étage sont plus grands que ceux du rez-de-chaussée.",
+          "also": [
+            "Les bureaux au premier étage sont plus grands que ceux du rez-de-chaussée.",
+            "Les bureaux au premier étage sont plus grands que ceux au rez-de-chaussée."
+          ],
+          "note": "\"The ones on\" = **ceux du**."
+        },
+        {
+          "id": "t16",
+          "en": "My mother's cooking is better than my father's.",
+          "fr": "La cuisine de ma mère est meilleure que celle de mon père.",
+          "note": "\"My father's\" = **celle de** mon père."
+        },
+        {
+          "id": "t17",
+          "en": "Out of the two laptops, I'd take the one that's lighter.",
+          "fr": "Entre les deux ordinateurs, je prendrais celui qui est le plus léger.",
+          "also": [
+            "Entre les deux ordinateurs, je prendrais celui qui est plus léger.",
+            "Des deux ordinateurs, je prendrais celui qui est le plus léger.",
+            "Des deux ordinateurs, je prendrais celui qui est plus léger.",
+            "Entre les deux ordinateurs portables, je prendrais celui qui est le plus léger."
+          ],
+          "note": "**Celui qui** + verb."
+        },
+        {
+          "id": "t18",
+          "en": "What you're saying isn't true.",
+          "hint": "tu",
+          "fr": "Ce que tu dis n'est pas vrai.",
+          "also": [
+            "Ce que tu dis est faux."
+          ],
+          "note": "An idea, not a noun: **ce que**, not *celui que*."
+        },
+        {
+          "id": "t19",
+          "en": "This year's results are better than last year's.",
+          "fr": "Les résultats de cette année sont meilleurs que ceux de l'année dernière.",
+          "also": [
+            "Les résultats de cette année sont meilleurs que ceux de l'an dernier.",
+            "Les résultats de cette année sont meilleurs que ceux de l'année passée."
+          ],
+          "note": "\"Last year's\" = **ceux de** l'année dernière."
+        },
+        {
+          "id": "t20",
+          "en": "My new headphones are less comfortable than the ones I had before.",
+          "fr": "Mes nouveaux écouteurs sont moins confortables que ceux que j'avais avant.",
+          "also": [
+            "Mes nouveaux écouteurs sont moins confortables que ceux que j'avais auparavant.",
+            "Mon nouveau casque est moins confortable que celui que j'avais avant."
+          ],
+          "note": "**Ceux que** + subject + verb."
+        },
+        {
+          "id": "t21",
+          "en": "My brother's children and my sister's are the same age.",
+          "fr": "Les enfants de mon frère et ceux de ma sœur ont le même âge.",
+          "note": "\"My sister's\" = **ceux de** ma sœur."
+        },
+        {
+          "id": "t22",
+          "en": "Of all the candidates, the one I liked best was the youngest.",
+          "fr": "De tous les candidats, celui que j'ai préféré était le plus jeune.",
+          "also": [
+            "Parmi tous les candidats, celui que j'ai préféré était le plus jeune.",
+            "De tous les candidats, celui que j'ai le plus aimé était le plus jeune.",
+            "Parmi tous les candidats, celui que j'ai le plus aimé était le plus jeune.",
+            "De tous les candidats, celui que j'ai préféré, c'était le plus jeune."
+          ],
+          "note": "**Celui que** + subject + verb."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je n'ai pas mon chargeur ; je peux utiliser le de Lucas ?",
+          "right": "Je n'ai pas mon chargeur ; je peux utiliser celui de Lucas ?",
+          "why": "French cannot say *le de*: \"Lucas's one\" is **celui de Lucas**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Quelle robe tu préfères ? — Celle.",
+          "right": "Quelle robe tu préfères ? — Celle-ci.",
+          "also": [
+            "Quelle robe tu préfères ? — Celle-là."
+          ],
+          "why": "*Celle* cannot stand alone: add **-ci** or **-là**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Celui qui est important, c'est d'être heureux.",
+          "right": "Ce qui est important, c'est d'être heureux.",
+          "why": "For an idea rather than a noun, use **ce qui**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Tes résultats sont meilleurs que celui de ton frère.",
+          "right": "Tes résultats sont meilleurs que ceux de ton frère.",
+          "why": "*Résultats* is plural: **ceux**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Les qui veulent venir doivent s'inscrire.",
+          "right": "Ceux qui veulent venir doivent s'inscrire.",
+          "why": "\"Those who\" is **ceux qui**, never *les qui*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce pain est meilleur que ce de la boulangerie.",
+          "right": "Ce pain est meilleur que celui de la boulangerie.",
+          "why": "\"The one from\" a named thing is **celui de**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ceux que j'ai besoin sont dans le placard.",
+          "right": "Ceux dont j'ai besoin sont dans le placard.",
+          "why": "**Avoir besoin de**: **ceux dont**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ma voiture est plus récente que celle à mon frère.",
+          "right": "Ma voiture est plus récente que celle de mon frère.",
+          "why": "Belonging is **celle de**, not *celle à*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ces croissants sont meilleurs que ceux-là de la boulangerie d'en face.",
+          "right": "Ces croissants sont meilleurs que ceux de la boulangerie d'en face.",
+          "why": "Before **de** + noun (or a relative), use plain **ceux**, without *-ci* or *-là*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Prends tout celui que tu veux.",
+          "right": "Prends tout ce que tu veux.",
+          "why": "\"Whatever, everything\" is an idea: **tout ce que**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Mes parents et les de Julie se connaissent depuis longtemps.",
+          "right": "Mes parents et ceux de Julie se connaissent depuis longtemps.",
+          "why": "\"Julie's\" (parents) is **ceux de Julie**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Mon ordinateur est plus rapide que l'ordinateur de mon frère.",
+          "fr": "Mon ordinateur est plus rapide que celui de mon frère.",
+          "note": "*L'ordinateur de* becomes **celui de**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Je n'aime pas cette veste ; je préfère la veste que tu portais hier.",
+          "fr": "Je n'aime pas cette veste ; je préfère celle que tu portais hier.",
+          "note": "*La veste que* becomes **celle que**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Les étudiants qui ont réussi l'examen et les étudiants qui l'ont raté se retrouvent ce soir.",
+          "fr": "Les étudiants qui ont réussi l'examen et ceux qui l'ont raté se retrouvent ce soir.",
+          "note": "*Les étudiants qui* becomes **ceux qui**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Nos voisins de droite sont plus sympas que nos voisins de gauche.",
+          "fr": "Nos voisins de droite sont plus sympas que ceux de gauche.",
+          "note": "*Nos voisins de* becomes **ceux de**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Cette route est plus courte que la route que nous avons prise hier.",
+          "fr": "Cette route est plus courte que celle que nous avons prise hier.",
+          "note": "*La route que* becomes **celle que**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite without repeating the noun: use a form of « celui ».",
+          "from": "Tes idées sont meilleures que les idées dont on a parlé ce matin.",
+          "fr": "Tes idées sont meilleures que celles dont on a parlé ce matin.",
+          "note": "*Les idées dont* becomes **celles dont**."
+        }
+      ]
+    },
+    {
+      "lesson": "le-mien-le-tien",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Can I borrow your pen? I've lost mine.",
+          "hint": "tu",
+          "fr": "Je peux emprunter ton stylo ? J'ai perdu le mien.",
+          "also": [
+            "Est-ce que je peux emprunter ton stylo ? J'ai perdu le mien.",
+            "Puis-je emprunter ton stylo ? J'ai perdu le mien.",
+            "Je peux t'emprunter ton stylo ? J'ai perdu le mien.",
+            "Je peux t'emprunter ton stylo ? J'ai égaré le mien."
+          ],
+          "note": "\"Mine\" = **le mien** (for *le stylo*)."
+        },
+        {
+          "id": "t02",
+          "en": "Their flat is bigger than ours, but ours has a balcony.",
+          "fr": "Leur appartement est plus grand que le nôtre, mais le nôtre a un balcon.",
+          "note": "**Le nôtre**: article and circumflex."
+        },
+        {
+          "id": "t03",
+          "en": "This isn't my coat, it's yours.",
+          "hint": "vous",
+          "fr": "Ce n'est pas mon manteau, c'est le vôtre.",
+          "also": [
+            "Ce manteau n'est pas le mien, c'est le vôtre."
+          ],
+          "note": "**Le vôtre** keeps its article and circumflex."
+        },
+        {
+          "id": "t04",
+          "en": "My children get on well with theirs.",
+          "fr": "Mes enfants s'entendent bien avec les leurs.",
+          "note": "\"Theirs\" (several owners, several children) = **les leurs**."
+        },
+        {
+          "id": "t05",
+          "en": "Léa's car broke down, so Julien lent her his.",
+          "fr": "La voiture de Léa est tombée en panne, alors Julien lui a prêté la sienne.",
+          "also": [
+            "La voiture de Léa est tombée en panne, donc Julien lui a prêté la sienne."
+          ],
+          "note": "\"His\" is **la sienne** here: it agrees with the car, not with Julien."
+        },
+        {
+          "id": "t06",
+          "en": "Is this pen yours? — Yes, it's mine.",
+          "hint": "tu",
+          "fr": "Ce stylo est à toi ? — Oui, c'est le mien.",
+          "also": [
+            "Ce stylo est à toi ? — Oui, il est à moi.",
+            "C'est ton stylo ? — Oui, c'est le mien.",
+            "Est-ce que ce stylo est à toi ? — Oui, c'est le mien.",
+            "Ce stylo, c'est le tien ? — Oui, c'est le mien.",
+            "C'est le tien, ce stylo ? — Oui, c'est le mien."
+          ],
+          "note": "**C'est le mien**; speech often says *il est à moi*."
+        },
+        {
+          "id": "t07",
+          "en": "Our children go to the same school as yours.",
+          "hint": "vous",
+          "fr": "Nos enfants vont à la même école que les vôtres.",
+          "note": "**Les vôtres**: plural, with a circumflex."
+        },
+        {
+          "id": "t08",
+          "en": "I've told you about my problems; now tell me about yours.",
+          "hint": "tu",
+          "fr": "Je t'ai parlé de mes problèmes ; maintenant parle-moi des tiens.",
+          "also": [
+            "Je t'ai parlé de mes problèmes ; maintenant, toi, parle-moi des tiens.",
+            "Je t'ai parlé de mes problèmes ; à toi de me parler des tiens."
+          ],
+          "note": "*De* + *les tiens* = **des tiens**."
+        },
+        {
+          "id": "t09",
+          "en": "Your neighbours are noisy, but ours are worse.",
+          "hint": "tu",
+          "fr": "Tes voisins sont bruyants, mais les nôtres sont pires.",
+          "note": "**Les nôtres**: plural, with a circumflex."
+        },
+        {
+          "id": "t10",
+          "en": "She prefers my recipe to hers.",
+          "fr": "Elle préfère ma recette à la sienne.",
+          "note": "**La sienne** (for *la recette*); *à la* does not combine."
+        },
+        {
+          "id": "t11",
+          "en": "Their dog is very calm; ours barks all day long.",
+          "fr": "Leur chien est très calme ; le nôtre aboie toute la journée.",
+          "note": "**Le nôtre**, with its article and circumflex."
+        },
+        {
+          "id": "t12",
+          "en": "I'm thinking of my grandparents; are you thinking of yours?",
+          "hint": "tu",
+          "fr": "Je pense à mes grands-parents ; tu penses aux tiens ?",
+          "also": [
+            "Je pense à mes grands-parents ; est-ce que tu penses aux tiens ?",
+            "Je pense à mes grands-parents ; penses-tu aux tiens ?",
+            "Je pense à mes grands-parents ; et toi, tu penses aux tiens ?"
+          ],
+          "note": "*À* + *les tiens* = **aux tiens**."
+        },
+        {
+          "id": "t13",
+          "en": "My job is less stressful than his.",
+          "fr": "Mon travail est moins stressant que le sien.",
+          "also": [
+            "Mon boulot est moins stressant que le sien.",
+            "Mon métier est moins stressant que le sien.",
+            "Mon poste est moins stressant que le sien."
+          ],
+          "note": "\"His\" = **le sien** (for *le travail*)."
+        },
+        {
+          "id": "t14",
+          "en": "It's their problem, not ours.",
+          "fr": "C'est leur problème, pas le nôtre.",
+          "also": [
+            "C'est leur problème et pas le nôtre.",
+            "C'est leur problème, ce n'est pas le nôtre."
+          ],
+          "note": "**Leur problème** (possessive + noun), but **le nôtre** (pronoun, with its article)."
+        },
+        {
+          "id": "t15",
+          "en": "Your sister and mine were at school together.",
+          "hint": "tu",
+          "fr": "Ta sœur et la mienne étaient à l'école ensemble.",
+          "also": [
+            "Ta sœur et la mienne allaient à l'école ensemble.",
+            "Ta sœur et la mienne étaient ensemble à l'école.",
+            "Ta sœur et la mienne étaient dans la même école."
+          ],
+          "note": "\"Mine\" = **la mienne** (for *la sœur*)."
+        },
+        {
+          "id": "t16",
+          "en": "My suitcase is black; hers is red.",
+          "fr": "Ma valise est noire ; la sienne est rouge.",
+          "note": "\"Hers\" = **la sienne**: it agrees with *la valise*."
+        },
+        {
+          "id": "t17",
+          "en": "We've paid for our tickets; have the others paid for theirs?",
+          "fr": "Nous avons payé nos billets ; est-ce que les autres ont payé les leurs ?",
+          "also": [
+            "On a payé nos billets ; est-ce que les autres ont payé les leurs ?",
+            "Nous avons payé nos billets ; les autres ont-ils payé les leurs ?",
+            "On a payé nos billets ; les autres ont-ils payé les leurs ?",
+            "Nous avons payé nos billets ; les autres ont payé les leurs ?",
+            "On a payé nos billets ; les autres ont payé les leurs ?"
+          ],
+          "note": "\"Theirs\" = **les leurs**."
+        },
+        {
+          "id": "t18",
+          "en": "I compared my answers with yours.",
+          "hint": "vous",
+          "fr": "J'ai comparé mes réponses aux vôtres.",
+          "also": [
+            "J'ai comparé mes réponses avec les vôtres."
+          ],
+          "note": "*À* + *les vôtres* = **aux vôtres**."
+        },
+        {
+          "id": "t19",
+          "en": "Your plan is better than mine.",
+          "hint": "tu",
+          "fr": "Ton plan est meilleur que le mien.",
+          "also": [
+            "Ton projet est meilleur que le mien."
+          ],
+          "note": "\"Mine\" = **le mien** (for *le plan*)."
+        },
+        {
+          "id": "t20",
+          "en": "My brother's flat is small, but mine is even smaller.",
+          "fr": "L'appartement de mon frère est petit, mais le mien est encore plus petit.",
+          "note": "\"Mine\" = **le mien** (for *l'appartement*)."
+        },
+        {
+          "id": "t21",
+          "en": "Every family has its secrets; we have ours.",
+          "fr": "Chaque famille a ses secrets ; nous avons les nôtres.",
+          "also": [
+            "Chaque famille a ses secrets ; nous, on a les nôtres.",
+            "Chaque famille a ses secrets ; nous aussi, nous avons les nôtres.",
+            "Toutes les familles ont leurs secrets ; nous avons les nôtres."
+          ],
+          "note": "**Les nôtres**: plural, with a circumflex."
+        },
+        {
+          "id": "t22",
+          "en": "This bike isn't mine, it's my neighbour's.",
+          "fr": "Ce vélo n'est pas le mien, c'est celui de mon voisin.",
+          "also": [
+            "Ce vélo n'est pas à moi, c'est celui de mon voisin.",
+            "Ce vélo n'est pas le mien, il est à mon voisin.",
+            "Ce vélo n'est pas à moi, il est à mon voisin.",
+            "Ce vélo n'est pas le mien, c'est celui de ma voisine.",
+            "Ce vélo n'est pas à moi, il est à ma voisine."
+          ],
+          "note": "**Le mien** for \"mine\"; \"my neighbour's\" is *celui de mon voisin*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Nos places sont au premier rang ; vôtres sont au fond.",
+          "right": "Nos places sont au premier rang ; les vôtres sont au fond.",
+          "why": "The pronoun needs its article: **les vôtres**."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'ai parlé à mes parents et elle a parlé à les siens.",
+          "right": "J'ai parlé à mes parents et elle a parlé aux siens.",
+          "why": "*À* + *les siens* combines: **aux siens**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il a oublié son livre, alors je lui ai prêté le sien.",
+          "right": "Il a oublié son livre, alors je lui ai prêté le mien.",
+          "why": "I lend my own book: the owner is *je*, so **le mien**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nos voisins ont vendu leur voiture et nous avons gardé la leur.",
+          "right": "Nos voisins ont vendu leur voiture et nous avons gardé la nôtre.",
+          "why": "We kept our own car: the owner is *nous*, so **la nôtre**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Paul et Marie ont fini leurs devoirs ; Tom n'a pas fini les leurs.",
+          "right": "Paul et Marie ont fini leurs devoirs ; Tom n'a pas fini les siens.",
+          "why": "Tom is one owner: **les siens**; *les leurs* is for several owners."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce sac est mien.",
+          "right": "Ce sac est le mien.",
+          "also": [
+            "Ce sac est à moi."
+          ],
+          "why": "*Mien* needs its article: **le mien** (or say *à moi*)."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il parle souvent de son travail, mais jamais de le tien.",
+          "right": "Il parle souvent de son travail, mais jamais du tien.",
+          "why": "*De* + *le tien* combines: **du tien**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Nos enfants sont plus âgés que leurs.",
+          "right": "Nos enfants sont plus âgés que les leurs.",
+          "why": "Without a noun, \"theirs\" needs its article: **les leurs**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Vous avez vos billets ? Nous avons oublié les vôtres.",
+          "right": "Vous avez vos billets ? Nous avons oublié les nôtres.",
+          "why": "We forgot our own tickets: the owner is *nous*, so **les nôtres**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Tu as ton passeport ? Moi, j'ai oublié mon.",
+          "right": "Tu as ton passeport ? Moi, j'ai oublié le mien.",
+          "why": "*Mon* needs a noun; without one, \"mine\" is **le mien**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "Ta valise est plus légère que ma valise.",
+          "fr": "Ta valise est plus légère que la mienne.",
+          "note": "*Ma valise* becomes **la mienne**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "Notre maison est plus petite que leur maison.",
+          "fr": "Notre maison est plus petite que la leur.",
+          "note": "*Leur maison* becomes **la leur**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "J'ai apporté mes livres ; tu as apporté tes livres ?",
+          "fr": "J'ai apporté mes livres ; tu as apporté les tiens ?",
+          "note": "*Tes livres* becomes **les tiens**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "Mon fils joue souvent avec votre fils.",
+          "fr": "Mon fils joue souvent avec le vôtre.",
+          "note": "*Votre fils* becomes **le vôtre**, with a circumflex."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "Elle parle souvent de ses enfants, mais jamais de mes enfants.",
+          "fr": "Elle parle souvent de ses enfants, mais jamais des miens.",
+          "note": "*De mes enfants* becomes **des miens**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite without repeating the noun: use a possessive pronoun (le mien, le tien…).",
+          "from": "Nos résultats sont meilleurs que vos résultats.",
+          "fr": "Nos résultats sont meilleurs que les vôtres.",
+          "note": "*Vos résultats* becomes **les vôtres**."
+        }
+      ]
+    }
+  ]
+}

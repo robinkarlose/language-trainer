@@ -1,0 +1,1438 @@
+{
+  "topic": "verb-constructions",
+  "lessons": [
+    {
+      "lesson": "manquer-plaire",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I miss the sea.",
+          "fr": "La mer me manque.",
+          "note": "**La mer me manque** = I miss the sea: what is missed is the subject."
+        },
+        {
+          "id": "t02",
+          "en": "Do you miss your friends?",
+          "hint": "tu",
+          "fr": "Tes amis te manquent ?",
+          "also": [
+            "Est-ce que tes amis te manquent ?",
+            "Tes amis te manquent-ils ?",
+            "Tes amies te manquent ?",
+            "Est-ce que tes amies te manquent ?"
+          ],
+          "note": "The verb agrees with what is missed: **tes amis te manquent** (plural)."
+        },
+        {
+          "id": "t03",
+          "en": "She really liked the exhibition.",
+          "hint": "with « plaire »",
+          "fr": "L'exposition lui a beaucoup plu.",
+          "also": [
+            "L'exposition lui a vraiment plu.",
+            "L'expo lui a beaucoup plu.",
+            "L'expo lui a vraiment plu."
+          ],
+          "note": "**L'exposition lui a plu** = she liked it; *lui* is the person, and *plu* never changes."
+        },
+        {
+          "id": "t04",
+          "en": "We miss him.",
+          "fr": "Il nous manque.",
+          "note": "**Il nous manque** = we miss him (he is missed by us)."
+        },
+        {
+          "id": "t05",
+          "en": "They miss their country.",
+          "hint": "« ils »",
+          "fr": "Leur pays leur manque.",
+          "note": "**Leur pays leur manque**: the first *leur* means \"their\", the second \"to them\"."
+        },
+        {
+          "id": "t06",
+          "en": "I hope your parents will like the meal.",
+          "hint": "tu, with « plaire »",
+          "fr": "J'espère que le repas plaira à tes parents.",
+          "also": [
+            "J'espère que le repas va plaire à tes parents."
+          ],
+          "note": "**Plaire à** + person: the people who like it come after *à*."
+        },
+        {
+          "id": "t07",
+          "en": "Did you like the book?",
+          "hint": "vous, with « plaire »",
+          "fr": "Le livre vous a plu ?",
+          "also": [
+            "Est-ce que le livre vous a plu ?",
+            "Le livre vous a-t-il plu ?"
+          ],
+          "note": "*Plu* never changes; the person is indirect: **vous a plu**."
+        },
+        {
+          "id": "t08",
+          "en": "The team is three players short.",
+          "fr": "Il manque trois joueurs à l'équipe.",
+          "also": [
+            "Il manque trois joueurs dans l'équipe."
+          ],
+          "note": "Impersonal **il manque**: the verb stays singular even with *trois joueurs*."
+        },
+        {
+          "id": "t09",
+          "en": "This soup lacks flavour.",
+          "fr": "Cette soupe manque de goût.",
+          "also": [
+            "Cette soupe manque de saveur."
+          ],
+          "note": "**Manquer de** + noun with no article = to lack."
+        },
+        {
+          "id": "t10",
+          "en": "He missed his flight because of the strike.",
+          "fr": "Il a manqué son vol à cause de la grève.",
+          "also": [
+            "Il a raté son vol à cause de la grève.",
+            "Il a manqué son avion à cause de la grève.",
+            "Il a raté son avion à cause de la grève."
+          ],
+          "note": "**Manquer** + direct object = to miss (a train, a flight, a class)."
+        },
+        {
+          "id": "t11",
+          "en": "Will you miss me?",
+          "hint": "tu",
+          "fr": "Je vais te manquer ?",
+          "also": [
+            "Est-ce que je vais te manquer ?",
+            "Je te manquerai ?",
+            "Est-ce que je te manquerai ?"
+          ],
+          "note": "**Je vais te manquer** = you will miss me (I will be missed by you)."
+        },
+        {
+          "id": "t12",
+          "en": "I'm sure your mother misses you.",
+          "hint": "tu",
+          "fr": "Je suis sûr que tu manques à ta mère.",
+          "also": [
+            "Je suis sûre que tu manques à ta mère.",
+            "Je suis certain que tu manques à ta mère.",
+            "Je suis certaine que tu manques à ta mère."
+          ],
+          "note": "**Tu manques à ta mère** = your mother misses you."
+        },
+        {
+          "id": "t13",
+          "en": "The children liked their new neighbourhood straight away.",
+          "hint": "with « plaire »",
+          "fr": "Leur nouveau quartier a tout de suite plu aux enfants.",
+          "also": [
+            "Leur nouveau quartier a plu tout de suite aux enfants.",
+            "Leur nouveau quartier a plu aux enfants tout de suite.",
+            "Le nouveau quartier a tout de suite plu aux enfants."
+          ],
+          "note": "**Plaire à** + noun: *aux enfants*; *plu* doesn't agree."
+        },
+        {
+          "id": "t14",
+          "en": "What I miss most is the light.",
+          "fr": "Ce qui me manque le plus, c'est la lumière.",
+          "note": "**Ce qui me manque**: *ce qui* is the subject of *manquer*."
+        },
+        {
+          "id": "t15",
+          "en": "She doesn't miss her colleagues at all.",
+          "fr": "Ses collègues ne lui manquent pas du tout.",
+          "note": "**Ses collègues ne lui manquent pas**: the colleagues are the subject; she is *lui*."
+        },
+        {
+          "id": "t16",
+          "en": "If you like the flat, you can sign tomorrow.",
+          "hint": "vous, with « plaire »",
+          "fr": "Si l'appartement vous plaît, vous pouvez signer demain.",
+          "also": [
+            "Si l'appartement vous plaît, vous pourrez signer demain."
+          ],
+          "note": "**Vous plaît**: present of *plaire*, with the circumflex on *plaît*."
+        },
+        {
+          "id": "t17",
+          "en": "The idea didn't appeal to the minister.",
+          "fr": "L'idée n'a pas plu au ministre.",
+          "note": "**Plaire à**: *n'a pas plu au ministre* (*au* = *à* + *le*)."
+        },
+        {
+          "id": "t18",
+          "en": "Is anything missing?",
+          "fr": "Il manque quelque chose ?",
+          "also": [
+            "Est-ce qu'il manque quelque chose ?",
+            "Manque-t-il quelque chose ?"
+          ],
+          "note": "Impersonal **il manque** + noun = something is missing."
+        },
+        {
+          "id": "t19",
+          "en": "She lacks self-confidence.",
+          "fr": "Elle manque de confiance en elle.",
+          "also": [
+            "Elle manque de confiance en soi."
+          ],
+          "note": "**Manquer de** + noun, no article: *de confiance*."
+        },
+        {
+          "id": "t20",
+          "en": "Does your brother miss you?",
+          "hint": "tu",
+          "fr": "Est-ce que tu manques à ton frère ?",
+          "also": [
+            "Tu manques à ton frère ?"
+          ],
+          "note": "**Tu manques à ton frère** = your brother misses you."
+        },
+        {
+          "id": "t21",
+          "en": "We liked Lisbon so much that we went back.",
+          "hint": "with « plaire »",
+          "fr": "Lisbonne nous a tellement plu que nous y sommes retournés.",
+          "also": [
+            "Lisbonne nous a tellement plu que nous y sommes retournées.",
+            "Lisbonne nous a tellement plu qu'on y est retournés.",
+            "Lisbonne nous a tant plu que nous y sommes retournés.",
+            "Lisbonne nous a tellement plu que nous y sommes revenus."
+          ],
+          "note": "**Lisbonne nous a plu** = we liked Lisbon; *plu* stays the same."
+        },
+        {
+          "id": "t22",
+          "en": "We'll miss you!",
+          "hint": "tu",
+          "fr": "Tu vas nous manquer !",
+          "also": [
+            "Tu nous manqueras !"
+          ],
+          "note": "**Tu vas nous manquer** = we will miss you."
+        },
+        {
+          "id": "t23",
+          "en": "There are two pages missing from this book.",
+          "fr": "Il manque deux pages à ce livre.",
+          "also": [
+            "Il manque deux pages dans ce livre."
+          ],
+          "note": "Impersonal **il manque**: singular verb before a plural noun."
+        },
+        {
+          "id": "t24",
+          "en": "I don't think this solution will appeal to everyone.",
+          "hint": "with « plaire »",
+          "fr": "Je ne pense pas que cette solution plaise à tout le monde.",
+          "also": [
+            "Je ne crois pas que cette solution plaise à tout le monde."
+          ],
+          "note": "**Plaire à**, here in the subjunctive after *je ne pense pas que*: *plaise*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je manque Paris.",
+          "right": "Paris me manque.",
+          "why": "\"I miss Paris\" turns round: **Paris me manque** (Paris is the subject)."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ce restaurant plaît beaucoup mes parents.",
+          "right": "Ce restaurant plaît beaucoup à mes parents.",
+          "why": "*Plaire* takes **à** before the person: *plaît à mes parents*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ces chaussures m'ont plues.",
+          "right": "Ces chaussures m'ont plu.",
+          "why": "*Plu* never agrees: the person (*m'*) is indirect."
+        },
+        {
+          "id": "f04",
+          "wrong": "Mes enfants me manque.",
+          "right": "Mes enfants me manquent.",
+          "why": "The verb agrees with what is missed: **manquent**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il nous manquent trois signatures.",
+          "right": "Il nous manque trois signatures.",
+          "why": "Impersonal *il manque* stays singular."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce texte manque des exemples.",
+          "right": "Ce texte manque d'exemples.",
+          "why": "*Manquer de* + noun takes no article: **d'exemples**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Est-ce que le film t'a plaît ?",
+          "right": "Est-ce que le film t'a plu ?",
+          "why": "Passé composé: **a plu**, with the past participle."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ce cadeau la plaira.",
+          "right": "Ce cadeau lui plaira.",
+          "why": "*Plaire à* someone: indirect pronoun **lui**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ma famille me manquent.",
+          "right": "Ma famille me manque.",
+          "why": "*Ma famille* is singular, so **manque**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le voyage les a beaucoup plu.",
+          "right": "Le voyage leur a beaucoup plu.",
+          "why": "*Plaire à* + people: indirect **leur**, not *les*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il a manqué de son bus.",
+          "right": "Il a manqué son bus.",
+          "why": "To miss a bus is **manquer** + direct object; *manquer de* means to lack."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « manquer ».",
+          "from": "Je regrette beaucoup mon ancien quartier.",
+          "fr": "Mon ancien quartier me manque beaucoup.",
+          "note": "**Mon ancien quartier me manque**: the place becomes the subject."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « plaire ».",
+          "from": "Les invités ont beaucoup aimé le dessert.",
+          "fr": "Le dessert a beaucoup plu aux invités.",
+          "note": "**Le dessert a plu aux invités**: the guests take *à*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « plaire ».",
+          "from": "Est-ce que vous aimez votre nouveau bureau ?",
+          "fr": "Est-ce que votre nouveau bureau vous plaît ?",
+          "also": [
+            "Votre nouveau bureau vous plaît ?",
+            "Votre nouveau bureau vous plaît-il ?"
+          ],
+          "note": "**Votre bureau vous plaît ?** = do you like your office?"
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with the impersonal « il manque ».",
+          "from": "L'association a besoin de trois bénévoles de plus.",
+          "fr": "Il manque trois bénévoles à l'association.",
+          "also": [
+            "Il lui manque trois bénévoles."
+          ],
+          "note": "Impersonal **il manque** + noun + *à*: the verb stays singular."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « manquer de ».",
+          "from": "Il n'a pas assez d'expérience.",
+          "fr": "Il manque d'expérience.",
+          "note": "**Manquer de** + noun = not to have enough of."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « plaire » and « lui ».",
+          "from": "Il a aimé le concert.",
+          "fr": "Le concert lui a plu.",
+          "note": "**Le concert lui a plu**: *lui* is the person, *plu* doesn't change."
+        }
+      ]
+    },
+    {
+      "lesson": "a-de-with-people",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I asked him to wait.",
+          "fr": "Je lui ai demandé d'attendre.",
+          "note": "**Demander à qqn de** + infinitive: the pronoun is indirect, *lui*."
+        },
+        {
+          "id": "t02",
+          "en": "My boss allowed me to leave early.",
+          "fr": "Mon patron m'a permis de partir plus tôt.",
+          "also": [
+            "Ma patronne m'a permis de partir plus tôt.",
+            "Mon chef m'a permis de partir plus tôt.",
+            "Ma cheffe m'a permis de partir plus tôt.",
+            "Ma chef m'a permis de partir plus tôt.",
+            "Mon patron m'a permis de partir tôt.",
+            "Mon patron m'a autorisé à partir plus tôt.",
+            "Mon patron m'a autorisée à partir plus tôt."
+          ],
+          "note": "**Permettre à qqn de**: *m'* is indirect here, so nothing agrees."
+        },
+        {
+          "id": "t03",
+          "en": "They helped us carry the boxes.",
+          "hint": "« ils », « les cartons »",
+          "fr": "Ils nous ont aidés à porter les cartons.",
+          "also": [
+            "Ils nous ont aidées à porter les cartons."
+          ],
+          "note": "**Aider qqn à**: *nous* is direct, so *aidés* agrees with it."
+        },
+        {
+          "id": "t04",
+          "en": "The lawyer advised them not to sign.",
+          "fr": "L'avocat leur a conseillé de ne pas signer.",
+          "also": [
+            "L'avocate leur a conseillé de ne pas signer."
+          ],
+          "note": "**Conseiller à qqn de**: *leur*. *Ne pas* goes together before the infinitive."
+        },
+        {
+          "id": "t05",
+          "en": "Nothing will stop me from trying.",
+          "fr": "Rien ne m'empêchera d'essayer.",
+          "note": "**Empêcher qqn de**: direct pronoun *m'*."
+        },
+        {
+          "id": "t06",
+          "en": "The mayor thanked the volunteers for their work.",
+          "fr": "Le maire a remercié les bénévoles de leur travail.",
+          "also": [
+            "Le maire a remercié les bénévoles pour leur travail.",
+            "La maire a remercié les bénévoles de leur travail.",
+            "La maire a remercié les bénévoles pour leur travail."
+          ],
+          "note": "**Remercier qqn de** (or *pour*) + noun; before an infinitive, only *de*."
+        },
+        {
+          "id": "t07",
+          "en": "I promised my daughter I would come to her show.",
+          "fr": "J'ai promis à ma fille de venir à son spectacle.",
+          "also": [
+            "J'ai promis à ma fille que je viendrais à son spectacle."
+          ],
+          "note": "With **promettre à qqn de**, the one who promises does the action: I will come."
+        },
+        {
+          "id": "t08",
+          "en": "They accused him of lying.",
+          "fr": "Ils l'ont accusé de mentir.",
+          "also": [
+            "Ils l'ont accusé d'avoir menti.",
+            "Elles l'ont accusé de mentir.",
+            "Elles l'ont accusé d'avoir menti.",
+            "On l'a accusé de mentir.",
+            "On l'a accusé d'avoir menti."
+          ],
+          "note": "**Accuser qqn de**: direct pronoun *l'*."
+        },
+        {
+          "id": "t09",
+          "en": "My parents encouraged me to learn German.",
+          "fr": "Mes parents m'ont encouragé à apprendre l'allemand.",
+          "also": [
+            "Mes parents m'ont encouragée à apprendre l'allemand."
+          ],
+          "note": "**Encourager qqn à**: *m'* is direct, so the participle agrees with the speaker."
+        },
+        {
+          "id": "t10",
+          "en": "The strike forced us to cancel the trip.",
+          "fr": "La grève nous a obligés à annuler le voyage.",
+          "also": [
+            "La grève nous a obligées à annuler le voyage.",
+            "La grève nous a forcés à annuler le voyage.",
+            "La grève nous a forcées à annuler le voyage."
+          ],
+          "note": "**Obliger qqn à**: direct *nous*, with agreement: *obligés*."
+        },
+        {
+          "id": "t11",
+          "en": "I told them to be quiet.",
+          "fr": "Je leur ai dit de se taire.",
+          "note": "**Dire à qqn de** + infinitive = to tell someone to: *leur*."
+        },
+        {
+          "id": "t12",
+          "en": "Who convinced you to stay?",
+          "hint": "tu",
+          "fr": "Qui t'a convaincu de rester ?",
+          "also": [
+            "Qui t'a convaincue de rester ?",
+            "Qui est-ce qui t'a convaincu de rester ?",
+            "Qui est-ce qui t'a convaincue de rester ?"
+          ],
+          "note": "**Convaincre qqn de**: direct *t'*."
+        },
+        {
+          "id": "t13",
+          "en": "He asked to speak to the manager.",
+          "fr": "Il a demandé à parler au responsable.",
+          "also": [
+            "Il a demandé à parler au directeur.",
+            "Il a demandé à parler au gérant.",
+            "Il a demandé à parler à la responsable.",
+            "Il a demandé à parler à la directrice.",
+            "Il a demandé à parler à la gérante."
+          ],
+          "note": "**Demander à** + infinitive, with no person: he himself wants to speak."
+        },
+        {
+          "id": "t14",
+          "en": "The doctor advised her to rest.",
+          "fr": "Le médecin lui a conseillé de se reposer.",
+          "also": [
+            "La médecin lui a conseillé de se reposer."
+          ],
+          "note": "**Conseiller à qqn de**: *lui* for \"her\", and no agreement."
+        },
+        {
+          "id": "t15",
+          "en": "Can you help me fill in this form?",
+          "hint": "tu",
+          "fr": "Tu peux m'aider à remplir ce formulaire ?",
+          "also": [
+            "Est-ce que tu peux m'aider à remplir ce formulaire ?",
+            "Peux-tu m'aider à remplir ce formulaire ?"
+          ],
+          "note": "**Aider qqn à** + infinitive."
+        },
+        {
+          "id": "t16",
+          "en": "The law forbids employers to ask these questions.",
+          "fr": "La loi interdit aux employeurs de poser ces questions.",
+          "note": "**Interdire à qqn de**: the people take *à* (*aux employeurs*)."
+        },
+        {
+          "id": "t17",
+          "en": "We invited our neighbours to stay for dinner.",
+          "fr": "Nous avons invité nos voisins à rester dîner.",
+          "also": [
+            "Nous avons invité nos voisins à rester pour le dîner.",
+            "On a invité nos voisins à rester dîner.",
+            "On a invité nos voisins à rester pour le dîner.",
+            "Nous avons invité nos voisines à rester dîner."
+          ],
+          "note": "**Inviter qqn à** + infinitive."
+        },
+        {
+          "id": "t18",
+          "en": "Who allowed you to come in?",
+          "hint": "vous",
+          "fr": "Qui vous a permis d'entrer ?",
+          "also": [
+            "Qui vous a autorisé à entrer ?",
+            "Qui vous a autorisée à entrer ?",
+            "Qui vous a autorisés à entrer ?",
+            "Qui vous a autorisées à entrer ?"
+          ],
+          "note": "**Permettre à qqn de**: *vous* is indirect here, so *permis* doesn't change."
+        },
+        {
+          "id": "t19",
+          "en": "The fog prevented the plane from landing.",
+          "fr": "Le brouillard a empêché l'avion d'atterrir.",
+          "note": "**Empêcher qqn / qqch de** + infinitive."
+        },
+        {
+          "id": "t20",
+          "en": "She promised them she would keep the secret.",
+          "fr": "Elle leur a promis de garder le secret.",
+          "also": [
+            "Elle leur a promis qu'elle garderait le secret."
+          ],
+          "note": "With **promettre**, the subject (she) keeps the secret; *leur* is indirect."
+        },
+        {
+          "id": "t21",
+          "en": "I asked my neighbour to water the plants.",
+          "fr": "J'ai demandé à mon voisin d'arroser les plantes.",
+          "also": [
+            "J'ai demandé à ma voisine d'arroser les plantes."
+          ],
+          "note": "**Demander à qqn de** + infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "Nobody forced you to accept.",
+          "hint": "tu",
+          "fr": "Personne ne t'a obligé à accepter.",
+          "also": [
+            "Personne ne t'a obligée à accepter.",
+            "Personne ne t'a forcé à accepter.",
+            "Personne ne t'a forcée à accepter."
+          ],
+          "note": "**Obliger qqn à**: direct *t'*, so *obligé* agrees with \"you\"."
+        },
+        {
+          "id": "t23",
+          "en": "His parents forbade him to see her again.",
+          "fr": "Ses parents lui ont interdit de la revoir.",
+          "note": "**Interdire à qqn de**: *lui* (him); *la* (her) is the object of *revoir*."
+        },
+        {
+          "id": "t24",
+          "en": "This course will help you find a job.",
+          "hint": "vous",
+          "fr": "Cette formation vous aidera à trouver un emploi.",
+          "also": [
+            "Cette formation vous aidera à trouver un travail.",
+            "Cette formation vous aidera à trouver du travail.",
+            "Ce cours vous aidera à trouver un emploi.",
+            "Ce cours vous aidera à trouver du travail."
+          ],
+          "note": "**Aider qqn à**: *vous* is direct here."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je l'ai conseillé de se reposer.",
+          "right": "Je lui ai conseillé de se reposer.",
+          "why": "*Conseiller à qqn*: indirect **lui**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je lui ai aidé à faire ses devoirs.",
+          "right": "Je l'ai aidé à faire ses devoirs.",
+          "also": [
+            "Je l'ai aidée à faire ses devoirs."
+          ],
+          "why": "*Aider qqn*: direct **l'**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le bruit les empêche à travailler.",
+          "right": "Le bruit les empêche de travailler.",
+          "why": "*Empêcher qqn* **de**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il m'a encouragé de continuer.",
+          "right": "Il m'a encouragé à continuer.",
+          "also": [
+            "Il m'a encouragée à continuer."
+          ],
+          "why": "*Encourager qqn* **à**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Nous leur avons remerciés de leur accueil.",
+          "right": "Nous les avons remerciés de leur accueil.",
+          "also": [
+            "Nous les avons remerciées de leur accueil."
+          ],
+          "why": "*Remercier qqn*: direct **les** (and *remerciés* agrees with it)."
+        },
+        {
+          "id": "f06",
+          "wrong": "On a permis les enfants de jouer dehors.",
+          "right": "On a permis aux enfants de jouer dehors.",
+          "why": "*Permettre à qqn*: **aux enfants**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Elle a demandé son frère de l'aider.",
+          "right": "Elle a demandé à son frère de l'aider.",
+          "why": "*Demander à qqn de*: add **à**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le directeur nous a obligés de rester.",
+          "right": "Le directeur nous a obligés à rester.",
+          "also": [
+            "Le directeur nous a obligées à rester."
+          ],
+          "why": "*Obliger qqn* **à**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je les ai dit de partir.",
+          "right": "Je leur ai dit de partir.",
+          "why": "*Dire à qqn de*: indirect **leur**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il l'a convaincu à rester.",
+          "right": "Il l'a convaincu de rester.",
+          "also": [
+            "Il l'a convaincue de rester."
+          ],
+          "why": "*Convaincre qqn* **de**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Je lui ai invité à dîner.",
+          "right": "Je l'ai invité à dîner.",
+          "also": [
+            "Je l'ai invitée à dîner."
+          ],
+          "why": "*Inviter qqn*: direct **l'**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « à Paul » with a pronoun.",
+          "from": "J'ai conseillé à Paul de prendre des vacances.",
+          "fr": "Je lui ai conseillé de prendre des vacances.",
+          "note": "*Conseiller à qqn*: indirect **lui**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « Paul » with a pronoun.",
+          "from": "J'ai aidé Paul à repeindre sa cuisine.",
+          "fr": "Je l'ai aidé à repeindre sa cuisine.",
+          "note": "*Aider qqn*: direct **l'**, before the auxiliary."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « à mes voisins » with a pronoun.",
+          "from": "J'ai demandé à mes voisins de baisser la musique.",
+          "fr": "Je leur ai demandé de baisser la musique.",
+          "note": "*Demander à qqn*: indirect **leur**."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « les enfants » with a pronoun.",
+          "from": "Le froid a empêché les enfants de jouer dehors.",
+          "fr": "Le froid les a empêchés de jouer dehors.",
+          "note": "*Empêcher qqn*: direct **les**, before *a*; *empêchés* agrees with it."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « à Julie » with a pronoun.",
+          "from": "Le directeur a permis à Julie de travailler de chez elle.",
+          "fr": "Le directeur lui a permis de travailler de chez elle.",
+          "note": "*Permettre à qqn*: indirect **lui**, no agreement."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « Marc » with a pronoun.",
+          "from": "Ses amis ont convaincu Marc de se présenter aux élections.",
+          "fr": "Ses amis l'ont convaincu de se présenter aux élections.",
+          "note": "*Convaincre qqn*: direct **l'**."
+        },
+        {
+          "id": "r07",
+          "task": "Replace « Léa » with a pronoun.",
+          "from": "Nous avons invité Léa à passer le week-end chez nous.",
+          "fr": "Nous l'avons invitée à passer le week-end chez nous.",
+          "note": "*Inviter qqn*: direct **l'**, so *invitée* agrees with Léa."
+        }
+      ]
+    },
+    {
+      "lesson": "one-verb-several-meanings",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "What is this tool for?",
+          "fr": "À quoi sert cet outil ?",
+          "also": [
+            "Cet outil sert à quoi ?",
+            "À quoi ça sert, cet outil ?",
+            "Ça sert à quoi, cet outil ?"
+          ],
+          "note": "**Servir à** = to be used for; the question is *à quoi sert... ?*"
+        },
+        {
+          "id": "t02",
+          "en": "This room is used as an office.",
+          "fr": "Cette pièce sert de bureau.",
+          "note": "**Servir de** + noun with no article = to act as."
+        },
+        {
+          "id": "t03",
+          "en": "Can I use your pen?",
+          "hint": "tu, with « se servir de »",
+          "fr": "Je peux me servir de ton stylo ?",
+          "also": [
+            "Est-ce que je peux me servir de ton stylo ?",
+            "Puis-je me servir de ton stylo ?"
+          ],
+          "note": "**Se servir de** = to use."
+        },
+        {
+          "id": "t04",
+          "en": "What do you think of his new novel?",
+          "hint": "vous",
+          "fr": "Que pensez-vous de son nouveau roman ?",
+          "also": [
+            "Qu'est-ce que vous pensez de son nouveau roman ?",
+            "Vous pensez quoi de son nouveau roman ?"
+          ],
+          "note": "**Penser de** asks for an opinion."
+        },
+        {
+          "id": "t05",
+          "en": "Remember to lock the door.",
+          "hint": "tu, with « penser »",
+          "fr": "Pense à fermer la porte à clé.",
+          "also": [
+            "Pense à fermer la porte à clef.",
+            "Pense à verrouiller la porte."
+          ],
+          "note": "**Penser à** + infinitive = to remember to."
+        },
+        {
+          "id": "t06",
+          "en": "I'm very attached to this house.",
+          "hint": "with « tenir »",
+          "fr": "Je tiens beaucoup à cette maison.",
+          "also": [
+            "Je tiens énormément à cette maison."
+          ],
+          "note": "**Tenir à** + noun = to care about, be attached to."
+        },
+        {
+          "id": "t07",
+          "en": "She takes after her grandmother.",
+          "fr": "Elle tient de sa grand-mère.",
+          "note": "**Tenir de** = to take after."
+        },
+        {
+          "id": "t08",
+          "en": "He plays the guitar in a band.",
+          "fr": "Il joue de la guitare dans un groupe.",
+          "note": "**Jouer de** + instrument: *de la guitare*."
+        },
+        {
+          "id": "t09",
+          "en": "Do you play chess?",
+          "hint": "tu",
+          "fr": "Tu joues aux échecs ?",
+          "also": [
+            "Est-ce que tu joues aux échecs ?",
+            "Joues-tu aux échecs ?"
+          ],
+          "note": "**Jouer à** + game: *aux échecs* (*à* + *les*)."
+        },
+        {
+          "id": "t10",
+          "en": "We took advantage of the sales to buy a sofa.",
+          "fr": "Nous avons profité des soldes pour acheter un canapé.",
+          "also": [
+            "Nous avons profité des soldes pour nous acheter un canapé.",
+            "On a profité des soldes pour acheter un canapé.",
+            "On a profité des soldes pour s'acheter un canapé."
+          ],
+          "note": "**Profiter de** = to take advantage of: *des soldes* (*de* + *les*)."
+        },
+        {
+          "id": "t11",
+          "en": "These measures will benefit small businesses.",
+          "fr": "Ces mesures profiteront aux petites entreprises.",
+          "also": [
+            "Ces mesures vont profiter aux petites entreprises."
+          ],
+          "note": "**Profiter à** = to benefit someone or something."
+        },
+        {
+          "id": "t12",
+          "en": "I use this app every day.",
+          "hint": "with « se servir de »",
+          "fr": "Je me sers de cette application tous les jours.",
+          "also": [
+            "Je me sers de cette appli tous les jours.",
+            "Je me sers de cette application chaque jour.",
+            "Je me sers de cette appli chaque jour."
+          ],
+          "note": "**Se servir de** = to use."
+        },
+        {
+          "id": "t13",
+          "en": "What's the point of complaining?",
+          "fr": "À quoi ça sert de se plaindre ?",
+          "also": [
+            "À quoi sert-il de se plaindre ?",
+            "À quoi bon se plaindre ?"
+          ],
+          "note": "**À quoi ça sert de** + infinitive? = what's the point of...?"
+        },
+        {
+          "id": "t14",
+          "en": "I often think about my childhood.",
+          "fr": "Je pense souvent à mon enfance.",
+          "note": "**Penser à** + noun = to think about."
+        },
+        {
+          "id": "t15",
+          "en": "I'm thinking about it.",
+          "hint": "« it » = your offer",
+          "fr": "J'y pense.",
+          "also": [
+            "J'y réfléchis."
+          ],
+          "note": "*Penser à* + a thing → **y**: *j'y pense*."
+        },
+        {
+          "id": "t16",
+          "en": "This old sheet serves as a curtain.",
+          "fr": "Ce vieux drap sert de rideau.",
+          "note": "**Servir de** + noun with no article."
+        },
+        {
+          "id": "t17",
+          "en": "It's no use shouting.",
+          "fr": "Ça ne sert à rien de crier.",
+          "also": [
+            "Cela ne sert à rien de crier.",
+            "Il ne sert à rien de crier.",
+            "Ça ne sert à rien de hurler."
+          ],
+          "note": "**Ne servir à rien** = to be no use."
+        },
+        {
+          "id": "t18",
+          "en": "He insists on paying for the meal.",
+          "hint": "with « tenir »",
+          "fr": "Il tient à payer le repas.",
+          "note": "**Tenir à** + infinitive = to insist on, be keen to."
+        },
+        {
+          "id": "t19",
+          "en": "She plays tennis every Saturday.",
+          "fr": "Elle joue au tennis tous les samedis.",
+          "also": [
+            "Elle joue au tennis chaque samedi.",
+            "Elle joue au tennis le samedi."
+          ],
+          "note": "**Jouer à** + sport: *au tennis*."
+        },
+        {
+          "id": "t20",
+          "en": "Did you remember the tickets?",
+          "hint": "tu",
+          "fr": "Tu as pensé aux billets ?",
+          "also": [
+            "Est-ce que tu as pensé aux billets ?",
+            "As-tu pensé aux billets ?"
+          ],
+          "note": "**Penser à** + noun = to remember (to bring)."
+        },
+        {
+          "id": "t21",
+          "en": "I use it to cut bread.",
+          "hint": "« it » = this knife",
+          "fr": "Je m'en sers pour couper le pain.",
+          "note": "*Se servir de* + a thing → **en**: *je m'en sers*."
+        },
+        {
+          "id": "t22",
+          "en": "My sister plays the cello.",
+          "fr": "Ma sœur joue du violoncelle.",
+          "note": "**Jouer du** violoncelle (*de* + *le*)."
+        },
+        {
+          "id": "t23",
+          "en": "I'm thinking of my grandmother, she's in hospital.",
+          "fr": "Je pense à ma grand-mère, elle est à l'hôpital.",
+          "note": "With a person, **penser à** + noun or *à elle*, never *y*."
+        },
+        {
+          "id": "t24",
+          "en": "This book is of no use to me.",
+          "fr": "Ce livre ne me sert à rien.",
+          "note": "**Servir à qqn**: *ne me sert à rien* = is no use to me."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Elle joue la trompette dans l'orchestre.",
+          "right": "Elle joue de la trompette dans l'orchestre.",
+          "why": "An instrument takes **jouer de**."
+        },
+        {
+          "id": "f02",
+          "wrong": "On joue du foot le dimanche.",
+          "right": "On joue au foot le dimanche.",
+          "why": "A sport takes **jouer à**: *au foot*."
+        },
+        {
+          "id": "f03",
+          "wrong": "Mon frère sert à interprète quand nos parents voyagent.",
+          "right": "Mon frère sert d'interprète quand nos parents voyagent.",
+          "why": "\"To act as\" is **servir de** + noun."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je me sers ce logiciel tous les jours.",
+          "right": "Je me sers de ce logiciel tous les jours.",
+          "why": "*Se servir* **de** = to use."
+        },
+        {
+          "id": "f05",
+          "wrong": "Que penses-tu à mon idée ?",
+          "right": "Que penses-tu de mon idée ?",
+          "why": "An opinion: **penser de**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je pense de toi tous les jours.",
+          "right": "Je pense à toi tous les jours.",
+          "why": "To think about someone: **penser à**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il tient à son grand-père : il a les mêmes yeux bleus.",
+          "right": "Il tient de son grand-père : il a les mêmes yeux bleus.",
+          "why": "To take after someone: **tenir de**. *Tenir à* means to care about."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ta sœur ? Oui, j'y pense.",
+          "right": "Ta sœur ? Oui, je pense à elle.",
+          "why": "With a person, *penser à* keeps **à** + pronoun; *y* is for things."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ces aides profitent les familles modestes.",
+          "right": "Ces aides profitent aux familles modestes.",
+          "why": "*Profiter à* = to benefit: **aux familles**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Profite les vacances !",
+          "right": "Profite des vacances !",
+          "also": [
+            "Profite bien des vacances !"
+          ],
+          "why": "*Profiter de*: **des vacances**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Nous tenons de vous informer que la réunion est annulée.",
+          "right": "Nous tenons à vous informer que la réunion est annulée.",
+          "why": "To be keen to: **tenir à** + infinitive."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « de cette perceuse » with a pronoun.",
+          "from": "Je me sers souvent de cette perceuse.",
+          "fr": "Je m'en sers souvent.",
+          "note": "*Se servir de* + a thing → **en**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « à ce problème » with a pronoun.",
+          "from": "Je pense encore à ce problème.",
+          "fr": "J'y pense encore.",
+          "note": "*Penser à* + a thing → **y**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « à mes anciens collègues » with a pronoun.",
+          "from": "Je pense souvent à mes anciens collègues.",
+          "fr": "Je pense souvent à eux.",
+          "note": "With people, **à eux**, not *y*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « servir de ».",
+          "from": "Le garage est utilisé comme atelier.",
+          "fr": "Le garage sert d'atelier.",
+          "note": "**Servir de** + noun = to be used as."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « tenir de ».",
+          "from": "Il ressemble beaucoup à son oncle.",
+          "fr": "Il tient beaucoup de son oncle.",
+          "also": [
+            "Il tient de son oncle."
+          ],
+          "note": "**Tenir de** = to take after."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « se servir de ».",
+          "from": "Elle utilise un logiciel gratuit pour ses montages.",
+          "fr": "Elle se sert d'un logiciel gratuit pour ses montages.",
+          "note": "**Se servir de** = to use; *de* + *un* → *d'un*."
+        }
+      ]
+    },
+    {
+      "lesson": "impersonal-verbs",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "It's a matter of life and death.",
+          "hint": "with « il s'agit de »",
+          "fr": "Il s'agit d'une question de vie ou de mort.",
+          "note": "**Il s'agit de** + noun = it is (a matter of)."
+        },
+        {
+          "id": "t02",
+          "en": "This article is about climate change.",
+          "fr": "Dans cet article, il s'agit du changement climatique.",
+          "also": [
+            "Cet article parle du changement climatique.",
+            "Cet article traite du changement climatique.",
+            "Dans cet article, il est question du changement climatique."
+          ],
+          "note": "A text can't be the subject of *s'agir*: **dans cet article, il s'agit de**..., or *cet article parle de*..."
+        },
+        {
+          "id": "t03",
+          "en": "Apparently the shop is closing next month.",
+          "fr": "Il paraît que le magasin ferme le mois prochain.",
+          "also": [
+            "Il paraît que le magasin va fermer le mois prochain.",
+            "Il paraît que la boutique ferme le mois prochain.",
+            "Il paraît que la boutique va fermer le mois prochain.",
+            "Apparemment, le magasin ferme le mois prochain.",
+            "Apparemment, le magasin va fermer le mois prochain."
+          ],
+          "note": "**Il paraît que** + indicative = apparently (what people say)."
+        },
+        {
+          "id": "t04",
+          "en": "You'd better book in advance.",
+          "hint": "vous, with « il vaut mieux »",
+          "fr": "Il vaut mieux réserver à l'avance.",
+          "also": [
+            "Il vaut mieux réserver d'avance.",
+            "Il vaut mieux que vous réserviez à l'avance.",
+            "Il vaut mieux que vous réserviez d'avance.",
+            "Mieux vaut réserver à l'avance."
+          ],
+          "note": "**Il vaut mieux** + infinitive, or *que* + subjunctive."
+        },
+        {
+          "id": "t05",
+          "en": "I've only got five minutes left.",
+          "fr": "Il ne me reste que cinq minutes.",
+          "also": [
+            "Il ne me reste plus que cinq minutes.",
+            "Il me reste seulement cinq minutes."
+          ],
+          "note": "**Il me reste** = I have... left; the verb stays singular."
+        },
+        {
+          "id": "t06",
+          "en": "All you have to do is call this number.",
+          "hint": "vous",
+          "fr": "Il suffit d'appeler ce numéro.",
+          "also": [
+            "Il vous suffit d'appeler ce numéro.",
+            "Vous n'avez qu'à appeler ce numéro."
+          ],
+          "note": "**Il suffit de** + infinitive = all you have to do is."
+        },
+        {
+          "id": "t07",
+          "en": "There is talk of a new tax.",
+          "fr": "Il est question d'un nouvel impôt.",
+          "also": [
+            "Il est question d'une nouvelle taxe."
+          ],
+          "note": "**Il est question de** = there is talk of."
+        },
+        {
+          "id": "t08",
+          "en": "It's better that he doesn't know.",
+          "fr": "Il vaut mieux qu'il ne le sache pas.",
+          "also": [
+            "Mieux vaut qu'il ne le sache pas."
+          ],
+          "note": "**Il vaut mieux que** + subjunctive: *sache*."
+        },
+        {
+          "id": "t09",
+          "en": "There are three tickets left.",
+          "fr": "Il reste trois billets.",
+          "also": [
+            "Il reste trois places.",
+            "Il reste encore trois billets.",
+            "Il reste encore trois places."
+          ],
+          "note": "**Il reste** + plural noun: still singular *reste*."
+        },
+        {
+          "id": "t10",
+          "en": "A little patience is all it takes.",
+          "fr": "Il suffit d'un peu de patience.",
+          "also": [
+            "Un peu de patience suffit."
+          ],
+          "note": "**Il suffit de** + noun = all it takes is."
+        },
+        {
+          "id": "t11",
+          "en": "What is it about?",
+          "hint": "formal",
+          "fr": "De quoi s'agit-il ?",
+          "also": [
+            "De quoi est-ce qu'il s'agit ?"
+          ],
+          "note": "**De quoi s'agit-il ?** = what is it about? (polite)."
+        },
+        {
+          "id": "t12",
+          "en": "Now it is a question of finding a solution.",
+          "fr": "Il s'agit maintenant de trouver une solution.",
+          "also": [
+            "Il s'agit désormais de trouver une solution.",
+            "Maintenant, il s'agit de trouver une solution."
+          ],
+          "note": "**Il s'agit de** + infinitive = what matters now is to..."
+        },
+        {
+          "id": "t13",
+          "en": "Apparently she has moved to Canada.",
+          "fr": "Il paraît qu'elle a déménagé au Canada.",
+          "also": [
+            "Il paraît qu'elle s'est installée au Canada.",
+            "Il paraît qu'elle est partie vivre au Canada.",
+            "Apparemment, elle a déménagé au Canada."
+          ],
+          "note": "**Il paraît que** + indicative, not subjunctive."
+        },
+        {
+          "id": "t14",
+          "en": "It's better to say nothing.",
+          "fr": "Il vaut mieux ne rien dire.",
+          "also": [
+            "Mieux vaut ne rien dire."
+          ],
+          "note": "**Il vaut mieux** + *ne rien* + infinitive: both parts of the negative go before the infinitive."
+        },
+        {
+          "id": "t15",
+          "en": "How much money do you have left?",
+          "hint": "tu",
+          "fr": "Combien d'argent te reste-t-il ?",
+          "also": [
+            "Combien te reste-t-il d'argent ?",
+            "Il te reste combien d'argent ?",
+            "Combien d'argent il te reste ?"
+          ],
+          "note": "**Il te reste**: impersonal *il*, with *te* for the person."
+        },
+        {
+          "id": "t16",
+          "en": "All it takes is for one person to refuse.",
+          "fr": "Il suffit qu'une personne refuse.",
+          "also": [
+            "Il suffit qu'une seule personne refuse.",
+            "Il suffit que quelqu'un refuse."
+          ],
+          "note": "**Il suffit que** + subjunctive."
+        },
+        {
+          "id": "t17",
+          "en": "The point is not to win but to take part.",
+          "fr": "Il ne s'agit pas de gagner mais de participer.",
+          "also": [
+            "L'important n'est pas de gagner mais de participer.",
+            "L'essentiel n'est pas de gagner mais de participer."
+          ],
+          "note": "**Il ne s'agit pas de... mais de...** = the point is not... but..."
+        },
+        {
+          "id": "t18",
+          "en": "There's no question of giving up.",
+          "fr": "Il n'est pas question d'abandonner.",
+          "also": [
+            "Il n'est pas question de renoncer.",
+            "Il est hors de question d'abandonner.",
+            "Il est hors de question de renoncer."
+          ],
+          "note": "**Il n'est pas question de** = there's no question of (a firm no)."
+        },
+        {
+          "id": "t19",
+          "en": "Is there any coffee left?",
+          "fr": "Il reste du café ?",
+          "also": [
+            "Est-ce qu'il reste du café ?",
+            "Reste-t-il du café ?"
+          ],
+          "note": "**Il reste** + partitive: *du café*."
+        },
+        {
+          "id": "t20",
+          "en": "You'd better hurry, the train leaves in ten minutes.",
+          "hint": "tu, with « il vaut mieux »",
+          "fr": "Il vaut mieux que tu te dépêches, le train part dans dix minutes.",
+          "also": [
+            "Il vaudrait mieux que tu te dépêches, le train part dans dix minutes."
+          ],
+          "note": "**Il vaut mieux que tu** + subjunctive (*te dépêches*)."
+        },
+        {
+          "id": "t21",
+          "en": "It's not a criticism, just a suggestion.",
+          "hint": "with « il s'agit de »",
+          "fr": "Il ne s'agit pas d'une critique, juste d'une suggestion.",
+          "also": [
+            "Il ne s'agit pas d'une critique, seulement d'une suggestion.",
+            "Il ne s'agit pas d'une critique, simplement d'une suggestion."
+          ],
+          "note": "**Il ne s'agit pas d'une critique**: repeat *de* before the second noun."
+        },
+        {
+          "id": "t22",
+          "en": "One click is enough to subscribe.",
+          "fr": "Il suffit d'un clic pour s'abonner.",
+          "also": [
+            "Un clic suffit pour s'abonner."
+          ],
+          "note": "**Il suffit d'un clic pour** + infinitive."
+        },
+        {
+          "id": "t23",
+          "en": "We have two days left to finish the report.",
+          "fr": "Il nous reste deux jours pour finir le rapport.",
+          "also": [
+            "Il nous reste deux jours pour terminer le rapport.",
+            "Il nous reste deux jours pour achever le rapport."
+          ],
+          "note": "**Il nous reste** + time + *pour* + infinitive."
+        },
+        {
+          "id": "t24",
+          "en": "At the meeting, there was talk of moving offices.",
+          "fr": "Pendant la réunion, il a été question de déménager les bureaux.",
+          "also": [
+            "Lors de la réunion, il a été question de déménager les bureaux.",
+            "À la réunion, il a été question de déménager les bureaux.",
+            "Pendant la réunion, il a été question de changer de bureaux.",
+            "Lors de la réunion, il a été question de changer de bureaux."
+          ],
+          "note": "**Il a été question de** = there was talk of (passé composé of *il est question*)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ce documentaire s'agit de la pollution des océans.",
+          "right": "Ce documentaire parle de la pollution des océans.",
+          "also": [
+            "Ce documentaire traite de la pollution des océans."
+          ],
+          "why": "A documentary can't be the subject of *s'agir*: **parle de** (or *dans ce documentaire, il s'agit de*)."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il paraît qu'il soit malade.",
+          "right": "Il paraît qu'il est malade.",
+          "why": "*Il paraît que* + indicative."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il vaut mieux que tu pars maintenant.",
+          "right": "Il vaut mieux que tu partes maintenant.",
+          "why": "*Il vaut mieux que* + subjunctive: **partes**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il me restent trois jours de congé.",
+          "right": "Il me reste trois jours de congé.",
+          "why": "Impersonal: **reste** stays singular."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il suffit que vous remplissez ce formulaire.",
+          "right": "Il suffit que vous remplissiez ce formulaire.",
+          "why": "*Il suffit que* + subjunctive: **remplissiez**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il suffit cliquer sur le lien.",
+          "right": "Il suffit de cliquer sur le lien.",
+          "why": "*Il suffit* **de** + infinitive."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il s'agit un malentendu.",
+          "right": "Il s'agit d'un malentendu.",
+          "why": "*S'agir* **de**: *il s'agit d'un*..."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il est question à construire un nouveau stade.",
+          "right": "Il est question de construire un nouveau stade.",
+          "why": "*Il est question* **de**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il faut mieux attendre.",
+          "right": "Il vaut mieux attendre.",
+          "why": "*Il faut mieux* is a common slip for **il vaut mieux** (it is better)."
+        },
+        {
+          "id": "f10",
+          "wrong": "Elle s'agit d'une amie d'enfance.",
+          "right": "Il s'agit d'une amie d'enfance.",
+          "why": "*S'agir* only takes the impersonal **il**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « il vaut mieux ».",
+          "from": "Tu ferais mieux de te reposer.",
+          "fr": "Il vaut mieux que tu te reposes.",
+          "also": [
+            "Il vaudrait mieux que tu te reposes."
+          ],
+          "note": "**Il vaut mieux que** + subjunctive."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « il me reste ».",
+          "from": "J'ai encore deux chapitres à lire.",
+          "fr": "Il me reste deux chapitres à lire.",
+          "note": "**Il me reste** + noun + *à* + infinitive."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « il paraît que ».",
+          "from": "On dit que les loyers vont encore augmenter.",
+          "fr": "Il paraît que les loyers vont encore augmenter.",
+          "note": "**Il paraît que** + indicative reports hearsay."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « il suffit de ».",
+          "from": "Vous devez seulement présenter votre carte.",
+          "fr": "Il suffit de présenter votre carte.",
+          "also": [
+            "Il vous suffit de présenter votre carte."
+          ],
+          "note": "**Il suffit de** + infinitive."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « il s'agit de ».",
+          "from": "Ce livre parle d'un médecin de campagne.",
+          "fr": "Dans ce livre, il s'agit d'un médecin de campagne.",
+          "note": "The book can't be the subject: **dans ce livre, il s'agit de**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « il est question de ».",
+          "from": "On parle de supprimer cette ligne de bus.",
+          "fr": "Il est question de supprimer cette ligne de bus.",
+          "note": "**Il est question de** + infinitive = there is talk of."
+        }
+      ]
+    }
+  ]
+}

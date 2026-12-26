@@ -1,0 +1,1734 @@
+{
+  "topic": "register",
+  "lessons": [
+    {
+      "lesson": "everyday-or-formal",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "We will send you the documents by Friday.",
+          "hint": "formal email",
+          "fr": "Nous vous enverrons les documents d'ici vendredi.",
+          "also": [
+            "Nous vous ferons parvenir les documents d'ici vendredi.",
+            "Nous vous enverrons les documents vendredi au plus tard.",
+            "Nous vous ferons parvenir les documents vendredi au plus tard.",
+            "Nous vous enverrons les documents au plus tard vendredi.",
+            "Nous vous ferons parvenir les documents au plus tard vendredi."
+          ],
+          "note": "Formal: **nous**, not *on*. *Faire parvenir* is a polished alternative to *envoyer*."
+        },
+        {
+          "id": "t02",
+          "en": "Could you tell me what time the office opens?",
+          "hint": "formal",
+          "fr": "Pourriez-vous me dire à quelle heure le bureau ouvre ?",
+          "also": [
+            "Pourriez-vous me dire à quelle heure ouvre le bureau ?",
+            "Pourriez-vous m'indiquer à quelle heure le bureau ouvre ?",
+            "Pourriez-vous m'indiquer à quelle heure ouvre le bureau ?",
+            "Pouvez-vous me dire à quelle heure le bureau ouvre ?",
+            "Pouvez-vous me dire à quelle heure ouvre le bureau ?"
+          ],
+          "note": "Formal: ask with inversion, ideally in the conditional: **Pourriez-vous**... ?"
+        },
+        {
+          "id": "t03",
+          "en": "This is why we have decided to postpone the meeting.",
+          "hint": "formal letter",
+          "fr": "C'est pourquoi nous avons décidé de reporter la réunion.",
+          "also": [
+            "C'est la raison pour laquelle nous avons décidé de reporter la réunion.",
+            "C'est pour cette raison que nous avons décidé de reporter la réunion.",
+            "C'est pourquoi nous avons décidé de repousser la réunion.",
+            "C'est pourquoi nous avons pris la décision de reporter la réunion."
+          ],
+          "note": "Formal: **c'est pourquoi** (that is why), where everyday French would say *du coup*."
+        },
+        {
+          "id": "t04",
+          "en": "Many students have complained about the new timetable.",
+          "hint": "formal report",
+          "fr": "De nombreux étudiants se sont plaints du nouvel emploi du temps.",
+          "also": [
+            "Beaucoup d'étudiants se sont plaints du nouvel emploi du temps.",
+            "De nombreux élèves se sont plaints du nouvel emploi du temps.",
+            "Beaucoup d'élèves se sont plaints du nouvel emploi du temps."
+          ],
+          "note": "Formal: **de nombreux** or *beaucoup de*; *plein de* is everyday only."
+        },
+        {
+          "id": "t05",
+          "en": "However, this solution has a major drawback.",
+          "hint": "essay",
+          "fr": "Cependant, cette solution présente un inconvénient majeur.",
+          "also": [
+            "Toutefois, cette solution présente un inconvénient majeur.",
+            "Néanmoins, cette solution présente un inconvénient majeur.",
+            "Cette solution présente cependant un inconvénient majeur.",
+            "Cette solution présente toutefois un inconvénient majeur.",
+            "Cependant, cette solution comporte un inconvénient majeur.",
+            "Toutefois, cette solution comporte un inconvénient majeur.",
+            "Cependant, cette solution a un inconvénient majeur.",
+            "Toutefois, cette solution a un inconvénient majeur.",
+            "Mais cette solution présente un inconvénient majeur."
+          ],
+          "note": "Formal: **cependant** or *toutefois* (*mais* is fine in any style). *Présenter un inconvénient* is typical of essays."
+        },
+        {
+          "id": "t06",
+          "en": "That doesn't change anything.",
+          "hint": "formal",
+          "fr": "Cela ne change rien.",
+          "also": [
+            "Cela n'y change rien."
+          ],
+          "note": "Formal: **cela**, not *ça*, and keep the *ne*."
+        },
+        {
+          "id": "t07",
+          "en": "I'm not sure it's a good idea.",
+          "hint": "everyday speech, without « ne »",
+          "fr": "Je suis pas sûr que ce soit une bonne idée.",
+          "also": [
+            "Je suis pas sûre que ce soit une bonne idée."
+          ],
+          "note": "Everyday speech often drops **ne**: *je suis pas sûr*. Never do this in formal writing."
+        },
+        {
+          "id": "t08",
+          "en": "Do you want to come with us on Saturday?",
+          "hint": "text to a friend",
+          "fr": "Tu veux venir avec nous samedi ?",
+          "also": [
+            "Tu veux venir avec nous ce samedi ?",
+            "Est-ce que tu veux venir avec nous samedi ?",
+            "Est-ce que tu veux venir avec nous ce samedi ?"
+          ],
+          "note": "Everyday: *tu* and a rising tone. *Est-ce que* is neutral; inversion would sound stiff in a text."
+        },
+        {
+          "id": "t09",
+          "en": "Would you be so kind as to send me a copy of the invoice?",
+          "hint": "formal",
+          "fr": "Auriez-vous l'amabilité de m'envoyer une copie de la facture ?",
+          "also": [
+            "Auriez-vous l'obligeance de m'envoyer une copie de la facture ?",
+            "Auriez-vous la gentillesse de m'envoyer une copie de la facture ?",
+            "Auriez-vous l'amabilité de me faire parvenir une copie de la facture ?",
+            "Auriez-vous l'obligeance de me faire parvenir une copie de la facture ?",
+            "Auriez-vous la gentillesse de me faire parvenir une copie de la facture ?",
+            "Auriez-vous l'amabilité de me transmettre une copie de la facture ?"
+          ],
+          "note": "Formal: **Auriez-vous l'amabilité de** + infinitive is a very polite request."
+        },
+        {
+          "id": "t10",
+          "en": "Please find attached my CV and a covering letter.",
+          "hint": "job application",
+          "fr": "Vous trouverez ci-joint mon CV ainsi qu'une lettre de motivation.",
+          "also": [
+            "Veuillez trouver ci-joint mon CV ainsi qu'une lettre de motivation.",
+            "Vous trouverez ci-joint mon CV et une lettre de motivation.",
+            "Veuillez trouver ci-joint mon CV et une lettre de motivation.",
+            "Vous trouverez ci-joint mon curriculum vitae ainsi qu'une lettre de motivation.",
+            "Vous trouverez en pièce jointe mon CV ainsi qu'une lettre de motivation.",
+            "Veuillez trouver en pièce jointe mon CV ainsi qu'une lettre de motivation."
+          ],
+          "note": "Formal: **Vous trouverez ci-joint** introduces an attachment; *ci-joint* does not change when it comes before the noun."
+        },
+        {
+          "id": "t11",
+          "en": "We regret to inform you that your application has not been successful.",
+          "hint": "formal letter, « la candidature »",
+          "fr": "Nous avons le regret de vous informer que votre candidature n'a pas été retenue.",
+          "also": [
+            "Nous regrettons de vous informer que votre candidature n'a pas été retenue.",
+            "Nous avons le regret de vous annoncer que votre candidature n'a pas été retenue.",
+            "Nous sommes au regret de vous informer que votre candidature n'a pas été retenue.",
+            "Nous avons le regret de vous informer que votre candidature n'a pas été acceptée."
+          ],
+          "note": "Formal: **nous avons le regret de** + infinitive. A successful application is *retenue*."
+        },
+        {
+          "id": "t12",
+          "en": "We're going to the cinema tonight, are you coming?",
+          "hint": "everyday, with « on »",
+          "fr": "On va au cinéma ce soir, tu viens ?",
+          "also": [
+            "On va au ciné ce soir, tu viens ?",
+            "Ce soir, on va au cinéma, tu viens ?",
+            "Ce soir, on va au ciné, tu viens ?",
+            "On va au cinéma ce soir, tu viens avec nous ?",
+            "On va au ciné ce soir, tu viens avec nous ?"
+          ],
+          "note": "Everyday: **on** for \"we\", *ciné* for *cinéma*, and a question by tone alone."
+        },
+        {
+          "id": "t13",
+          "en": "I left something at your place.",
+          "hint": "everyday, with « un truc »",
+          "fr": "J'ai oublié un truc chez toi.",
+          "also": [
+            "J'ai laissé un truc chez toi."
+          ],
+          "note": "Everyday: **un truc** (a thing). In formal writing: *une chose*, *quelque chose*."
+        },
+        {
+          "id": "t14",
+          "en": "I've got loads of work, so I'm staying in tonight.",
+          "hint": "everyday: « plein de », « du coup »",
+          "fr": "J'ai plein de boulot, du coup je reste à la maison ce soir.",
+          "also": [
+            "J'ai plein de travail, du coup je reste à la maison ce soir.",
+            "J'ai plein de boulot, du coup je reste chez moi ce soir.",
+            "J'ai plein de travail, du coup je reste chez moi ce soir.",
+            "J'ai plein de boulot, du coup ce soir je reste à la maison.",
+            "J'ai plein de boulot, du coup ce soir je reste chez moi.",
+            "J'ai plein de travail, du coup ce soir je reste à la maison.",
+            "J'ai plein de travail, du coup ce soir je reste chez moi."
+          ],
+          "note": "Everyday: **plein de**, **du coup**, *le boulot*. Formal: *beaucoup de travail*, *c'est pourquoi*."
+        },
+        {
+          "id": "t15",
+          "en": "Please do not hesitate to contact me for any further information.",
+          "hint": "formal",
+          "fr": "N'hésitez pas à me contacter pour tout renseignement complémentaire.",
+          "also": [
+            "N'hésitez pas à me contacter pour toute information complémentaire.",
+            "N'hésitez pas à prendre contact avec moi pour tout renseignement complémentaire.",
+            "N'hésitez pas à prendre contact avec moi pour toute information complémentaire.",
+            "N'hésitez pas à me contacter pour tout complément d'information.",
+            "N'hésitez pas à me contacter pour de plus amples renseignements."
+          ],
+          "note": "Formal: **pour tout renseignement complémentaire** is a standard closing line in emails."
+        },
+        {
+          "id": "t16",
+          "en": "Yours faithfully.",
+          "hint": "full formula, after « Madame, Monsieur »",
+          "fr": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+          "also": [
+            "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+            "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+            "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+            "Je vous prie de recevoir, Madame, Monsieur, mes salutations distinguées.",
+            "Veuillez recevoir, Madame, Monsieur, mes salutations distinguées.",
+            "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments distingués.",
+            "Veuillez agréer, Madame, Monsieur, l'expression de mes sentiments distingués."
+          ],
+          "note": "Formal: the closing repeats the opening (*Madame, Monsieur*). *Cordialement* is the short modern option."
+        },
+        {
+          "id": "t17",
+          "en": "I am writing to you regarding your advertisement.",
+          "hint": "formal",
+          "fr": "Je vous écris au sujet de votre annonce.",
+          "also": [
+            "Je vous écris concernant votre annonce.",
+            "Je vous écris à propos de votre annonce.",
+            "Je me permets de vous écrire au sujet de votre annonce.",
+            "Je me permets de vous écrire concernant votre annonce.",
+            "Je vous contacte au sujet de votre annonce.",
+            "Je me permets de vous contacter au sujet de votre annonce."
+          ],
+          "note": "Formal: **au sujet de** or *concernant* opens the topic; *je me permets de* adds politeness."
+        },
+        {
+          "id": "t18",
+          "en": "Consequently, the event has been cancelled.",
+          "hint": "formal, start with « Par conséquent »",
+          "fr": "Par conséquent, l'événement a été annulé.",
+          "also": [
+            "Par conséquent, l'évènement a été annulé.",
+            "Par conséquent, la manifestation a été annulée."
+          ],
+          "note": "Formal: **par conséquent** = consequently; *du coup* would be everyday."
+        },
+        {
+          "id": "t19",
+          "en": "This reform raises many problems.",
+          "hint": "essay",
+          "fr": "Cette réforme pose de nombreux problèmes.",
+          "also": [
+            "Cette réforme soulève de nombreux problèmes.",
+            "Cette réforme pose beaucoup de problèmes.",
+            "Cette réforme soulève beaucoup de problèmes.",
+            "Cette réforme pose bien des problèmes.",
+            "Cette réforme soulève bien des problèmes."
+          ],
+          "note": "Formal: **de nombreux** sounds written; *plein de problèmes* would be everyday."
+        },
+        {
+          "id": "t20",
+          "en": "Could you acknowledge receipt of this email?",
+          "hint": "formal",
+          "fr": "Pourriez-vous accuser réception de ce courriel ?",
+          "also": [
+            "Pourriez-vous accuser réception de ce mail ?",
+            "Pourriez-vous accuser réception de cet e-mail ?",
+            "Pourriez-vous accuser réception de cet email ?",
+            "Pourriez-vous accuser réception de ce message ?",
+            "Pouvez-vous accuser réception de ce courriel ?",
+            "Pouvez-vous accuser réception de ce message ?"
+          ],
+          "note": "Formal: **accuser réception de** = acknowledge receipt of. *Courriel* is the official word for email."
+        },
+        {
+          "id": "t21",
+          "en": "Unfortunately, I will not be able to attend Thursday's meeting.",
+          "hint": "formal",
+          "fr": "Malheureusement, je ne pourrai pas assister à la réunion de jeudi.",
+          "also": [
+            "Je ne pourrai malheureusement pas assister à la réunion de jeudi.",
+            "Malheureusement, il ne me sera pas possible d'assister à la réunion de jeudi.",
+            "Il ne me sera malheureusement pas possible d'assister à la réunion de jeudi.",
+            "Malheureusement, je ne serai pas en mesure d'assister à la réunion de jeudi.",
+            "Je ne serai malheureusement pas en mesure d'assister à la réunion de jeudi."
+          ],
+          "note": "Formal: keep **ne**. *Assister à* = attend; *être en mesure de* = be able to."
+        },
+        {
+          "id": "t22",
+          "en": "Hi! Are you free tonight?",
+          "hint": "text to a friend",
+          "fr": "Salut ! Tu es libre ce soir ?",
+          "also": [
+            "Salut ! T'es libre ce soir ?",
+            "Salut ! Tu es dispo ce soir ?",
+            "Salut ! T'es dispo ce soir ?",
+            "Coucou ! Tu es libre ce soir ?",
+            "Coucou ! T'es libre ce soir ?",
+            "Coucou ! Tu es dispo ce soir ?",
+            "Coucou ! T'es dispo ce soir ?",
+            "Salut ! Est-ce que tu es libre ce soir ?"
+          ],
+          "note": "Everyday: **Salut** or *Coucou*, *tu*, *dispo*, a rising tone. *T'es* is how *tu es* is often written in texts."
+        },
+        {
+          "id": "t23",
+          "en": "We couldn't find the restaurant, so we had a pizza.",
+          "hint": "everyday: « on », « du coup »",
+          "fr": "On n'a pas trouvé le restaurant, du coup on a mangé une pizza.",
+          "also": [
+            "On a pas trouvé le restaurant, du coup on a mangé une pizza.",
+            "On n'a pas trouvé le resto, du coup on a mangé une pizza.",
+            "On a pas trouvé le resto, du coup on a mangé une pizza.",
+            "On n'a pas réussi à trouver le restaurant, du coup on a mangé une pizza.",
+            "On n'a pas réussi à trouver le resto, du coup on a mangé une pizza.",
+            "On a pas réussi à trouver le restaurant, du coup on a mangé une pizza.",
+            "On a pas réussi à trouver le resto, du coup on a mangé une pizza."
+          ],
+          "note": "Everyday: **on**, **du coup**, *resto*. Careful writing keeps the *n'* of *on n'a pas* (hard to hear, but it belongs there); casual speech and texts often drop it."
+        },
+        {
+          "id": "t24",
+          "en": "Thank you in advance for your reply.",
+          "hint": "formal, with « Je vous remercie »",
+          "fr": "Je vous remercie par avance de votre réponse.",
+          "also": [
+            "Je vous remercie d'avance de votre réponse.",
+            "Je vous remercie par avance pour votre réponse.",
+            "Je vous remercie d'avance pour votre réponse."
+          ],
+          "note": "Formal: **Je vous remercie par avance de** + noun. A text would just say *Merci d'avance !*"
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Madame, Monsieur, j'ai plein de questions concernant votre offre.",
+          "right": "Madame, Monsieur, j'ai plusieurs questions concernant votre offre.",
+          "also": [
+            "Madame, Monsieur, j'ai quelques questions concernant votre offre."
+          ],
+          "why": "*Plein de* is everyday and clashes with a formal opening: **plusieurs** or *quelques*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Veuillez trouver ci-joint le truc que vous m'avez demandé.",
+          "right": "Veuillez trouver ci-joint le document que vous m'avez demandé.",
+          "also": [
+            "Veuillez trouver ci-joint le fichier que vous m'avez demandé.",
+            "Veuillez trouver ci-joint le formulaire que vous m'avez demandé."
+          ],
+          "why": "*Un truc* is everyday; a formal email names the thing: **le document**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Votre dossier est incomplet, du coup nous ne pouvons pas le traiter.",
+          "right": "Votre dossier est incomplet, par conséquent nous ne pouvons pas le traiter.",
+          "also": [
+            "Votre dossier est incomplet, c'est pourquoi nous ne pouvons pas le traiter."
+          ],
+          "why": "Formal letter: *du coup* is everyday. Use **par conséquent** or *c'est pourquoi*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nous vous remercions de votre patience et on vous recontactera rapidement.",
+          "right": "Nous vous remercions de votre patience et nous vous recontacterons rapidement.",
+          "also": [
+            "Nous vous remercions de votre patience et vous recontacterons rapidement."
+          ],
+          "why": "Formal: keep **nous** all the way through; *on* for \"we\" is everyday."
+        },
+        {
+          "id": "f05",
+          "wrong": "Madame, Monsieur, vous pouvez me dire si le poste est toujours disponible ?",
+          "right": "Madame, Monsieur, pourriez-vous me dire si le poste est toujours disponible ?",
+          "also": [
+            "Madame, Monsieur, pouvez-vous me dire si le poste est toujours disponible ?"
+          ],
+          "why": "A rising tone is everyday. A formal letter asks with inversion: **pourriez-vous**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Dans un premier temps, nous verrons que ça pose de réels problèmes.",
+          "right": "Dans un premier temps, nous verrons que cela pose de réels problèmes.",
+          "why": "Essay: **cela**, not *ça*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je vous informe que je peux pas assister à la réunion.",
+          "right": "Je vous informe que je ne peux pas assister à la réunion.",
+          "also": [
+            "Je vous informe que je ne pourrai pas assister à la réunion."
+          ],
+          "why": "Formal writing keeps **ne** in every negative."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je souhaiterais poser ma candidature pour ce boulot.",
+          "right": "Je souhaiterais poser ma candidature pour ce poste.",
+          "also": [
+            "Je souhaiterais poser ma candidature pour cet emploi."
+          ],
+          "why": "*Boulot* is everyday; in an application: **poste** or *emploi*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je vous remercie pour votre aide. Bises.",
+          "right": "Je vous remercie pour votre aide. Cordialement.",
+          "also": [
+            "Je vous remercie pour votre aide. Bien cordialement.",
+            "Je vous remercie pour votre aide. Bien à vous."
+          ],
+          "why": "*Bises* is for friends and family; to a stranger, end with **Cordialement**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Nous avons reçu plein de candidatures pour ce poste.",
+          "right": "Nous avons reçu beaucoup de candidatures pour ce poste.",
+          "also": [
+            "Nous avons reçu un grand nombre de candidatures pour ce poste."
+          ],
+          "why": "Formal: **beaucoup de** or *un grand nombre de*; *plein de* is everyday."
+        },
+        {
+          "id": "f11",
+          "wrong": "Madame, il est super important que vous signiez avant lundi.",
+          "right": "Madame, il est très important que vous signiez avant lundi.",
+          "also": [
+            "Madame, il est extrêmement important que vous signiez avant lundi."
+          ],
+          "why": "*Super* (= very) is everyday; formal French says **très** or *extrêmement*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite in formal French.",
+          "from": "On vous rappellera demain.",
+          "fr": "Nous vous rappellerons demain.",
+          "note": "Formal: **nous** instead of *on* (= we)."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite as a formal question with inversion.",
+          "from": "Vous pouvez m'envoyer le devis ?",
+          "fr": "Pourriez-vous m'envoyer le devis ?",
+          "also": [
+            "Pouvez-vous m'envoyer le devis ?",
+            "Pourriez-vous me faire parvenir le devis ?"
+          ],
+          "note": "Formal: inversion, and the conditional **pourriez-vous** is the most polite."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « du coup » with a formal connector.",
+          "from": "Le budget a été réduit, du coup le projet prendra du retard.",
+          "fr": "Le budget a été réduit ; par conséquent, le projet prendra du retard.",
+          "also": [
+            "Le budget a été réduit, par conséquent le projet prendra du retard.",
+            "Le budget a été réduit. Par conséquent, le projet prendra du retard.",
+            "Le budget a été réduit, c'est pourquoi le projet prendra du retard.",
+            "Le budget a été réduit. C'est pourquoi le projet prendra du retard.",
+            "Le budget a été réduit, le projet prendra donc du retard.",
+            "Le budget a été réduit ; le projet prendra donc du retard."
+          ],
+          "note": "Formal: **par conséquent**, *c'est pourquoi* or *donc* instead of everyday *du coup*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal French.",
+          "from": "Ça m'étonnerait qu'il accepte.",
+          "fr": "Cela m'étonnerait qu'il accepte.",
+          "note": "Formal: **cela** instead of *ça*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite formally, starting with « De nombreux ».",
+          "from": "Il y a plein de touristes qui viennent en été.",
+          "fr": "De nombreux touristes viennent en été.",
+          "note": "Formal: **de nombreux** + noun replaces everyday *il y a plein de... qui*."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in formal French.",
+          "from": "Je sais pas si c'est possible.",
+          "fr": "Je ne sais pas si c'est possible.",
+          "also": [
+            "J'ignore si c'est possible.",
+            "Je ne sais pas si cela est possible.",
+            "J'ignore si cela est possible."
+          ],
+          "note": "Formal: put the **ne** back (or use *j'ignore si*)."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite as an everyday text to a friend, with « on ».",
+          "from": "Nous nous retrouvons devant la gare à huit heures.",
+          "fr": "On se retrouve devant la gare à huit heures.",
+          "also": [
+            "On se retrouve devant la gare à 8 heures.",
+            "On se retrouve devant la gare à 8 h.",
+            "On se retrouve à huit heures devant la gare.",
+            "On se retrouve à 8 h devant la gare."
+          ],
+          "note": "Everyday: **on se retrouve**; *on* takes the *il* form of the verb and *se*."
+        }
+      ]
+    },
+    {
+      "lesson": "formal-ne",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "The number of tourists keeps rising.",
+          "hint": "formal, « cesser » without « pas »",
+          "fr": "Le nombre de touristes ne cesse d'augmenter.",
+          "also": [
+            "Le nombre de touristes ne cesse de croître.",
+            "Le nombre de touristes ne cesse de progresser."
+          ],
+          "note": "Formal: **ne cesse de** + infinitive = keeps on... No *pas* needed."
+        },
+        {
+          "id": "t02",
+          "en": "I dare not imagine what would have happened.",
+          "hint": "formal, without « pas »",
+          "fr": "Je n'ose imaginer ce qui se serait passé.",
+          "also": [
+            "Je n'ose imaginer ce qui serait arrivé."
+          ],
+          "note": "Formal: **n'ose** + infinitive, no *pas*. Everyday: *j'ose pas imaginer*."
+        },
+        {
+          "id": "t03",
+          "en": "We cannot guarantee that the parcel will arrive before Christmas.",
+          "hint": "formal, without « pas »",
+          "fr": "Nous ne pouvons garantir que le colis arrivera avant Noël.",
+          "also": [
+            "Nous ne pouvons garantir que le colis arrive avant Noël.",
+            "Nous ne pouvons garantir que le colis sera livré avant Noël.",
+            "Nous ne pouvons garantir que le colis soit livré avant Noël.",
+            "Nous ne pouvons garantir l'arrivée du colis avant Noël."
+          ],
+          "note": "Formal: **ne pouvons** + infinitive without *pas*, common in business letters."
+        },
+        {
+          "id": "t04",
+          "en": "I could not possibly accept such a gift.",
+          "hint": "formal, with « savoir »",
+          "fr": "Je ne saurais accepter un tel cadeau.",
+          "also": [
+            "Je ne saurais accepter un pareil cadeau.",
+            "Je ne saurais accepter pareil cadeau."
+          ],
+          "note": "Formal: **je ne saurais** + infinitive = I cannot (politely). *Savoir* means \"be able to\" here."
+        },
+        {
+          "id": "t05",
+          "en": "If I am not mistaken, the meeting is on Tuesday.",
+          "hint": "formal, without « pas »",
+          "fr": "Si je ne me trompe, la réunion a lieu mardi.",
+          "also": [
+            "Si je ne m'abuse, la réunion a lieu mardi.",
+            "Si je ne me trompe, la réunion est mardi.",
+            "Si je ne m'abuse, la réunion est mardi."
+          ],
+          "note": "Formal set phrase: **si je ne me trompe** (or *si je ne m'abuse*), with no *pas*."
+        },
+        {
+          "id": "t06",
+          "en": "Let's settle the matter before the situation gets worse.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Réglons la question avant que la situation ne s'aggrave.",
+          "also": [
+            "Réglons cette question avant que la situation ne s'aggrave.",
+            "Réglons le problème avant que la situation ne s'aggrave.",
+            "Réglons cette affaire avant que la situation ne s'aggrave.",
+            "Réglons l'affaire avant que la situation ne s'aggrave.",
+            "Réglons la question avant que la situation ne se dégrade.",
+            "Réglons le problème avant que la situation ne se dégrade."
+          ],
+          "note": "Careful style: **ne** explétif after *avant que*. It adds no negation: the situation would get worse."
+        },
+        {
+          "id": "t07",
+          "en": "I'm afraid he may have misunderstood.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Je crains qu'il n'ait mal compris.",
+          "also": [
+            "J'ai peur qu'il n'ait mal compris."
+          ],
+          "note": "Careful style: **ne** explétif after *craindre que*. The meaning stays positive: he misunderstood."
+        },
+        {
+          "id": "t08",
+          "en": "I fear the government will not keep its promises.",
+          "hint": "formal, with « craindre »",
+          "fr": "Je crains que le gouvernement ne tienne pas ses promesses.",
+          "also": [
+            "Je crains que le gouvernement ne tienne pas parole."
+          ],
+          "note": "Formal: after a verb of fearing, **ne... pas** is a real negative: the promises will *not* be kept."
+        },
+        {
+          "id": "t09",
+          "en": "The repairs cost more than we had expected.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Les réparations ont coûté plus cher que nous ne l'avions prévu.",
+          "also": [
+            "Les réparations ont coûté plus cher que nous ne l'avions pensé.",
+            "Les réparations ont coûté plus cher que nous ne l'avions imaginé.",
+            "Les réparations ont coûté plus cher que nous ne le pensions.",
+            "Les réparations ont coûté plus cher que nous ne l'imaginions.",
+            "Les travaux ont coûté plus cher que nous ne l'avions prévu."
+          ],
+          "note": "Careful style: after *plus... que* + clause, **ne** explétif (and often *le*)."
+        },
+        {
+          "id": "t10",
+          "en": "Nothing will change unless Parliament changes the law.",
+          "hint": "careful style, « à moins que »",
+          "fr": "Rien ne changera à moins que le Parlement ne modifie la loi.",
+          "also": [
+            "Rien ne changera à moins que le Parlement ne change la loi.",
+            "Rien ne changera à moins que le Parlement ne modifie la législation."
+          ],
+          "note": "Careful style: **à moins que** + *ne* explétif + subjunctive."
+        },
+        {
+          "id": "t11",
+          "en": "The phone kept ringing all afternoon.",
+          "hint": "formal, « cesser » without « pas »",
+          "fr": "Le téléphone n'a cessé de sonner tout l'après-midi.",
+          "also": [
+            "Le téléphone n'a cessé de sonner de tout l'après-midi.",
+            "Le téléphone ne cessait de sonner tout l'après-midi."
+          ],
+          "note": "Formal: **n'a cessé de** = kept on; still no *pas*."
+        },
+        {
+          "id": "t12",
+          "en": "We cannot remain indifferent to this situation.",
+          "hint": "formal, « pouvoir » without « pas »",
+          "fr": "Nous ne pouvons rester indifférents à cette situation.",
+          "also": [
+            "Nous ne pouvons rester indifférentes à cette situation.",
+            "Nous ne pouvons rester indifférents face à cette situation.",
+            "Nous ne pouvons rester indifférentes face à cette situation.",
+            "Nous ne pouvons demeurer indifférents à cette situation."
+          ],
+          "note": "Formal: **ne pouvons** + infinitive without *pas*, common in speeches and editorials."
+        },
+        {
+          "id": "t13",
+          "en": "I wouldn't dare contradict him.",
+          "hint": "formal, without « pas »",
+          "fr": "Je n'oserais le contredire.",
+          "note": "Formal: **n'oserais** + infinitive, no *pas*. Everyday: *j'oserais pas le contredire*."
+        },
+        {
+          "id": "t14",
+          "en": "Call him back before he changes his mind.",
+          "hint": "vous, with ne explétif",
+          "fr": "Rappelez-le avant qu'il ne change d'avis.",
+          "also": [
+            "Rappelez-le avant qu'il ne change d'idée."
+          ],
+          "note": "Careful style: **avant qu'il ne change**; the *ne* is optional and not negative."
+        },
+        {
+          "id": "t15",
+          "en": "He spoke quietly for fear that the children might hear him.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Il parlait à voix basse de peur que les enfants ne l'entendent.",
+          "also": [
+            "Il parlait doucement de peur que les enfants ne l'entendent.",
+            "Il parlait bas de peur que les enfants ne l'entendent.",
+            "Il parlait à voix basse de crainte que les enfants ne l'entendent.",
+            "Il parlait doucement de crainte que les enfants ne l'entendent.",
+            "Il a parlé à voix basse de peur que les enfants ne l'entendent."
+          ],
+          "note": "Careful style: **de peur que** + *ne* explétif + subjunctive."
+        },
+        {
+          "id": "t16",
+          "en": "The situation is less serious than people think.",
+          "hint": "careful style, with ne explétif",
+          "fr": "La situation est moins grave qu'on ne le pense.",
+          "also": [
+            "La situation est moins grave que l'on ne le pense.",
+            "La situation est moins grave qu'on ne le croit.",
+            "La situation est moins grave que l'on ne le croit.",
+            "La situation est moins grave que les gens ne le pensent."
+          ],
+          "note": "Careful style: **ne** explétif also follows *moins... que* + clause."
+        },
+        {
+          "id": "t17",
+          "en": "He did not know what to answer.",
+          "hint": "formal, « savoir » without « pas »",
+          "fr": "Il ne savait que répondre.",
+          "also": [
+            "Il ne sut que répondre."
+          ],
+          "note": "Formal: **ne savoir que** + infinitive = not know what to; no *pas*."
+        },
+        {
+          "id": "t18",
+          "en": "She could not hold back her tears.",
+          "hint": "formal, without « pas »",
+          "fr": "Elle n'a pu retenir ses larmes.",
+          "also": [
+            "Elle ne pouvait retenir ses larmes.",
+            "Elle ne put retenir ses larmes."
+          ],
+          "note": "Formal: **n'a pu** (or *ne pouvait*) + infinitive, no *pas*."
+        },
+        {
+          "id": "t19",
+          "en": "We cannot be held responsible for lost items.",
+          "hint": "formal notice, with « savoir »",
+          "fr": "Nous ne saurions être tenus responsables des objets perdus.",
+          "also": [
+            "Nous ne saurions être tenus pour responsables des objets perdus."
+          ],
+          "note": "Formal: **ne saurions** = cannot; typical of official notices."
+        },
+        {
+          "id": "t20",
+          "en": "Unless you object, we will start at nine.",
+          "hint": "careful style, « à moins que »",
+          "fr": "À moins que vous ne vous y opposiez, nous commencerons à neuf heures.",
+          "also": [
+            "À moins que vous ne vous y opposiez, nous commencerons à 9 heures.",
+            "À moins que vous ne vous y opposiez, nous commencerons à 9 h."
+          ],
+          "note": "Careful style: **à moins que vous ne vous y opposiez**; *y* stands for the plan."
+        },
+        {
+          "id": "t21",
+          "en": "The problem is more complex than it seems.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Le problème est plus complexe qu'il n'y paraît.",
+          "also": [
+            "Le problème est plus complexe qu'il ne le paraît.",
+            "Le problème est plus compliqué qu'il n'y paraît.",
+            "Le problème est plus compliqué qu'il ne le paraît.",
+            "Le problème est plus complexe qu'il ne semble.",
+            "Le problème est plus complexe qu'il ne paraît."
+          ],
+          "note": "Careful style: **qu'il n'y paraît** (than it seems) is a set phrase with a ne explétif."
+        },
+        {
+          "id": "t22",
+          "en": "We were afraid the train would not arrive on time.",
+          "hint": "formal, with « craindre »",
+          "fr": "Nous craignions que le train n'arrive pas à l'heure.",
+          "also": [
+            "Nous craignions que le train n'arrive pas à temps."
+          ],
+          "note": "Formal: *ne... pas* after a verb of fearing is a real negative. Spelling: **nous craignions** (imperfect)."
+        },
+        {
+          "id": "t23",
+          "en": "I cannot help thinking that he lied.",
+          "hint": "formal, without « pas »",
+          "fr": "Je ne peux m'empêcher de penser qu'il a menti.",
+          "also": [
+            "Je ne puis m'empêcher de penser qu'il a menti."
+          ],
+          "note": "Formal: **je ne peux** + infinitive without *pas*; *je ne puis* is even more literary."
+        },
+        {
+          "id": "t24",
+          "en": "Many fear that the reform will widen inequality.",
+          "hint": "careful style, with ne explétif",
+          "fr": "Beaucoup craignent que la réforme n'accroisse les inégalités.",
+          "also": [
+            "Beaucoup craignent que la réforme ne creuse les inégalités.",
+            "Beaucoup craignent que la réforme n'aggrave les inégalités.",
+            "Nombreux sont ceux qui craignent que la réforme n'accroisse les inégalités.",
+            "Nombreux sont ceux qui craignent que la réforme ne creuse les inégalités."
+          ],
+          "note": "Careful style: **craindre que** + *ne* explétif + subjunctive (*accroisse*). The fear is that it *will* widen them."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Rentre avant qu'il ne fasse pas nuit.",
+          "right": "Rentre avant qu'il ne fasse nuit.",
+          "also": [
+            "Rentre avant qu'il fasse nuit."
+          ],
+          "why": "The *ne* after *avant que* is not negative, so no **pas**: night is coming."
+        },
+        {
+          "id": "f02",
+          "wrong": "Je ne saurai trop insister sur ce point.",
+          "right": "Je ne saurais trop insister sur ce point.",
+          "why": "The polite formal \"I cannot\" uses the conditional: **je ne saurais**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il n'a cessé pas de pleuvoir de toute la journée.",
+          "right": "Il n'a cessé de pleuvoir de toute la journée.",
+          "also": [
+            "Il n'a pas cessé de pleuvoir de toute la journée."
+          ],
+          "why": "Either formal **n'a cessé de** with no *pas*, or *n'a pas cessé de*: *pas* never comes after the participle."
+        },
+        {
+          "id": "f04",
+          "wrong": "Je crains que le projet ne prend du retard.",
+          "right": "Je crains que le projet ne prenne du retard.",
+          "also": [
+            "Je crains que le projet prenne du retard."
+          ],
+          "why": "After *craindre que*: subjunctive **prenne**. The *ne* is explétif."
+        },
+        {
+          "id": "f05",
+          "wrong": "Si je me ne trompe, le train part à midi.",
+          "right": "Si je ne me trompe, le train part à midi.",
+          "why": "*Ne* comes before the object pronoun: **je ne me trompe**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il est plus intelligent qu'il ne le paraît pas.",
+          "right": "Il est plus intelligent qu'il ne le paraît.",
+          "also": [
+            "Il est plus intelligent qu'il ne paraît.",
+            "Il est plus intelligent qu'il le paraît."
+          ],
+          "why": "In a comparison, *ne* is explétif: adding **pas** makes nonsense."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je ne mange de viande.",
+          "right": "Je ne mange pas de viande.",
+          "also": [
+            "Je ne mange jamais de viande.",
+            "Je ne mange plus de viande."
+          ],
+          "why": "*Ne* alone works only with a few verbs (*cesser, oser, pouvoir, savoir*). Others need **pas**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Elle a fermé la porte de peur que le chat ne sortait.",
+          "right": "Elle a fermé la porte de peur que le chat ne sorte.",
+          "also": [
+            "Elle a fermé la porte de peur que le chat sorte."
+          ],
+          "why": "*De peur que* takes the subjunctive: **ne sorte**. The *ne* is explétif and changes nothing."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je crains qu'elle ne réussisse son examen : elle n'a presque pas révisé.",
+          "right": "Je crains qu'elle ne réussisse pas son examen : elle n'a presque pas révisé.",
+          "why": "*Qu'elle ne réussisse* means she *will* pass. To fear she will **not** pass, you need *ne... pas*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Avant que vous ne partez, signez ce formulaire.",
+          "right": "Avant que vous ne partiez, signez ce formulaire.",
+          "also": [
+            "Avant que vous partiez, signez ce formulaire."
+          ],
+          "why": "*Avant que* takes the subjunctive: **partiez**. The *ne* is optional."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite formally, without « pas ».",
+          "from": "Il n'arrête pas de critiquer le gouvernement.",
+          "fr": "Il ne cesse de critiquer le gouvernement.",
+          "note": "Formal: **ne cesse de** replaces everyday *n'arrête pas de*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite formally, without « pas ».",
+          "from": "Je n'ose pas lui demander.",
+          "fr": "Je n'ose lui demander.",
+          "note": "Formal: **n'ose** + infinitive, no *pas*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite in careful style, with a ne explétif.",
+          "from": "Terminons ce dossier avant que la directrice arrive.",
+          "fr": "Terminons ce dossier avant que la directrice n'arrive.",
+          "note": "Careful style: **avant que... ne** + subjunctive; the meaning doesn't change."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in careful style, with a ne explétif.",
+          "from": "J'ai peur qu'il se perde.",
+          "fr": "J'ai peur qu'il ne se perde.",
+          "note": "Careful style: **ne** explétif after *avoir peur que*; he might get lost."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « je ne saurais ».",
+          "from": "Je ne peux pas vous donner de réponse précise.",
+          "fr": "Je ne saurais vous donner de réponse précise.",
+          "also": [
+            "Je ne saurais vous donner une réponse précise."
+          ],
+          "note": "Formal: **je ne saurais** + infinitive = I am not able to (polite)."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in careful style, with a ne explétif.",
+          "from": "Le chantier a duré plus longtemps que nous l'imaginions.",
+          "fr": "Le chantier a duré plus longtemps que nous ne l'imaginions.",
+          "note": "Careful style: **ne** explétif after *plus... que* + clause."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite formally, keeping « pouvoir » but dropping « pas ».",
+          "from": "Nous ne pouvons pas répondre à toutes les demandes.",
+          "fr": "Nous ne pouvons répondre à toutes les demandes.",
+          "note": "Formal: **ne pouvons** + infinitive, with *pas* left out."
+        }
+      ]
+    },
+    {
+      "lesson": "reading-literary-tenses",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "He opened the door and went out without a word.",
+          "hint": "written narrative, passé simple",
+          "fr": "Il ouvrit la porte et sortit sans un mot.",
+          "also": [
+            "Il ouvrit la porte et sortit sans dire un mot."
+          ],
+          "note": "Formal written narrative: **ouvrit**, **sortit** (today: *a ouvert*, *est sorti*). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t02",
+          "en": "She picked up the letter and read it twice.",
+          "hint": "written narrative, passé simple",
+          "fr": "Elle prit la lettre et la lut deux fois.",
+          "also": [
+            "Elle ramassa la lettre et la lut deux fois.",
+            "Elle saisit la lettre et la lut deux fois."
+          ],
+          "note": "Formal written narrative: **prit** (prendre), **lut** (lire). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t03",
+          "en": "They arrived in Paris at nightfall.",
+          "hint": "written narrative, passé simple",
+          "fr": "Ils arrivèrent à Paris à la tombée de la nuit.",
+          "also": [
+            "Ils arrivèrent à Paris à la nuit tombante.",
+            "Ils arrivèrent à Paris à la tombée du jour.",
+            "Elles arrivèrent à Paris à la tombée de la nuit."
+          ],
+          "note": "Formal written narrative: *-er* verbs take **-èrent** in the plural: *ils arrivèrent*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t04",
+          "en": "Louis XIV reigned for seventy-two years.",
+          "hint": "history book, passé simple",
+          "fr": "Louis XIV régna pendant soixante-douze ans.",
+          "also": [
+            "Louis XIV régna soixante-douze ans.",
+            "Louis XIV régna pendant 72 ans.",
+            "Louis XIV régna 72 ans."
+          ],
+          "note": "Formal (history): **régna** = *a régné*. Louis XIV reigned from 1643 to 1715. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t05",
+          "en": "Napoleon died on Saint Helena in 1821.",
+          "hint": "history book, passé simple",
+          "fr": "Napoléon mourut à Sainte-Hélène en 1821.",
+          "also": [
+            "Napoléon mourut sur l'île de Sainte-Hélène en 1821.",
+            "Napoléon Ier mourut à Sainte-Hélène en 1821."
+          ],
+          "note": "Formal (history): **mourut** (mourir) = *est mort*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t06",
+          "en": "Nobody answered.",
+          "hint": "written narrative, passé simple",
+          "fr": "Personne ne répondit.",
+          "note": "Formal written narrative: **répondit** (*-re* verbs end in *-it*). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t07",
+          "en": "He had to leave the next morning.",
+          "hint": "written narrative, passé simple",
+          "fr": "Il dut partir le lendemain matin.",
+          "note": "Formal written narrative: **dut** (devoir) = *a dû*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t08",
+          "en": "Marie Curie won the Nobel Prize twice.",
+          "hint": "history book, passé simple",
+          "fr": "Marie Curie reçut deux fois le prix Nobel.",
+          "also": [
+            "Marie Curie reçut le prix Nobel deux fois.",
+            "Marie Curie reçut le prix Nobel à deux reprises.",
+            "Marie Curie reçut à deux reprises le prix Nobel.",
+            "Marie Curie obtint deux fois le prix Nobel.",
+            "Marie Curie obtint le prix Nobel deux fois.",
+            "Marie Curie obtint le prix Nobel à deux reprises.",
+            "Marie Curie remporta deux fois le prix Nobel."
+          ],
+          "note": "Formal (history): **reçut** (recevoir), *obtint* (obtenir). She won in 1903 and 1911. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t09",
+          "en": "There was a long silence.",
+          "hint": "written narrative, passé simple",
+          "fr": "Il y eut un long silence.",
+          "note": "Formal written narrative: **il y eut** = *il y a eu*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t10",
+          "en": "The French Revolution broke out in 1789.",
+          "hint": "history book, passé simple",
+          "fr": "La Révolution française éclata en 1789.",
+          "note": "Formal (history): **éclata** (éclater) = *a éclaté*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t11",
+          "en": "When he saw her, he understood everything.",
+          "hint": "written narrative, passé simple",
+          "fr": "Quand il la vit, il comprit tout.",
+          "also": [
+            "Lorsqu'il la vit, il comprit tout."
+          ],
+          "note": "Formal written narrative: **vit** (voir), **comprit** (comprendre). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t12",
+          "en": "They had a son and two daughters.",
+          "hint": "written narrative, passé simple",
+          "fr": "Ils eurent un fils et deux filles.",
+          "note": "Formal written narrative: **eurent** (avoir) = *ont eu*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t13",
+          "en": "The castle was built in the sixteenth century.",
+          "hint": "written narrative, passé simple",
+          "fr": "Le château fut construit au XVIe siècle.",
+          "also": [
+            "Le château fut construit au seizième siècle.",
+            "Le château fut construit au 16e siècle.",
+            "Le château fut bâti au XVIe siècle.",
+            "Le château fut bâti au seizième siècle.",
+            "Le château fut bâti au 16e siècle."
+          ],
+          "note": "Formal: a passive with **fut** + participle = *a été construit*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t14",
+          "en": "She lived in Lyon until her death.",
+          "hint": "written narrative, passé simple",
+          "fr": "Elle vécut à Lyon jusqu'à sa mort.",
+          "note": "Formal written narrative: **vécut** (vivre) = *a vécu*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t15",
+          "en": "The king sent for his ministers.",
+          "hint": "written narrative, passé simple",
+          "fr": "Le roi fit venir ses ministres.",
+          "also": [
+            "Le roi fit appeler ses ministres.",
+            "Le roi fit mander ses ministres."
+          ],
+          "note": "Formal written narrative: **fit** (faire) + infinitive = *a fait venir*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t16",
+          "en": "They couldn't believe their eyes.",
+          "hint": "written narrative, passé simple",
+          "fr": "Ils n'en crurent pas leurs yeux.",
+          "also": [
+            "Ils ne purent en croire leurs yeux.",
+            "Elles n'en crurent pas leurs yeux."
+          ],
+          "note": "Formal written narrative: **crurent** (croire), from *ne pas en croire ses yeux*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t17",
+          "en": "Joan of Arc was burned at the stake in Rouen in 1431.",
+          "hint": "history book, passé simple",
+          "fr": "Jeanne d'Arc fut brûlée vive à Rouen en 1431.",
+          "also": [
+            "Jeanne d'Arc fut brûlée à Rouen en 1431.",
+            "Jeanne d'Arc mourut sur le bûcher à Rouen en 1431.",
+            "Jeanne d'Arc périt sur le bûcher à Rouen en 1431."
+          ],
+          "note": "Formal (history): **fut brûlée** = *a été brûlée*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t18",
+          "en": "He put on his coat and left.",
+          "hint": "written narrative, passé simple",
+          "fr": "Il mit son manteau et partit.",
+          "also": [
+            "Il enfila son manteau et partit.",
+            "Il mit son manteau et s'en alla.",
+            "Il enfila son manteau et s'en alla."
+          ],
+          "note": "Formal written narrative: **mit** (mettre), **partit** (partir). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t19",
+          "en": "The siege lasted three months.",
+          "hint": "written narrative, passé simple",
+          "fr": "Le siège dura trois mois.",
+          "note": "Formal written narrative: **dura** (durer) = *a duré*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t20",
+          "en": "Suddenly, the lights went out.",
+          "hint": "written narrative, passé simple",
+          "fr": "Soudain, les lumières s'éteignirent.",
+          "also": [
+            "Tout à coup, les lumières s'éteignirent.",
+            "Soudain, la lumière s'éteignit.",
+            "Tout à coup, la lumière s'éteignit."
+          ],
+          "note": "Formal written narrative: **s'éteignirent** (s'éteindre) = *se sont éteintes*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t21",
+          "en": "She got up and went to the window.",
+          "hint": "written narrative, passé simple",
+          "fr": "Elle se leva et alla à la fenêtre.",
+          "also": [
+            "Elle se leva et alla vers la fenêtre.",
+            "Elle se leva et alla jusqu'à la fenêtre.",
+            "Elle se leva et se dirigea vers la fenêtre."
+          ],
+          "note": "Formal written narrative: **se leva**, **alla** (aller). Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t22",
+          "en": "They lived happily ever after and had many children.",
+          "hint": "fairy-tale ending, passé simple",
+          "fr": "Ils vécurent heureux et eurent beaucoup d'enfants.",
+          "note": "Formal written narrative: the classic fairy-tale ending, with **vécurent** and **eurent**. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t23",
+          "en": "De Gaulle became president in 1959.",
+          "hint": "history book, passé simple",
+          "fr": "De Gaulle devint président en 1959.",
+          "also": [
+            "Charles de Gaulle devint président en 1959.",
+            "De Gaulle devint président de la République en 1959.",
+            "Charles de Gaulle devint président de la République en 1959."
+          ],
+          "note": "Formal (history): **devint** (devenir) = *est devenu*. Recognising the passé simple is what matters; writing it is a bonus."
+        },
+        {
+          "id": "t24",
+          "en": "He said nothing and waited.",
+          "hint": "written narrative, passé simple",
+          "fr": "Il ne dit rien et attendit.",
+          "note": "Formal written narrative: **dit** looks like the present; *attendit* shows it is passé simple. Recognising the passé simple is what matters; writing it is a bonus."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Bien qu'il fut tard, ils continuèrent à danser.",
+          "right": "Bien qu'il fût tard, ils continuèrent à danser.",
+          "also": [
+            "Bien qu'il soit tard, ils continuèrent à danser."
+          ],
+          "why": "After *bien que*, the subjunctive **fût** (with accent). *Fut* is the passé simple."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il fût élu en 1848.",
+          "right": "Il fut élu en 1848.",
+          "why": "Passé simple: **fut**, no accent. *Fût* is the subjonctif imparfait."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ils arrivairent le soir.",
+          "right": "Ils arrivèrent le soir.",
+          "why": "*-er* verbs: the passé simple plural ends in **-èrent**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Elle prenit son sac et partit.",
+          "right": "Elle prit son sac et partit.",
+          "why": "Prendre → **prit**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il venit me voir le lendemain.",
+          "right": "Il vint me voir le lendemain.",
+          "why": "*Venir* has an irregular passé simple: **vint**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Le roi faisa venir tous ses ministres.",
+          "right": "Le roi fit venir tous ses ministres.",
+          "why": "Passé simple of *faire*: **fit**. Only *-er* verbs end in *-a* (*il parla*)."
+        },
+        {
+          "id": "f07",
+          "wrong": "Elle naissa à Marseille.",
+          "right": "Elle naquit à Marseille.",
+          "why": "*Naître* → **naquit**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il y vécût vingt ans.",
+          "right": "Il y vécut vingt ans.",
+          "why": "Passé simple **vécut**: the circumflex belongs only to the subjunctive *qu'il vécût*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ils voyèrent le danger trop tard.",
+          "right": "Ils virent le danger trop tard.",
+          "why": "*Voir* → **virent**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ils faisèrent la paix.",
+          "right": "Ils firent la paix.",
+          "why": "*Faire* → **firent**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il entra dans la pièce et a allumé la lampe.",
+          "right": "Il entra dans la pièce et alluma la lampe.",
+          "also": [
+            "Il est entré dans la pièce et a allumé la lampe."
+          ],
+          "why": "A chain of events keeps one tense: **alluma** in a narrative (or the passé composé for both verbs)."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite in everyday French, with the passé composé.",
+          "from": "Elle ouvrit la fenêtre et appela son frère.",
+          "fr": "Elle a ouvert la fenêtre et a appelé son frère.",
+          "also": [
+            "Elle a ouvert la fenêtre et appelé son frère."
+          ],
+          "note": "Everyday: **ouvrit** → *a ouvert*, **appela** → *a appelé*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in everyday French, with the passé composé.",
+          "from": "Ils vinrent nous voir à Noël.",
+          "fr": "Ils sont venus nous voir à Noël.",
+          "note": "Everyday: **vinrent** (venir) → *sont venus*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite in everyday French, with the passé composé.",
+          "from": "Il fallut tout recommencer.",
+          "fr": "Il a fallu tout recommencer.",
+          "note": "Everyday: **fallut** (falloir) → *a fallu*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in today's French, with the present subjunctive.",
+          "from": "Il était étrange qu'elle ne répondît pas.",
+          "fr": "Il était étrange qu'elle ne réponde pas.",
+          "note": "Everyday: the subjonctif imparfait **répondît** becomes the present subjunctive *réponde*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in today's French, with the present subjunctive.",
+          "from": "Je voulais qu'il fût heureux.",
+          "fr": "Je voulais qu'il soit heureux.",
+          "note": "Everyday: **fût** (with accent) is a subjunctive, so today *qu'il soit*."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in everyday French, with the passé composé.",
+          "from": "Nous fîmes une longue promenade.",
+          "fr": "Nous avons fait une longue promenade.",
+          "also": [
+            "On a fait une longue promenade."
+          ],
+          "note": "Everyday: **fîmes** (faire) → *avons fait*."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite in everyday French, with the passé composé.",
+          "from": "Elle eut peur et s'enfuit.",
+          "fr": "Elle a eu peur et s'est enfuie.",
+          "also": [
+            "Elle a eu peur et elle s'est enfuie."
+          ],
+          "note": "Everyday: **eut** → *a eu*, **s'enfuit** → *s'est enfuie*."
+        },
+        {
+          "id": "r08",
+          "task": "Rewrite in today's French (present subjunctive, passé composé).",
+          "from": "Bien qu'il eût raison, personne ne l'écouta.",
+          "fr": "Bien qu'il ait raison, personne ne l'a écouté.",
+          "note": "Everyday: **eût** (subjunctive) → *ait*; **écouta** → *a écouté*."
+        }
+      ]
+    },
+    {
+      "lesson": "nominalisation",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Because prices have risen, households are spending less.",
+          "hint": "formal, with « en raison de »",
+          "fr": "En raison de la hausse des prix, les ménages dépensent moins.",
+          "also": [
+            "En raison de l'augmentation des prix, les ménages dépensent moins.",
+            "En raison de la hausse des prix, les foyers dépensent moins.",
+            "En raison de l'augmentation des prix, les foyers dépensent moins."
+          ],
+          "note": "Formal: **en raison de** + noun (*la hausse des prix*) replaces *parce que les prix ont augmenté*."
+        },
+        {
+          "id": "t02",
+          "en": "After the minister resigned, the government fell.",
+          "hint": "formal, with a noun",
+          "fr": "Après la démission du ministre, le gouvernement est tombé.",
+          "also": [
+            "À la suite de la démission du ministre, le gouvernement est tombé."
+          ],
+          "note": "Formal: **après la démission du ministre** (démissionner → *la démission*)."
+        },
+        {
+          "id": "t03",
+          "en": "When she arrived, everyone stood up.",
+          "hint": "formal, with a noun",
+          "fr": "À son arrivée, tout le monde s'est levé.",
+          "also": [
+            "Dès son arrivée, tout le monde s'est levé.",
+            "Lors de son arrivée, tout le monde s'est levé."
+          ],
+          "note": "Formal: **à son arrivée** replaces *quand elle est arrivée*."
+        },
+        {
+          "id": "t04",
+          "en": "Since he left, nothing has been the same.",
+          "hint": "formal, with a noun",
+          "fr": "Depuis son départ, plus rien n'est pareil.",
+          "also": [
+            "Depuis son départ, rien n'est plus pareil.",
+            "Depuis son départ, plus rien n'est comme avant.",
+            "Depuis son départ, rien n'est plus comme avant."
+          ],
+          "note": "Formal: **depuis son départ** (partir → *le départ*) instead of *depuis qu'il est parti*."
+        },
+        {
+          "id": "t05",
+          "en": "The closure of the factory has shocked the whole town.",
+          "hint": "formal",
+          "fr": "La fermeture de l'usine a choqué toute la ville.",
+          "also": [
+            "La fermeture de l'usine a bouleversé toute la ville.",
+            "La fermeture de l'usine a secoué toute la ville.",
+            "La fermeture de l'usine a choqué la ville entière.",
+            "La fermeture de l'usine a bouleversé la ville entière."
+          ],
+          "note": "Formal: **la fermeture** is the noun of *fermer*."
+        },
+        {
+          "id": "t06",
+          "en": "Before the vote, MPs debated for hours.",
+          "hint": "formal, « avant » + noun",
+          "fr": "Avant le vote, les députés ont débattu pendant des heures.",
+          "also": [
+            "Avant le vote, les députés ont débattu des heures durant.",
+            "Avant le scrutin, les députés ont débattu pendant des heures."
+          ],
+          "note": "Formal: **avant le vote** instead of *avant de voter*."
+        },
+        {
+          "id": "t07",
+          "en": "The development of renewable energy is essential.",
+          "hint": "formal",
+          "fr": "Le développement des énergies renouvelables est indispensable.",
+          "also": [
+            "Le développement des énergies renouvelables est essentiel."
+          ],
+          "note": "Formal: **le développement** (développer); *des* = *de* + *les*."
+        },
+        {
+          "id": "t08",
+          "en": "After the results were published, the minister reacted.",
+          "hint": "formal, with a noun",
+          "fr": "Après la publication des résultats, le ministre a réagi.",
+          "also": [
+            "À la suite de la publication des résultats, le ministre a réagi."
+          ],
+          "note": "Formal: **après la publication des résultats** (publier → *la publication*)."
+        },
+        {
+          "id": "t09",
+          "en": "We have observed a sharp fall in unemployment.",
+          "hint": "formal report",
+          "fr": "Nous avons observé une forte baisse du chômage.",
+          "also": [
+            "Nous avons constaté une forte baisse du chômage.",
+            "Nous avons observé une nette baisse du chômage.",
+            "Nous avons constaté une nette baisse du chômage.",
+            "Nous avons observé une forte diminution du chômage.",
+            "Nous avons constaté une forte diminution du chômage."
+          ],
+          "note": "Formal: **une forte baisse du chômage** (noun) rather than *le chômage a beaucoup baissé*."
+        },
+        {
+          "id": "t10",
+          "en": "The rise in rents is pushing young people out of the city centre.",
+          "hint": "formal",
+          "fr": "La hausse des loyers pousse les jeunes à quitter le centre-ville.",
+          "also": [
+            "L'augmentation des loyers pousse les jeunes à quitter le centre-ville.",
+            "La hausse des loyers chasse les jeunes du centre-ville.",
+            "L'augmentation des loyers chasse les jeunes du centre-ville."
+          ],
+          "note": "Formal: **la hausse des loyers** (noun) as the subject of the sentence."
+        },
+        {
+          "id": "t11",
+          "en": "Because the singer was ill, the concert has been cancelled.",
+          "hint": "formal, with a noun",
+          "fr": "En raison de la maladie du chanteur, le concert a été annulé.",
+          "also": [
+            "En raison de la maladie de la chanteuse, le concert a été annulé.",
+            "À cause de la maladie du chanteur, le concert a été annulé.",
+            "À cause de la maladie de la chanteuse, le concert a été annulé."
+          ],
+          "note": "Formal: **en raison de la maladie** replaces *parce qu'il était malade*."
+        },
+        {
+          "id": "t12",
+          "en": "The launch of the new model has been delayed.",
+          "hint": "formal",
+          "fr": "Le lancement du nouveau modèle a été retardé.",
+          "also": [
+            "Le lancement du nouveau modèle a été repoussé.",
+            "Le lancement du nouveau modèle a été reporté."
+          ],
+          "note": "Formal: **le lancement** is the noun of *lancer*."
+        },
+        {
+          "id": "t13",
+          "en": "The government has announced the creation of ten thousand jobs.",
+          "hint": "formal",
+          "fr": "Le gouvernement a annoncé la création de dix mille emplois.",
+          "also": [
+            "Le gouvernement a annoncé la création de 10 000 emplois.",
+            "Le gouvernement a annoncé la création de 10000 emplois."
+          ],
+          "note": "Formal: **la création de** + noun instead of *qu'il va créer*."
+        },
+        {
+          "id": "t14",
+          "en": "Visitors must show their ticket when they come in.",
+          "hint": "formal, with a noun",
+          "fr": "Les visiteurs doivent présenter leur billet à l'entrée.",
+          "also": [
+            "Les visiteurs doivent présenter leurs billets à l'entrée.",
+            "Les visiteurs doivent montrer leur billet à l'entrée.",
+            "Les visiteurs doivent présenter leur billet dès leur entrée."
+          ],
+          "note": "Formal: **à l'entrée** replaces *quand ils entrent*; *présenter* is the formal *montrer*."
+        },
+        {
+          "id": "t15",
+          "en": "Since the factory was built, the village has changed a lot.",
+          "hint": "formal, with a noun",
+          "fr": "Depuis la construction de l'usine, le village a beaucoup changé.",
+          "note": "Formal: **depuis la construction de** replaces *depuis qu'on a construit*."
+        },
+        {
+          "id": "t16",
+          "en": "Protecting the environment concerns everyone.",
+          "hint": "formal, with a noun",
+          "fr": "La protection de l'environnement concerne tout le monde.",
+          "also": [
+            "La protection de l'environnement nous concerne tous.",
+            "La protection de l'environnement concerne chacun.",
+            "La protection de l'environnement est l'affaire de tous."
+          ],
+          "note": "Formal: **la protection de l'environnement**, where English uses an *-ing* form."
+        },
+        {
+          "id": "t17",
+          "en": "When the war ended, the city centre was rebuilt.",
+          "hint": "formal, with a noun",
+          "fr": "À la fin de la guerre, le centre-ville a été reconstruit.",
+          "also": [
+            "Après la fin de la guerre, le centre-ville a été reconstruit.",
+            "À la fin de la guerre, le centre-ville fut reconstruit."
+          ],
+          "note": "Formal: **à la fin de la guerre** replaces *quand la guerre s'est terminée*."
+        },
+        {
+          "id": "t18",
+          "en": "Mobile phones may not be used during the exam.",
+          "hint": "formal, with « l'usage »",
+          "fr": "L'usage des téléphones portables est interdit pendant l'examen.",
+          "also": [
+            "L'usage du téléphone portable est interdit pendant l'examen.",
+            "L'usage des portables est interdit pendant l'examen.",
+            "L'usage du portable est interdit pendant l'examen.",
+            "L'usage des téléphones portables est interdit durant l'examen."
+          ],
+          "note": "Formal notices: **l'usage de** + noun *est interdit* instead of *on ne peut pas utiliser*."
+        },
+        {
+          "id": "t19",
+          "en": "Renovating the school will cost two million euros.",
+          "hint": "formal, with a noun",
+          "fr": "La rénovation de l'école coûtera deux millions d'euros.",
+          "also": [
+            "La rénovation de l'école coûtera 2 millions d'euros."
+          ],
+          "note": "Formal: **la rénovation de l'école**; the English *-ing* form becomes a noun."
+        },
+        {
+          "id": "t20",
+          "en": "When he got back from Brussels, the minister gave a press conference.",
+          "hint": "formal, with a noun",
+          "fr": "À son retour de Bruxelles, le ministre a donné une conférence de presse.",
+          "also": [
+            "Dès son retour de Bruxelles, le ministre a donné une conférence de presse.",
+            "À son retour de Bruxelles, le ministre a tenu une conférence de presse.",
+            "Dès son retour de Bruxelles, le ministre a tenu une conférence de presse."
+          ],
+          "note": "Formal: **à son retour** (revenir → *le retour*) replaces *quand il est revenu*."
+        },
+        {
+          "id": "t21",
+          "en": "The decline in the number of readers worries publishers.",
+          "hint": "formal",
+          "fr": "La baisse du nombre de lecteurs inquiète les éditeurs.",
+          "also": [
+            "La diminution du nombre de lecteurs inquiète les éditeurs.",
+            "Le déclin du nombre de lecteurs inquiète les éditeurs."
+          ],
+          "note": "Formal: **la baisse du nombre de** + noun, a common pattern in reports."
+        },
+        {
+          "id": "t22",
+          "en": "The disappearance of small shops is changing village life.",
+          "hint": "formal",
+          "fr": "La disparition des petits commerces transforme la vie des villages.",
+          "also": [
+            "La disparition des petits commerces change la vie des villages.",
+            "La disparition des petits commerces transforme la vie dans les villages.",
+            "La disparition des petits commerces change la vie dans les villages.",
+            "La disparition des petits magasins transforme la vie des villages."
+          ],
+          "note": "Formal: **la disparition** (disparaître) as the subject."
+        },
+        {
+          "id": "t23",
+          "en": "The choice of the new director will be announced on Monday.",
+          "hint": "formal",
+          "fr": "Le choix du nouveau directeur sera annoncé lundi.",
+          "also": [
+            "Le choix de la nouvelle directrice sera annoncé lundi."
+          ],
+          "note": "Formal: **le choix** is the noun of *choisir*."
+        },
+        {
+          "id": "t24",
+          "en": "The departure of the train has been delayed by twenty minutes.",
+          "hint": "formal",
+          "fr": "Le départ du train a été retardé de vingt minutes.",
+          "also": [
+            "Le départ du train a été retardé de 20 minutes."
+          ],
+          "note": "Formal: **le départ** (partir); the delay is *retardé de* + amount."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "En raison que la grève, les écoles sont fermées.",
+          "right": "En raison de la grève, les écoles sont fermées.",
+          "why": "*En raison de* + noun; never *en raison que*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Après avoir la publication du rapport, le ministre a démissionné.",
+          "right": "Après la publication du rapport, le ministre a démissionné.",
+          "why": "*Après avoir* needs a past participle. With a noun, just **après**."
+        },
+        {
+          "id": "f03",
+          "wrong": "La réduisation des déchets est prioritaire.",
+          "right": "La réduction des déchets est prioritaire.",
+          "why": "The noun of *réduire* is **la réduction**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Dès son arrivement, il a demandé à me voir.",
+          "right": "Dès son arrivée, il a demandé à me voir.",
+          "why": "The noun of *arriver* is **l'arrivée**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Avant le partir des invités, servez le café.",
+          "right": "Avant le départ des invités, servez le café.",
+          "why": "Use the noun, not the infinitive: *partir* → **le départ**."
+        },
+        {
+          "id": "f06",
+          "wrong": "L'augmentage des loyers inquiète les locataires.",
+          "right": "L'augmentation des loyers inquiète les locataires.",
+          "why": "The noun of *augmenter* is **l'augmentation**."
+        },
+        {
+          "id": "f07",
+          "wrong": "L'amélioration les conditions de travail est notre objectif.",
+          "right": "L'amélioration des conditions de travail est notre objectif.",
+          "why": "After a noun, the object needs **de**: *l'amélioration des conditions* (*des* = *de* + *les*)."
+        },
+        {
+          "id": "f08",
+          "wrong": "Le développage des transports publics est une priorité.",
+          "right": "Le développement des transports publics est une priorité.",
+          "why": "The noun of *développer* is **le développement**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Lors son départ, il nous a remerciés.",
+          "right": "Lors de son départ, il nous a remerciés.",
+          "why": "*Lors* needs **de** before a noun: *lors de*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Avant de la réunion, relisez le rapport.",
+          "right": "Avant la réunion, relisez le rapport.",
+          "why": "Before a noun: **avant**. *Avant de* goes before an infinitive."
+        },
+        {
+          "id": "f11",
+          "wrong": "Dès recevoir votre paiement, nous expédierons votre commande.",
+          "right": "Dès réception de votre paiement, nous expédierons votre commande.",
+          "also": [
+            "Dès la réception de votre paiement, nous expédierons votre commande."
+          ],
+          "why": "*Dès* is not followed by an infinitive. Formal style uses the noun: **dès réception de**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with a noun instead of the clause.",
+          "from": "Quand le directeur est arrivé, la réunion a commencé.",
+          "fr": "À l'arrivée du directeur, la réunion a commencé.",
+          "also": [
+            "Lors de l'arrivée du directeur, la réunion a commencé.",
+            "Dès l'arrivée du directeur, la réunion a commencé."
+          ],
+          "note": "Formal: **à l'arrivée du directeur** replaces *quand le directeur est arrivé*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « en raison de » + noun.",
+          "from": "Parce que les prix ont augmenté, les ventes ont baissé.",
+          "fr": "En raison de l'augmentation des prix, les ventes ont baissé.",
+          "also": [
+            "En raison de la hausse des prix, les ventes ont baissé."
+          ],
+          "note": "Formal: **en raison de** + noun replaces the clause with *parce que*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « après » + noun.",
+          "from": "Après avoir obtenu son diplôme, elle a trouvé un emploi à Lyon.",
+          "fr": "Après l'obtention de son diplôme, elle a trouvé un emploi à Lyon.",
+          "note": "Formal: **l'obtention** is the noun of *obtenir*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « avant » + noun.",
+          "from": "Avant que le match commence, les joueurs ont observé une minute de silence.",
+          "fr": "Avant le début du match, les joueurs ont observé une minute de silence.",
+          "also": [
+            "Avant le coup d'envoi du match, les joueurs ont observé une minute de silence.",
+            "Avant le coup d'envoi, les joueurs ont observé une minute de silence."
+          ],
+          "note": "Formal: **avant le début de** + noun replaces *avant que… commence*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as one sentence starting with « La décision ».",
+          "from": "Le gouvernement a décidé de fermer trois hôpitaux. Cela a provoqué des manifestations.",
+          "fr": "La décision du gouvernement de fermer trois hôpitaux a provoqué des manifestations.",
+          "note": "Formal: **la décision de** + infinitive turns the first sentence into the subject."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite starting with « La modernisation ».",
+          "from": "Il faut moderniser les transports publics.",
+          "fr": "La modernisation des transports publics est nécessaire.",
+          "also": [
+            "La modernisation des transports publics s'impose.",
+            "La modernisation des transports publics est indispensable."
+          ],
+          "note": "Formal: **la modernisation de** + noun; *il faut* becomes *est nécessaire* or *s'impose*."
+        },
+        {
+          "id": "r07",
+          "task": "Rewrite with « dès » + noun.",
+          "from": "Dès que nous recevrons votre dossier, nous l'examinerons.",
+          "fr": "Dès réception de votre dossier, nous l'examinerons.",
+          "also": [
+            "Dès la réception de votre dossier, nous l'examinerons."
+          ],
+          "note": "Formal: **dès réception de** (no article) is typical of business letters."
+        }
+      ]
+    }
+  ]
+}

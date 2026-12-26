@@ -1,0 +1,1619 @@
+{
+  "topic": "emphasis",
+  "lessons": [
+    {
+      "lesson": "cest-qui-cest-que",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "It was my neighbour who found the dog.",
+          "fr": "C'est mon voisin qui a trouvé le chien.",
+          "also": [
+            "C'est ma voisine qui a trouvé le chien.",
+            "C'était mon voisin qui a trouvé le chien.",
+            "C'était ma voisine qui a trouvé le chien."
+          ],
+          "note": "The subject singled out: **c'est … qui**. French usually keeps *c'est* even about the past."
+        },
+        {
+          "id": "t02",
+          "en": "I'm the one who paid for dinner.",
+          "fr": "C'est moi qui ai payé le dîner.",
+          "also": [
+            "C'est moi qui ai payé le repas.",
+            "C'est moi qui ai réglé le dîner.",
+            "C'est moi qui ai payé pour le dîner."
+          ],
+          "note": "After **moi qui**, the verb agrees with *moi*: *ai*, never *a*."
+        },
+        {
+          "id": "t03",
+          "en": "It's in June that we're getting married.",
+          "fr": "C'est en juin que nous nous marions.",
+          "also": [
+            "C'est en juin qu'on se marie.",
+            "C'est en juin que nous allons nous marier.",
+            "C'est en juin qu'on va se marier."
+          ],
+          "note": "A time singled out: **c'est … que**."
+        },
+        {
+          "id": "t04",
+          "en": "It was Paul I gave the keys to.",
+          "fr": "C'est à Paul que j'ai donné les clés.",
+          "also": [
+            "C'est à Paul que j'ai donné les clefs.",
+            "C'est à Paul que j'ai remis les clés.",
+            "C'est à Paul que j'ai confié les clés."
+          ],
+          "note": "The preposition moves with the element: **c'est à Paul que**."
+        },
+        {
+          "id": "t05",
+          "en": "You're the one who wanted to come!",
+          "hint": "tu",
+          "fr": "C'est toi qui voulais venir !",
+          "also": [
+            "C'est toi qui as voulu venir !"
+          ],
+          "note": "After **toi qui**, the verb is in the *tu* form: *voulais*."
+        },
+        {
+          "id": "t06",
+          "en": "It's for you that I'm doing all this.",
+          "hint": "tu",
+          "fr": "C'est pour toi que je fais tout ça.",
+          "also": [
+            "C'est pour toi que je fais tout cela."
+          ],
+          "note": "**C'est pour toi que**: the preposition stays with what you stress."
+        },
+        {
+          "id": "t07",
+          "en": "We're the ones who organised the party.",
+          "fr": "C'est nous qui avons organisé la fête.",
+          "also": [
+            "C'est nous qui avons organisé la soirée."
+          ],
+          "note": "Always **c'est nous** (never *ce sont nous*), and the verb agrees with *nous*: *avons*."
+        },
+        {
+          "id": "t08",
+          "en": "It's my parents who are looking after the children this weekend.",
+          "fr": "Ce sont mes parents qui gardent les enfants ce week-end.",
+          "also": [
+            "C'est mes parents qui gardent les enfants ce week-end.",
+            "Ce sont mes parents qui s'occupent des enfants ce week-end.",
+            "C'est mes parents qui s'occupent des enfants ce week-end."
+          ],
+          "note": "With a plural, **ce sont … qui** is the careful form; *c'est mes parents* is common in speech."
+        },
+        {
+          "id": "t09",
+          "en": "It's this book I need, not that one.",
+          "fr": "C'est de ce livre que j'ai besoin, pas de celui-là.",
+          "also": [
+            "C'est ce livre dont j'ai besoin, pas celui-là.",
+            "C'est de ce livre-ci que j'ai besoin, pas de celui-là.",
+            "C'est ce livre-ci dont j'ai besoin, pas celui-là."
+          ],
+          "note": "*Avoir besoin de*: **c'est de ce livre que** or *c'est ce livre dont*, never both *de* and *dont*."
+        },
+        {
+          "id": "t10",
+          "en": "It was with her that I learned to cook.",
+          "fr": "C'est avec elle que j'ai appris à cuisiner.",
+          "also": [
+            "C'est avec elle que j'ai appris à faire la cuisine."
+          ],
+          "note": "**C'est avec elle que**: the preposition moves with the stressed pronoun."
+        },
+        {
+          "id": "t11",
+          "en": "It's the heat I can't stand, not the humidity.",
+          "fr": "C'est la chaleur que je ne supporte pas, pas l'humidité.",
+          "also": [
+            "C'est la chaleur que je ne supporte pas, et non l'humidité."
+          ],
+          "note": "A direct object singled out: **c'est … que**."
+        },
+        {
+          "id": "t12",
+          "en": "Are you the one who left the door open?",
+          "fr": "C'est vous qui avez laissé la porte ouverte ?",
+          "also": [
+            "Est-ce vous qui avez laissé la porte ouverte ?",
+            "Est-ce que c'est vous qui avez laissé la porte ouverte ?",
+            "C'est toi qui as laissé la porte ouverte ?",
+            "Est-ce toi qui as laissé la porte ouverte ?",
+            "Est-ce que c'est toi qui as laissé la porte ouverte ?"
+          ],
+          "note": "**Vous qui avez**, **toi qui as**: the verb agrees with the pronoun before *qui*."
+        },
+        {
+          "id": "t13",
+          "en": "It was in Marseille that they met.",
+          "fr": "C'est à Marseille qu'ils se sont rencontrés.",
+          "also": [
+            "C'est à Marseille qu'ils se sont connus.",
+            "C'est à Marseille qu'elles se sont rencontrées.",
+            "C'est à Marseille qu'elles se sont connues."
+          ],
+          "note": "A place singled out: **c'est à Marseille que**."
+        },
+        {
+          "id": "t14",
+          "en": "It's because of the strike that we were late.",
+          "fr": "C'est à cause de la grève que nous sommes arrivés en retard.",
+          "also": [
+            "C'est à cause de la grève que nous étions en retard.",
+            "C'est à cause de la grève qu'on est arrivés en retard.",
+            "C'est à cause de la grève que nous avons été en retard.",
+            "C'est à cause de la grève qu'on était en retard.",
+            "C'est à cause de la grève que nous sommes arrivées en retard.",
+            "C'est à cause de la grève qu'on est arrivées en retard."
+          ],
+          "note": "A cause singled out: **c'est à cause de … que**."
+        },
+        {
+          "id": "t15",
+          "en": "It's not me who decides, it's the director.",
+          "fr": "Ce n'est pas moi qui décide, c'est le directeur.",
+          "also": [
+            "Ce n'est pas moi qui décide, c'est la directrice.",
+            "Ce n'est pas moi qui décide, c'est le patron."
+          ],
+          "note": "**Moi qui décide**: the verb takes the *je* form after *moi qui*."
+        },
+        {
+          "id": "t16",
+          "en": "It's you who have to choose.",
+          "hint": "vous",
+          "fr": "C'est vous qui devez choisir.",
+          "also": [
+            "C'est à vous de choisir."
+          ],
+          "note": "**C'est vous qui devez**: the verb agrees with *vous*."
+        },
+        {
+          "id": "t17",
+          "en": "It's exactly this kind of attitude that annoys me.",
+          "fr": "C'est exactement ce genre d'attitude qui m'agace.",
+          "also": [
+            "C'est précisément ce genre d'attitude qui m'agace.",
+            "C'est justement ce genre d'attitude qui m'agace.",
+            "C'est exactement ce genre d'attitude qui m'énerve.",
+            "C'est précisément ce type d'attitude qui m'agace.",
+            "C'est exactement ce type d'attitude qui m'agace."
+          ],
+          "note": "The subject singled out: **c'est … qui**."
+        },
+        {
+          "id": "t18",
+          "en": "It was only yesterday that I heard the news.",
+          "fr": "Ce n'est qu'hier que j'ai appris la nouvelle.",
+          "also": [
+            "C'est seulement hier que j'ai appris la nouvelle.",
+            "Ce n'est qu'hier que j'ai su la nouvelle."
+          ],
+          "note": "**Ce n'est qu'hier que** = it was only yesterday that."
+        },
+        {
+          "id": "t19",
+          "en": "It's thanks to you that I got the job.",
+          "hint": "tu",
+          "fr": "C'est grâce à toi que j'ai obtenu le poste.",
+          "also": [
+            "C'est grâce à toi que j'ai eu le poste.",
+            "C'est grâce à toi que j'ai décroché le poste.",
+            "C'est grâce à toi que j'ai eu le boulot."
+          ],
+          "note": "**C'est grâce à toi que**: the whole group moves into the frame."
+        },
+        {
+          "id": "t20",
+          "en": "It's the students who will present the results.",
+          "fr": "Ce sont les étudiants qui présenteront les résultats.",
+          "also": [
+            "C'est les étudiants qui présenteront les résultats.",
+            "Ce sont les étudiants qui vont présenter les résultats.",
+            "C'est les étudiants qui vont présenter les résultats."
+          ],
+          "note": "Careful French: **ce sont** + plural noun + *qui*."
+        },
+        {
+          "id": "t21",
+          "en": "Is it Sophie you're talking about?",
+          "fr": "C'est de Sophie que tu parles ?",
+          "also": [
+            "C'est de Sophie que vous parlez ?",
+            "Est-ce de Sophie que tu parles ?",
+            "Est-ce de Sophie que vous parlez ?",
+            "C'est Sophie dont tu parles ?",
+            "C'est Sophie dont vous parlez ?"
+          ],
+          "note": "*Parler de*: **c'est de Sophie que**, or *c'est Sophie dont*."
+        },
+        {
+          "id": "t22",
+          "en": "It's at night that the city is most beautiful.",
+          "fr": "C'est la nuit que la ville est la plus belle.",
+          "also": [
+            "C'est de nuit que la ville est la plus belle."
+          ],
+          "note": "A time singled out: **c'est la nuit que**."
+        },
+        {
+          "id": "t23",
+          "en": "It's you two who'll be doing the dishes tonight.",
+          "fr": "C'est vous deux qui ferez la vaisselle ce soir.",
+          "also": [
+            "C'est vous deux qui allez faire la vaisselle ce soir."
+          ],
+          "note": "**C'est vous deux qui** + a *vous* verb: *ferez*."
+        },
+        {
+          "id": "t24",
+          "en": "I'm the one driving tomorrow.",
+          "fr": "C'est moi qui conduis demain.",
+          "also": [
+            "C'est moi qui vais conduire demain.",
+            "C'est moi qui conduirai demain."
+          ],
+          "note": "**Moi qui conduis**: the *je* form, with its *-s*."
+        },
+        {
+          "id": "t25",
+          "en": "It's not the price that's making me hesitate, it's the quality.",
+          "fr": "Ce n'est pas le prix qui me fait hésiter, c'est la qualité.",
+          "also": [
+            "Ce n'est pas le prix qui me fait hésiter, mais la qualité."
+          ],
+          "note": "Negative frame: **ce n'est pas … qui …, c'est …**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "C'est moi qui a raté le bus.",
+          "right": "C'est moi qui ai raté le bus.",
+          "why": "After **moi qui**, the verb agrees with *moi*: *ai*."
+        },
+        {
+          "id": "f02",
+          "wrong": "C'est toi qui a envoyé ce message ?",
+          "right": "C'est toi qui as envoyé ce message ?",
+          "why": "After **toi qui**, the verb takes the *tu* form: *as*."
+        },
+        {
+          "id": "f03",
+          "wrong": "C'est ce film que je t'ai parlé.",
+          "right": "C'est ce film dont je t'ai parlé.",
+          "also": [
+            "C'est de ce film que je t'ai parlé."
+          ],
+          "why": "*Parler de*: either **dont** (*c'est ce film dont…*) or *de* inside the frame (*c'est de ce film que…*); a bare *que* loses the *de*."
+        },
+        {
+          "id": "f04",
+          "wrong": "C'est nous qui sont arrivés les premiers.",
+          "right": "C'est nous qui sommes arrivés les premiers.",
+          "why": "After **nous qui**, the verb agrees with *nous*: *sommes*."
+        },
+        {
+          "id": "f05",
+          "wrong": "C'est à Marie qui j'ai prêté mon vélo.",
+          "right": "C'est à Marie que j'ai prêté mon vélo.",
+          "why": "*À Marie* is not the subject: **c'est … que**."
+        },
+        {
+          "id": "f06",
+          "wrong": "C'est Marie que m'a prêté son vélo.",
+          "right": "C'est Marie qui m'a prêté son vélo.",
+          "why": "*Marie* is the subject of *a prêté*: **c'est … qui**."
+        },
+        {
+          "id": "f07",
+          "wrong": "C'est Lyon que j'habite.",
+          "right": "C'est à Lyon que j'habite.",
+          "why": "The preposition stays with the element you stress: **c'est à Lyon que**."
+        },
+        {
+          "id": "f08",
+          "wrong": "C'est vous qui ont gagné le concours.",
+          "right": "C'est vous qui avez gagné le concours.",
+          "why": "After **vous qui**, the verb agrees with *vous*: *avez*."
+        },
+        {
+          "id": "f09",
+          "wrong": "C'est demain qui commence le festival.",
+          "right": "C'est demain que commence le festival.",
+          "also": [
+            "C'est demain que le festival commence."
+          ],
+          "why": "A time is not the subject: **c'est … que**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ce sont nous qui payons.",
+          "right": "C'est nous qui payons.",
+          "why": "Before *nous* and *vous*, it is always **c'est**."
+        },
+        {
+          "id": "f11",
+          "wrong": "C'est pour cette raison qui j'ai démissionné.",
+          "right": "C'est pour cette raison que j'ai démissionné.",
+          "why": "A reason with a preposition is not the subject: **c'est … que**."
+        },
+        {
+          "id": "f12",
+          "wrong": "C'est eux qui nous a prévenus.",
+          "right": "Ce sont eux qui nous ont prévenus.",
+          "also": [
+            "C'est eux qui nous ont prévenus."
+          ],
+          "why": "After **eux qui**, the verb is plural: *ont*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Stress the subject with « c'est … qui ».",
+          "from": "Ma sœur a réservé la salle.",
+          "fr": "C'est ma sœur qui a réservé la salle.",
+          "note": "The subject goes into **c'est … qui**."
+        },
+        {
+          "id": "r02",
+          "task": "Stress the time with « c'est … que ».",
+          "from": "Le train part à 18 heures.",
+          "fr": "C'est à 18 heures que le train part.",
+          "also": [
+            "C'est à 18 heures que part le train."
+          ],
+          "note": "Anything but the subject goes into **c'est … que**, with its preposition."
+        },
+        {
+          "id": "r03",
+          "task": "Stress « à Léa » with « c'est … que ».",
+          "from": "J'ai envoyé l'invitation à Léa.",
+          "fr": "C'est à Léa que j'ai envoyé l'invitation.",
+          "note": "**C'est à Léa que**: the preposition moves too."
+        },
+        {
+          "id": "r04",
+          "task": "Stress the subject with « c'est moi qui ».",
+          "from": "J'ai fait le gâteau.",
+          "fr": "C'est moi qui ai fait le gâteau.",
+          "note": "**Moi qui ai**: the verb keeps the *je* form."
+        },
+        {
+          "id": "r05",
+          "task": "Stress « de ce projet » with « c'est … que ».",
+          "from": "Nous parlons de ce projet depuis des mois.",
+          "fr": "C'est de ce projet que nous parlons depuis des mois.",
+          "also": [
+            "C'est ce projet dont nous parlons depuis des mois."
+          ],
+          "note": "**C'est de … que**, or *c'est … dont*: never *de* and *dont* together."
+        },
+        {
+          "id": "r06",
+          "task": "Stress the subject with « c'est nous qui ».",
+          "from": "Nous avons trouvé la solution.",
+          "fr": "C'est nous qui avons trouvé la solution.",
+          "note": "**C'est nous qui avons**: always *c'est* before *nous*."
+        },
+        {
+          "id": "r07",
+          "task": "Stress « avec mon père » with « c'est … que ».",
+          "from": "J'ai appris à nager avec mon père.",
+          "fr": "C'est avec mon père que j'ai appris à nager.",
+          "note": "**C'est avec mon père que**."
+        }
+      ]
+    },
+    {
+      "lesson": "ce-qui-cest",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "What annoys me is his attitude.",
+          "fr": "Ce qui m'agace, c'est son attitude.",
+          "also": [
+            "Ce qui m'énerve, c'est son attitude.",
+            "Ce qui m'agace, c'est son comportement.",
+            "Ce qui m'énerve, c'est son comportement."
+          ],
+          "note": "**Ce qui** is the subject of *m'agace*."
+        },
+        {
+          "id": "t02",
+          "en": "What I love about Paris is the cafés.",
+          "fr": "Ce que j'adore à Paris, ce sont les cafés.",
+          "also": [
+            "Ce que j'adore à Paris, c'est les cafés.",
+            "Ce que j'aime à Paris, ce sont les cafés.",
+            "Ce que j'aime à Paris, c'est les cafés.",
+            "Ce que j'adore à Paris, ce sont ses cafés.",
+            "Ce que j'adore à Paris, c'est ses cafés.",
+            "Ce que j'adore dans Paris, ce sont les cafés."
+          ],
+          "note": "**Ce que** is the object of *j'adore*; before a plural, careful French writes *ce sont*."
+        },
+        {
+          "id": "t03",
+          "en": "What I need is a good night's sleep.",
+          "fr": "Ce dont j'ai besoin, c'est d'une bonne nuit de sommeil.",
+          "also": [
+            "Ce qu'il me faut, c'est une bonne nuit de sommeil."
+          ],
+          "note": "*Avoir besoin de*: **ce dont**, and *de* comes back after *c'est*."
+        },
+        {
+          "id": "t04",
+          "en": "What struck everyone was the silence.",
+          "fr": "Ce qui a frappé tout le monde, c'est le silence.",
+          "also": [
+            "Ce qui a frappé tout le monde, c'était le silence.",
+            "Ce qui a marqué tout le monde, c'est le silence.",
+            "Ce qui a marqué tout le monde, c'était le silence.",
+            "Ce qui a frappé tout le monde, ça a été le silence."
+          ],
+          "note": "**Ce qui** is the subject of *a frappé*."
+        },
+        {
+          "id": "t05",
+          "en": "What he wants is to be left alone.",
+          "fr": "Ce qu'il veut, c'est qu'on le laisse tranquille.",
+          "also": [
+            "Ce qu'il veut, c'est qu'on le laisse en paix.",
+            "Ce qu'il veut, c'est qu'on le laisse seul.",
+            "Ce qu'il veut, c'est être tranquille.",
+            "Ce qu'il veut, c'est qu'on lui fiche la paix."
+          ],
+          "note": "**Ce qu'il veut, c'est que** + subjunctive (*laisse*), since *vouloir que* takes it."
+        },
+        {
+          "id": "t06",
+          "en": "What worries me is that nobody has called.",
+          "fr": "Ce qui m'inquiète, c'est que personne n'a appelé.",
+          "also": [
+            "Ce qui m'inquiète, c'est que personne n'ait appelé.",
+            "Ce qui m'inquiète, c'est que personne n'a téléphoné.",
+            "Ce qui m'inquiète, c'est que personne n'ait téléphoné."
+          ],
+          "note": "**Ce qui m'inquiète, c'est que** + a clause (indicative for the fact, or subjunctive after a feeling)."
+        },
+        {
+          "id": "t07",
+          "en": "What matters is being honest with yourself.",
+          "fr": "Ce qui compte, c'est d'être honnête avec soi-même.",
+          "also": [
+            "Ce qui compte, c'est être honnête avec soi-même.",
+            "Ce qui importe, c'est d'être honnête avec soi-même.",
+            "Ce qui compte, c'est d'être honnête envers soi-même.",
+            "Ce qui compte, c'est d'être honnête avec toi-même."
+          ],
+          "note": "Before an infinitive, both **c'est de** and *c'est* are used."
+        },
+        {
+          "id": "t08",
+          "en": "What I don't understand is why she left.",
+          "fr": "Ce que je ne comprends pas, c'est pourquoi elle est partie.",
+          "also": [
+            "Ce que je ne comprends pas, c'est la raison de son départ."
+          ],
+          "note": "**Ce que** is the object of *comprends*; *qu'est-ce que* would ask a question."
+        },
+        {
+          "id": "t09",
+          "en": "What she dreams of is travelling around South America.",
+          "fr": "Ce dont elle rêve, c'est de voyager en Amérique du Sud.",
+          "also": [
+            "Ce dont elle rêve, c'est de faire le tour de l'Amérique du Sud.",
+            "Ce dont elle rêve, c'est de parcourir l'Amérique du Sud.",
+            "Ce dont elle rêve, c'est de voyager à travers l'Amérique du Sud."
+          ],
+          "note": "*Rêver de*: **ce dont elle rêve, c'est de** + infinitive."
+        },
+        {
+          "id": "t10",
+          "en": "What I'm looking for is a job closer to home.",
+          "fr": "Ce que je cherche, c'est un travail plus près de chez moi.",
+          "also": [
+            "Ce que je cherche, c'est un emploi plus près de chez moi.",
+            "Ce que je recherche, c'est un travail plus près de chez moi.",
+            "Ce que je cherche, c'est un poste plus près de chez moi.",
+            "Ce que je cherche, c'est un boulot plus près de chez moi.",
+            "Ce que je cherche, c'est un travail plus proche de chez moi."
+          ],
+          "note": "*Chercher quelque chose*: **ce que**."
+        },
+        {
+          "id": "t11",
+          "en": "What bothers me are the delays.",
+          "fr": "Ce qui me gêne, ce sont les retards.",
+          "also": [
+            "Ce qui me gêne, c'est les retards.",
+            "Ce qui me dérange, ce sont les retards.",
+            "Ce qui me dérange, c'est les retards."
+          ],
+          "note": "Before a plural noun, formal French uses **ce sont**; *c'est* is common in speech."
+        },
+        {
+          "id": "t12",
+          "en": "What I'm proud of is having finished on time.",
+          "fr": "Ce dont je suis fier, c'est d'avoir fini à temps.",
+          "also": [
+            "Ce dont je suis fière, c'est d'avoir fini à temps.",
+            "Ce dont je suis fier, c'est d'avoir terminé à temps.",
+            "Ce dont je suis fière, c'est d'avoir terminé à temps.",
+            "Ce dont je suis fier, c'est d'avoir fini dans les temps.",
+            "Ce dont je suis fière, c'est d'avoir fini dans les temps."
+          ],
+          "note": "*Être fier de*: **ce dont**, and *de* returns before the infinitive."
+        },
+        {
+          "id": "t13",
+          "en": "What shocked the public was the minister's silence.",
+          "fr": "Ce qui a choqué l'opinion, c'est le silence du ministre.",
+          "also": [
+            "Ce qui a choqué l'opinion publique, c'est le silence du ministre.",
+            "Ce qui a choqué le public, c'est le silence du ministre.",
+            "Ce qui a choqué les gens, c'est le silence du ministre.",
+            "Ce qui a choqué l'opinion, c'était le silence du ministre."
+          ],
+          "note": "**Ce qui** is the subject of *a choqué*."
+        },
+        {
+          "id": "t14",
+          "en": "What you should do is call her.",
+          "hint": "tu",
+          "fr": "Ce que tu devrais faire, c'est l'appeler.",
+          "also": [
+            "Ce que tu devrais faire, c'est de l'appeler.",
+            "Ce que tu devrais faire, c'est lui téléphoner.",
+            "Ce que tu devrais faire, c'est de lui téléphoner."
+          ],
+          "note": "**Ce que tu devrais faire, c'est** + infinitive."
+        },
+        {
+          "id": "t15",
+          "en": "What I remember most is the smell of the bakery.",
+          "fr": "Ce dont je me souviens le plus, c'est de l'odeur de la boulangerie.",
+          "also": [
+            "Ce dont je me souviens surtout, c'est de l'odeur de la boulangerie.",
+            "Ce dont je me souviens le mieux, c'est de l'odeur de la boulangerie.",
+            "Ce que je me rappelle le plus, c'est l'odeur de la boulangerie.",
+            "Ce que je me rappelle surtout, c'est l'odeur de la boulangerie."
+          ],
+          "note": "*Se souvenir de*: **ce dont … c'est de**; *se rappeler* takes a direct object, hence *ce que*."
+        },
+        {
+          "id": "t16",
+          "en": "What interests me in this job is the contact with customers.",
+          "fr": "Ce qui m'intéresse dans ce métier, c'est le contact avec les clients.",
+          "also": [
+            "Ce qui m'intéresse dans ce travail, c'est le contact avec les clients.",
+            "Ce qui m'intéresse dans ce poste, c'est le contact avec les clients.",
+            "Ce qui m'intéresse dans ce métier, c'est le contact avec la clientèle.",
+            "Ce qui m'intéresse dans ce travail, c'est le contact avec la clientèle.",
+            "Ce qui m'intéresse dans ce poste, c'est le contact avec la clientèle."
+          ],
+          "note": "**Ce qui** is the subject of *m'intéresse*."
+        },
+        {
+          "id": "t17",
+          "en": "What I'd like is for you to be honest with me.",
+          "hint": "tu",
+          "fr": "Ce que j'aimerais, c'est que tu sois honnête avec moi.",
+          "also": [
+            "Ce que je voudrais, c'est que tu sois honnête avec moi.",
+            "Ce que j'aimerais, c'est que tu sois sincère avec moi.",
+            "Ce que je voudrais, c'est que tu sois sincère avec moi."
+          ],
+          "note": "**Ce que j'aimerais, c'est que** + subjunctive: *tu sois*."
+        },
+        {
+          "id": "t18",
+          "en": "What children need above all is attention.",
+          "fr": "Ce dont les enfants ont besoin avant tout, c'est d'attention.",
+          "also": [
+            "Ce dont les enfants ont surtout besoin, c'est d'attention.",
+            "Ce dont les enfants ont avant tout besoin, c'est d'attention.",
+            "Ce dont les enfants ont besoin par-dessus tout, c'est d'attention."
+          ],
+          "note": "**Ce dont … c'est d'attention**: *de* comes back after *c'est*."
+        },
+        {
+          "id": "t19",
+          "en": "What really counts is the result.",
+          "fr": "Ce qui compte vraiment, c'est le résultat.",
+          "also": [
+            "Ce qui compte réellement, c'est le résultat.",
+            "Ce qui importe vraiment, c'est le résultat."
+          ],
+          "note": "**Ce qui** + verb, then *c'est* + what you are announcing."
+        },
+        {
+          "id": "t20",
+          "en": "What I find hard is getting up in the morning.",
+          "fr": "Ce que je trouve difficile, c'est de me lever le matin.",
+          "also": [
+            "Ce que je trouve difficile, c'est me lever le matin.",
+            "Ce que je trouve dur, c'est de me lever le matin.",
+            "Ce qui est difficile pour moi, c'est de me lever le matin.",
+            "Ce qui m'est difficile, c'est de me lever le matin."
+          ],
+          "note": "**Ce que je trouve difficile, c'est de** + infinitive."
+        },
+        {
+          "id": "t21",
+          "en": "What they're talking about is the new tax.",
+          "fr": "Ce dont ils parlent, c'est de la nouvelle taxe.",
+          "also": [
+            "Ce dont elles parlent, c'est de la nouvelle taxe.",
+            "Ce dont ils parlent, c'est du nouvel impôt.",
+            "Ce dont elles parlent, c'est du nouvel impôt."
+          ],
+          "note": "*Parler de*: **ce dont … c'est de**."
+        },
+        {
+          "id": "t22",
+          "en": "What made me laugh was the look on his face.",
+          "fr": "Ce qui m'a fait rire, c'est sa tête.",
+          "also": [
+            "Ce qui m'a fait rire, c'était sa tête.",
+            "Ce qui m'a fait rire, c'est l'expression de son visage.",
+            "Ce qui m'a fait rire, c'était l'expression de son visage.",
+            "Ce qui m'a fait rire, c'est la tête qu'il a faite.",
+            "Ce qui m'a fait rire, c'est la tête qu'il faisait."
+          ],
+          "note": "**Ce qui** is the subject of *m'a fait rire*."
+        },
+        {
+          "id": "t23",
+          "en": "What I miss most is my family.",
+          "fr": "Ce qui me manque le plus, c'est ma famille.",
+          "also": [
+            "Ce qui me manque surtout, c'est ma famille."
+          ],
+          "note": "**Ce qui**, because in French the family is the subject: *ma famille me manque*."
+        },
+        {
+          "id": "t24",
+          "en": "What we're aiming for is zero waste.",
+          "fr": "Ce que nous visons, c'est le zéro déchet.",
+          "also": [
+            "Ce qu'on vise, c'est le zéro déchet.",
+            "Ce que nous visons, c'est zéro déchet.",
+            "Ce qu'on vise, c'est zéro déchet.",
+            "Ce que nous visons, c'est l'objectif zéro déchet."
+          ],
+          "note": "*Viser quelque chose*: **ce que**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Qu'est-ce qui me plaît, c'est la vue.",
+          "right": "Ce qui me plaît, c'est la vue.",
+          "why": "*Qu'est-ce qui* asks a question; inside a statement, use **ce qui**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ce que me dérange, c'est le bruit.",
+          "right": "Ce qui me dérange, c'est le bruit.",
+          "why": "The opening is the subject of *dérange*: **ce qui**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ce qui je préfère, c'est le printemps.",
+          "right": "Ce que je préfère, c'est le printemps.",
+          "why": "The opening is the object of *préfère* (*je* is the subject): **ce que**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ce que j'ai besoin, c'est d'un café.",
+          "right": "Ce dont j'ai besoin, c'est d'un café.",
+          "why": "*Avoir besoin de* needs **ce dont**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ce que j'ai peur, c'est de rater mon avion.",
+          "right": "Ce dont j'ai peur, c'est de rater mon avion.",
+          "why": "*Avoir peur de* needs **ce dont**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce qu'il m'inquiète, c'est sa santé.",
+          "right": "Ce qui m'inquiète, c'est sa santé.",
+          "why": "The opening is the subject of *inquiète*: **ce qui**, not *ce qu'il*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ce que je me souviens, c'est de son sourire.",
+          "right": "Ce dont je me souviens, c'est de son sourire.",
+          "why": "*Se souvenir de* needs **ce dont**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ce qui m'intéressent, ce sont les gens.",
+          "right": "Ce qui m'intéresse, ce sont les gens.",
+          "why": "**Ce qui** is singular, so its verb is singular: *m'intéresse*."
+        },
+        {
+          "id": "f09",
+          "wrong": "Qu'est-ce que je ne supporte pas, c'est l'hypocrisie.",
+          "right": "Ce que je ne supporte pas, c'est l'hypocrisie.",
+          "why": "Inside a statement, \"what I can't stand\" is **ce que**, not the question form."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ce que me fait peur, c'est l'avion.",
+          "right": "Ce qui me fait peur, c'est l'avion.",
+          "why": "The opening is the subject of *fait peur*: **ce qui**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ce dont je voudrais savoir, c'est où tu étais.",
+          "right": "Ce que je voudrais savoir, c'est où tu étais.",
+          "why": "*Savoir quelque chose* takes a direct object: **ce que**, not *ce dont*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite, starting with « Ce qui ».",
+          "from": "Son calme m'impressionne.",
+          "fr": "Ce qui m'impressionne, c'est son calme.",
+          "note": "The subject is announced with **ce qui**, then named after *c'est*."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite, starting with « Ce que ».",
+          "from": "Je préfère la cuisine italienne.",
+          "fr": "Ce que je préfère, c'est la cuisine italienne.",
+          "note": "The object is announced with **ce que**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite, starting with « Ce dont ».",
+          "from": "Il a envie d'une moto.",
+          "fr": "Ce dont il a envie, c'est d'une moto.",
+          "note": "*Avoir envie de*: **ce dont**, and *de* comes back after *c'est*."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite, starting with « Ce qui ».",
+          "from": "Le manque de sommeil me fatigue.",
+          "fr": "Ce qui me fatigue, c'est le manque de sommeil.",
+          "note": "**Ce qui** + verb, then *c'est* + the subject."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite, starting with « Ce dont ».",
+          "from": "Nous nous plaignons du bruit.",
+          "fr": "Ce dont nous nous plaignons, c'est du bruit.",
+          "note": "*Se plaindre de*: **ce dont … c'est du bruit**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite, starting with « Ce que », in formal written style.",
+          "from": "J'admire surtout ses tableaux.",
+          "fr": "Ce que j'admire surtout, ce sont ses tableaux.",
+          "note": "Before a plural noun, formal French writes **ce sont**."
+        }
+      ]
+    },
+    {
+      "lesson": "dislocation",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Me, I'd rather walk.",
+          "fr": "Moi, je préfère marcher.",
+          "also": [
+            "Moi, je préfère y aller à pied.",
+            "Moi, je préfère aller à pied.",
+            "Moi, je préférerais marcher.",
+            "Moi, j'aime mieux marcher.",
+            "Moi, j'aime mieux y aller à pied."
+          ],
+          "note": "Everyday speech: the stressed pronoun **moi** doubles *je*."
+        },
+        {
+          "id": "t02",
+          "en": "That restaurant, we go there every Friday.",
+          "fr": "Ce restaurant, on y va tous les vendredis.",
+          "also": [
+            "Ce restaurant, nous y allons tous les vendredis.",
+            "Ce restaurant, on y va chaque vendredi."
+          ],
+          "note": "Spoken French: a place is picked up by **y**; at the start, *à* is often dropped."
+        },
+        {
+          "id": "t03",
+          "en": "Your papers, I'll leave them on the table.",
+          "hint": "tu",
+          "fr": "Tes papiers, je les laisse sur la table.",
+          "also": [
+            "Tes papiers, je te les laisse sur la table.",
+            "Tes papiers, je les mets sur la table.",
+            "Tes papiers, je vais les laisser sur la table.",
+            "Tes papiers, je les laisserai sur la table."
+          ],
+          "note": "Spoken French: a direct object first, repeated by **les**."
+        },
+        {
+          "id": "t04",
+          "en": "Coffee? I drink far too much of it.",
+          "fr": "Du café, j'en bois beaucoup trop.",
+          "also": [
+            "Le café, j'en bois beaucoup trop.",
+            "Du café, j'en bois bien trop.",
+            "Le café, j'en bois bien trop.",
+            "Du café ? J'en bois beaucoup trop.",
+            "Le café ? J'en bois beaucoup trop."
+          ],
+          "note": "A quantity is picked up by **en**."
+        },
+        {
+          "id": "t05",
+          "en": "My grandmother, I write to her every month.",
+          "fr": "Ma grand-mère, je lui écris tous les mois.",
+          "also": [
+            "Ma grand-mère, je lui écris chaque mois."
+          ],
+          "note": "*Écrire à quelqu'un*: the pronoun is **lui**, not *la*."
+        },
+        {
+          "id": "t06",
+          "en": "She's really nice, your sister.",
+          "hint": "tu",
+          "fr": "Elle est vraiment sympa, ta sœur.",
+          "also": [
+            "Elle est vraiment gentille, ta sœur.",
+            "Elle est vraiment sympathique, ta sœur.",
+            "Elle est super sympa, ta sœur."
+          ],
+          "note": "The topic at the end, like an afterthought: **elle …, ta sœur**."
+        },
+        {
+          "id": "t07",
+          "en": "Paris, I've never lived there.",
+          "fr": "Paris, je n'y ai jamais habité.",
+          "also": [
+            "Paris, je n'y ai jamais vécu.",
+            "Paris, j'y ai jamais habité."
+          ],
+          "note": "A place is picked up by **y**."
+        },
+        {
+          "id": "t08",
+          "en": "Him, he never says anything.",
+          "fr": "Lui, il ne dit jamais rien.",
+          "also": [
+            "Lui, il dit jamais rien."
+          ],
+          "note": "**Lui, il**: the stressed pronoun sets him apart from the others."
+        },
+        {
+          "id": "t09",
+          "en": "I've already seen it, that film.",
+          "fr": "Je l'ai déjà vu, ce film.",
+          "note": "Topic at the end: **je l'ai déjà vu, ce film**."
+        },
+        {
+          "id": "t10",
+          "en": "Problems? We've got plenty of them.",
+          "fr": "Des problèmes, on en a plein.",
+          "also": [
+            "Des problèmes, nous en avons beaucoup.",
+            "Des problèmes, on en a beaucoup.",
+            "Des problèmes, on en a des tas.",
+            "Des problèmes, on en a pas mal.",
+            "Des problèmes, on en a à revendre.",
+            "Des problèmes ? On en a plein."
+          ],
+          "note": "Everyday speech: **des problèmes …, on en a**, with *en* for the quantity."
+        },
+        {
+          "id": "t11",
+          "en": "My boss, I don't trust him at all.",
+          "fr": "Mon patron, je ne lui fais pas du tout confiance.",
+          "also": [
+            "Mon chef, je ne lui fais pas du tout confiance.",
+            "Mon patron, je ne lui fais absolument pas confiance.",
+            "Mon chef, je ne lui fais absolument pas confiance.",
+            "Mon patron, je lui fais pas du tout confiance."
+          ],
+          "note": "*Faire confiance à quelqu'un*: the pronoun is **lui**."
+        },
+        {
+          "id": "t12",
+          "en": "Your project, I thought about it all night.",
+          "hint": "tu",
+          "fr": "Ton projet, j'y ai pensé toute la nuit.",
+          "also": [
+            "Ton projet, j'y ai réfléchi toute la nuit.",
+            "Ton projet, j'y ai repensé toute la nuit."
+          ],
+          "note": "*Penser à quelque chose*: the pronoun is **y**."
+        },
+        {
+          "id": "t13",
+          "en": "The neighbours, we never talk to them.",
+          "fr": "Les voisins, on ne leur parle jamais.",
+          "also": [
+            "Les voisins, nous ne leur parlons jamais.",
+            "Les voisins, on leur parle jamais.",
+            "Nos voisins, on ne leur parle jamais."
+          ],
+          "note": "*Parler à quelqu'un*: the pronoun is **leur**, not *les*."
+        },
+        {
+          "id": "t14",
+          "en": "This town, I love it.",
+          "fr": "Cette ville, je l'adore.",
+          "also": [
+            "Cette ville, je l'aime.",
+            "Cette ville, je l'aime beaucoup."
+          ],
+          "note": "A direct object first, repeated by **l'**."
+        },
+        {
+          "id": "t15",
+          "en": "Do you often go there, to that bar?",
+          "hint": "tu",
+          "fr": "Tu y vas souvent, dans ce bar ?",
+          "also": [
+            "Est-ce que tu y vas souvent, dans ce bar ?"
+          ],
+          "note": "At the end, the preposition stays: **dans ce bar**, picked up by *y*."
+        },
+        {
+          "id": "t16",
+          "en": "Holidays? I haven't had any for two years.",
+          "fr": "Des vacances, je n'en ai pas pris depuis deux ans.",
+          "also": [
+            "Des vacances, je n'en ai pas eu depuis deux ans.",
+            "Des vacances, ça fait deux ans que je n'en ai pas pris.",
+            "Des vacances, ça fait deux ans que je n'en ai pas eu.",
+            "Des vacances ? Je n'en ai pas pris depuis deux ans."
+          ],
+          "note": "**En** for the quantity (here zero); no agreement with *en*."
+        },
+        {
+          "id": "t17",
+          "en": "Your mother, did you tell her?",
+          "hint": "tu",
+          "fr": "Ta mère, tu lui as dit ?",
+          "also": [
+            "Ta mère, tu le lui as dit ?",
+            "Ta mère, tu lui en as parlé ?",
+            "Ta mère, est-ce que tu lui as dit ?",
+            "Ta mère, tu lui as dit ou pas ?"
+          ],
+          "note": "*Dire à quelqu'un*: **lui**."
+        },
+        {
+          "id": "t18",
+          "en": "They're always late, those two.",
+          "fr": "Ils sont toujours en retard, ces deux-là.",
+          "also": [
+            "Elles sont toujours en retard, ces deux-là."
+          ],
+          "note": "The topic at the end, as a reminder: **ces deux-là**."
+        },
+        {
+          "id": "t19",
+          "en": "The tickets, who's got them?",
+          "fr": "Les billets, qui les a ?",
+          "also": [
+            "Les billets, qui est-ce qui les a ?",
+            "Les billets, c'est qui qui les a ?"
+          ],
+          "note": "Direct object first, repeated by **les**."
+        },
+        {
+          "id": "t20",
+          "en": "Me, I think he's right; my brother, though, thinks he's wrong.",
+          "fr": "Moi, je pense qu'il a raison ; mon frère, lui, pense qu'il a tort.",
+          "also": [
+            "Moi, je trouve qu'il a raison ; mon frère, lui, pense qu'il a tort.",
+            "Moi, je pense qu'il a raison ; mon frère, lui, trouve qu'il a tort.",
+            "Moi, je trouve qu'il a raison ; mon frère, lui, trouve qu'il a tort.",
+            "Moi, je crois qu'il a raison ; mon frère, lui, croit qu'il a tort."
+          ],
+          "note": "Contrasting people: **moi, je …**; **mon frère, lui, …**."
+        },
+        {
+          "id": "t21",
+          "en": "Your notes, can you lend them to me?",
+          "hint": "tu",
+          "fr": "Tes notes, tu peux me les prêter ?",
+          "also": [
+            "Tes notes, tu pourrais me les prêter ?",
+            "Tes notes, est-ce que tu peux me les prêter ?",
+            "Tes notes, tu me les prêtes ?",
+            "Tes notes, peux-tu me les prêter ?"
+          ],
+          "note": "Direct object first, then **me les** before the infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "The kids, I've already given them dinner.",
+          "fr": "Les enfants, je leur ai déjà donné à manger.",
+          "also": [
+            "Les enfants, je leur ai déjà donné leur dîner.",
+            "Les enfants, je leur ai déjà servi le dîner.",
+            "Les enfants, je leur ai déjà donné à dîner."
+          ],
+          "note": "*Donner à quelqu'un*: **leur**."
+        },
+        {
+          "id": "t23",
+          "en": "Sugar, I don't put any in my coffee any more.",
+          "fr": "Du sucre, je n'en mets plus dans mon café.",
+          "also": [
+            "Le sucre, je n'en mets plus dans mon café.",
+            "Du sucre, j'en mets plus dans mon café.",
+            "Du sucre ? Je n'en mets plus dans mon café."
+          ],
+          "note": "A quantity, even zero, is picked up by **en**."
+        },
+        {
+          "id": "t24",
+          "en": "Him? I've never been able to stand him.",
+          "fr": "Lui, je n'ai jamais pu le supporter.",
+          "also": [
+            "Lui, je ne l'ai jamais supporté.",
+            "Lui, je n'ai jamais pu le voir en peinture.",
+            "Lui ? Je n'ai jamais pu le supporter."
+          ],
+          "note": "The stressed pronoun **lui** as a topic, repeated by the object pronoun *le*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Mon frère, je le ressemble beaucoup.",
+          "right": "Mon frère, je lui ressemble beaucoup.",
+          "why": "*Ressembler à quelqu'un*: the pronoun must be **lui**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Les enfants, je les ai dit de se taire.",
+          "right": "Les enfants, je leur ai dit de se taire.",
+          "why": "*Dire à quelqu'un*: the pronoun must be **leur**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ce livre, je lui ai lu deux fois.",
+          "right": "Ce livre, je l'ai lu deux fois.",
+          "why": "*Lire quelque chose* takes a direct object: **l'**, not *lui*."
+        },
+        {
+          "id": "f04",
+          "wrong": "Rome, je suis allé l'année dernière.",
+          "right": "Rome, j'y suis allé l'année dernière.",
+          "why": "The place must be picked up by **y**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Des enfants, ils les ont trois.",
+          "right": "Des enfants, ils en ont trois.",
+          "why": "A quantity is picked up by **en**, not *les*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ta proposition, j'en réfléchis encore.",
+          "right": "Ta proposition, j'y réfléchis encore.",
+          "why": "*Réfléchir à quelque chose*: the pronoun is **y**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Mes grands-parents, je lui rends visite chaque semaine.",
+          "right": "Mes grands-parents, je leur rends visite chaque semaine.",
+          "why": "*Rendre visite à* + a plural: the pronoun is **leur**, not *lui*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Mes voisins, je les fais confiance.",
+          "right": "Mes voisins, je leur fais confiance.",
+          "why": "*Faire confiance à quelqu'un*: the pronoun is **leur**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Du vin, je le bois rarement.",
+          "right": "Du vin, j'en bois rarement.",
+          "also": [
+            "Le vin, j'en bois rarement."
+          ],
+          "why": "*Du vin* is a quantity, so it is picked up by **en**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ce problème, je m'occupe demain.",
+          "right": "Ce problème, je m'en occupe demain.",
+          "why": "*S'occuper de quelque chose*: the pronoun **en** cannot be left out."
+        },
+        {
+          "id": "f11",
+          "wrong": "Me, je pense que tu as raison.",
+          "right": "Moi, je pense que tu as raison.",
+          "why": "The stressed form is **moi**; *me* only stands before a verb."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Put « ce roman » first, as in speech.",
+          "from": "Je n'ai jamais lu ce roman.",
+          "fr": "Ce roman, je ne l'ai jamais lu.",
+          "also": [
+            "Ce roman, je l'ai jamais lu."
+          ],
+          "note": "The direct object moves to the front and is repeated by **l'**."
+        },
+        {
+          "id": "r02",
+          "task": "Put « à Lisbonne » last, as an afterthought, as in speech.",
+          "from": "Nous allons souvent à Lisbonne.",
+          "fr": "Nous y allons souvent, à Lisbonne.",
+          "also": [
+            "On y va souvent, à Lisbonne."
+          ],
+          "note": "**Y** in the sentence, and *à* stays with the place at the end."
+        },
+        {
+          "id": "r03",
+          "task": "Put « des cousins » first, as in speech.",
+          "from": "J'ai cinq cousins.",
+          "fr": "Des cousins, j'en ai cinq.",
+          "note": "A quantity first is picked up by **en**."
+        },
+        {
+          "id": "r04",
+          "task": "Put « mon père » first, as in speech.",
+          "from": "Je n'ai rien dit à mon père.",
+          "fr": "Mon père, je ne lui ai rien dit.",
+          "also": [
+            "À mon père, je ne lui ai rien dit.",
+            "Mon père, je lui ai rien dit."
+          ],
+          "note": "*Dire à*: the person is picked up by **lui**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as a plain sentence for a written report, with « nous ».",
+          "from": "Ce dossier, on s'en occupe la semaine prochaine.",
+          "fr": "Nous nous occuperons de ce dossier la semaine prochaine.",
+          "also": [
+            "Nous nous occupons de ce dossier la semaine prochaine.",
+            "Nous allons nous occuper de ce dossier la semaine prochaine."
+          ],
+          "note": "Written French: no dislocation, *nous* rather than *on*, and the noun back in place after **de**."
+        },
+        {
+          "id": "r06",
+          "task": "Put « mes collègues » last, as in speech.",
+          "from": "Mes collègues sont partis déjeuner.",
+          "fr": "Ils sont partis déjeuner, mes collègues.",
+          "note": "The subject becomes *ils*, and the noun comes at the end as a reminder."
+        }
+      ]
+    },
+    {
+      "lesson": "inversion-after-adverbs",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Perhaps she has forgotten.",
+          "hint": "formal, start with « Peut-être »",
+          "fr": "Peut-être a-t-elle oublié.",
+          "note": "Formal: **peut-être** at the start + inversion, *a-t-elle*."
+        },
+        {
+          "id": "t02",
+          "en": "Maybe he's ill.",
+          "hint": "everyday, start with « Peut-être »",
+          "fr": "Peut-être qu'il est malade.",
+          "note": "Everyday: **peut-être que** + normal word order."
+        },
+        {
+          "id": "t03",
+          "en": "They are probably right.",
+          "hint": "formal, start with « Sans doute »",
+          "fr": "Sans doute ont-ils raison.",
+          "also": [
+            "Sans doute ont-elles raison."
+          ],
+          "note": "**Sans doute** (probably) at the start + inversion: *ont-ils*."
+        },
+        {
+          "id": "t04",
+          "en": "The committee is probably right.",
+          "hint": "formal, start with « Sans doute »",
+          "fr": "Sans doute le comité a-t-il raison.",
+          "also": [
+            "Sans doute la commission a-t-elle raison."
+          ],
+          "note": "A noun subject stays in front and a pronoun is added: **le comité a-t-il**."
+        },
+        {
+          "id": "t05",
+          "en": "I had hardly arrived when it started to snow.",
+          "hint": "start with « À peine »",
+          "fr": "À peine étais-je arrivé qu'il a commencé à neiger.",
+          "also": [
+            "À peine étais-je arrivée qu'il a commencé à neiger.",
+            "À peine étais-je arrivé qu'il s'est mis à neiger.",
+            "À peine étais-je arrivée qu'il s'est mis à neiger."
+          ],
+          "note": "**À peine** + inversion **… que** = hardly … when."
+        },
+        {
+          "id": "t06",
+          "en": "We had hardly sat down when the waiter brought the bill.",
+          "hint": "start with « À peine »",
+          "fr": "À peine étions-nous assis que le serveur a apporté l'addition.",
+          "also": [
+            "À peine nous étions-nous assis que le serveur a apporté l'addition.",
+            "À peine étions-nous assises que le serveur a apporté l'addition.",
+            "À peine nous étions-nous assises que le serveur a apporté l'addition."
+          ],
+          "note": "**À peine étions-nous assis que**: inversion, then *que*, not *quand*."
+        },
+        {
+          "id": "t07",
+          "en": "The road was closed, so we turned back.",
+          "hint": "formal, with « aussi »",
+          "fr": "La route était fermée, aussi avons-nous fait demi-tour.",
+          "also": [
+            "La route était fermée ; aussi avons-nous fait demi-tour.",
+            "La route était barrée, aussi avons-nous fait demi-tour.",
+            "La route était fermée, aussi avons-nous rebroussé chemin.",
+            "La route était barrée ; aussi avons-nous fait demi-tour."
+          ],
+          "note": "At the start of a clause, **aussi** = \"and so\", followed by inversion."
+        },
+        {
+          "id": "t08",
+          "en": "The museum was full, so the visitors had to wait outside.",
+          "hint": "formal, with « aussi »",
+          "fr": "Le musée était plein, aussi les visiteurs ont-ils dû attendre dehors.",
+          "also": [
+            "Le musée était plein ; aussi les visiteurs ont-ils dû attendre dehors.",
+            "Le musée était bondé, aussi les visiteurs ont-ils dû attendre dehors.",
+            "Le musée était complet, aussi les visiteurs ont-ils dû attendre dehors.",
+            "Le musée était plein, aussi les visiteurs ont-ils dû attendre à l'extérieur."
+          ],
+          "note": "Noun subject after **aussi**: it stays in front and *ils* is added, **les visiteurs ont-ils**."
+        },
+        {
+          "id": "t09",
+          "en": "Maybe we could meet up next week.",
+          "hint": "everyday, start with « Peut-être »",
+          "fr": "Peut-être qu'on pourrait se voir la semaine prochaine.",
+          "also": [
+            "Peut-être que nous pourrions nous voir la semaine prochaine.",
+            "Peut-être qu'on pourrait se retrouver la semaine prochaine.",
+            "Peut-être qu'on pourrait se rejoindre la semaine prochaine."
+          ],
+          "note": "Everyday **peut-être que** + normal order."
+        },
+        {
+          "id": "t10",
+          "en": "Perhaps you could send me the document by Friday.",
+          "hint": "vous; formal, « Peut-être »",
+          "fr": "Peut-être pourriez-vous m'envoyer le document d'ici vendredi.",
+          "also": [
+            "Peut-être pourriez-vous m'envoyer le document avant vendredi.",
+            "Peut-être pourriez-vous m'envoyer le document pour vendredi.",
+            "Peut-être pourriez-vous me faire parvenir le document d'ici vendredi.",
+            "Peut-être pourriez-vous me transmettre le document d'ici vendredi."
+          ],
+          "note": "A polite email turn: **peut-être pourriez-vous** + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "Thus we were able to cut costs.",
+          "hint": "formal, start with « Ainsi »",
+          "fr": "Ainsi avons-nous pu réduire les coûts.",
+          "also": [
+            "Ainsi avons-nous pu réduire nos coûts.",
+            "Ainsi, nous avons pu réduire les coûts.",
+            "Ainsi avons-nous pu diminuer les coûts."
+          ],
+          "note": "**Ainsi** (thus) at the start usually brings inversion in formal writing: *avons-nous pu*."
+        },
+        {
+          "id": "t12",
+          "en": "He has probably already left.",
+          "hint": "formal, start with « Sans doute »",
+          "fr": "Sans doute est-il déjà parti.",
+          "note": "**Sans doute** + inversion: *est-il parti*."
+        },
+        {
+          "id": "t13",
+          "en": "The film had hardly started when the power went off.",
+          "hint": "start with « À peine »",
+          "fr": "À peine le film avait-il commencé que le courant a été coupé.",
+          "also": [
+            "À peine le film avait-il commencé qu'il y a eu une coupure de courant.",
+            "À peine le film avait-il commencé qu'il y a eu une panne de courant.",
+            "À peine le film avait-il commencé que l'électricité a été coupée.",
+            "À peine le film avait-il commencé qu'il y a eu une panne d'électricité."
+          ],
+          "note": "Noun subject after **à peine**: *le film avait-il commencé*, then **que**."
+        },
+        {
+          "id": "t14",
+          "en": "Maybe it's better this way.",
+          "hint": "everyday, start with « Peut-être »",
+          "fr": "Peut-être que c'est mieux comme ça.",
+          "also": [
+            "Peut-être que c'est mieux ainsi."
+          ],
+          "note": "Everyday **peut-être que** + normal order."
+        },
+        {
+          "id": "t15",
+          "en": "Perhaps it would be better to wait.",
+          "hint": "formal, start with « Peut-être »",
+          "fr": "Peut-être vaudrait-il mieux attendre.",
+          "also": [
+            "Peut-être serait-il préférable d'attendre.",
+            "Peut-être vaudrait-il mieux patienter."
+          ],
+          "note": "Even the impersonal *il* inverts: **peut-être vaudrait-il mieux**."
+        },
+        {
+          "id": "t16",
+          "en": "He'll probably refuse.",
+          "hint": "everyday, start with « Sans doute »",
+          "fr": "Sans doute qu'il refusera.",
+          "also": [
+            "Sans doute qu'il va refuser."
+          ],
+          "note": "Everyday **sans doute que** + normal order."
+        },
+        {
+          "id": "t17",
+          "en": "The negotiations have failed, so the strike will continue.",
+          "hint": "formal, with « aussi »",
+          "fr": "Les négociations ont échoué ; aussi la grève va-t-elle se poursuivre.",
+          "also": [
+            "Les négociations ont échoué, aussi la grève va-t-elle se poursuivre.",
+            "Les négociations ont échoué ; aussi la grève se poursuivra-t-elle.",
+            "Les négociations ont échoué, aussi la grève se poursuivra-t-elle.",
+            "Les négociations ont échoué ; aussi la grève va-t-elle continuer.",
+            "Les négociations ont échoué ; aussi la grève continuera-t-elle."
+          ],
+          "note": "**Aussi** + noun subject + added pronoun: *la grève va-t-elle*."
+        },
+        {
+          "id": "t18",
+          "en": "Perhaps I was wrong.",
+          "hint": "formal, start with « Peut-être »",
+          "fr": "Peut-être me suis-je trompé.",
+          "also": [
+            "Peut-être me suis-je trompée.",
+            "Peut-être ai-je eu tort.",
+            "Peut-être avais-je tort."
+          ],
+          "note": "Inversion with a pronominal verb: **me suis-je trompé**."
+        },
+        {
+          "id": "t19",
+          "en": "The flat was too small, so they kept looking.",
+          "hint": "formal, with « aussi »",
+          "fr": "L'appartement était trop petit, aussi ont-ils continué à chercher.",
+          "also": [
+            "L'appartement était trop petit ; aussi ont-ils continué à chercher.",
+            "L'appartement était trop petit, aussi ont-ils continué de chercher.",
+            "L'appartement était trop petit, aussi ont-ils poursuivi leurs recherches.",
+            "L'appartement était trop petit, aussi ont-elles continué à chercher."
+          ],
+          "note": "**Aussi** (so) + inversion: *ont-ils continué*."
+        },
+        {
+          "id": "t20",
+          "en": "He is, without any doubt, the best candidate.",
+          "fr": "Il est sans aucun doute le meilleur candidat.",
+          "also": [
+            "C'est sans aucun doute le meilleur candidat.",
+            "Il est sans nul doute le meilleur candidat.",
+            "Sans aucun doute, c'est le meilleur candidat."
+          ],
+          "note": "\"Without any doubt\" is **sans aucun doute**; *sans doute* alone only means \"probably\"."
+        },
+        {
+          "id": "t21",
+          "en": "Maybe they've changed their minds.",
+          "hint": "everyday, start with « Peut-être »",
+          "fr": "Peut-être qu'ils ont changé d'avis.",
+          "also": [
+            "Peut-être qu'elles ont changé d'avis."
+          ],
+          "note": "**Peut-être que** + normal order; \"their minds\" is singular in French: *d'avis*."
+        },
+        {
+          "id": "t22",
+          "en": "No sooner had the shop opened than customers rushed in.",
+          "hint": "start with « À peine »",
+          "fr": "À peine le magasin avait-il ouvert que les clients se sont précipités à l'intérieur.",
+          "also": [
+            "À peine le magasin avait-il ouvert ses portes que les clients se sont précipités à l'intérieur.",
+            "À peine le magasin était-il ouvert que les clients se sont précipités à l'intérieur.",
+            "À peine le magasin avait-il ouvert que les clients se sont rués à l'intérieur.",
+            "À peine le magasin avait-il ouvert ses portes que les clients se sont rués à l'intérieur.",
+            "À peine le magasin avait-il ouvert que les clients se sont précipités dedans."
+          ],
+          "note": "\"No sooner … than\" = **à peine … que**, with inversion."
+        },
+        {
+          "id": "t23",
+          "en": "The government probably underestimated the risk.",
+          "hint": "formal, start with « Sans doute »",
+          "fr": "Sans doute le gouvernement a-t-il sous-estimé le risque.",
+          "also": [
+            "Sans doute le gouvernement a-t-il sous-estimé les risques."
+          ],
+          "note": "**Sans doute le gouvernement a-t-il**: noun in front, pronoun added."
+        },
+        {
+          "id": "t24",
+          "en": "Perhaps one day you will understand.",
+          "hint": "tu; formal, « Peut-être »",
+          "fr": "Peut-être comprendras-tu un jour.",
+          "also": [
+            "Peut-être un jour comprendras-tu."
+          ],
+          "note": "**Peut-être comprendras-tu**: the pronoun follows the verb."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Peut-être qu'a-t-il raison.",
+          "right": "Peut-être a-t-il raison.",
+          "also": [
+            "Peut-être qu'il a raison."
+          ],
+          "why": "Choose one: **peut-être** + inversion, or *peut-être que* + normal order."
+        },
+        {
+          "id": "f02",
+          "wrong": "Peut-être il viendra demain.",
+          "right": "Peut-être viendra-t-il demain.",
+          "also": [
+            "Peut-être qu'il viendra demain.",
+            "Il viendra peut-être demain."
+          ],
+          "why": "At the start, **peut-être** needs inversion or *que*; plain order is not possible."
+        },
+        {
+          "id": "f03",
+          "wrong": "Sans doute est parti-il sans nous attendre.",
+          "right": "Sans doute est-il parti sans nous attendre.",
+          "also": [
+            "Sans doute qu'il est parti sans nous attendre.",
+            "Il est sans doute parti sans nous attendre."
+          ],
+          "why": "In a compound tense, the inverted pronoun goes straight after the auxiliary: **est-il parti**."
+        },
+        {
+          "id": "f04",
+          "wrong": "À peine étais-je rentré quand le téléphone a sonné.",
+          "right": "À peine étais-je rentré que le téléphone a sonné.",
+          "why": "The pattern is **à peine … que**, not *quand*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Sans doute que le directeur a-t-il raison.",
+          "right": "Sans doute le directeur a-t-il raison.",
+          "also": [
+            "Sans doute que le directeur a raison."
+          ],
+          "why": "Either **sans doute** + inversion, or *sans doute que* + normal order, not both."
+        },
+        {
+          "id": "f06",
+          "wrong": "Le magasin était fermé ; aussi ont les clients attendu dehors.",
+          "right": "Le magasin était fermé ; aussi les clients ont-ils attendu dehors.",
+          "why": "After **aussi**, a noun subject does not move behind the verb: it stays in front and a pronoun is added, *les clients ont-ils*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Peut-être a le train du retard.",
+          "right": "Peut-être le train a-t-il du retard.",
+          "also": [
+            "Peut-être que le train a du retard.",
+            "Le train a peut-être du retard."
+          ],
+          "why": "A noun subject stays in front and a pronoun is added: **le train a-t-il**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Aussi, j'aimerais ajouter un point.",
+          "right": "J'aimerais aussi ajouter un point.",
+          "also": [
+            "J'aimerais également ajouter un point.",
+            "Par ailleurs, j'aimerais ajouter un point.",
+            "De plus, j'aimerais ajouter un point."
+          ],
+          "why": "At the start of a clause **aussi** means \"so, therefore\"; for \"also\", put it after the verb."
+        },
+        {
+          "id": "f09",
+          "wrong": "Elle a sans doute raison : j'en suis absolument certain.",
+          "right": "Elle a sans aucun doute raison : j'en suis absolument certain.",
+          "also": [
+            "Elle a sans nul doute raison : j'en suis absolument certain."
+          ],
+          "why": "**Sans doute** only means \"probably\"; for \"without any doubt\", say *sans aucun doute*."
+        },
+        {
+          "id": "f10",
+          "wrong": "À peine était le train parti que la neige s'est mise à tomber.",
+          "right": "À peine le train était-il parti que la neige s'est mise à tomber.",
+          "why": "A noun subject stays in front and a pronoun is added after the auxiliary: **le train était-il parti**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Make it formal: keep « Peut-être » at the start and invert the subject.",
+          "from": "Peut-être qu'elle a déjà trouvé la réponse.",
+          "fr": "Peut-être a-t-elle déjà trouvé la réponse.",
+          "note": "Drop *que* and invert: **a-t-elle**."
+        },
+        {
+          "id": "r02",
+          "task": "Make it everyday: use « peut-être que ».",
+          "from": "Peut-être devrions-nous attendre.",
+          "fr": "Peut-être que nous devrions attendre.",
+          "also": [
+            "Peut-être qu'on devrait attendre."
+          ],
+          "note": "**Peut-être que** + normal order."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « À peine … que ».",
+          "from": "Il venait juste de s'endormir quand le réveil a sonné.",
+          "fr": "À peine s'était-il endormi que le réveil a sonné.",
+          "also": [
+            "À peine était-il endormi que le réveil a sonné."
+          ],
+          "note": "**À peine** + pluperfect with inversion, then *que*."
+        },
+        {
+          "id": "r04",
+          "task": "Make it formal: keep « Sans doute » at the start and invert.",
+          "from": "Sans doute que les enfants sont fatigués.",
+          "fr": "Sans doute les enfants sont-ils fatigués.",
+          "note": "Noun subject: keep it and add **ils**."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « donc » with « aussi » at the start of the clause, in formal style.",
+          "from": "Le vol était annulé, donc nous avons pris le train.",
+          "fr": "Le vol était annulé, aussi avons-nous pris le train.",
+          "note": "**Aussi** (so) + inversion: *avons-nous pris*."
+        },
+        {
+          "id": "r06",
+          "task": "Make it formal: start with « Peut-être » and invert.",
+          "from": "Le client a peut-être mal compris.",
+          "fr": "Peut-être le client a-t-il mal compris.",
+          "note": "Noun subject: **le client a-t-il**."
+        }
+      ]
+    }
+  ]
+}

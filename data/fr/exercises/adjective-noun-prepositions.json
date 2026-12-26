@@ -1,0 +1,1114 @@
+{
+  "topic": "adjective-noun-prepositions",
+  "lessons": [
+    {
+      "lesson": "il-est-or-cest-difficile",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "It is essential to read the contract carefully.",
+          "hint": "formal",
+          "fr": "Il est essentiel de lire attentivement le contrat.",
+          "also": [
+            "Il est essentiel de lire le contrat attentivement.",
+            "Il est essentiel de bien lire le contrat.",
+            "Il est indispensable de lire attentivement le contrat.",
+            "Il est indispensable de lire le contrat attentivement."
+          ],
+          "note": "Formal: impersonal **il est** + adjective + **de** + infinitive, with the object after the verb."
+        },
+        {
+          "id": "t02",
+          "en": "This kind of mistake is easy to avoid.",
+          "fr": "Ce genre d'erreur est facile à éviter.",
+          "also": [
+            "Ce genre d'erreurs est facile à éviter.",
+            "Ce type d'erreur est facile à éviter.",
+            "Ce type d'erreurs est facile à éviter."
+          ],
+          "note": "The thing acted on comes first: **facile à** éviter, with nothing after the verb."
+        },
+        {
+          "id": "t03",
+          "en": "It's hard to say no to her.",
+          "fr": "C'est difficile de lui dire non.",
+          "also": [
+            "Il est difficile de lui dire non."
+          ],
+          "note": "**De** + infinitive: the real subject is *lui dire non*. *C'est* is everyday, *il est* formal."
+        },
+        {
+          "id": "t04",
+          "en": "His accent is hard to understand.",
+          "fr": "Son accent est difficile à comprendre.",
+          "also": [
+            "Son accent est dur à comprendre."
+          ],
+          "note": "**Difficile à**: *son accent* is what you understand."
+        },
+        {
+          "id": "t05",
+          "en": "Swimming here is not recommended.",
+          "hint": "formal sign, start with « Il est »",
+          "fr": "Il est déconseillé de se baigner ici.",
+          "also": [
+            "Il n'est pas recommandé de se baigner ici.",
+            "Il n'est pas conseillé de se baigner ici.",
+            "Il est déconseillé de nager ici."
+          ],
+          "note": "Formal signs: **il est déconseillé de** + infinitive."
+        },
+        {
+          "id": "t06",
+          "en": "This decision was hard to take.",
+          "fr": "Cette décision a été difficile à prendre.",
+          "also": [
+            "Cette décision était difficile à prendre."
+          ],
+          "note": "**Difficile à** prendre: the decision is what is taken."
+        },
+        {
+          "id": "t07",
+          "en": "Is it possible to change the date?",
+          "hint": "formal",
+          "fr": "Est-il possible de changer la date ?",
+          "also": [
+            "Est-il possible de modifier la date ?"
+          ],
+          "note": "Formal question: **est-il possible de** + infinitive."
+        },
+        {
+          "id": "t08",
+          "en": "These mushrooms are dangerous to eat.",
+          "fr": "Ces champignons sont dangereux à manger.",
+          "also": [
+            "Ces champignons sont dangereux à consommer.",
+            "Il est dangereux de manger ces champignons.",
+            "C'est dangereux de manger ces champignons."
+          ],
+          "note": "Noun first, then **à** + infinitive: *dangereux à manger*."
+        },
+        {
+          "id": "t09",
+          "en": "It would be wise to leave before the rush hour.",
+          "hint": "formal",
+          "fr": "Il serait prudent de partir avant l'heure de pointe.",
+          "also": [
+            "Il serait prudent de partir avant les heures de pointe.",
+            "Il serait sage de partir avant l'heure de pointe.",
+            "Il serait sage de partir avant les heures de pointe."
+          ],
+          "note": "Formal: **il serait** + adjective + **de** + infinitive."
+        },
+        {
+          "id": "t10",
+          "en": "That's easy to say!",
+          "fr": "C'est facile à dire !",
+          "also": [
+            "C'est vite dit !"
+          ],
+          "note": "**C'est facile à dire**: *c'est* points back to what was just said, and nothing follows *dire*."
+        },
+        {
+          "id": "t11",
+          "en": "It's hard to find a flat in Paris.",
+          "fr": "C'est difficile de trouver un appartement à Paris.",
+          "also": [
+            "Il est difficile de trouver un appartement à Paris.",
+            "C'est difficile de trouver un logement à Paris.",
+            "Il est difficile de trouver un logement à Paris."
+          ],
+          "note": "The object (*un appartement*) follows the verb, so **de**."
+        },
+        {
+          "id": "t12",
+          "en": "Good plumbers are hard to find.",
+          "fr": "Les bons plombiers sont difficiles à trouver.",
+          "also": [
+            "Il est difficile de trouver de bons plombiers."
+          ],
+          "note": "Noun subject + **difficiles à** trouver; the adjective is plural."
+        },
+        {
+          "id": "t13",
+          "en": "Your project is interesting, but hard to carry out.",
+          "hint": "tu",
+          "fr": "Ton projet est intéressant, mais difficile à réaliser.",
+          "also": [
+            "Ton projet est intéressant, mais difficile à mettre en œuvre.",
+            "Ton projet est intéressant, mais difficile à mettre en pratique."
+          ],
+          "note": "**Difficile à** + infinitive after the noun it describes."
+        },
+        {
+          "id": "t14",
+          "en": "There's no point insisting.",
+          "hint": "formal",
+          "fr": "Il est inutile d'insister.",
+          "also": [
+            "Inutile d'insister."
+          ],
+          "note": "Formal: **il est inutile de** + infinitive; it is often shortened to *inutile d'insister*."
+        },
+        {
+          "id": "t15",
+          "en": "He is easy to work with.",
+          "fr": "Il est facile de travailler avec lui.",
+          "also": [
+            "C'est facile de travailler avec lui."
+          ],
+          "note": "French can't end on *avec*: say **il est facile de travailler avec lui**."
+        },
+        {
+          "id": "t16",
+          "en": "This machine is easy to use.",
+          "fr": "Cette machine est facile à utiliser.",
+          "also": [
+            "Cet appareil est facile à utiliser."
+          ],
+          "note": "**Facile à** utiliser: nothing follows the verb."
+        },
+        {
+          "id": "t17",
+          "en": "It is difficult to assess the consequences of this reform.",
+          "hint": "formal",
+          "fr": "Il est difficile d'évaluer les conséquences de cette réforme.",
+          "also": [
+            "Il est difficile de mesurer les conséquences de cette réforme."
+          ],
+          "note": "Formal: **il est difficile d'**évaluer + object."
+        },
+        {
+          "id": "t18",
+          "en": "These consequences are difficult to assess.",
+          "fr": "Ces conséquences sont difficiles à évaluer.",
+          "also": [
+            "Ces conséquences sont difficiles à mesurer."
+          ],
+          "note": "**Difficiles à** évaluer: the noun comes first, and the adjective is plural."
+        },
+        {
+          "id": "t19",
+          "en": "This song? It's easy to learn.",
+          "fr": "Cette chanson ? C'est facile à apprendre.",
+          "also": [
+            "Cette chanson ? Elle est facile à apprendre."
+          ],
+          "note": "**C'est facile à** + infinitive refers back to *cette chanson*."
+        },
+        {
+          "id": "t20",
+          "en": "It is rare to see so many people here.",
+          "fr": "Il est rare de voir autant de monde ici.",
+          "also": [
+            "Il est rare de voir tant de monde ici.",
+            "C'est rare de voir autant de monde ici.",
+            "C'est rare de voir tant de monde ici."
+          ],
+          "note": "**Rare de** + infinitive, with the object after."
+        },
+        {
+          "id": "t21",
+          "en": "These figures are hard to believe.",
+          "fr": "Ces chiffres sont difficiles à croire.",
+          "also": [
+            "Il est difficile de croire ces chiffres."
+          ],
+          "note": "**Difficiles à** croire: the figures are what you believe."
+        },
+        {
+          "id": "t22",
+          "en": "It's not easy to admit you're wrong.",
+          "fr": "Ce n'est pas facile d'admettre qu'on a tort.",
+          "also": [
+            "Il n'est pas facile d'admettre qu'on a tort.",
+            "Ce n'est pas facile de reconnaître qu'on a tort.",
+            "Il n'est pas facile de reconnaître qu'on a tort.",
+            "Ce n'est pas facile d'admettre qu'on s'est trompé.",
+            "Il n'est pas facile d'admettre qu'on s'est trompé."
+          ],
+          "note": "**Facile de** + infinitive with a clause after it: *de*, not *à*."
+        },
+        {
+          "id": "t23",
+          "en": "This situation is hard to explain.",
+          "fr": "Cette situation est difficile à expliquer.",
+          "also": [
+            "C'est une situation difficile à expliquer."
+          ],
+          "note": "**Difficile à** expliquer: the situation is what you explain."
+        },
+        {
+          "id": "t24",
+          "en": "It's impossible to sleep with this noise.",
+          "fr": "C'est impossible de dormir avec ce bruit.",
+          "also": [
+            "Il est impossible de dormir avec ce bruit.",
+            "Impossible de dormir avec ce bruit."
+          ],
+          "note": "**Impossible de** + infinitive."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il est difficile à trouver un bon médecin.",
+          "right": "Il est difficile de trouver un bon médecin.",
+          "why": "The object comes after the verb, so impersonal *il est* + **de**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Ce sujet est délicat d'aborder.",
+          "right": "Ce sujet est délicat à aborder.",
+          "why": "The subject (*ce sujet*) is what you approach: **à**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ce document est compliqué à le remplir.",
+          "right": "Ce document est compliqué à remplir.",
+          "why": "No object after the infinitive: *ce document* already is the object."
+        },
+        {
+          "id": "f04",
+          "wrong": "C'est important à respecter les règles.",
+          "right": "C'est important de respecter les règles.",
+          "also": [
+            "Il est important de respecter les règles."
+          ],
+          "why": "The object follows the verb: **de**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il est interdit à fumer ici.",
+          "right": "Il est interdit de fumer ici.",
+          "why": "Impersonal *il est interdit* + **de**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ces exercices sont faciles de faire.",
+          "right": "Ces exercices sont faciles à faire.",
+          "why": "Noun first: **à** + infinitive."
+        },
+        {
+          "id": "f07",
+          "wrong": "Est-il possible à réserver en ligne ?",
+          "right": "Est-il possible de réserver en ligne ?",
+          "why": "Impersonal *il*: **de**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ce gâteau ? C'est facile de faire.",
+          "right": "Ce gâteau ? C'est facile à faire.",
+          "why": "*C'est* refers back to *ce gâteau* and nothing follows: **à**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Il est utile à savoir que le musée ferme le lundi.",
+          "right": "Il est utile de savoir que le musée ferme le lundi.",
+          "also": [
+            "C'est utile de savoir que le musée ferme le lundi."
+          ],
+          "why": "*Il* is impersonal and a clause follows: **de**."
+        },
+        {
+          "id": "f10",
+          "wrong": "C'est difficile à croire qu'il ait menti.",
+          "right": "C'est difficile de croire qu'il ait menti.",
+          "also": [
+            "Il est difficile de croire qu'il ait menti."
+          ],
+          "why": "A clause follows the verb, so **de**; formal style prefers *il est*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite starting with « Cette panne ».",
+          "from": "Il est facile de réparer cette panne.",
+          "fr": "Cette panne est facile à réparer.",
+          "note": "Noun first, then **à** + infinitive."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite starting with « Il est ».",
+          "from": "Ce formulaire est compliqué à remplir.",
+          "fr": "Il est compliqué de remplir ce formulaire.",
+          "note": "Impersonal **il est... de**, with the object after the verb."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite starting with « Cette langue ».",
+          "from": "Il est difficile d'apprendre cette langue.",
+          "fr": "Cette langue est difficile à apprendre.",
+          "note": "Noun first: **difficile à** apprendre."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite in formal style.",
+          "from": "C'est indispensable de vérifier ces données.",
+          "fr": "Il est indispensable de vérifier ces données.",
+          "note": "Formal writing uses **il est** + adjective + *de*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite starting with « Ces résultats ».",
+          "from": "Il est difficile d'interpréter ces résultats.",
+          "fr": "Ces résultats sont difficiles à interpréter.",
+          "note": "Noun first, plural adjective, then **à**."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite starting with « Il est ».",
+          "from": "Ce genre de décision est délicat à prendre.",
+          "fr": "Il est délicat de prendre ce genre de décision.",
+          "note": "Impersonal **il est délicat de** + infinitive + object."
+        }
+      ]
+    },
+    {
+      "lesson": "adjectives-a-de-en-pour",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "He is very proud of his daughter.",
+          "fr": "Il est très fier de sa fille.",
+          "note": "**Fier de** + noun."
+        },
+        {
+          "id": "t02",
+          "en": "Are you ready to sign?",
+          "hint": "vous, a man",
+          "fr": "Êtes-vous prêt à signer ?",
+          "also": [
+            "Vous êtes prêt à signer ?",
+            "Est-ce que vous êtes prêt à signer ?"
+          ],
+          "note": "**Prêt à** + infinitive."
+        },
+        {
+          "id": "t03",
+          "en": "She is used to working under pressure.",
+          "fr": "Elle est habituée à travailler sous pression.",
+          "also": [
+            "Elle a l'habitude de travailler sous pression."
+          ],
+          "note": "**Habitué à** + infinitive, like the verb *s'habituer à*."
+        },
+        {
+          "id": "t04",
+          "en": "I'm hopeless at drawing.",
+          "hint": "everyday",
+          "fr": "Je suis nul en dessin.",
+          "also": [
+            "Je suis nulle en dessin."
+          ],
+          "note": "Everyday: **nul en** + subject = hopeless at."
+        },
+        {
+          "id": "t05",
+          "en": "He is good at languages.",
+          "fr": "Il est bon en langues.",
+          "also": [
+            "Il est fort en langues.",
+            "Il est doué en langues.",
+            "Il est doué pour les langues."
+          ],
+          "note": "**Bon en** / *fort en* + school subject or skill, with no article."
+        },
+        {
+          "id": "t06",
+          "en": "Sugar is bad for your teeth.",
+          "fr": "Le sucre est mauvais pour les dents.",
+          "also": [
+            "Le sucre est mauvais pour tes dents.",
+            "Le sucre est mauvais pour vos dents."
+          ],
+          "note": "**Bon pour** / *mauvais pour* = good / bad for."
+        },
+        {
+          "id": "t07",
+          "en": "Are you sure you locked the car?",
+          "hint": "tu, a man",
+          "fr": "Tu es sûr d'avoir fermé la voiture ?",
+          "also": [
+            "Tu es sûr d'avoir fermé la voiture à clé ?",
+            "Tu es sûr d'avoir verrouillé la voiture ?",
+            "Est-ce que tu es sûr d'avoir fermé la voiture ?",
+            "Tu es certain d'avoir fermé la voiture ?",
+            "Tu es sûr que tu as fermé la voiture ?"
+          ],
+          "note": "**Sûr de** + past infinitive (*d'avoir fermé*) when the subject stays the same."
+        },
+        {
+          "id": "t08",
+          "en": "We are delighted to welcome you.",
+          "hint": "a company to its guests",
+          "fr": "Nous sommes heureux de vous accueillir.",
+          "also": [
+            "Nous sommes ravis de vous accueillir.",
+            "Nous sommes très heureux de vous accueillir.",
+            "Nous sommes heureux de vous recevoir.",
+            "Nous sommes ravis de vous recevoir."
+          ],
+          "note": "**Heureux de** / *ravi de* + infinitive."
+        },
+        {
+          "id": "t09",
+          "en": "The government seems determined to reform pensions.",
+          "fr": "Le gouvernement semble décidé à réformer les retraites.",
+          "also": [
+            "Le gouvernement semble déterminé à réformer les retraites.",
+            "Le gouvernement semble résolu à réformer les retraites.",
+            "Le gouvernement paraît décidé à réformer les retraites."
+          ],
+          "note": "**Décidé à** + infinitive = determined to (the verb is *décider de*)."
+        },
+        {
+          "id": "t10",
+          "en": "He is slow to react.",
+          "fr": "Il est lent à réagir.",
+          "note": "**Lent à** + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "Are they willing to negotiate?",
+          "hint": "« ils »",
+          "fr": "Sont-ils disposés à négocier ?",
+          "also": [
+            "Est-ce qu'ils sont disposés à négocier ?",
+            "Ils sont disposés à négocier ?",
+            "Sont-ils prêts à négocier ?",
+            "Est-ce qu'ils sont prêts à négocier ?",
+            "Ils sont prêts à négocier ?"
+          ],
+          "note": "**Disposé à** = willing to (rather formal)."
+        },
+        {
+          "id": "t12",
+          "en": "I'm not capable of lying.",
+          "fr": "Je suis incapable de mentir.",
+          "also": [
+            "Je ne suis pas capable de mentir."
+          ],
+          "note": "**Capable de** / *incapable de* + infinitive."
+        },
+        {
+          "id": "t13",
+          "en": "She's very good at chemistry.",
+          "fr": "Elle est très forte en chimie.",
+          "also": [
+            "Elle est très bonne en chimie."
+          ],
+          "note": "**Forte en** + subject, with no article."
+        },
+        {
+          "id": "t14",
+          "en": "We are weary of waiting.",
+          "hint": "formal, with « las »",
+          "fr": "Nous sommes las d'attendre.",
+          "also": [
+            "Nous sommes lasses d'attendre."
+          ],
+          "note": "Formal: **las de** = weary of. Everyday: *on en a marre d'attendre*."
+        },
+        {
+          "id": "t15",
+          "en": "He was happy with his results.",
+          "fr": "Il était content de ses résultats.",
+          "also": [
+            "Il a été content de ses résultats.",
+            "Il était satisfait de ses résultats."
+          ],
+          "note": "**Content de** + noun (*satisfait de* too)."
+        },
+        {
+          "id": "t16",
+          "en": "This exercise is good for your back.",
+          "fr": "Cet exercice est bon pour le dos.",
+          "also": [
+            "Cet exercice est bon pour ton dos.",
+            "Cet exercice est bon pour votre dos."
+          ],
+          "note": "**Bon pour** + noun = good for."
+        },
+        {
+          "id": "t17",
+          "en": "I'm sure I'll pass.",
+          "fr": "Je suis sûr de réussir.",
+          "also": [
+            "Je suis sûre de réussir.",
+            "Je suis certain de réussir.",
+            "Je suis certaine de réussir.",
+            "Je suis sûr que je vais réussir.",
+            "Je suis sûre que je vais réussir."
+          ],
+          "note": "**Sûr de** + infinitive when the subject stays the same."
+        },
+        {
+          "id": "t18",
+          "en": "He's always quick to criticise.",
+          "fr": "Il est toujours prompt à critiquer.",
+          "also": [
+            "Il est toujours prêt à critiquer."
+          ],
+          "note": "**Prompt à** (formal) or *prêt à* + infinitive."
+        },
+        {
+          "id": "t19",
+          "en": "The children are not used to eating so late.",
+          "fr": "Les enfants ne sont pas habitués à manger si tard.",
+          "also": [
+            "Les enfants ne sont pas habitués à manger aussi tard.",
+            "Les enfants ne sont pas habitués à dîner si tard.",
+            "Les enfants ne sont pas habitués à dîner aussi tard.",
+            "Les enfants n'ont pas l'habitude de manger si tard."
+          ],
+          "note": "**Habitués à**: the adjective agrees, the preposition stays *à*."
+        },
+        {
+          "id": "t20",
+          "en": "I'm glad to see you.",
+          "hint": "tu",
+          "fr": "Je suis content de te voir.",
+          "also": [
+            "Je suis contente de te voir.",
+            "Je suis ravi de te voir.",
+            "Je suis ravie de te voir.",
+            "Je suis heureux de te voir.",
+            "Je suis heureuse de te voir."
+          ],
+          "note": "**Content de** + infinitive."
+        },
+        {
+          "id": "t21",
+          "en": "She was the first to arrive.",
+          "fr": "Elle a été la première à arriver.",
+          "also": [
+            "Elle était la première à arriver.",
+            "Elle est arrivée la première."
+          ],
+          "note": "**Le premier / la première / le seul à** + infinitive."
+        },
+        {
+          "id": "t22",
+          "en": "Who is responsible for this project?",
+          "fr": "Qui est responsable de ce projet ?",
+          "also": [
+            "Qui est chargé de ce projet ?",
+            "Qui est le responsable de ce projet ?"
+          ],
+          "note": "**Responsable de** + noun = in charge of."
+        },
+        {
+          "id": "t23",
+          "en": "We're ready for anything.",
+          "fr": "Nous sommes prêts à tout.",
+          "also": [
+            "Nous sommes prêtes à tout.",
+            "On est prêts à tout.",
+            "On est prêtes à tout."
+          ],
+          "note": "**Prêt à tout** = ready for anything (*à* + pronoun)."
+        },
+        {
+          "id": "t24",
+          "en": "He is aware of the risks.",
+          "fr": "Il est conscient des risques.",
+          "also": [
+            "Il a conscience des risques."
+          ],
+          "note": "**Conscient de** + noun: *des risques* (*de* + *les*)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ils sont prêts de signer le contrat.",
+          "right": "Ils sont prêts à signer le contrat.",
+          "also": [
+            "Ils sont près de signer le contrat."
+          ],
+          "why": "*Prêt* (ready) takes **à**. *Près de* + infinitive, without *t*, means \"about to\": *ils sont près de signer* is right too."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle est très fière pour son fils.",
+          "right": "Elle est très fière de son fils.",
+          "why": "*Fier* takes **de**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il est fort dans les maths.",
+          "right": "Il est fort en maths.",
+          "why": "School subjects: **fort en** + subject, with no article."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nous sommes contents à vous revoir.",
+          "right": "Nous sommes contents de vous revoir.",
+          "also": [
+            "Nous sommes contentes de vous revoir."
+          ],
+          "why": "*Content* takes **de**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Ce sport est bon à la santé.",
+          "right": "Ce sport est bon pour la santé.",
+          "why": "\"Good for\" is **bon pour**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il est capable à tout.",
+          "right": "Il est capable de tout.",
+          "why": "*Capable* takes **de**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Elle est décidée de partir.",
+          "right": "Elle est décidée à partir.",
+          "why": "The verb is *décider de*, but the adjective takes **à**: *être décidé à*."
+        },
+        {
+          "id": "f08",
+          "wrong": "Il est lent de comprendre.",
+          "right": "Il est lent à comprendre.",
+          "why": "*Lent* takes **à**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je suis nul à l'anglais.",
+          "right": "Je suis nul en anglais.",
+          "also": [
+            "Je suis nulle en anglais."
+          ],
+          "why": "Subjects take **en**: *nul en anglais*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il est conscient les risques.",
+          "right": "Il est conscient des risques.",
+          "why": "*Conscient* takes **de**: *des risques*."
+        },
+        {
+          "id": "f11",
+          "wrong": "Elle a été la première d'arriver.",
+          "right": "Elle a été la première à arriver.",
+          "why": "*Le premier / la première* + **à** + infinitive."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « fier de ».",
+          "from": "Sa réussite le rend fier.",
+          "fr": "Il est fier de sa réussite.",
+          "note": "**Fier de** + noun."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « habitué à ».",
+          "from": "Elle a l'habitude de voyager seule.",
+          "fr": "Elle est habituée à voyager seule.",
+          "note": "*Avoir l'habitude de* → **être habitué à**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « capable de ».",
+          "from": "Il peut courir un marathon.",
+          "fr": "Il est capable de courir un marathon.",
+          "note": "**Capable de** + infinitive."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « décidé à ».",
+          "from": "Elle veut absolument porter plainte.",
+          "fr": "Elle est décidée à porter plainte.",
+          "also": [
+            "Elle est bien décidée à porter plainte.",
+            "Elle est fermement décidée à porter plainte."
+          ],
+          "note": "**Décidé à** + infinitive = determined to."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « fort en ».",
+          "from": "Il a toujours de bonnes notes en physique.",
+          "fr": "Il est fort en physique.",
+          "also": [
+            "Il est très fort en physique."
+          ],
+          "note": "**Fort en** + subject."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « prêt à ».",
+          "from": "Ils acceptent de faire des concessions.",
+          "fr": "Ils sont prêts à faire des concessions.",
+          "note": "**Prêt à** + infinitive."
+        }
+      ]
+    },
+    {
+      "lesson": "nouns-and-set-phrases",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I find it hard to concentrate in the evening.",
+          "fr": "J'ai du mal à me concentrer le soir.",
+          "also": [
+            "J'ai de la peine à me concentrer le soir."
+          ],
+          "note": "**Avoir du mal à** + infinitive = to find it hard to."
+        },
+        {
+          "id": "t02",
+          "en": "She tends to forget her keys.",
+          "fr": "Elle a tendance à oublier ses clés.",
+          "also": [
+            "Elle a tendance à oublier ses clefs."
+          ],
+          "note": "**Avoir tendance à** + infinitive."
+        },
+        {
+          "id": "t03",
+          "en": "I can't wait for the holidays to start.",
+          "fr": "J'ai hâte que les vacances commencent.",
+          "note": "A new subject: **avoir hâte que** + subjunctive."
+        },
+        {
+          "id": "t04",
+          "en": "We can't wait to meet her.",
+          "fr": "Nous avons hâte de la rencontrer.",
+          "also": [
+            "On a hâte de la rencontrer.",
+            "Nous avons hâte de faire sa connaissance.",
+            "On a hâte de faire sa connaissance."
+          ],
+          "note": "Same subject: **avoir hâte de** + infinitive."
+        },
+        {
+          "id": "t05",
+          "en": "You'd better be on time tomorrow!",
+          "hint": "tu",
+          "fr": "Tu as intérêt à être à l'heure demain !",
+          "also": [
+            "Tu as intérêt à arriver à l'heure demain !",
+            "Tu ferais bien d'être à l'heure demain !",
+            "Tu ferais mieux d'être à l'heure demain !"
+          ],
+          "note": "**Avoir intérêt à** + infinitive: a warning in speech."
+        },
+        {
+          "id": "t06",
+          "en": "I need to rest.",
+          "fr": "J'ai besoin de me reposer.",
+          "also": [
+            "J'ai besoin de repos.",
+            "Il faut que je me repose."
+          ],
+          "note": "**Avoir besoin de** + infinitive."
+        },
+        {
+          "id": "t07",
+          "en": "Do you feel like going to the cinema?",
+          "hint": "tu",
+          "fr": "Tu as envie d'aller au cinéma ?",
+          "also": [
+            "Est-ce que tu as envie d'aller au cinéma ?",
+            "As-tu envie d'aller au cinéma ?",
+            "Tu as envie d'aller au ciné ?"
+          ],
+          "note": "**Avoir envie de** = to feel like."
+        },
+        {
+          "id": "t08",
+          "en": "He's afraid of making mistakes.",
+          "fr": "Il a peur de faire des erreurs.",
+          "also": [
+            "Il a peur de commettre des erreurs.",
+            "Il a peur de se tromper."
+          ],
+          "note": "**Avoir peur de** + infinitive."
+        },
+        {
+          "id": "t09",
+          "en": "It's a chance to practise your French.",
+          "hint": "tu",
+          "fr": "C'est l'occasion de pratiquer ton français.",
+          "also": [
+            "C'est une occasion de pratiquer ton français.",
+            "C'est l'occasion de travailler ton français."
+          ],
+          "note": "**L'occasion de** + infinitive = the chance to."
+        },
+        {
+          "id": "t10",
+          "en": "Employees are entitled to know the reasons for this decision.",
+          "hint": "formal",
+          "fr": "Les salariés sont en droit de connaître les raisons de cette décision.",
+          "also": [
+            "Les employés sont en droit de connaître les raisons de cette décision.",
+            "Les salariés ont le droit de connaître les raisons de cette décision.",
+            "Les employés ont le droit de connaître les raisons de cette décision."
+          ],
+          "note": "Formal: **être en droit de** + infinitive = to be entitled to."
+        },
+        {
+          "id": "t11",
+          "en": "You have everything to gain by negotiating.",
+          "hint": "vous",
+          "fr": "Vous avez tout à gagner à négocier.",
+          "also": [
+            "Vous avez tout intérêt à négocier."
+          ],
+          "note": "**Avoir tout à gagner à** + infinitive."
+        },
+        {
+          "id": "t12",
+          "en": "Prices tend to rise in summer.",
+          "fr": "Les prix ont tendance à augmenter en été.",
+          "also": [
+            "Les prix ont tendance à monter en été."
+          ],
+          "note": "**Avoir tendance à**, even with a thing as the subject."
+        },
+        {
+          "id": "t13",
+          "en": "She had difficulty hiding her disappointment.",
+          "fr": "Elle avait de la peine à cacher sa déception.",
+          "also": [
+            "Elle avait du mal à cacher sa déception.",
+            "Elle a eu du mal à cacher sa déception.",
+            "Elle a eu de la peine à cacher sa déception.",
+            "Elle avait du mal à dissimuler sa déception."
+          ],
+          "note": "**Avoir de la peine à** = *avoir du mal à* (a little more literary)."
+        },
+        {
+          "id": "t14",
+          "en": "I enjoy cooking for my friends.",
+          "hint": "with « plaisir »",
+          "fr": "Je prends plaisir à cuisiner pour mes amis.",
+          "also": [
+            "J'ai du plaisir à cuisiner pour mes amis.",
+            "J'ai plaisir à cuisiner pour mes amis.",
+            "Je prends plaisir à faire la cuisine pour mes amis."
+          ],
+          "note": "**Prendre plaisir à** / *avoir du plaisir à* + infinitive."
+        },
+        {
+          "id": "t15",
+          "en": "There's no need to shout.",
+          "fr": "Il n'y a pas besoin de crier.",
+          "also": [
+            "Pas besoin de crier.",
+            "Ce n'est pas la peine de crier.",
+            "Inutile de crier."
+          ],
+          "note": "**Pas besoin de** + infinitive."
+        },
+        {
+          "id": "t16",
+          "en": "You'd better not tell anyone.",
+          "hint": "tu",
+          "fr": "Tu as intérêt à ne le dire à personne.",
+          "also": [
+            "Tu as intérêt à n'en parler à personne."
+          ],
+          "note": "**Avoir intérêt à** + *ne... personne*: *ne le dire à personne*."
+        },
+        {
+          "id": "t17",
+          "en": "You'll have the opportunity to ask questions at the end.",
+          "hint": "vous",
+          "fr": "Vous aurez l'occasion de poser des questions à la fin.",
+          "also": [
+            "Vous aurez la possibilité de poser des questions à la fin."
+          ],
+          "note": "**Avoir l'occasion de** + infinitive."
+        },
+        {
+          "id": "t18",
+          "en": "I'm dying to know what happened.",
+          "fr": "Je meurs d'envie de savoir ce qui s'est passé.",
+          "also": [
+            "J'ai hâte de savoir ce qui s'est passé.",
+            "J'ai très envie de savoir ce qui s'est passé."
+          ],
+          "note": "**Mourir d'envie de** or *avoir hâte de* + infinitive."
+        },
+        {
+          "id": "t19",
+          "en": "Children need to feel safe.",
+          "fr": "Les enfants ont besoin de se sentir en sécurité.",
+          "note": "**Avoir besoin de** + infinitive."
+        },
+        {
+          "id": "t20",
+          "en": "He's scared of the dark.",
+          "fr": "Il a peur du noir.",
+          "also": [
+            "Il a peur de l'obscurité."
+          ],
+          "note": "**Avoir peur de** + noun: *du noir* (*de* + *le*)."
+        },
+        {
+          "id": "t21",
+          "en": "We had a hard time finding the hotel.",
+          "fr": "Nous avons eu du mal à trouver l'hôtel.",
+          "also": [
+            "On a eu du mal à trouver l'hôtel.",
+            "Nous avons eu de la peine à trouver l'hôtel."
+          ],
+          "note": "**Avoir du mal à**, here in the passé composé."
+        },
+        {
+          "id": "t22",
+          "en": "I'm in no hurry to go back to work.",
+          "fr": "Je n'ai pas hâte de reprendre le travail.",
+          "also": [
+            "Je n'ai pas hâte de retourner au travail.",
+            "Je ne suis pas pressé de reprendre le travail.",
+            "Je ne suis pas pressée de reprendre le travail.",
+            "Je ne suis pas pressé de retourner au travail.",
+            "Je ne suis pas pressée de retourner au travail."
+          ],
+          "note": "**Ne pas avoir hâte de** = to be in no hurry to."
+        },
+        {
+          "id": "t23",
+          "en": "Many French people want to leave the big cities.",
+          "fr": "Beaucoup de Français ont envie de quitter les grandes villes.",
+          "also": [
+            "De nombreux Français ont envie de quitter les grandes villes.",
+            "Beaucoup de Français veulent quitter les grandes villes.",
+            "De nombreux Français veulent quitter les grandes villes."
+          ],
+          "note": "**Avoir envie de** + infinitive."
+        },
+        {
+          "id": "t24",
+          "en": "I have no wish to argue.",
+          "fr": "Je n'ai aucune envie de me disputer.",
+          "also": [
+            "Je n'ai pas envie de me disputer."
+          ],
+          "note": "**N'avoir aucune envie de** + infinitive."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Il a du mal de suivre le rythme.",
+          "right": "Il a du mal à suivre le rythme.",
+          "why": "*Avoir du mal* **à**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle a tendance de tout dramatiser.",
+          "right": "Elle a tendance à tout dramatiser.",
+          "why": "*Avoir tendance* **à**."
+        },
+        {
+          "id": "f03",
+          "wrong": "J'ai hâte qu'il fait beau.",
+          "right": "J'ai hâte qu'il fasse beau.",
+          "why": "*Avoir hâte que* + subjunctive: **fasse**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Tu as intérêt de te taire.",
+          "right": "Tu as intérêt à te taire.",
+          "why": "*Avoir intérêt* **à**."
+        },
+        {
+          "id": "f05",
+          "wrong": "J'ai besoin à dormir.",
+          "right": "J'ai besoin de dormir.",
+          "why": "*Avoir besoin* **de**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Nous avons hâte à commencer.",
+          "right": "Nous avons hâte de commencer.",
+          "why": "Standard French: *avoir hâte* **de** + infinitive."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il a peur à parler en public.",
+          "right": "Il a peur de parler en public.",
+          "why": "*Avoir peur* **de**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Les locataires sont en droit à exiger des réparations.",
+          "right": "Les locataires sont en droit d'exiger des réparations.",
+          "why": "*Être en droit* **de**."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai envie à voyager.",
+          "right": "J'ai envie de voyager.",
+          "why": "*Avoir envie* **de**."
+        },
+        {
+          "id": "f10",
+          "wrong": "C'est une bonne occasion à apprendre.",
+          "right": "C'est une bonne occasion d'apprendre.",
+          "why": "*L'occasion* **de** + infinitive."
+        },
+        {
+          "id": "f11",
+          "wrong": "J'ai hâte de tu reviennes.",
+          "right": "J'ai hâte que tu reviennes.",
+          "why": "With a new subject: **hâte que** + subjunctive."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « avoir du mal à ».",
+          "from": "C'est difficile pour moi de comprendre son accent.",
+          "fr": "J'ai du mal à comprendre son accent.",
+          "note": "**Avoir du mal à** + infinitive."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « avoir tendance à ».",
+          "from": "Elle arrive souvent en retard.",
+          "fr": "Elle a tendance à arriver en retard.",
+          "note": "**Avoir tendance à** + infinitive."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « avoir hâte que ».",
+          "from": "Je voudrais tellement que l'été arrive !",
+          "fr": "J'ai hâte que l'été arrive !",
+          "note": "**Avoir hâte que** + subjunctive (*arrive*)."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « avoir intérêt à ».",
+          "from": "Tu ferais bien de réserver tôt.",
+          "fr": "Tu as intérêt à réserver tôt.",
+          "note": "**Avoir intérêt à** + infinitive = had better."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite with « avoir hâte de ».",
+          "from": "Je suis impatient de commencer mon nouveau travail.",
+          "fr": "J'ai hâte de commencer mon nouveau travail.",
+          "note": "**Avoir hâte de** + infinitive, same subject."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « être en droit de ».",
+          "from": "Vous avez le droit d'exiger une facture.",
+          "fr": "Vous êtes en droit d'exiger une facture.",
+          "note": "Formal: **être en droit de** + infinitive."
+        }
+      ]
+    }
+  ]
+}

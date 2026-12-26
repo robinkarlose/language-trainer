@@ -1,0 +1,1577 @@
+{
+  "topic": "adjectives-adverbs",
+  "lessons": [
+    {
+      "lesson": "agreement",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My sister is very shy.",
+          "fr": "Ma sœur est très timide.",
+          "note": "An adjective already ending in *-e* stays the same: **timide**."
+        },
+        {
+          "id": "t02",
+          "en": "Julie is very happy in Lyon.",
+          "fr": "Julie est très heureuse à Lyon.",
+          "also": [
+            "Julie est très contente à Lyon."
+          ],
+          "note": "*-eux* becomes **-euse** in the feminine."
+        },
+        {
+          "id": "t03",
+          "en": "My nieces are very creative.",
+          "fr": "Mes nièces sont très créatives.",
+          "note": "*-if* becomes **-ive**, plus *-s* for the plural: **créatives**."
+        },
+        {
+          "id": "t04",
+          "en": "She's the first woman to win this prize.",
+          "fr": "C'est la première femme à remporter ce prix.",
+          "also": [
+            "C'est la première femme à gagner ce prix.",
+            "Elle est la première femme à remporter ce prix.",
+            "Elle est la première femme à gagner ce prix."
+          ],
+          "note": "*-er* becomes **-ère**: **première**."
+        },
+        {
+          "id": "t05",
+          "en": "My grandmother is getting old, but she's still very active.",
+          "fr": "Ma grand-mère vieillit, mais elle est encore très active.",
+          "also": [
+            "Ma grand-mère vieillit, mais elle est toujours très active.",
+            "Ma grand-mère se fait vieille, mais elle est encore très active."
+          ],
+          "note": "*Actif* becomes **active** in the feminine."
+        },
+        {
+          "id": "t06",
+          "en": "These two old men play chess in the park every day.",
+          "fr": "Ces deux vieux messieurs jouent aux échecs dans le parc tous les jours.",
+          "also": [
+            "Ces deux vieux hommes jouent aux échecs dans le parc tous les jours.",
+            "Ces deux vieux messieurs jouent aux échecs tous les jours dans le parc."
+          ],
+          "note": "*Vieux* ends in *-x*, so the masculine plural does not change."
+        },
+        {
+          "id": "t07",
+          "en": "An old man helped me carry my bags.",
+          "fr": "Un vieil homme m'a aidé à porter mes sacs.",
+          "also": [
+            "Un vieil homme m'a aidée à porter mes sacs.",
+            "Un vieil homme m'a aidé à porter mes valises.",
+            "Un vieil homme m'a aidée à porter mes valises."
+          ],
+          "note": "Before a masculine noun starting with a silent h: **vieil homme**."
+        },
+        {
+          "id": "t08",
+          "en": "My mother is Italian and my father is Greek.",
+          "fr": "Ma mère est italienne et mon père est grec.",
+          "note": "*-ien* doubles the n: **italienne**. Nationality adjectives take no capital."
+        },
+        {
+          "id": "t09",
+          "en": "The girls are tired after the journey.",
+          "fr": "Les filles sont fatiguées après le voyage.",
+          "note": "Feminine plural: **-es**."
+        },
+        {
+          "id": "t10",
+          "en": "Their children are very polite.",
+          "fr": "Leurs enfants sont très polis.",
+          "note": "Masculine plural: **-s**."
+        },
+        {
+          "id": "t11",
+          "en": "Emma is very kind and very funny.",
+          "fr": "Emma est très gentille et très drôle.",
+          "note": "*Gentil* doubles the l: **gentille**; *drôle* already ends in *-e*."
+        },
+        {
+          "id": "t12",
+          "en": "The international players arrived at the stadium this morning.",
+          "fr": "Les joueurs internationaux sont arrivés au stade ce matin.",
+          "note": "*-al* becomes **-aux** in the masculine plural: *internationaux*."
+        },
+        {
+          "id": "t13",
+          "en": "She bought brown boots.",
+          "fr": "Elle a acheté des bottes marron.",
+          "note": "**Marron** never changes."
+        },
+        {
+          "id": "t14",
+          "en": "Léa is proud of her results.",
+          "fr": "Léa est fière de ses résultats.",
+          "note": "*Fier* becomes **fière** in the feminine."
+        },
+        {
+          "id": "t15",
+          "en": "Paul's sisters are a bit jealous.",
+          "fr": "Les sœurs de Paul sont un peu jalouses.",
+          "note": "*Jaloux* becomes **jalouse**, plus *-s*."
+        },
+        {
+          "id": "t16",
+          "en": "Her husband is a handsome man.",
+          "fr": "Son mari est un bel homme.",
+          "note": "*Beau* becomes **bel** before a masculine noun starting with a vowel or silent h."
+        },
+        {
+          "id": "t17",
+          "en": "Before the exam, Chloé was very nervous.",
+          "fr": "Avant l'examen, Chloé était très nerveuse.",
+          "also": [
+            "Avant l'examen, Chloé était très stressée."
+          ],
+          "note": "*Nerveux* becomes **nerveuse**."
+        },
+        {
+          "id": "t18",
+          "en": "My cousins Léa and Inès are tall and blonde.",
+          "fr": "Mes cousines Léa et Inès sont grandes et blondes.",
+          "note": "Feminine plural: **grandes**, **blondes**."
+        },
+        {
+          "id": "t19",
+          "en": "The new students are Spanish.",
+          "fr": "Les nouveaux étudiants sont espagnols.",
+          "also": [
+            "Les nouveaux élèves sont espagnols."
+          ],
+          "note": "*Nouveau* becomes **nouveaux** in the plural."
+        },
+        {
+          "id": "t20",
+          "en": "She has light blue eyes.",
+          "fr": "Elle a les yeux bleu clair.",
+          "note": "A two-word colour never changes: **bleu clair**."
+        },
+        {
+          "id": "t21",
+          "en": "My grandparents are very generous.",
+          "fr": "Mes grands-parents sont très généreux.",
+          "note": "An adjective in *-x* does not change in the masculine plural."
+        },
+        {
+          "id": "t22",
+          "en": "My aunt was a very beautiful woman.",
+          "fr": "Ma tante était une très belle femme.",
+          "note": "The feminine of *beau* is **belle**."
+        },
+        {
+          "id": "t23",
+          "en": "My brothers are very different from each other.",
+          "fr": "Mes frères sont très différents l'un de l'autre.",
+          "also": [
+            "Mes frères sont très différents les uns des autres.",
+            "Mes frères sont très différents."
+          ],
+          "note": "Masculine plural: **différents**."
+        },
+        {
+          "id": "t24",
+          "en": "She's always cheerful in the morning.",
+          "fr": "Elle est toujours joyeuse le matin.",
+          "also": [
+            "Elle est toujours de bonne humeur le matin."
+          ],
+          "note": "*Joyeux* becomes **joyeuse**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "C'est un vieux ami de mon père.",
+          "right": "C'est un vieil ami de mon père.",
+          "why": "Before a masculine singular noun starting with a vowel, *vieux* becomes **vieil**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Nous avons visité tous les musées nationals.",
+          "right": "Nous avons visité tous les musées nationaux.",
+          "why": "*National* becomes **nationaux** in the masculine plural."
+        },
+        {
+          "id": "f03",
+          "wrong": "Elle porte des chaussures oranges.",
+          "right": "Elle porte des chaussures orange.",
+          "why": "**Orange** is a colour that never changes."
+        },
+        {
+          "id": "f04",
+          "wrong": "Mes filles sont très sportive.",
+          "right": "Mes filles sont très sportives.",
+          "why": "The adjective is plural too: **sportives**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il a les yeux bleus foncés.",
+          "right": "Il a les yeux bleu foncé.",
+          "why": "A two-word colour never changes: **bleu foncé**."
+        },
+        {
+          "id": "f06",
+          "wrong": "C'est un beau endroit pour pique-niquer.",
+          "right": "C'est un bel endroit pour pique-niquer.",
+          "why": "Before a masculine noun starting with a vowel, *beau* becomes **bel**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Les nouvels élèves arrivent demain.",
+          "right": "Les nouveaux élèves arrivent demain.",
+          "why": "*Nouvel* is only singular; the plural is **nouveaux**."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'ai rencontré un nouveau ami au club.",
+          "right": "J'ai rencontré un nouvel ami au club.",
+          "why": "Before a masculine noun starting with a vowel, *nouveau* becomes **nouvel**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Ces hommes sont très gentil.",
+          "right": "Ces hommes sont très gentils.",
+          "why": "The adjective is plural too: **gentils**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il est sorti avec ses vieils amis.",
+          "right": "Il est sorti avec ses vieux amis.",
+          "why": "*Vieil* is only singular; the plural is **vieux**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ce sont des accords internationals.",
+          "right": "Ce sont des accords internationaux.",
+          "why": "Most adjectives in *-al* become **-aux** in the masculine plural."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite the sentence about « Ma sœur » instead of « Mon frère ».",
+          "from": "Mon frère est sportif et très gentil.",
+          "fr": "Ma sœur est sportive et très gentille.",
+          "note": "**Sportive** (*-if* → *-ive*), **gentille** (double l)."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite in the plural, starting with « Les journaux ».",
+          "from": "Le journal local est très lu.",
+          "fr": "Les journaux locaux sont très lus.",
+          "note": "*-al* → **-aux**; *lu* takes an *-s*."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite the sentence about « Mes nièces » instead of « Mon neveu ».",
+          "from": "Mon neveu est sérieux et attentif.",
+          "fr": "Mes nièces sont sérieuses et attentives.",
+          "note": "**Sérieuses** (*-eux* → *-euse*), **attentives** (*-if* → *-ive*), plus *-s*."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « jardin » with « arbre ».",
+          "from": "Il y a un beau jardin derrière la maison.",
+          "fr": "Il y a un bel arbre derrière la maison.",
+          "note": "Before a masculine noun starting with a vowel, *beau* becomes **bel**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite the sentence about « Ma tante » instead of « Mon oncle ».",
+          "from": "Mon oncle est vieux mais toujours très sportif.",
+          "fr": "Ma tante est vieille mais toujours très sportive.",
+          "note": "**Vieille**, **sportive**: irregular feminines."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite in the plural.",
+          "from": "Il a un pull bleu marine.",
+          "fr": "Il a des pulls bleu marine.",
+          "note": "A two-word colour like **bleu marine** never changes."
+        }
+      ]
+    },
+    {
+      "lesson": "position",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I'd like a black coffee.",
+          "fr": "Je voudrais un café noir.",
+          "also": [
+            "J'aimerais un café noir."
+          ],
+          "note": "Colours go after the noun: **un café noir**."
+        },
+        {
+          "id": "t02",
+          "en": "My grandfather was a great man.",
+          "fr": "Mon grand-père était un grand homme.",
+          "note": "**Grand** before *homme* means \"great\"."
+        },
+        {
+          "id": "t03",
+          "en": "My brother is a very tall man.",
+          "fr": "Mon frère est un homme très grand.",
+          "note": "**Grand** after *homme* means \"tall\"."
+        },
+        {
+          "id": "t04",
+          "en": "It's a modern building.",
+          "fr": "C'est un bâtiment moderne.",
+          "also": [
+            "C'est un immeuble moderne."
+          ],
+          "note": "Most longer adjectives go after the noun."
+        },
+        {
+          "id": "t05",
+          "en": "She's my former neighbour.",
+          "fr": "C'est mon ancienne voisine.",
+          "note": "**Ancien** before the noun means \"former\"."
+        },
+        {
+          "id": "t06",
+          "en": "We visited an old castle near the river.",
+          "fr": "Nous avons visité un vieux château près de la rivière.",
+          "also": [
+            "On a visité un vieux château près de la rivière.",
+            "Nous avons visité un château ancien près de la rivière.",
+            "On a visité un château ancien près de la rivière.",
+            "Nous avons visité un vieux château près du fleuve."
+          ],
+          "note": "**Vieux** goes before the noun; **ancien** (old, historic) would go after."
+        },
+        {
+          "id": "t07",
+          "en": "The poor man had lost everything.",
+          "fr": "Le pauvre homme avait tout perdu.",
+          "note": "**Pauvre** before the noun means \"unfortunate\"."
+        },
+        {
+          "id": "t08",
+          "en": "It's a poor neighbourhood.",
+          "fr": "C'est un quartier pauvre.",
+          "note": "**Pauvre** after the noun means \"without money\"."
+        },
+        {
+          "id": "t09",
+          "en": "Dear friends, thank you for coming.",
+          "fr": "Chers amis, merci d'être venus.",
+          "also": [
+            "Chers amis, merci d'être là."
+          ],
+          "note": "**Cher** before the noun means \"dear\"."
+        },
+        {
+          "id": "t10",
+          "en": "They've bought an expensive sofa.",
+          "fr": "Ils ont acheté un canapé cher.",
+          "also": [
+            "Ils ont acheté un canapé très cher.",
+            "Ils se sont acheté un canapé cher."
+          ],
+          "note": "**Cher** after the noun means \"expensive\"."
+        },
+        {
+          "id": "t11",
+          "en": "At twelve, he was already washing his own clothes.",
+          "fr": "À douze ans, il lavait déjà ses propres vêtements.",
+          "note": "**Propre** before the noun means \"own\"."
+        },
+        {
+          "id": "t12",
+          "en": "Put on a clean shirt.",
+          "hint": "tu",
+          "fr": "Mets une chemise propre.",
+          "note": "**Propre** after the noun means \"clean\"."
+        },
+        {
+          "id": "t13",
+          "en": "She's the only person who knows the truth.",
+          "fr": "C'est la seule personne qui connaît la vérité.",
+          "also": [
+            "C'est la seule personne qui connaisse la vérité.",
+            "Elle est la seule personne qui connaît la vérité.",
+            "C'est la seule à connaître la vérité."
+          ],
+          "note": "**Seul** before the noun means \"only\"."
+        },
+        {
+          "id": "t14",
+          "en": "Last year we went to Japan.",
+          "fr": "L'année dernière, nous sommes allés au Japon.",
+          "also": [
+            "L'année dernière, on est allés au Japon.",
+            "L'an dernier, nous sommes allés au Japon.",
+            "L'an dernier, on est allés au Japon.",
+            "Nous sommes allés au Japon l'année dernière.",
+            "On est allés au Japon l'année dernière."
+          ],
+          "note": "After a time word, **dernier** means \"last\" (the one before this one)."
+        },
+        {
+          "id": "t15",
+          "en": "It's the last week of the holidays.",
+          "fr": "C'est la dernière semaine des vacances.",
+          "note": "Before the noun, **dernier** means \"final\"."
+        },
+        {
+          "id": "t16",
+          "en": "The last time I saw him, he was ill.",
+          "fr": "La dernière fois que je l'ai vu, il était malade.",
+          "note": "Set phrase: **la dernière fois**."
+        },
+        {
+          "id": "t17",
+          "en": "He's a good doctor.",
+          "fr": "C'est un bon médecin.",
+          "note": "Short common adjectives like **bon** go before the noun."
+        },
+        {
+          "id": "t18",
+          "en": "We watched an Italian film.",
+          "fr": "On a regardé un film italien.",
+          "also": [
+            "Nous avons regardé un film italien."
+          ],
+          "note": "Nationalities go after the noun."
+        },
+        {
+          "id": "t19",
+          "en": "We stayed in a pretty little village in Provence.",
+          "fr": "Nous avons séjourné dans un joli petit village de Provence.",
+          "also": [
+            "On a séjourné dans un joli petit village de Provence.",
+            "Nous avons séjourné dans un joli petit village en Provence.",
+            "Nous avons logé dans un joli petit village de Provence.",
+            "On a logé dans un joli petit village de Provence.",
+            "Nous sommes restés dans un joli petit village de Provence."
+          ],
+          "note": "**Joli** and **petit** both go before the noun."
+        },
+        {
+          "id": "t20",
+          "en": "He's a young and very talented actor.",
+          "fr": "C'est un jeune acteur très talentueux.",
+          "also": [
+            "C'est un jeune acteur très doué."
+          ],
+          "note": "**Jeune** before, the longer adjective after."
+        },
+        {
+          "id": "t21",
+          "en": "From the terrace there's a magnificent view of the sea.",
+          "fr": "De la terrasse, on a une vue magnifique sur la mer.",
+          "also": [
+            "De la terrasse, il y a une vue magnifique sur la mer.",
+            "Depuis la terrasse, on a une vue magnifique sur la mer.",
+            "Depuis la terrasse, il y a une vue magnifique sur la mer.",
+            "De la terrasse, on a une magnifique vue sur la mer.",
+            "De la terrasse, il y a une magnifique vue sur la mer."
+          ],
+          "note": "Most longer adjectives go after the noun (*magnifique* can also go before for emphasis)."
+        },
+        {
+          "id": "t22",
+          "en": "This former hospital has become a hotel.",
+          "fr": "Cet ancien hôpital est devenu un hôtel.",
+          "note": "**Ancien** before the noun: \"former\"."
+        },
+        {
+          "id": "t23",
+          "en": "I sold my old bike to a young couple.",
+          "fr": "J'ai vendu mon vieux vélo à un jeune couple.",
+          "note": "**Vieux** and **jeune** go before the noun."
+        },
+        {
+          "id": "t24",
+          "en": "They have a very old piece of furniture that belonged to their grandmother.",
+          "fr": "Ils ont un meuble très ancien qui appartenait à leur grand-mère.",
+          "also": [
+            "Ils ont un meuble très ancien qui a appartenu à leur grand-mère."
+          ],
+          "note": "**Ancien** after the noun means \"old, antique\"."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai un noir chat.",
+          "right": "J'ai un chat noir.",
+          "why": "Colours go after the noun."
+        },
+        {
+          "id": "f02",
+          "wrong": "C'est un restaurant bon.",
+          "right": "C'est un bon restaurant.",
+          "why": "**Bon** is one of the short adjectives that go before the noun."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous avons vu un film beau.",
+          "right": "Nous avons vu un beau film.",
+          "why": "**Beau** goes before the noun."
+        },
+        {
+          "id": "f04",
+          "wrong": "J'ai un japonais ami.",
+          "right": "J'ai un ami japonais.",
+          "why": "Nationalities go after the noun."
+        },
+        {
+          "id": "f05",
+          "wrong": "C'est un garçon petit.",
+          "right": "C'est un petit garçon.",
+          "why": "**Petit** goes before the noun."
+        },
+        {
+          "id": "f06",
+          "wrong": "La semaine dernière de juillet, je suis en vacances.",
+          "right": "La dernière semaine de juillet, je suis en vacances.",
+          "why": "\"The final week\" puts **dernière** before the noun; after it, it means \"last week\"."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il a une moderne cuisine.",
+          "right": "Il a une cuisine moderne.",
+          "why": "Longer adjectives like *moderne* go after the noun."
+        },
+        {
+          "id": "f08",
+          "wrong": "Ils habitent dans une maison grande.",
+          "right": "Ils habitent dans une grande maison.",
+          "why": "**Grand** goes before the noun."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai croisé mon collègue ancien hier.",
+          "right": "J'ai croisé mon ancien collègue hier.",
+          "why": "\"Former\" is **ancien** before the noun."
+        },
+        {
+          "id": "f10",
+          "wrong": "On a acheté une ronde table pour la cuisine.",
+          "right": "On a acheté une table ronde pour la cuisine.",
+          "why": "Shapes go after the noun: **une table ronde**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Mon ami vieux habite à Nice.",
+          "right": "Mon vieil ami habite à Nice.",
+          "why": "**Vieux** goes before the noun, and becomes *vieil* before a vowel."
+        }
+      ],
+      "rewrite": []
+    },
+    {
+      "lesson": "comparisons",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "My sister is older than me.",
+          "fr": "Ma sœur est plus âgée que moi.",
+          "also": [
+            "Ma sœur est plus vieille que moi."
+          ],
+          "note": "**Plus** + adjective + **que**."
+        },
+        {
+          "id": "t02",
+          "en": "This film is less interesting than the book.",
+          "fr": "Ce film est moins intéressant que le livre.",
+          "note": "**Moins** + adjective + **que**."
+        },
+        {
+          "id": "t03",
+          "en": "He's as stubborn as his father.",
+          "fr": "Il est aussi têtu que son père.",
+          "note": "**Aussi** + adjective + **que**."
+        },
+        {
+          "id": "t04",
+          "en": "I have more homework than my brother.",
+          "fr": "J'ai plus de devoirs que mon frère.",
+          "note": "With a noun: **plus de** … **que**."
+        },
+        {
+          "id": "t05",
+          "en": "They have as many children as we do.",
+          "fr": "Ils ont autant d'enfants que nous.",
+          "also": [
+            "Elles ont autant d'enfants que nous."
+          ],
+          "note": "With a noun: **autant de** … **que**."
+        },
+        {
+          "id": "t06",
+          "en": "She works less than before.",
+          "fr": "Elle travaille moins qu'avant.",
+          "note": "After a verb: **moins que**."
+        },
+        {
+          "id": "t07",
+          "en": "The ticket costs more than fifty euros.",
+          "fr": "Le billet coûte plus de cinquante euros.",
+          "note": "Before a number, \"more than\" is **plus de**."
+        },
+        {
+          "id": "t08",
+          "en": "It's the oldest house in the village.",
+          "fr": "C'est la plus vieille maison du village.",
+          "also": [
+            "C'est la maison la plus vieille du village.",
+            "C'est la plus ancienne maison du village.",
+            "C'est la maison la plus ancienne du village."
+          ],
+          "note": "\"The most … in\": **le/la plus** … **de** (here *du*)."
+        },
+        {
+          "id": "t09",
+          "en": "He earns as much as his wife.",
+          "fr": "Il gagne autant que sa femme.",
+          "also": [
+            "Il gagne autant d'argent que sa femme."
+          ],
+          "note": "After a verb: **autant que**."
+        },
+        {
+          "id": "t10",
+          "en": "There are fewer cars in the town centre than before.",
+          "fr": "Il y a moins de voitures dans le centre-ville qu'avant.",
+          "also": [
+            "Il y a moins de voitures en centre-ville qu'avant.",
+            "Il y a moins de voitures au centre-ville qu'avant.",
+            "Il y a moins de voitures dans le centre qu'avant."
+          ],
+          "note": "With a noun: **moins de** … **que**."
+        },
+        {
+          "id": "t11",
+          "en": "It's the cheapest solution.",
+          "fr": "C'est la solution la moins chère.",
+          "also": [
+            "C'est la moins chère des solutions.",
+            "C'est la solution la plus économique."
+          ],
+          "note": "Superlative after the noun: repeat the article, **la solution la moins chère**."
+        },
+        {
+          "id": "t12",
+          "en": "The weather is worse than yesterday.",
+          "fr": "Il fait plus mauvais qu'hier.",
+          "also": [
+            "Le temps est pire qu'hier.",
+            "Le temps est plus mauvais qu'hier.",
+            "Il fait moins beau qu'hier."
+          ],
+          "note": "For *mauvais*, both **pire** and **plus mauvais** exist."
+        },
+        {
+          "id": "t13",
+          "en": "My new flat is twice as big as the old one.",
+          "fr": "Mon nouvel appartement est deux fois plus grand que l'ancien.",
+          "also": [
+            "Mon nouvel appartement est deux fois plus grand que le précédent."
+          ],
+          "note": "\"Twice as big\" is **deux fois plus grand**."
+        },
+        {
+          "id": "t14",
+          "en": "She speaks faster than her colleagues.",
+          "fr": "Elle parle plus vite que ses collègues.",
+          "also": [
+            "Elle parle plus rapidement que ses collègues."
+          ],
+          "note": "With an adverb: **plus vite que**."
+        },
+        {
+          "id": "t15",
+          "en": "We don't travel as much as we used to.",
+          "fr": "Nous ne voyageons plus autant qu'avant.",
+          "also": [
+            "On ne voyage plus autant qu'avant.",
+            "Nous ne voyageons pas autant qu'avant.",
+            "On ne voyage pas autant qu'avant.",
+            "Nous voyageons moins qu'avant.",
+            "On voyage moins qu'avant."
+          ],
+          "note": "After a verb: **autant que**."
+        },
+        {
+          "id": "t16",
+          "en": "He's the funniest person I know.",
+          "fr": "C'est la personne la plus drôle que je connaisse.",
+          "also": [
+            "C'est la personne la plus drôle que je connais.",
+            "C'est la personne la plus marrante que je connaisse.",
+            "C'est la personne la plus marrante que je connais."
+          ],
+          "note": "Superlative after the noun: **la personne la plus drôle**."
+        },
+        {
+          "id": "t17",
+          "en": "More than half of the students passed.",
+          "fr": "Plus de la moitié des étudiants ont réussi.",
+          "also": [
+            "Plus de la moitié des étudiants a réussi.",
+            "Plus de la moitié des élèves ont réussi.",
+            "Plus de la moitié des élèves a réussi."
+          ],
+          "note": "Before a quantity: **plus de**."
+        },
+        {
+          "id": "t18",
+          "en": "This year there were as many visitors as last year.",
+          "fr": "Cette année, il y a eu autant de visiteurs que l'année dernière.",
+          "also": [
+            "Cette année, il y a eu autant de visiteurs que l'an dernier.",
+            "Il y a eu autant de visiteurs cette année que l'année dernière.",
+            "Il y a eu autant de visiteurs cette année que l'an dernier."
+          ],
+          "note": "With a noun: **autant de** … **que**."
+        },
+        {
+          "id": "t19",
+          "en": "My little sister is now taller than our mother.",
+          "fr": "Ma petite sœur est maintenant plus grande que notre mère.",
+          "also": [
+            "Maintenant, ma petite sœur est plus grande que notre mère.",
+            "Ma petite sœur est plus grande que notre mère maintenant.",
+            "Ma petite sœur est désormais plus grande que notre mère.",
+            "Ma petite sœur est maintenant plus grande que maman."
+          ],
+          "note": "**Plus** + adjective + **que**; *grande* agrees with *ma petite sœur*."
+        },
+        {
+          "id": "t20",
+          "en": "These are the most beautiful beaches in the country.",
+          "fr": "Ce sont les plus belles plages du pays.",
+          "also": [
+            "Ce sont les plages les plus belles du pays."
+          ],
+          "note": "\"In the country\" after a superlative is **du pays**."
+        },
+        {
+          "id": "t21",
+          "en": "There are more people than usual today.",
+          "fr": "Il y a plus de monde que d'habitude aujourd'hui.",
+          "also": [
+            "Aujourd'hui, il y a plus de monde que d'habitude.",
+            "Il y a plus de gens que d'habitude aujourd'hui.",
+            "Aujourd'hui, il y a plus de gens que d'habitude."
+          ],
+          "note": "With a noun: **plus de** … **que**."
+        },
+        {
+          "id": "t22",
+          "en": "Children learn languages more easily than adults.",
+          "fr": "Les enfants apprennent les langues plus facilement que les adultes.",
+          "note": "With an adverb: **plus facilement que**."
+        },
+        {
+          "id": "t23",
+          "en": "It's the worst film I've ever seen.",
+          "fr": "C'est le pire film que j'aie jamais vu.",
+          "also": [
+            "C'est le pire film que j'ai jamais vu.",
+            "C'est le plus mauvais film que j'aie jamais vu.",
+            "C'est le plus mauvais film que j'ai jamais vu."
+          ],
+          "note": "\"The worst\": **le pire** (or *le plus mauvais*)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Ce livre est plus long de l'autre.",
+          "right": "Ce livre est plus long que l'autre.",
+          "why": "\"Than\" in a comparison is **que**."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'ai plus que vingt ans d'expérience.",
+          "right": "J'ai plus de vingt ans d'expérience.",
+          "why": "Before a number, \"more than\" is **plus de**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Il a autant travail que moi.",
+          "right": "Il a autant de travail que moi.",
+          "why": "With a noun: **autant de**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Elle est aussi grande comme sa sœur.",
+          "right": "Elle est aussi grande que sa sœur.",
+          "why": "**Aussi** … **que**, never *comme*."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il dort plus de moi le week-end.",
+          "right": "Il dort plus que moi le week-end.",
+          "why": "Comparing two people: **plus que**."
+        },
+        {
+          "id": "f06",
+          "wrong": "C'est le plus beau jour dans ma vie.",
+          "right": "C'est le plus beau jour de ma vie.",
+          "why": "After a superlative, \"in\" is **de**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il a moins des problèmes que l'an dernier.",
+          "right": "Il a moins de problèmes que l'an dernier.",
+          "why": "With a noun: **moins de**, no article."
+        },
+        {
+          "id": "f08",
+          "wrong": "Mon frère mange aussi que mon père.",
+          "right": "Mon frère mange autant que mon père.",
+          "why": "After a verb, \"as much as\" is **autant que**; *aussi* goes with adjectives and adverbs."
+        },
+        {
+          "id": "f09",
+          "wrong": "C'est la ville la plus grande en France.",
+          "right": "C'est la ville la plus grande de France.",
+          "also": [
+            "C'est la plus grande ville de France."
+          ],
+          "why": "After a superlative, \"in\" is **de**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Il y a autant de neige comme l'an dernier.",
+          "right": "Il y a autant de neige que l'an dernier.",
+          "also": [
+            "Il y a autant de neige que l'année dernière."
+          ],
+          "why": "**Autant de** … **que**, never *comme*."
+        },
+        {
+          "id": "f11",
+          "wrong": "C'est la chambre plus calme de l'hôtel.",
+          "right": "C'est la chambre la plus calme de l'hôtel.",
+          "why": "A superlative after the noun repeats the article: **la chambre la plus calme**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Combine into one comparison with « aussi … que ».",
+          "from": "Léa est patiente. Sa sœur est patiente aussi.",
+          "fr": "Léa est aussi patiente que sa sœur.",
+          "also": [
+            "Sa sœur est aussi patiente que Léa."
+          ],
+          "note": "**Aussi** + adjective + **que**."
+        },
+        {
+          "id": "r02",
+          "task": "Combine into one comparison with « plus … que », about weight.",
+          "from": "Ma valise pèse vingt kilos. La tienne pèse quinze kilos.",
+          "fr": "Ma valise est plus lourde que la tienne.",
+          "also": [
+            "Ma valise pèse plus lourd que la tienne."
+          ],
+          "note": "**Plus** + adjective + **que**."
+        },
+        {
+          "id": "r03",
+          "task": "Combine into one comparison with « autant de … que ».",
+          "from": "J'ai trois enfants. Mon frère a trois enfants aussi.",
+          "fr": "J'ai autant d'enfants que mon frère.",
+          "also": [
+            "Mon frère a autant d'enfants que moi."
+          ],
+          "note": "With a noun: **autant de** … **que**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « moins … que », keeping the meaning.",
+          "from": "La nouvelle version est plus simple que l'ancienne.",
+          "fr": "L'ancienne version est moins simple que la nouvelle.",
+          "note": "*Plus simple que* turned round becomes **moins simple que**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as a superlative: it's the most expensive one in the town.",
+          "from": "Ce restaurant est très cher.",
+          "fr": "C'est le restaurant le plus cher de la ville.",
+          "also": [
+            "Ce restaurant est le plus cher de la ville."
+          ],
+          "note": "**Le plus** + adjective + **de la ville**."
+        }
+      ]
+    },
+    {
+      "lesson": "meilleur-mieux",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Your coffee is better than the one at the office.",
+          "hint": "tu",
+          "fr": "Ton café est meilleur que celui du bureau.",
+          "also": [
+            "Ton café est meilleur que celui qu'on a au bureau.",
+            "Ton café est meilleur que celui qu'on boit au bureau."
+          ],
+          "note": "Describing a thing (*bon* → better): **meilleur**."
+        },
+        {
+          "id": "t02",
+          "en": "She speaks English better than her brother.",
+          "fr": "Elle parle anglais mieux que son frère.",
+          "also": [
+            "Elle parle mieux anglais que son frère.",
+            "Elle parle mieux l'anglais que son frère.",
+            "Elle parle l'anglais mieux que son frère."
+          ],
+          "note": "How she speaks (*bien* → better): **mieux**."
+        },
+        {
+          "id": "t03",
+          "en": "I feel much better today.",
+          "fr": "Je me sens beaucoup mieux aujourd'hui.",
+          "also": [
+            "Je vais beaucoup mieux aujourd'hui.",
+            "Aujourd'hui, je me sens beaucoup mieux.",
+            "Aujourd'hui, je vais beaucoup mieux."
+          ],
+          "note": "Health: **mieux**."
+        },
+        {
+          "id": "t04",
+          "en": "It's the best film of the year.",
+          "fr": "C'est le meilleur film de l'année.",
+          "note": "\"The best\" + noun: **le meilleur**."
+        },
+        {
+          "id": "t05",
+          "en": "It would be better to leave now.",
+          "fr": "Ce serait mieux de partir maintenant.",
+          "also": [
+            "Il vaudrait mieux partir maintenant.",
+            "Il serait mieux de partir maintenant.",
+            "Ce serait mieux de partir tout de suite.",
+            "Il vaudrait mieux partir tout de suite."
+          ],
+          "note": "About a situation: **mieux** (*il vaut mieux* is a set phrase)."
+        },
+        {
+          "id": "t06",
+          "en": "My best friend lives in Canada.",
+          "fr": "Mon meilleur ami habite au Canada.",
+          "also": [
+            "Ma meilleure amie habite au Canada.",
+            "Mon meilleur ami vit au Canada.",
+            "Ma meilleure amie vit au Canada."
+          ],
+          "note": "**Meilleur** agrees with the noun: *meilleur ami*, *meilleure amie*."
+        },
+        {
+          "id": "t07",
+          "en": "Who plays the piano best?",
+          "fr": "Qui joue le mieux du piano ?",
+          "also": [
+            "Qui joue du piano le mieux ?"
+          ],
+          "note": "\"Best\" with a verb: **le mieux**."
+        },
+        {
+          "id": "t08",
+          "en": "These strawberries are better than the ones from the supermarket.",
+          "fr": "Ces fraises sont meilleures que celles du supermarché.",
+          "note": "**Meilleures** agrees with *fraises*."
+        },
+        {
+          "id": "t09",
+          "en": "He's playing tennis better and better.",
+          "fr": "Il joue de mieux en mieux au tennis.",
+          "also": [
+            "Il joue au tennis de mieux en mieux."
+          ],
+          "note": "\"Better and better\" with a verb: **de mieux en mieux**."
+        },
+        {
+          "id": "t10",
+          "en": "It's the best solution for everyone.",
+          "fr": "C'est la meilleure solution pour tout le monde.",
+          "note": "\"The best\" + noun: **la meilleure**."
+        },
+        {
+          "id": "t11",
+          "en": "You'd better call her.",
+          "hint": "tu",
+          "fr": "Tu ferais mieux de l'appeler.",
+          "also": [
+            "Tu ferais mieux de lui téléphoner.",
+            "Il vaudrait mieux que tu l'appelles."
+          ],
+          "note": "\"You'd better\": **tu ferais mieux de**."
+        },
+        {
+          "id": "t12",
+          "en": "The weather is nicer than yesterday.",
+          "fr": "Il fait meilleur qu'hier.",
+          "also": [
+            "Il fait plus beau qu'hier."
+          ],
+          "note": "For milder, nicer weather, French says **il fait meilleur**."
+        },
+        {
+          "id": "t13",
+          "en": "She sleeps better since she stopped drinking coffee.",
+          "fr": "Elle dort mieux depuis qu'elle a arrêté de boire du café.",
+          "also": [
+            "Elle dort mieux depuis qu'elle a arrêté le café.",
+            "Elle dort mieux depuis qu'elle ne boit plus de café."
+          ],
+          "note": "How she sleeps: **mieux**."
+        },
+        {
+          "id": "t14",
+          "en": "Our results are better than last year's.",
+          "fr": "Nos résultats sont meilleurs que ceux de l'année dernière.",
+          "also": [
+            "Nos résultats sont meilleurs que ceux de l'an dernier.",
+            "Nos résultats sont meilleurs que l'année dernière.",
+            "Nos résultats sont meilleurs que l'an dernier."
+          ],
+          "note": "Describing a noun: **meilleurs**, agreeing with *résultats*."
+        },
+        {
+          "id": "t15",
+          "en": "It's better if you come with us.",
+          "hint": "tu",
+          "fr": "C'est mieux si tu viens avec nous.",
+          "also": [
+            "Ce serait mieux si tu venais avec nous.",
+            "C'est mieux que tu viennes avec nous.",
+            "Ce serait mieux que tu viennes avec nous."
+          ],
+          "note": "About a situation: **c'est mieux**."
+        },
+        {
+          "id": "t16",
+          "en": "The best thing to do is to wait.",
+          "fr": "Le mieux, c'est d'attendre.",
+          "also": [
+            "Le mieux est d'attendre.",
+            "La meilleure chose à faire, c'est d'attendre.",
+            "La meilleure chose à faire est d'attendre."
+          ],
+          "note": "\"The best thing\" as an action: **le mieux**."
+        },
+        {
+          "id": "t17",
+          "en": "They're the best pupils in the class.",
+          "fr": "Ce sont les meilleurs élèves de la classe.",
+          "also": [
+            "Ce sont les meilleures élèves de la classe."
+          ],
+          "note": "\"The best\" + noun: **les meilleurs**."
+        },
+        {
+          "id": "t18",
+          "en": "Things are going better at work.",
+          "fr": "Ça va mieux au travail.",
+          "also": [
+            "Les choses vont mieux au travail.",
+            "Ça va mieux au boulot."
+          ],
+          "note": "With *aller*: **mieux**."
+        },
+        {
+          "id": "t19",
+          "en": "Which wine goes best with fish?",
+          "fr": "Quel vin va le mieux avec le poisson ?",
+          "also": [
+            "Quel vin se marie le mieux avec le poisson ?",
+            "Quel vin va le mieux avec du poisson ?"
+          ],
+          "note": "\"Best\" with a verb: **le mieux**."
+        },
+        {
+          "id": "t20",
+          "en": "I understand better now, thanks.",
+          "fr": "Je comprends mieux maintenant, merci.",
+          "also": [
+            "Maintenant, je comprends mieux, merci."
+          ],
+          "note": "How you understand: **mieux**."
+        },
+        {
+          "id": "t21",
+          "en": "The best moments are the simplest ones.",
+          "fr": "Les meilleurs moments sont les plus simples.",
+          "note": "\"The best\" + noun: **les meilleurs moments**."
+        },
+        {
+          "id": "t22",
+          "en": "This hotel is better located than the other one.",
+          "fr": "Cet hôtel est mieux situé que l'autre.",
+          "also": [
+            "Cet hôtel est mieux placé que l'autre."
+          ],
+          "note": "Before a past participle (*situé*), \"better\" is **mieux**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Elle danse meilleur que moi.",
+          "right": "Elle danse mieux que moi.",
+          "why": "It describes how she dances: **mieux**."
+        },
+        {
+          "id": "f02",
+          "wrong": "C'est le mieux restaurant de la ville.",
+          "right": "C'est le meilleur restaurant de la ville.",
+          "why": "\"The best\" before a noun is **le meilleur**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Ce vin est plus bon que celui d'hier.",
+          "right": "Ce vin est meilleur que celui d'hier.",
+          "why": "French never says *plus bon*: use **meilleur**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il va meilleur depuis hier.",
+          "right": "Il va mieux depuis hier.",
+          "why": "Health with *aller* takes **mieux**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Tu travailles plus bien qu'avant.",
+          "right": "Tu travailles mieux qu'avant.",
+          "why": "French never says *plus bien*: use **mieux**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Tu as eu une mieux note que moi en maths.",
+          "right": "Tu as eu une meilleure note que moi en maths.",
+          "why": "Before a noun, \"better\" is the adjective **meilleur**, which agrees: *une meilleure note*."
+        },
+        {
+          "id": "f07",
+          "wrong": "Ce sont les mieux joueurs de l'équipe.",
+          "right": "Ce sont les meilleurs joueurs de l'équipe.",
+          "why": "\"The best\" + noun: **les meilleurs**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Tu ferais meilleur de partir maintenant.",
+          "right": "Tu ferais mieux de partir maintenant.",
+          "why": "\"You'd better\" is **tu ferais mieux de**."
+        },
+        {
+          "id": "f09",
+          "wrong": "De nous tous, c'est Léa qui nage le meilleur.",
+          "right": "De nous tous, c'est Léa qui nage le mieux.",
+          "why": "\"Best\" with a verb is **le mieux**."
+        },
+        {
+          "id": "f10",
+          "wrong": "Après une bonne nuit, elle se sentait meilleure.",
+          "right": "Après une bonne nuit, elle se sentait mieux.",
+          "why": "How you feel: **mieux**, which never changes."
+        },
+        {
+          "id": "f11",
+          "wrong": "Ses résultats sont plus bons que l'an dernier.",
+          "right": "Ses résultats sont meilleurs que l'an dernier.",
+          "why": "French never says *plus bons*: use **meilleurs**."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite as one comparison, starting with « Léa ».",
+          "from": "Paul chante bien, mais Léa chante très bien.",
+          "fr": "Léa chante mieux que Paul.",
+          "note": "Comparing how they sing: **mieux que**."
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite as one comparison, starting with « Ton gâteau ».",
+          "from": "Mon gâteau est bon, mais ton gâteau est délicieux.",
+          "fr": "Ton gâteau est meilleur que le mien.",
+          "also": [
+            "Ton gâteau est meilleur que mon gâteau."
+          ],
+          "note": "Comparing two things: **meilleur que**."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite as a superlative, starting with « C'est Hugo qui ».",
+          "from": "Hugo joue mieux au foot que tous ses camarades.",
+          "fr": "C'est Hugo qui joue le mieux au foot.",
+          "also": [
+            "C'est Hugo qui joue le mieux au football."
+          ],
+          "note": "\"Best\" with a verb: **le mieux**."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite as a superlative, starting with « C'est la ».",
+          "from": "Aucune pizzeria du quartier n'est aussi bonne que celle-ci.",
+          "fr": "C'est la meilleure pizzeria du quartier.",
+          "note": "\"The best\" + noun: **la meilleure**."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite as one comparison, starting with « Je dors ».",
+          "from": "Avant, je dormais mal. Maintenant, je dors bien.",
+          "fr": "Je dors mieux qu'avant.",
+          "also": [
+            "Je dors mieux maintenant.",
+            "Je dors mieux maintenant qu'avant."
+          ],
+          "note": "How you sleep: **mieux**."
+        }
+      ]
+    },
+    {
+      "lesson": "adverbs-ment",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Could you speak more slowly?",
+          "hint": "vous",
+          "fr": "Vous pourriez parler plus lentement ?",
+          "also": [
+            "Pourriez-vous parler plus lentement ?",
+            "Est-ce que vous pourriez parler plus lentement ?",
+            "Vous pouvez parler plus lentement ?",
+            "Pouvez-vous parler plus lentement ?"
+          ],
+          "note": "*Lent* gives **lentement** (an exception to the *-emment* rule)."
+        },
+        {
+          "id": "t02",
+          "en": "Fortunately, nobody was hurt.",
+          "fr": "Heureusement, personne n'a été blessé.",
+          "note": "*Heureuse* + *-ment* = **heureusement**."
+        },
+        {
+          "id": "t03",
+          "en": "She answered the question perfectly.",
+          "fr": "Elle a parfaitement répondu à la question.",
+          "also": [
+            "Elle a répondu parfaitement à la question."
+          ],
+          "note": "*Parfaite* + *-ment* = **parfaitement**."
+        },
+        {
+          "id": "t04",
+          "en": "He speaks German fluently.",
+          "fr": "Il parle couramment allemand.",
+          "also": [
+            "Il parle allemand couramment.",
+            "Il parle couramment l'allemand.",
+            "Il parle l'allemand couramment."
+          ],
+          "note": "*Courant* gives **couramment**."
+        },
+        {
+          "id": "t05",
+          "en": "I visit my grandparents regularly.",
+          "fr": "Je rends régulièrement visite à mes grands-parents.",
+          "also": [
+            "Je rends visite à mes grands-parents régulièrement.",
+            "Je vais régulièrement voir mes grands-parents.",
+            "Je vais voir mes grands-parents régulièrement."
+          ],
+          "note": "*Régulière* + *-ment* = **régulièrement**."
+        },
+        {
+          "id": "t06",
+          "en": "Read the instructions carefully.",
+          "hint": "tu",
+          "fr": "Lis attentivement les instructions.",
+          "also": [
+            "Lis les instructions attentivement.",
+            "Lis attentivement les consignes.",
+            "Lis les consignes attentivement."
+          ],
+          "note": "*Attentive* + *-ment* = **attentivement**."
+        },
+        {
+          "id": "t07",
+          "en": "Obviously, he didn't tell me anything.",
+          "fr": "Évidemment, il ne m'a rien dit.",
+          "also": [
+            "Bien évidemment, il ne m'a rien dit."
+          ],
+          "note": "*Évident* gives **évidemment**."
+        },
+        {
+          "id": "t08",
+          "en": "He kindly lent me his car.",
+          "fr": "Il m'a gentiment prêté sa voiture.",
+          "note": "Irregular: *gentil* gives **gentiment**."
+        },
+        {
+          "id": "t09",
+          "en": "The situation is constantly changing.",
+          "fr": "La situation change constamment.",
+          "also": [
+            "La situation évolue constamment."
+          ],
+          "note": "*Constant* gives **constamment**."
+        },
+        {
+          "id": "t10",
+          "en": "I really don't understand.",
+          "fr": "Je ne comprends vraiment pas.",
+          "also": [
+            "Vraiment, je ne comprends pas."
+          ],
+          "note": "*Vrai* ends in a vowel, so start from the masculine: **vraiment**."
+        },
+        {
+          "id": "t11",
+          "en": "They live simply, in a small village.",
+          "fr": "Ils vivent simplement, dans un petit village.",
+          "note": "*Simple* + *-ment* = **simplement**."
+        },
+        {
+          "id": "t12",
+          "en": "Precisely! That's what I meant.",
+          "fr": "Précisément ! C'est ce que je voulais dire.",
+          "note": "Irregular: *précis* gives **précisément**."
+        },
+        {
+          "id": "t13",
+          "en": "She dresses elegantly.",
+          "fr": "Elle s'habille élégamment.",
+          "note": "*Élégant* gives **élégamment**."
+        },
+        {
+          "id": "t14",
+          "en": "I moved house recently.",
+          "fr": "J'ai déménagé récemment.",
+          "also": [
+            "J'ai récemment déménagé."
+          ],
+          "note": "*Récent* gives **récemment**."
+        },
+        {
+          "id": "t15",
+          "en": "He patiently explained the rules to us.",
+          "fr": "Il nous a patiemment expliqué les règles.",
+          "also": [
+            "Il nous a expliqué les règles patiemment.",
+            "Il nous a expliqué patiemment les règles."
+          ],
+          "note": "*Patient* gives **patiemment**."
+        },
+        {
+          "id": "t16",
+          "en": "The shop is currently closed.",
+          "fr": "Le magasin est actuellement fermé.",
+          "also": [
+            "La boutique est actuellement fermée."
+          ],
+          "note": "**Actuellement** means \"currently\", not \"actually\"."
+        },
+        {
+          "id": "t17",
+          "en": "Frankly, this film is boring.",
+          "fr": "Franchement, ce film est ennuyeux.",
+          "note": "*Franche* + *-ment* = **franchement**."
+        },
+        {
+          "id": "t18",
+          "en": "The children played quietly in their room.",
+          "fr": "Les enfants ont joué tranquillement dans leur chambre.",
+          "also": [
+            "Les enfants jouaient tranquillement dans leur chambre.",
+            "Les enfants ont joué calmement dans leur chambre.",
+            "Les enfants jouaient calmement dans leur chambre."
+          ],
+          "note": "*Tranquille* + *-ment* = **tranquillement**."
+        },
+        {
+          "id": "t19",
+          "en": "She speaks very softly.",
+          "fr": "Elle parle très doucement.",
+          "note": "*Douce* + *-ment* = **doucement**."
+        },
+        {
+          "id": "t20",
+          "en": "Apparently, the meeting has been cancelled.",
+          "fr": "Apparemment, la réunion a été annulée.",
+          "also": [
+            "Apparemment, la réunion est annulée."
+          ],
+          "note": "*Apparent* gives **apparemment**."
+        },
+        {
+          "id": "t21",
+          "en": "They answered us politely but firmly.",
+          "fr": "Ils nous ont répondu poliment mais fermement.",
+          "also": [
+            "Elles nous ont répondu poliment mais fermement."
+          ],
+          "note": "**Poliment** (from the masculine *poli*), **fermement** (from *ferme*)."
+        },
+        {
+          "id": "t22",
+          "en": "It's absolutely true.",
+          "fr": "C'est absolument vrai.",
+          "note": "*Absolu* ends in a vowel: **absolument**."
+        },
+        {
+          "id": "t23",
+          "en": "The weather changes quickly in the mountains.",
+          "fr": "Le temps change rapidement en montagne.",
+          "also": [
+            "Le temps change vite en montagne.",
+            "À la montagne, le temps change rapidement.",
+            "En montagne, le temps change rapidement."
+          ],
+          "note": "*Rapide* + *-ment* = **rapidement**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Heureuxment, il a appelé avant de partir.",
+          "right": "Heureusement, il a appelé avant de partir.",
+          "why": "Start from the feminine *heureuse*: **heureusement**."
+        },
+        {
+          "id": "f02",
+          "wrong": "Il parle courantement trois langues.",
+          "right": "Il parle couramment trois langues.",
+          "why": "*-ant* adjectives give **-amment**: *couramment*."
+        },
+        {
+          "id": "f03",
+          "wrong": "J'ai vraiement adoré ce concert.",
+          "right": "J'ai vraiment adoré ce concert.",
+          "why": "*Vrai* ends in a vowel, so start from the masculine: **vraiment**."
+        },
+        {
+          "id": "f04",
+          "wrong": "Il m'a répondu gentilment.",
+          "right": "Il m'a répondu gentiment.",
+          "why": "Irregular: *gentil* gives **gentiment**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle a réussi son examen brillantement.",
+          "right": "Elle a réussi son examen brillamment.",
+          "also": [
+            "Elle a brillamment réussi son examen."
+          ],
+          "why": "*-ant* adjectives give **-amment**: *brillamment*."
+        },
+        {
+          "id": "f06",
+          "wrong": "Il a répondu poliement au client.",
+          "right": "Il a répondu poliment au client.",
+          "why": "*Poli* ends in a vowel: add *-ment* straight to the masculine, **poliment**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Il cuisine très bon.",
+          "right": "Il cuisine très bien.",
+          "why": "The adverb of *bon* is **bien**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Elle chante mauvais.",
+          "right": "Elle chante mal.",
+          "why": "The adverb of *mauvais* is **mal**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Récentement, j'ai changé de travail.",
+          "right": "Récemment, j'ai changé de travail.",
+          "why": "*-ent* adjectives give **-emment**: *récemment*."
+        },
+        {
+          "id": "f10",
+          "wrong": "Le temps passe très lent quand on attend.",
+          "right": "Le temps passe très lentement quand on attend.",
+          "why": "Describing how time passes needs the adverb **lentement**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Il a répondu immédiat à mon message.",
+          "right": "Il a répondu immédiatement à mon message.",
+          "also": [
+            "Il a immédiatement répondu à mon message."
+          ],
+          "why": "Describing how he answered needs the adverb **immédiatement**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Évidentement, il était encore en retard.",
+          "right": "Évidemment, il était encore en retard.",
+          "why": "*-ent* adjectives give **-emment**: *évidemment*."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Replace « de façon … » with one adverb in -ment.",
+          "from": "Elle a réagi de façon intelligente.",
+          "fr": "Elle a réagi intelligemment.",
+          "note": "*Intelligent* gives **intelligemment**."
+        },
+        {
+          "id": "r02",
+          "task": "Replace « d'une manière … » with one adverb in -ment.",
+          "from": "Il m'a répondu d'une manière très polie.",
+          "fr": "Il m'a répondu très poliment.",
+          "also": [
+            "Il m'a très poliment répondu."
+          ],
+          "note": "*Poli* gives **poliment**."
+        },
+        {
+          "id": "r03",
+          "task": "Replace « de façon … » with one adverb in -ment.",
+          "from": "Les enfants attendaient de façon patiente.",
+          "fr": "Les enfants attendaient patiemment.",
+          "note": "*Patient* gives **patiemment**."
+        },
+        {
+          "id": "r04",
+          "task": "Replace « de façon … » with one adverb in -ment.",
+          "from": "Elle lui a parlé de façon douce.",
+          "fr": "Elle lui a parlé doucement.",
+          "note": "*Douce* + *-ment* = **doucement**."
+        },
+        {
+          "id": "r05",
+          "task": "Replace « de manière … » with one adverb in -ment.",
+          "from": "Ils ont roulé de manière prudente sous la neige.",
+          "fr": "Ils ont roulé prudemment sous la neige.",
+          "note": "*Prudent* gives **prudemment**."
+        },
+        {
+          "id": "r06",
+          "task": "Replace « de façon … » with one adverb in -ment.",
+          "from": "Il a expliqué la situation de façon claire.",
+          "fr": "Il a expliqué clairement la situation.",
+          "also": [
+            "Il a expliqué la situation clairement."
+          ],
+          "note": "*Claire* + *-ment* = **clairement**."
+        }
+      ]
+    }
+  ]
+}

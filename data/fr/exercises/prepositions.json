@@ -1,0 +1,1391 @@
+{
+  "topic": "prepositions",
+  "lessons": [
+    {
+      "lesson": "verbs-with-a-de",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "I forgot to buy bread.",
+          "fr": "J'ai oublié d'acheter du pain.",
+          "note": "**Oublier de** + infinitive; *de* becomes *d'* before a vowel."
+        },
+        {
+          "id": "t02",
+          "en": "We hesitated to call the police.",
+          "fr": "Nous avons hésité à appeler la police.",
+          "also": [
+            "On a hésité à appeler la police."
+          ],
+          "note": "**Hésiter à** + infinitive."
+        },
+        {
+          "id": "t03",
+          "en": "Can you help me move the sofa?",
+          "hint": "tu",
+          "fr": "Tu peux m'aider à déplacer le canapé ?",
+          "also": [
+            "Peux-tu m'aider à déplacer le canapé ?",
+            "Est-ce que tu peux m'aider à déplacer le canapé ?",
+            "Tu peux m'aider à bouger le canapé ?",
+            "Peux-tu m'aider à bouger le canapé ?",
+            "Est-ce que tu peux m'aider à bouger le canapé ?"
+          ],
+          "note": "**Aider quelqu'un à** + infinitive; *pouvoir* takes nothing."
+        },
+        {
+          "id": "t04",
+          "en": "My parents refused to lend me their car.",
+          "fr": "Mes parents ont refusé de me prêter leur voiture.",
+          "note": "**Refuser de** + infinitive; the pronoun *me* goes just before *prêter*."
+        },
+        {
+          "id": "t05",
+          "en": "He finally managed to fall asleep around three in the morning.",
+          "fr": "Il a enfin réussi à s'endormir vers trois heures du matin.",
+          "also": [
+            "Il a finalement réussi à s'endormir vers trois heures du matin.",
+            "Il est enfin arrivé à s'endormir vers trois heures du matin.",
+            "Il est finalement arrivé à s'endormir vers trois heures du matin.",
+            "Il est enfin parvenu à s'endormir vers trois heures du matin.",
+            "Il est finalement parvenu à s'endormir vers trois heures du matin."
+          ],
+          "note": "\"Manage to\" is **réussir à** or **arriver à**."
+        },
+        {
+          "id": "t06",
+          "en": "I'd like to know how to cook.",
+          "fr": "J'aimerais savoir cuisiner.",
+          "also": [
+            "Je voudrais savoir cuisiner.",
+            "J'aimerais savoir faire la cuisine.",
+            "Je voudrais savoir faire la cuisine."
+          ],
+          "note": "\"Know how to\" is just **savoir** + infinitive: no *comment*, no preposition."
+        },
+        {
+          "id": "t07",
+          "en": "Don't hesitate to ask me questions.",
+          "hint": "vous",
+          "fr": "N'hésitez pas à me poser des questions.",
+          "note": "**Hésiter à**, also in the negative: *n'hésitez pas à*."
+        },
+        {
+          "id": "t08",
+          "en": "We've decided not to sell the house.",
+          "fr": "Nous avons décidé de ne pas vendre la maison.",
+          "also": [
+            "On a décidé de ne pas vendre la maison."
+          ],
+          "note": "**Décider de**; both parts of *ne pas* go before the infinitive."
+        },
+        {
+          "id": "t09",
+          "en": "She advised me not to accept the offer.",
+          "fr": "Elle m'a conseillé de ne pas accepter l'offre.",
+          "also": [
+            "Elle m'a conseillé de ne pas accepter cette offre."
+          ],
+          "note": "**Conseiller à quelqu'un de** + infinitive: *m'* here means *à moi*."
+        },
+        {
+          "id": "t10",
+          "en": "He's stopped answering my messages.",
+          "fr": "Il a arrêté de répondre à mes messages.",
+          "also": [
+            "Il a cessé de répondre à mes messages."
+          ],
+          "note": "**Arrêter de** (or *cesser de*) + infinitive."
+        },
+        {
+          "id": "t11",
+          "en": "I'm going to pick up the children from school.",
+          "fr": "Je vais chercher les enfants à l'école.",
+          "also": [
+            "Je vais récupérer les enfants à l'école.",
+            "Je vais aller chercher les enfants à l'école.",
+            "Je vais aller récupérer les enfants à l'école."
+          ],
+          "note": "**Aller** + infinitive, with nothing in between."
+        },
+        {
+          "id": "t12",
+          "en": "Did you remember to switch off the oven?",
+          "hint": "tu",
+          "fr": "Tu as pensé à éteindre le four ?",
+          "also": [
+            "As-tu pensé à éteindre le four ?",
+            "Est-ce que tu as pensé à éteindre le four ?",
+            "Tu as bien pensé à éteindre le four ?"
+          ],
+          "note": "\"Remember to\" is **penser à** + infinitive."
+        },
+        {
+          "id": "t13",
+          "en": "Our boss asked us to come in earlier tomorrow.",
+          "fr": "Notre patron nous a demandé de venir plus tôt demain.",
+          "also": [
+            "Notre patronne nous a demandé de venir plus tôt demain.",
+            "Notre chef nous a demandé de venir plus tôt demain.",
+            "Notre patron nous a demandé d'arriver plus tôt demain.",
+            "Notre patronne nous a demandé d'arriver plus tôt demain.",
+            "Notre chef nous a demandé d'arriver plus tôt demain."
+          ],
+          "note": "**Demander à quelqu'un de** + infinitive: *nous* means *à nous*."
+        },
+        {
+          "id": "t14",
+          "en": "I'm trying to understand what happened.",
+          "fr": "J'essaie de comprendre ce qui s'est passé.",
+          "also": [
+            "J'essaye de comprendre ce qui s'est passé.",
+            "J'essaie de comprendre ce qui est arrivé.",
+            "J'essaye de comprendre ce qui est arrivé."
+          ],
+          "note": "**Essayer de** + infinitive."
+        },
+        {
+          "id": "t15",
+          "en": "My neighbours prefer to stay at home on Sundays.",
+          "fr": "Mes voisins préfèrent rester chez eux le dimanche.",
+          "also": [
+            "Mes voisins préfèrent rester à la maison le dimanche.",
+            "Le dimanche, mes voisins préfèrent rester chez eux.",
+            "Le dimanche, mes voisins préfèrent rester à la maison."
+          ],
+          "note": "**Préférer** + infinitive, with nothing in between."
+        },
+        {
+          "id": "t16",
+          "en": "She finished painting the kitchen at midnight.",
+          "fr": "Elle a fini de peindre la cuisine à minuit.",
+          "also": [
+            "Elle a terminé de peindre la cuisine à minuit."
+          ],
+          "note": "**Finir de** + infinitive, where English uses -ing."
+        },
+        {
+          "id": "t17",
+          "en": "I hope to find a job before the summer.",
+          "fr": "J'espère trouver un travail avant l'été.",
+          "also": [
+            "J'espère trouver un emploi avant l'été.",
+            "J'espère trouver du travail avant l'été.",
+            "J'espère trouver un boulot avant l'été."
+          ],
+          "note": "**Espérer** + infinitive, with nothing in between."
+        },
+        {
+          "id": "t18",
+          "en": "Despite the rain, the children kept on playing in the garden.",
+          "fr": "Malgré la pluie, les enfants ont continué à jouer dans le jardin.",
+          "also": [
+            "Malgré la pluie, les enfants ont continué de jouer dans le jardin.",
+            "Malgré la pluie, les enfants continuaient à jouer dans le jardin.",
+            "Malgré la pluie, les enfants continuaient de jouer dans le jardin.",
+            "Les enfants ont continué à jouer dans le jardin malgré la pluie.",
+            "Les enfants ont continué de jouer dans le jardin malgré la pluie."
+          ],
+          "note": "**Continuer à** and **continuer de** are both right."
+        },
+        {
+          "id": "t19",
+          "en": "No thanks, I've just eaten.",
+          "fr": "Non merci, je viens de manger.",
+          "note": "**Venir de** + infinitive means \"have just done\"."
+        },
+        {
+          "id": "t20",
+          "en": "Come and eat, it's ready!",
+          "hint": "tu",
+          "fr": "Viens manger, c'est prêt !",
+          "note": "**Venir** + infinitive (no *de*) means \"come and do\"; *venir de manger* would mean \"have just eaten\"."
+        },
+        {
+          "id": "t21",
+          "en": "He finally made up his mind to see a doctor.",
+          "fr": "Il s'est enfin décidé à aller voir un médecin.",
+          "also": [
+            "Il s'est finalement décidé à aller voir un médecin.",
+            "Il s'est enfin décidé à voir un médecin.",
+            "Il s'est enfin décidé à consulter un médecin.",
+            "Il s'est enfin décidé à aller chez le médecin.",
+            "Il a enfin décidé d'aller voir un médecin.",
+            "Il a finalement décidé d'aller voir un médecin."
+          ],
+          "note": "**Se décider à** = make up your mind to; plain *décider* takes **de**."
+        },
+        {
+          "id": "t22",
+          "en": "Remind me to call my sister tonight.",
+          "hint": "tu",
+          "fr": "Rappelle-moi d'appeler ma sœur ce soir.",
+          "also": [
+            "Rappelle-moi de téléphoner à ma sœur ce soir."
+          ],
+          "note": "**Rappeler à quelqu'un de** + infinitive."
+        },
+        {
+          "id": "t23",
+          "en": "I can't manage to open this jar.",
+          "fr": "Je n'arrive pas à ouvrir ce bocal.",
+          "also": [
+            "Je ne réussis pas à ouvrir ce bocal.",
+            "Je n'arrive pas à ouvrir ce pot.",
+            "Je ne réussis pas à ouvrir ce pot."
+          ],
+          "note": "**Arriver à** + infinitive = manage to."
+        },
+        {
+          "id": "t24",
+          "en": "Do you feel like going to the cinema tonight?",
+          "hint": "tu",
+          "fr": "Tu as envie d'aller au cinéma ce soir ?",
+          "also": [
+            "As-tu envie d'aller au cinéma ce soir ?",
+            "Est-ce que tu as envie d'aller au cinéma ce soir ?",
+            "Tu as envie d'aller au ciné ce soir ?",
+            "Ça te dit d'aller au cinéma ce soir ?",
+            "Ça te dit d'aller au ciné ce soir ?"
+          ],
+          "note": "**Avoir envie de** + infinitive."
+        },
+        {
+          "id": "t25",
+          "en": "My grandfather taught me to fish.",
+          "fr": "Mon grand-père m'a appris à pêcher.",
+          "note": "**Apprendre à quelqu'un à** + infinitive (teach someone to)."
+        },
+        {
+          "id": "t26",
+          "en": "He has started learning to play the guitar.",
+          "fr": "Il a commencé à apprendre à jouer de la guitare.",
+          "also": [
+            "Il s'est mis à apprendre à jouer de la guitare.",
+            "Il a commencé à apprendre la guitare."
+          ],
+          "note": "Two links in a row: **commencer à** + **apprendre à** + infinitive."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "J'ai oublié à prendre mon parapluie.",
+          "right": "J'ai oublié de prendre mon parapluie.",
+          "why": "**Oublier** takes **de** before an infinitive."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle a appris de conduire à dix-huit ans.",
+          "right": "Elle a appris à conduire à dix-huit ans.",
+          "why": "**Apprendre** takes **à** before an infinitive."
+        },
+        {
+          "id": "f03",
+          "wrong": "Je veux de partir tôt demain matin.",
+          "right": "Je veux partir tôt demain matin.",
+          "why": "**Vouloir** is followed directly by the infinitive."
+        },
+        {
+          "id": "f04",
+          "wrong": "Nous avons réussi de trouver un appartement près du centre.",
+          "right": "Nous avons réussi à trouver un appartement près du centre.",
+          "why": "**Réussir** takes **à** before an infinitive."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il refuse à admettre qu'il a tort.",
+          "right": "Il refuse d'admettre qu'il a tort.",
+          "why": "**Refuser** takes **de** before an infinitive."
+        },
+        {
+          "id": "f06",
+          "wrong": "Tu sais de nager ?",
+          "right": "Tu sais nager ?",
+          "why": "**Savoir** + infinitive (know how to) takes nothing in between."
+        },
+        {
+          "id": "f07",
+          "wrong": "Le médecin m'a demandé à arrêter le sucre.",
+          "right": "Le médecin m'a demandé d'arrêter le sucre.",
+          "why": "**Demander à quelqu'un de** + infinitive: the *à* goes with the person, **de** with the verb."
+        },
+        {
+          "id": "f08",
+          "wrong": "J'hésite de lui dire la vérité.",
+          "right": "J'hésite à lui dire la vérité.",
+          "why": "**Hésiter** takes **à** before an infinitive."
+        },
+        {
+          "id": "f09",
+          "wrong": "On a besoin à parler, toi et moi.",
+          "right": "On a besoin de parler, toi et moi.",
+          "why": "**Avoir besoin de** + infinitive."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ils ont fini à manger vers dix heures.",
+          "right": "Ils ont fini de manger vers dix heures.",
+          "why": "**Finir** takes **de** before an infinitive."
+        },
+        {
+          "id": "f11",
+          "wrong": "Je préfère d'attendre ici.",
+          "right": "Je préfère attendre ici.",
+          "why": "**Préférer** is followed directly by the infinitive in modern French."
+        },
+        {
+          "id": "f12",
+          "wrong": "J'aide mon fils de faire ses devoirs.",
+          "right": "J'aide mon fils à faire ses devoirs.",
+          "why": "**Aider quelqu'un à** + infinitive."
+        },
+        {
+          "id": "f13",
+          "wrong": "Elle vient manger, alors elle n'a plus faim.",
+          "right": "Elle vient de manger, alors elle n'a plus faim.",
+          "why": "\"Has just eaten\" is **venir de** + infinitive; *venir manger* means \"come and eat\"."
+        }
+      ],
+      "rewrite": []
+    },
+    {
+      "lesson": "places",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "We spent our honeymoon in Portugal.",
+          "hint": "le Portugal",
+          "fr": "Nous avons passé notre lune de miel au Portugal.",
+          "also": [
+            "On a passé notre lune de miel au Portugal."
+          ],
+          "note": "A masculine country that starts with a consonant takes **au**."
+        },
+        {
+          "id": "t02",
+          "en": "My parents live in Spain.",
+          "fr": "Mes parents habitent en Espagne.",
+          "also": [
+            "Mes parents vivent en Espagne."
+          ],
+          "note": "A feminine country takes **en**, with no article."
+        },
+        {
+          "id": "t03",
+          "en": "She's coming back from the United States tomorrow.",
+          "fr": "Elle rentre des États-Unis demain.",
+          "also": [
+            "Elle revient des États-Unis demain.",
+            "Elle rentre demain des États-Unis.",
+            "Elle revient demain des États-Unis."
+          ],
+          "note": "A plural country: **aux** for in/to, **des** for from."
+        },
+        {
+          "id": "t04",
+          "en": "I have to go to the dentist's this afternoon.",
+          "fr": "Je dois aller chez le dentiste cet après-midi.",
+          "also": [
+            "Il faut que j'aille chez le dentiste cet après-midi.",
+            "Cet après-midi, je dois aller chez le dentiste."
+          ],
+          "note": "A person or a job takes **chez**."
+        },
+        {
+          "id": "t05",
+          "en": "Shall we meet at my place or at yours?",
+          "hint": "tu",
+          "fr": "On se retrouve chez moi ou chez toi ?",
+          "also": [
+            "On se voit chez moi ou chez toi ?",
+            "On se retrouve chez moi ou bien chez toi ?",
+            "Est-ce qu'on se retrouve chez moi ou chez toi ?"
+          ],
+          "note": "**Chez moi**, **chez toi**: at my place, at your place."
+        },
+        {
+          "id": "t06",
+          "en": "I bought these shoes in Italy.",
+          "fr": "J'ai acheté ces chaussures en Italie.",
+          "note": "A country that starts with a vowel takes **en**."
+        },
+        {
+          "id": "t07",
+          "en": "He was born in Morocco but he grew up in Canada.",
+          "hint": "le Maroc, le Canada",
+          "fr": "Il est né au Maroc mais il a grandi au Canada.",
+          "also": [
+            "Il est né au Maroc mais a grandi au Canada."
+          ],
+          "note": "Masculine countries that start with a consonant take **au**."
+        },
+        {
+          "id": "t08",
+          "en": "Next year we're moving to Lisbon.",
+          "fr": "L'année prochaine, nous déménageons à Lisbonne.",
+          "also": [
+            "L'année prochaine, on déménage à Lisbonne.",
+            "L'année prochaine, nous allons déménager à Lisbonne.",
+            "L'année prochaine, on va déménager à Lisbonne.",
+            "Nous déménageons à Lisbonne l'année prochaine.",
+            "On déménage à Lisbonne l'année prochaine.",
+            "Nous allons déménager à Lisbonne l'année prochaine.",
+            "On va déménager à Lisbonne l'année prochaine."
+          ],
+          "note": "A town takes **à**, for \"to\" as well as \"in\"."
+        },
+        {
+          "id": "t09",
+          "en": "My uncle found a job in Le Havre.",
+          "fr": "Mon oncle a trouvé un travail au Havre.",
+          "also": [
+            "Mon oncle a trouvé du travail au Havre.",
+            "Mon oncle a trouvé un emploi au Havre.",
+            "Mon oncle a trouvé un boulot au Havre."
+          ],
+          "note": "The town's article stays and combines: *à* + *Le Havre* = **au Havre**."
+        },
+        {
+          "id": "t10",
+          "en": "My grandparents spent the winter in Cuba.",
+          "fr": "Mes grands-parents ont passé l'hiver à Cuba.",
+          "note": "Island countries with no article take **à**: *à Cuba*."
+        },
+        {
+          "id": "t11",
+          "en": "We're going to the butcher's, then to the chemist's.",
+          "fr": "On va chez le boucher, puis à la pharmacie.",
+          "also": [
+            "Nous allons chez le boucher, puis à la pharmacie.",
+            "On va chez le boucher, puis chez le pharmacien.",
+            "Nous allons chez le boucher, puis chez le pharmacien.",
+            "On va à la boucherie, puis à la pharmacie.",
+            "Nous allons à la boucherie, puis à la pharmacie."
+          ],
+          "note": "**Chez** + the person (*chez le boucher*), **à** + the shop (*à la pharmacie*)."
+        },
+        {
+          "id": "t12",
+          "en": "My best friend lives in the Netherlands.",
+          "fr": "Mon meilleur ami habite aux Pays-Bas.",
+          "also": [
+            "Ma meilleure amie habite aux Pays-Bas.",
+            "Mon meilleur ami vit aux Pays-Bas.",
+            "Ma meilleure amie vit aux Pays-Bas."
+          ],
+          "note": "A plural country takes **aux**."
+        },
+        {
+          "id": "t13",
+          "en": "This cheese comes from Switzerland.",
+          "fr": "Ce fromage vient de Suisse.",
+          "note": "From a feminine country: **de**, with no article."
+        },
+        {
+          "id": "t14",
+          "en": "I've just come back from the hairdresser's.",
+          "fr": "Je reviens de chez le coiffeur.",
+          "also": [
+            "Je rentre de chez le coiffeur.",
+            "Je viens de rentrer de chez le coiffeur.",
+            "Je viens de revenir de chez le coiffeur.",
+            "Je sors de chez le coiffeur."
+          ],
+          "note": "From someone's place: **de chez**."
+        },
+        {
+          "id": "t15",
+          "en": "We're spending Christmas in Mexico with my in-laws.",
+          "hint": "le Mexique",
+          "fr": "Nous passons Noël au Mexique avec ma belle-famille.",
+          "also": [
+            "On passe Noël au Mexique avec ma belle-famille.",
+            "Nous allons passer Noël au Mexique avec ma belle-famille.",
+            "On va passer Noël au Mexique avec ma belle-famille.",
+            "Nous passons Noël au Mexique avec mes beaux-parents.",
+            "On passe Noël au Mexique avec mes beaux-parents."
+          ],
+          "note": "*Le Mexique* is masculine despite its -e: **au Mexique**."
+        },
+        {
+          "id": "t16",
+          "en": "My sister is doing an internship in Ecuador.",
+          "fr": "Ma sœur fait un stage en Équateur.",
+          "note": "Any country that starts with a vowel takes **en**, even a masculine one."
+        },
+        {
+          "id": "t17",
+          "en": "I'm going to Marie's to pick up my keys.",
+          "fr": "Je vais chez Marie récupérer mes clés.",
+          "also": [
+            "Je vais chez Marie chercher mes clés.",
+            "Je vais chez Marie pour récupérer mes clés.",
+            "Je vais chez Marie pour chercher mes clés.",
+            "Je passe chez Marie récupérer mes clés.",
+            "Je passe chez Marie chercher mes clés."
+          ],
+          "note": "A person's home: **chez Marie**."
+        },
+        {
+          "id": "t18",
+          "en": "My cousins have just arrived from Brazil.",
+          "hint": "le Brésil",
+          "fr": "Mes cousins viennent d'arriver du Brésil.",
+          "also": [
+            "Mes cousines viennent d'arriver du Brésil."
+          ],
+          "note": "From a masculine country: *de* + *le* = **du**."
+        },
+        {
+          "id": "t19",
+          "en": "You can sleep at my place tonight.",
+          "hint": "tu",
+          "fr": "Tu peux dormir chez moi ce soir.",
+          "also": [
+            "Ce soir, tu peux dormir chez moi."
+          ],
+          "note": "**Chez moi** = at my place."
+        },
+        {
+          "id": "t20",
+          "en": "We spent a week in New Orleans.",
+          "fr": "Nous avons passé une semaine à La Nouvelle-Orléans.",
+          "also": [
+            "On a passé une semaine à La Nouvelle-Orléans."
+          ],
+          "note": "The town's article stays: **à La Nouvelle-Orléans** (*la* does not combine with *à*)."
+        },
+        {
+          "id": "t21",
+          "en": "My uncle has been living in Cairo for ten years.",
+          "fr": "Mon oncle habite au Caire depuis dix ans.",
+          "also": [
+            "Mon oncle vit au Caire depuis dix ans."
+          ],
+          "note": "*Le Caire* keeps its article: *à* + *le* = **au Caire**."
+        },
+        {
+          "id": "t22",
+          "en": "I'd rather go to Cyprus than to Turkey.",
+          "fr": "Je préférerais aller à Chypre plutôt qu'en Turquie.",
+          "also": [
+            "Je préfère aller à Chypre plutôt qu'en Turquie.",
+            "J'aimerais mieux aller à Chypre qu'en Turquie.",
+            "J'aime mieux aller à Chypre qu'en Turquie."
+          ],
+          "note": "An island with no article takes **à** (*à Chypre*); a feminine country takes **en**."
+        },
+        {
+          "id": "t23",
+          "en": "I'll call you when I get to Berlin.",
+          "hint": "tu",
+          "fr": "Je t'appelle quand j'arrive à Berlin.",
+          "also": [
+            "Je t'appellerai quand j'arriverai à Berlin.",
+            "Je t'appelle quand je serai à Berlin.",
+            "Je t'appellerai quand je serai à Berlin.",
+            "Je t'appellerai quand je serai arrivé à Berlin.",
+            "Je t'appellerai quand je serai arrivée à Berlin."
+          ],
+          "note": "A town takes **à**."
+        },
+        {
+          "id": "t24",
+          "en": "On the way home, I stopped at the baker's.",
+          "fr": "En rentrant, je suis passé chez le boulanger.",
+          "also": [
+            "En rentrant, je suis passée chez le boulanger.",
+            "En rentrant, je me suis arrêté chez le boulanger.",
+            "En rentrant, je me suis arrêtée chez le boulanger.",
+            "En rentrant, je suis passé à la boulangerie.",
+            "En rentrant, je suis passée à la boulangerie.",
+            "Sur le chemin du retour, je suis passé chez le boulanger.",
+            "Sur le chemin du retour, je suis passée chez le boulanger.",
+            "En rentrant, je me suis arrêté à la boulangerie.",
+            "En rentrant, je me suis arrêtée à la boulangerie."
+          ],
+          "note": "**Chez le boulanger** (the person) or **à la boulangerie** (the shop)."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Elle habite en Marseille depuis l'été dernier.",
+          "right": "Elle habite à Marseille depuis l'été dernier.",
+          "why": "A town takes **à**, not *en*."
+        },
+        {
+          "id": "f02",
+          "wrong": "J'ai pris rendez-vous au kiné pour jeudi.",
+          "right": "J'ai pris rendez-vous chez le kiné pour jeudi.",
+          "why": "A physio is a person: **chez le kiné**."
+        },
+        {
+          "id": "f03",
+          "wrong": "Nous partons à l'Espagne la semaine prochaine.",
+          "right": "Nous partons en Espagne la semaine prochaine.",
+          "why": "A feminine country takes **en**, with no article."
+        },
+        {
+          "id": "f04",
+          "wrong": "Ils vivent en États-Unis depuis longtemps.",
+          "right": "Ils vivent aux États-Unis depuis longtemps.",
+          "why": "A plural country takes **aux**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Elle a enseigné l'anglais au Ouganda.",
+          "right": "Elle a enseigné l'anglais en Ouganda.",
+          "why": "A country that starts with a vowel takes **en**."
+        },
+        {
+          "id": "f06",
+          "wrong": "Ce vin vient de la France.",
+          "right": "Ce vin vient de France.",
+          "why": "\"From\" a feminine country is **de** with no article."
+        },
+        {
+          "id": "f07",
+          "wrong": "J'ai acheté ce pain chez la boulangerie.",
+          "right": "J'ai acheté ce pain à la boulangerie.",
+          "also": [
+            "J'ai acheté ce pain chez le boulanger."
+          ],
+          "why": "*Chez* goes with a person; a shop takes **à**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Elle passe ses vacances en Cuba.",
+          "right": "Elle passe ses vacances à Cuba.",
+          "why": "Island countries with no article take **à**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Je vais à mes parents pour Noël.",
+          "right": "Je vais chez mes parents pour Noël.",
+          "why": "Someone's home is **chez** + the person."
+        },
+        {
+          "id": "f10",
+          "wrong": "Ma tante habite à Le Havre.",
+          "right": "Ma tante habite au Havre.",
+          "why": "The town's article combines with *à*: **au Havre**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Elle est rentrée de l'Italie hier soir.",
+          "right": "Elle est rentrée d'Italie hier soir.",
+          "why": "\"From\" a feminine country is **de** with no article: **d'Italie**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Mes cousins se sont installés en Bruxelles.",
+          "right": "Mes cousins se sont installés à Bruxelles.",
+          "why": "A town takes **à**."
+        }
+      ],
+      "rewrite": []
+    },
+    {
+      "lesson": "time",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "She has been learning Japanese for two years.",
+          "fr": "Elle apprend le japonais depuis deux ans.",
+          "also": [
+            "Ça fait deux ans qu'elle apprend le japonais."
+          ],
+          "note": "Still going on: **depuis** + the présent, where English says \"has been learning\"."
+        },
+        {
+          "id": "t02",
+          "en": "I haven't seen him since Christmas.",
+          "fr": "Je ne l'ai pas vu depuis Noël.",
+          "also": [
+            "Je ne l'ai plus vu depuis Noël.",
+            "Je ne l'ai pas revu depuis Noël.",
+            "Je ne l'ai plus revu depuis Noël."
+          ],
+          "note": "In a negative sentence, **depuis** goes with the passé composé."
+        },
+        {
+          "id": "t03",
+          "en": "We lived in Rome for five years.",
+          "fr": "Nous avons vécu à Rome pendant cinq ans.",
+          "also": [
+            "On a vécu à Rome pendant cinq ans.",
+            "Nous avons habité à Rome pendant cinq ans.",
+            "On a habité à Rome pendant cinq ans.",
+            "Nous avons vécu cinq ans à Rome.",
+            "On a vécu cinq ans à Rome.",
+            "Nous avons habité cinq ans à Rome.",
+            "On a habité cinq ans à Rome."
+          ],
+          "note": "A finished period: **pendant** (which can be left out) + the passé composé."
+        },
+        {
+          "id": "t04",
+          "en": "The shop opened three months ago.",
+          "fr": "Le magasin a ouvert il y a trois mois.",
+          "also": [
+            "La boutique a ouvert il y a trois mois.",
+            "Le magasin a ouvert ses portes il y a trois mois."
+          ],
+          "note": "\"Ago\" is **il y a**, placed before the length of time."
+        },
+        {
+          "id": "t05",
+          "en": "Call me back in ten minutes.",
+          "hint": "tu",
+          "fr": "Rappelle-moi dans dix minutes.",
+          "note": "Ten minutes from now: **dans**."
+        },
+        {
+          "id": "t06",
+          "en": "He ran the marathon in under four hours.",
+          "fr": "Il a couru le marathon en moins de quatre heures.",
+          "note": "The time something takes: **en**."
+        },
+        {
+          "id": "t07",
+          "en": "How long have you been waiting?",
+          "hint": "vous",
+          "fr": "Vous attendez depuis combien de temps ?",
+          "also": [
+            "Depuis combien de temps attendez-vous ?",
+            "Depuis combien de temps est-ce que vous attendez ?",
+            "Depuis combien de temps vous attendez ?",
+            "Ça fait combien de temps que vous attendez ?"
+          ],
+          "note": "**Depuis combien de temps** + the présent, as the waiting is still going on."
+        },
+        {
+          "id": "t08",
+          "en": "I'll be ready in five minutes.",
+          "hint": "a woman speaking",
+          "fr": "Je serai prête dans cinq minutes.",
+          "also": [
+            "Je suis prête dans cinq minutes.",
+            "Je vais être prête dans cinq minutes."
+          ],
+          "note": "Five minutes from now: **dans**."
+        },
+        {
+          "id": "t09",
+          "en": "They built the bridge in two years.",
+          "fr": "Ils ont construit le pont en deux ans.",
+          "also": [
+            "On a construit le pont en deux ans.",
+            "Le pont a été construit en deux ans."
+          ],
+          "note": "How long the work took: **en**."
+        },
+        {
+          "id": "t10",
+          "en": "During the meeting, nobody said a word.",
+          "fr": "Pendant la réunion, personne n'a dit un mot.",
+          "also": [
+            "Pendant la réunion, personne n'a dit un seul mot.",
+            "Personne n'a dit un mot pendant la réunion.",
+            "Personne n'a dit un seul mot pendant la réunion.",
+            "Pendant la réunion, personne n'a dit mot."
+          ],
+          "note": "**Pendant** + a noun means \"during\"."
+        },
+        {
+          "id": "t11",
+          "en": "We had been waiting for an hour when the doctor finally arrived.",
+          "fr": "Nous attendions depuis une heure quand le médecin est enfin arrivé.",
+          "also": [
+            "On attendait depuis une heure quand le médecin est enfin arrivé.",
+            "Nous attendions depuis une heure quand le médecin est finalement arrivé.",
+            "On attendait depuis une heure quand le médecin est finalement arrivé.",
+            "Nous attendions depuis une heure lorsque le médecin est enfin arrivé.",
+            "On attendait depuis une heure lorsque le médecin est enfin arrivé."
+          ],
+          "note": "\"Had been doing\" is **depuis** + the imparfait."
+        },
+        {
+          "id": "t12",
+          "en": "My grandparents got married sixty years ago.",
+          "fr": "Mes grands-parents se sont mariés il y a soixante ans.",
+          "note": "\"Ago\" is **il y a** + the length of time."
+        },
+        {
+          "id": "t13",
+          "en": "On Saturday I'm going to my parents' for a week.",
+          "fr": "Samedi, je pars chez mes parents pour une semaine.",
+          "also": [
+            "Samedi, je vais chez mes parents pour une semaine.",
+            "Je pars chez mes parents pour une semaine samedi.",
+            "Samedi, je pars une semaine chez mes parents.",
+            "Samedi, je vais une semaine chez mes parents.",
+            "Samedi, je pars pour une semaine chez mes parents."
+          ],
+          "note": "A stay planned in advance: **pour** + the length."
+        },
+        {
+          "id": "t14",
+          "en": "It hasn't rained for a month.",
+          "fr": "Il n'a pas plu depuis un mois.",
+          "also": [
+            "Ça fait un mois qu'il n'a pas plu."
+          ],
+          "note": "Negative + **depuis**: the passé composé is normal."
+        },
+        {
+          "id": "t15",
+          "en": "They've been together since secondary school.",
+          "fr": "Ils sont ensemble depuis le lycée.",
+          "also": [
+            "Ils sont ensemble depuis le collège.",
+            "Elles sont ensemble depuis le lycée.",
+            "Elles sont ensemble depuis le collège."
+          ],
+          "note": "**Depuis** + a starting point, with the présent."
+        },
+        {
+          "id": "t16",
+          "en": "She read the whole novel in one night.",
+          "fr": "Elle a lu tout le roman en une nuit.",
+          "also": [
+            "Elle a lu le roman entier en une nuit.",
+            "Elle a lu tout le roman en une seule nuit.",
+            "Elle a lu le roman en entier en une nuit."
+          ],
+          "note": "The time it took: **en**."
+        },
+        {
+          "id": "t17",
+          "en": "The results will be published in three weeks' time.",
+          "fr": "Les résultats seront publiés dans trois semaines.",
+          "also": [
+            "Les résultats vont être publiés dans trois semaines."
+          ],
+          "note": "Three weeks from now: **dans**."
+        },
+        {
+          "id": "t18",
+          "en": "I worked in a bakery for two summers.",
+          "fr": "J'ai travaillé dans une boulangerie pendant deux étés.",
+          "also": [
+            "J'ai travaillé deux étés dans une boulangerie.",
+            "Pendant deux étés, j'ai travaillé dans une boulangerie."
+          ],
+          "note": "A finished period: **pendant** + the passé composé."
+        },
+        {
+          "id": "t19",
+          "en": "I've known Claire for a long time.",
+          "fr": "Je connais Claire depuis longtemps.",
+          "also": [
+            "Ça fait longtemps que je connais Claire."
+          ],
+          "note": "Still true: **depuis** + the présent (not the passé composé)."
+        },
+        {
+          "id": "t20",
+          "en": "My parents arrived two hours ago and they're still waiting for their luggage.",
+          "fr": "Mes parents sont arrivés il y a deux heures et ils attendent toujours leurs bagages.",
+          "also": [
+            "Mes parents sont arrivés il y a deux heures et ils attendent encore leurs bagages.",
+            "Mes parents sont arrivés il y a deux heures et attendent toujours leurs bagages.",
+            "Mes parents sont arrivés il y a deux heures et attendent encore leurs bagages."
+          ],
+          "note": "**Il y a** with the finished arrival; the présent for the waiting that goes on."
+        },
+        {
+          "id": "t21",
+          "en": "Can you finish the report in less than an hour?",
+          "hint": "tu",
+          "fr": "Tu peux finir le rapport en moins d'une heure ?",
+          "also": [
+            "Peux-tu finir le rapport en moins d'une heure ?",
+            "Est-ce que tu peux finir le rapport en moins d'une heure ?",
+            "Tu peux terminer le rapport en moins d'une heure ?",
+            "Peux-tu terminer le rapport en moins d'une heure ?",
+            "Est-ce que tu peux terminer le rapport en moins d'une heure ?"
+          ],
+          "note": "The time a task takes: **en**."
+        },
+        {
+          "id": "t22",
+          "en": "My sister has been in hospital since Monday.",
+          "fr": "Ma sœur est à l'hôpital depuis lundi.",
+          "note": "Still in hospital: **depuis** + the présent."
+        },
+        {
+          "id": "t23",
+          "en": "The baby slept for three hours this afternoon.",
+          "fr": "Le bébé a dormi pendant trois heures cet après-midi.",
+          "also": [
+            "Le bébé a dormi trois heures cet après-midi.",
+            "Cet après-midi, le bébé a dormi pendant trois heures.",
+            "Cet après-midi, le bébé a dormi trois heures."
+          ],
+          "note": "A finished length of time: **pendant** + the passé composé."
+        },
+        {
+          "id": "t24",
+          "en": "The plane lands in twenty minutes.",
+          "fr": "L'avion atterrit dans vingt minutes.",
+          "also": [
+            "L'avion va atterrir dans vingt minutes.",
+            "L'avion atterrira dans vingt minutes."
+          ],
+          "note": "Twenty minutes from now: **dans**."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Mes parents sont mariés pendant trente ans, et ils s'aiment toujours.",
+          "right": "Mes parents sont mariés depuis trente ans, et ils s'aiment toujours.",
+          "why": "Still married: **depuis** + the présent, not *pendant*."
+        },
+        {
+          "id": "f02",
+          "wrong": "Elle a appelé depuis vingt minutes, rappelle-la.",
+          "right": "Elle a appelé il y a vingt minutes, rappelle-la.",
+          "why": "A one-off call in the past: \"ago\" is **il y a**; *depuis* is for what is still going on."
+        },
+        {
+          "id": "f03",
+          "wrong": "Le magasin ferme en vingt minutes, dépêche-toi !",
+          "right": "Le magasin ferme dans vingt minutes, dépêche-toi !",
+          "why": "Twenty minutes from now is **dans**; *en* is the time something takes."
+        },
+        {
+          "id": "f04",
+          "wrong": "J'ai écrit cet article dans deux heures.",
+          "right": "J'ai écrit cet article en deux heures.",
+          "why": "The time it took to write is **en**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Il a plu depuis trois jours et ça ne s'arrête pas.",
+          "right": "Il pleut depuis trois jours et ça ne s'arrête pas.",
+          "why": "Still raining: **depuis** goes with the présent."
+        },
+        {
+          "id": "f06",
+          "wrong": "J'ai vu ce film depuis une semaine.",
+          "right": "J'ai vu ce film il y a une semaine.",
+          "why": "A finished action a week back: \"ago\" is **il y a**."
+        },
+        {
+          "id": "f07",
+          "wrong": "Nous partons en vacances en deux semaines.",
+          "right": "Nous partons en vacances dans deux semaines.",
+          "why": "Two weeks from now is **dans**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Je ne fume plus il y a un an.",
+          "right": "Je ne fume plus depuis un an.",
+          "why": "A state that has lasted up to now takes **depuis**."
+        },
+        {
+          "id": "f09",
+          "wrong": "Pendant combien de temps tu habites ici ?",
+          "right": "Depuis combien de temps tu habites ici ?",
+          "also": [
+            "Depuis combien de temps habites-tu ici ?",
+            "Depuis combien de temps est-ce que tu habites ici ?"
+          ],
+          "why": "You still live here, so the question uses **depuis combien de temps** + the présent."
+        },
+        {
+          "id": "f10",
+          "wrong": "Je cherche mes clés pendant une demi-heure ! Tu ne les as pas vues ?",
+          "right": "Je cherche mes clés depuis une demi-heure ! Tu ne les as pas vues ?",
+          "why": "The search is still going on: **depuis** + the présent."
+        },
+        {
+          "id": "f11",
+          "wrong": "Elle a travaillé depuis deux heures quand son chef est arrivé.",
+          "right": "Elle travaillait depuis deux heures quand son chef est arrivé.",
+          "why": "\"Had been working\" is **depuis** + the imparfait."
+        }
+      ],
+      "rewrite": [
+        {
+          "id": "r01",
+          "task": "Rewrite with « depuis », saying how long it has been going on.",
+          "from": "Elle a commencé à jouer du violon il y a dix ans, et elle joue toujours.",
+          "fr": "Elle joue du violon depuis dix ans.",
+          "note": "Started in the past and still true: **depuis** + the présent.",
+          "also": [
+            "Elle fait du violon depuis dix ans."
+          ]
+        },
+        {
+          "id": "r02",
+          "task": "Rewrite with « depuis », saying how long they have been living here.",
+          "from": "Nous avons emménagé ici il y a six mois.",
+          "fr": "Nous habitons ici depuis six mois.",
+          "also": [
+            "Nous vivons ici depuis six mois."
+          ],
+          "note": "**Il y a** + passé composé becomes **depuis** + présent."
+        },
+        {
+          "id": "r03",
+          "task": "Rewrite with « depuis », as a negative sentence.",
+          "from": "J'ai vu Paul pour la dernière fois en septembre.",
+          "fr": "Je n'ai pas vu Paul depuis septembre.",
+          "also": [
+            "Je n'ai plus vu Paul depuis septembre.",
+            "Je n'ai pas revu Paul depuis septembre.",
+            "Je n'ai plus revu Paul depuis septembre."
+          ],
+          "note": "In the negative, **depuis** goes with the passé composé."
+        },
+        {
+          "id": "r04",
+          "task": "Rewrite with « depuis », saying how long it has been going on.",
+          "from": "Ils ont commencé à travailler sur ce projet il y a trois semaines.",
+          "fr": "Ils travaillent sur ce projet depuis trois semaines.",
+          "note": "**Depuis** + présent replaces *ont commencé … il y a*."
+        },
+        {
+          "id": "r05",
+          "task": "Rewrite in one short sentence with « depuis ».",
+          "from": "Il s'est mis à pleuvoir lundi, et il pleut encore.",
+          "fr": "Il pleut depuis lundi.",
+          "note": "**Depuis** + a starting point, with the présent."
+        },
+        {
+          "id": "r06",
+          "task": "Rewrite with « ne … plus » and « depuis ».",
+          "from": "J'ai arrêté de manger de la viande il y a deux ans.",
+          "fr": "Je ne mange plus de viande depuis deux ans.",
+          "note": "A change that still holds: **ne … plus** + présent + **depuis**."
+        }
+      ]
+    },
+    {
+      "lesson": "easily-confused",
+      "translate": [
+        {
+          "id": "t01",
+          "en": "Could you pass me a glass of water?",
+          "hint": "tu",
+          "fr": "Tu pourrais me passer un verre d'eau ?",
+          "also": [
+            "Pourrais-tu me passer un verre d'eau ?",
+            "Est-ce que tu pourrais me passer un verre d'eau ?"
+          ],
+          "note": "What is in the glass: **un verre d'eau**."
+        },
+        {
+          "id": "t02",
+          "en": "I need a new toothbrush.",
+          "fr": "J'ai besoin d'une nouvelle brosse à dents.",
+          "note": "What the brush is for: **une brosse à dents**."
+        },
+        {
+          "id": "t03",
+          "en": "She drinks three cups of coffee a day.",
+          "fr": "Elle boit trois tasses de café par jour.",
+          "note": "Contents: **tasses de café**; \"a day\" = **par jour**."
+        },
+        {
+          "id": "t04",
+          "en": "My parents went to Italy by train.",
+          "fr": "Mes parents sont allés en Italie en train.",
+          "also": [
+            "Mes parents sont partis en Italie en train."
+          ],
+          "note": "Means of transport: **en train**, with no article."
+        },
+        {
+          "id": "t05",
+          "en": "I left my phone in the taxi.",
+          "fr": "J'ai laissé mon téléphone dans le taxi.",
+          "also": [
+            "J'ai oublié mon téléphone dans le taxi."
+          ],
+          "note": "Inside a particular vehicle: **dans le taxi**."
+        },
+        {
+          "id": "t06",
+          "en": "The burglar got in through the garage.",
+          "fr": "Le cambrioleur est entré par le garage.",
+          "also": [
+            "Le voleur est entré par le garage.",
+            "Le cambrioleur est passé par le garage.",
+            "Le voleur est passé par le garage."
+          ],
+          "note": "The way through: **par**."
+        },
+        {
+          "id": "t07",
+          "en": "This jumper is made of wool.",
+          "fr": "Ce pull est en laine.",
+          "also": [
+            "Ce pull-over est en laine.",
+            "Ce pull est fait en laine."
+          ],
+          "note": "A material: **en**, with no article."
+        },
+        {
+          "id": "t08",
+          "en": "Put the plates on the table, please.",
+          "hint": "tu",
+          "fr": "Mets les assiettes sur la table, s'il te plaît.",
+          "also": [
+            "Pose les assiettes sur la table, s'il te plaît."
+          ],
+          "note": "Touching the surface: **sur**."
+        },
+        {
+          "id": "t09",
+          "en": "A helicopter is flying above the house.",
+          "fr": "Un hélicoptère vole au-dessus de la maison.",
+          "also": [
+            "Un hélicoptère survole la maison."
+          ],
+          "note": "Above, not touching: **au-dessus de**."
+        },
+        {
+          "id": "t10",
+          "en": "We live above a bakery.",
+          "fr": "Nous habitons au-dessus d'une boulangerie.",
+          "also": [
+            "On habite au-dessus d'une boulangerie.",
+            "Nous vivons au-dessus d'une boulangerie.",
+            "On vit au-dessus d'une boulangerie."
+          ],
+          "note": "**Au-dessus de** = above; *de* becomes *d'* before a vowel."
+        },
+        {
+          "id": "t11",
+          "en": "I'm doing this for you, not for me.",
+          "hint": "tu",
+          "fr": "Je fais ça pour toi, pas pour moi.",
+          "also": [
+            "Je le fais pour toi, pas pour moi.",
+            "Je fais cela pour toi, pas pour moi."
+          ],
+          "note": "Who it is meant for: **pour**."
+        },
+        {
+          "id": "t12",
+          "en": "The children go to school by bike.",
+          "fr": "Les enfants vont à l'école à vélo.",
+          "also": [
+            "Les enfants vont à l'école en vélo."
+          ],
+          "note": "**À vélo** is the traditional norm; *en vélo* is very common and widely accepted."
+        },
+        {
+          "id": "t13",
+          "en": "The whole team is on strike today.",
+          "fr": "Toute l'équipe est en grève aujourd'hui.",
+          "also": [
+            "Aujourd'hui, toute l'équipe est en grève."
+          ],
+          "note": "A state: **en grève**, with no article."
+        },
+        {
+          "id": "t14",
+          "en": "Is there any milk in the fridge?",
+          "fr": "Il y a du lait dans le frigo ?",
+          "also": [
+            "Est-ce qu'il y a du lait dans le frigo ?",
+            "Y a-t-il du lait dans le frigo ?",
+            "Il y a du lait dans le réfrigérateur ?",
+            "Est-ce qu'il y a du lait dans le réfrigérateur ?",
+            "Y a-t-il du lait dans le réfrigérateur ?"
+          ],
+          "note": "Inside a particular thing: **dans le frigo**."
+        },
+        {
+          "id": "t15",
+          "en": "Hold the ladder for me, I'm climbing onto the roof.",
+          "hint": "tu",
+          "fr": "Tiens-moi l'échelle, je monte sur le toit.",
+          "also": [
+            "Tiens l'échelle, je monte sur le toit."
+          ],
+          "note": "On top of, touching: **sur le toit**."
+        },
+        {
+          "id": "t16",
+          "en": "The shop is closed for refurbishment.",
+          "fr": "Le magasin est fermé pour travaux.",
+          "also": [
+            "La boutique est fermée pour travaux."
+          ],
+          "note": "**Fermé pour travaux** is a fixed phrase: *pour* gives the reason."
+        },
+        {
+          "id": "t17",
+          "en": "He calls his mother three times a week.",
+          "fr": "Il appelle sa mère trois fois par semaine.",
+          "also": [
+            "Il téléphone à sa mère trois fois par semaine."
+          ],
+          "note": "\"Per\": **par semaine**."
+        },
+        {
+          "id": "t18",
+          "en": "Throw it in the bin, not on the floor!",
+          "hint": "tu",
+          "fr": "Jette-le à la poubelle, pas par terre !",
+          "also": [
+            "Jette-le dans la poubelle, pas par terre !",
+            "Jette ça à la poubelle, pas par terre !",
+            "Jette ça dans la poubelle, pas par terre !",
+            "Jette-la à la poubelle, pas par terre !",
+            "Jette-la dans la poubelle, pas par terre !"
+          ],
+          "note": "Fixed phrases: **à la poubelle** and **par terre** (on the floor)."
+        },
+        {
+          "id": "t19",
+          "en": "Add a teaspoon of sugar.",
+          "hint": "tu",
+          "fr": "Ajoute une cuillère à café de sucre.",
+          "also": [
+            "Ajoute une cuillerée à café de sucre.",
+            "Ajoute une petite cuillère de sucre.",
+            "Ajoute une cuiller à café de sucre."
+          ],
+          "note": "**Une cuillère à café** (the kind of spoon) **de sucre** (what is in it)."
+        },
+        {
+          "id": "t20",
+          "en": "Julien cut through the park to save time.",
+          "fr": "Julien est passé par le parc pour gagner du temps.",
+          "also": [
+            "Julien a coupé par le parc pour gagner du temps.",
+            "Julien a traversé le parc pour gagner du temps.",
+            "Julien a coupé à travers le parc pour gagner du temps.",
+            "Julien a pris un raccourci par le parc pour gagner du temps."
+          ],
+          "note": "The route is **par**, the aim is **pour** + infinitive."
+        },
+        {
+          "id": "t21",
+          "en": "She ordered a chocolate ice cream and a glass of white wine.",
+          "fr": "Elle a commandé une glace au chocolat et un verre de vin blanc.",
+          "note": "A flavour takes **à** (*au chocolat*); contents take **de** (*un verre de vin*)."
+        },
+        {
+          "id": "t22",
+          "en": "In winter, I go to work by bus.",
+          "fr": "En hiver, je vais au travail en bus.",
+          "also": [
+            "L'hiver, je vais au travail en bus.",
+            "En hiver, je vais travailler en bus.",
+            "L'hiver, je vais travailler en bus.",
+            "En hiver, je vais au boulot en bus.",
+            "En hiver, je vais au travail en autobus."
+          ],
+          "note": "Means of transport: **en bus**."
+        },
+        {
+          "id": "t23",
+          "en": "He's leaving for Japan next month.",
+          "fr": "Il part pour le Japon le mois prochain.",
+          "also": [
+            "Il part au Japon le mois prochain."
+          ],
+          "note": "Destination after *partir*: **pour** (or *au* + country)."
+        },
+        {
+          "id": "t24",
+          "en": "Your passport is in your bag, in the front pocket.",
+          "hint": "tu",
+          "fr": "Ton passeport est dans ton sac, dans la poche avant.",
+          "also": [
+            "Ton passeport est dans ton sac, dans la poche de devant."
+          ],
+          "note": "Inside, before *ton* or *la*: **dans**, not *en*."
+        }
+      ],
+      "fix": [
+        {
+          "id": "f01",
+          "wrong": "Je voudrais une tasse à thé avec un nuage de lait, s'il vous plaît.",
+          "right": "Je voudrais une tasse de thé avec un nuage de lait, s'il vous plaît.",
+          "why": "You order the contents: **une tasse de thé**; *une tasse à thé* is the empty cup."
+        },
+        {
+          "id": "f02",
+          "wrong": "Nous sommes allés à Lyon par voiture.",
+          "right": "Nous sommes allés à Lyon en voiture.",
+          "why": "Means of transport: **en voiture**."
+        },
+        {
+          "id": "f03",
+          "wrong": "J'ai acheté ce cadeau par toi.",
+          "right": "J'ai acheté ce cadeau pour toi.",
+          "why": "Who it is meant for is **pour**; *par* is \"by\" or \"through\"."
+        },
+        {
+          "id": "f04",
+          "wrong": "Pose ton manteau au-dessus du lit.",
+          "right": "Pose ton manteau sur le lit.",
+          "why": "Lying on the bed, touching it: **sur**."
+        },
+        {
+          "id": "f05",
+          "wrong": "Le voleur est entré pour la fenêtre.",
+          "right": "Le voleur est entré par la fenêtre.",
+          "why": "The way in is **par** (through)."
+        },
+        {
+          "id": "f06",
+          "wrong": "Je vais au bureau dans le bus tous les matins.",
+          "right": "Je vais au bureau en bus tous les matins.",
+          "why": "How you travel is **en** + transport, with no article."
+        },
+        {
+          "id": "f07",
+          "wrong": "Je vais à la salle de sport trois fois pour semaine.",
+          "right": "Je vais à la salle de sport trois fois par semaine.",
+          "why": "\"A week\", \"per week\" is **par semaine**."
+        },
+        {
+          "id": "f08",
+          "wrong": "Tu peux me prêter ta brosse de cheveux ?",
+          "right": "Tu peux me prêter ta brosse à cheveux ?",
+          "why": "What the brush is for takes **à**: **une brosse à cheveux**."
+        },
+        {
+          "id": "f09",
+          "wrong": "J'ai trouvé tes lunettes en ton sac.",
+          "right": "J'ai trouvé tes lunettes dans ton sac.",
+          "why": "Before *ton*, *mon*, *le*… use **dans**; *en* has no article."
+        },
+        {
+          "id": "f10",
+          "wrong": "J'ai accroché le tableau sur le canapé.",
+          "right": "J'ai accroché le tableau au-dessus du canapé.",
+          "why": "A painting on the wall is above the sofa, not touching it: **au-dessus du**."
+        },
+        {
+          "id": "f11",
+          "wrong": "Les enfants ont mangé une boîte à biscuits entière.",
+          "right": "Les enfants ont mangé une boîte de biscuits entière.",
+          "why": "They ate the contents: **une boîte de biscuits**."
+        },
+        {
+          "id": "f12",
+          "wrong": "Il est parti en vacances par deux semaines.",
+          "right": "Il est parti en vacances pour deux semaines.",
+          "also": [
+            "Il est parti en vacances deux semaines."
+          ],
+          "why": "A planned length of stay is **pour**, not *par*."
+        }
+      ],
+      "rewrite": []
+    }
+  ]
+}
