@@ -161,6 +161,10 @@ function Panel({ pack, topics, onClosed }: PanelProps) {
             {item('/grammar/drills', 'All sets')}
             {pack.drillOutline.map((set) => item(`/grammar/drills/${set.slug}`, set.title))}
           </Group>
+          <Group title="Exercises">
+            {item('/grammar/exercises', 'All topics')}
+            {item('/grammar/exercises/mixed', 'Mixed round')}
+          </Group>
           {[
             { title: 'Grammar topics', outlines: pack.topicOutline.filter((outline) => !outline.level) },
             { title: 'Toward C1', outlines: pack.topicOutline.filter((outline) => outline.level === 'c1') },

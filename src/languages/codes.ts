@@ -42,8 +42,10 @@ export function isConjugationId(id: string): boolean {
 }
 
 /*
-  Grammar items are a lesson's question, "fr:lesson:<topic>:<lesson>:<key>", or a drill
-  sentence, "fr:drill:<set>:<item id>".
+  Grammar items are a lesson's question, "fr:lesson:<topic>:<lesson>:<key>", a drill
+  sentence, "fr:drill:<set>:<item id>", or a lesson's exercise (translate, fix the mistake,
+  rewrite), "fr:ex:<topic>:<lesson>:<item id>" with item ids such as "t01", "f01", "r01".
+  All three are scheduled, capped and counted together as grammar.
 */
 
 /**
@@ -67,10 +69,28 @@ export function drillItemId(language: LanguageCode, set: string, id: string): st
   return itemId(language, `drill:${set}:${id}`)
 }
 
+export function exerciseItemId(language: LanguageCode, topic: string, lesson: string, id: string): string {
+  return itemId(language, `ex:${topic}:${lesson}:${id}`)
+}
+
+const GRAMMAR_KINDS = ['lesson:', 'drill:', 'ex:'] as const
+
+/**
+ * The kind of grammar item an id is ("lesson:", "drill:" or "ex:"), or undefined for words and
+ * conjugations. No arrays: the home page asks this of every saved id.
+ */
+function grammarKind(id: string): (typeof GRAMMAR_KINDS)[number] | undefined {
+  if (languageOfItem(id) === undefined) return undefined
+  const start = id.indexOf(':') + 1
+  return GRAMMAR_KINDS.find((kind) => id.startsWith(kind, start))
+}
+
 export function isGrammarItemId(id: string): boolean {
-  if (languageOfItem(id) === undefined) return false
-  const rest = id.slice(id.indexOf(':') + 1)
-  return rest.startsWith('lesson:') || rest.startsWith('drill:')
+  return grammarKind(id) !== undefined
+}
+
+export function isExerciseItemId(id: string): boolean {
+  return grammarKind(id) === 'ex:'
 }
 
 /** The language an item id belongs to: "fr" for "fr:prendre-v". Undefined if it has no known code. */

@@ -57,3 +57,27 @@ export function sameAnswer(typed: string, accepted: readonly string[]): boolean 
     text.normalize('NFC').replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ').replace(/' /g, "'").trim().toLowerCase()
   return accepted.some((answer) => tidy(answer) === tidy(typed))
 }
+
+/**
+ * A whole typed sentence, ready to compare with an accepted one: lower case, ’ as ', œ as oe,
+ * no quotation marks, commas or dialogue dashes ("Qui est-ce ? — C'est Paul.": a dash is hard
+ * to type), no space before ? ! : ; or after an apostrophe, and no final . ! ? or ….
+ * Accents still count.
+ */
+export function sentenceKey(text: string): string {
+  return text
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[’ʼ]/g, "'")
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/[«»“”"—–]/g, ' ')
+    .replace(/(^|\s)-+/g, '$1')
+    .replace(/,/g, ' ')
+    .replace(/[\s\u00a0\u202f]+/g, ' ')
+    .replace(/ ([?!:;])/g, '$1')
+    .replace(/' /g, "'")
+    .trim()
+    .replace(/[\s.!?…]+$/u, '')
+    .trim()
+}

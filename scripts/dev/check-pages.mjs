@@ -3,7 +3,9 @@
   every screen must render without console errors, and a study round must work end to end
   (study list -> flashcards -> quiz -> results), plus quick sort, "I already know these", the
   "Learnt / Not known" toggle, a review and the settings page, a conjugation practice quiz, a
-  "tense in context" session, lesson questions coming back in the review, *italic* marks in
+  "tense in context" session, lesson questions coming back in the review, the exercises (a typed
+  translation round, word tiles, a "fix the mistake" round, the compare flow, a gender slip, a
+  dictation with a stand-in voice, a mixed round, exercises in the review, a phone), *italic* marks in
   grammar text, review caps of 0, double clicks that must not delete, answer or grade, and the
   keyboard: the focus never falls to the page after an answer, a grade or a new page, the hidden
   side of a flashcard has no Tab stops, Space on a focused grade button grades, the shortcuts can
@@ -14,14 +16,14 @@
     npm run check:pages -- http://localhost:4173/ --smoke
                                      routes and console only, e.g. for the built site (npm run preview)
     npm run check:pages -- --all     also follows every link in the app from Home (all tenses, verbs,
-                                     topics, lessons and drills), on a phone and a desktop: each page
+                                     topics, lessons, drills and exercise rounds), on a phone and a desktop: each page
                                      needs a heading and no stray * mark, and must not scroll sideways
                                      (several minutes; combines with --smoke)
 
   Screenshots go to CHECK_SHOTS (default: <temp>/language-trainer-shots). A throwaway Chrome
   profile is used, so your own browser and progress are never touched.
-  The quiz exposes the current answer as window.__quizAnswer in development builds only,
-  so this script can answer correctly.
+  The quiz exposes the current answer as window.__quizAnswer (and the right order of word tiles
+  as window.__quizTiles) in development builds only, so this script can answer correctly.
 */
 import { spawn } from 'node:child_process'
 import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
@@ -111,11 +113,20 @@ class Page {
       if (await this.eval(expression).catch(() => false)) return
       await sleep(80)
     }
-    throw new Error(`timed out waiting for ${what}`)
+    // Where the page was, to tell a slow page from a wrong one
+    const where = await this.eval(`location.hash + ': ' + (document.querySelector('main') ?? document.body).innerText.replace(/\\s+/g, ' ').slice(0, 160)`).catch(() => '')
+    throw new Error(`timed out waiting for ${what} (${where})`)
   }
   async goto(path) {
     await this.send('Page.navigate', { url: `${BASE}#/${path}` })
     await this.waitFor(`document.readyState === 'complete' && !!document.querySelector('h1')`, `a heading on #/${path}`)
+    await sleep(150)
+  }
+  /** Reloads the app (to read what a check put in localStorage) and waits for the new page. */
+  async reload() {
+    await this.eval('window.__beforeReload = true')
+    await this.send('Page.reload')
+    await this.waitFor(`!window.__beforeReload && document.readyState === 'complete' && !!document.querySelector('h1')`, 'the reloaded page')
     await sleep(150)
   }
   text() {
@@ -164,6 +175,24 @@ class Page {
     await this.eval(`(document.activeElement?.tagName === 'INPUT' ? document.activeElement : document.querySelector('input:not([type=checkbox])'))?.focus()`)
     await this.send('Input.insertText', { text })
     await sleep(80)
+  }
+  /** Replaces what the sentence box holds, like a user selecting it all and typing. */
+  async fill(text) {
+    await this.eval(`(() => { const box = document.querySelector('form textarea'); box.focus(); box.select() })()`)
+    await this.send('Input.insertText', { text })
+    await sleep(80)
+  }
+  /** Taps word tiles in this order (each the first tile left with that text). */
+  async tapTiles(tiles) {
+    for (const tile of tiles) {
+      const tapped = await this.eval(`(() => {
+        const button = [...document.querySelectorAll('[aria-label="Words"] button')].find((b) => b.innerText.trim() === ${JSON.stringify(tile.trim())})
+        button?.click()
+        return !!button
+      })()`)
+      if (!tapped) throw new Error(`no tile "${tile}" left`)
+      await sleep(40)
+    }
   }
   async viewport(width, height, mobile = false) {
     await this.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: mobile ? 2 : 1, mobile })
@@ -297,14 +326,17 @@ async function finishQuiz(page, { wrongFirst = true, checkFocus = false } = {}) 
     if (text.includes('Right on the first try')) return answered
     const state = await page.eval(`({
       answer: window.__quizAnswer,
+      tiles: window.__quizTiles,
       hasInput: !!document.querySelector('form input:not([readonly])'),
+      hasBox: !!document.querySelector('form textarea:not([readonly])'),
+      hasTiles: !!document.querySelector('[aria-label="Words"] button'),
       canContinue: [...document.querySelectorAll('button')].some((b) => b.innerText.trim() === 'Continue'),
-      almost: document.body.innerText.includes('Was it just a typo?'),
+      asked: /Was it just a typo\\?|Is yours right too\\?/.test(document.body.innerText),
     })`)
-    if (state.answer === undefined && !state.almost && !state.canContinue) {
+    if (state.answer === undefined && !state.asked && !state.canContinue) {
       throw new Error('no quiz answer to read: window.__quizAnswer is set only by the dev server, so quiz checks cannot run against a built site')
     }
-    if (state.almost) await page.click('Count it wrong')
+    if (state.asked) await page.click('Count it wrong')
     else if (state.canContinue) {
       await page.eval(`[...document.querySelectorAll('button')].find((b) => b.innerText.trim() === 'Continue').click()`)
       await sleep(120)
@@ -312,6 +344,16 @@ async function finishQuiz(page, { wrongFirst = true, checkFocus = false } = {}) 
     else if (state.hasInput) {
       const wrong = wrongFirst && answered === 0
       await page.type(wrong ? 'zzzz' : String(state.answer).replace(/\s*\([^)]*\)\s*$/, ''))
+      await page.click('Check')
+      answered++
+    } else if (state.hasBox) {
+      await page.fill(wrongFirst && answered === 0 ? 'zzzz' : state.answer)
+      await page.click('Check')
+      answered++
+    } else if (state.hasTiles) {
+      // Wrong: the tiles as they are shown, which is never the answer.
+      const shown = await page.eval(`[...document.querySelectorAll('[aria-label="Words"] button')].map((b) => b.innerText)`)
+      await page.tapTiles(wrongFirst && answered === 0 ? shown : state.tiles)
       await page.click('Check')
       answered++
     } else {
@@ -354,7 +396,10 @@ async function main() {
       'grammar', 'grammar/tenses/present', 'grammar/tenses/gerondif', 'grammar/groups/1', 'grammar/groups/2', 'grammar/groups/3',
       'grammar/verbs', 'grammar/verbs/recevoir', 'grammar/verbs/s-asseoir', 'grammar/guides/etre-ou-avoir', 'grammar/guides/phrases-avec-si',
       'grammar/topics/prepositions', 'grammar/topics/pronouns', 'grammar/practice', 'grammar/practice?tense=present', 'grammar/nope',
-      'grammar/drills', 'grammar/drills/passe-compose-imparfait', 'grammar/drills/mixed-c1']
+      'grammar/drills', 'grammar/drills/passe-compose-imparfait', 'grammar/drills/mixed-c1',
+      'grammar/exercises', 'grammar/exercises/mixed', 'grammar/exercises/prepositions/translate',
+      'grammar/exercises/prepositions/verbs-with-a-de/fix', 'grammar/exercises/prepositions/verbs-with-a-de/listen',
+      'grammar/exercises/nope/translate', 'grammar/exercises/prepositions/nope', 'grammar/exercises/prepositions/nope/translate']
     await check('every route renders a heading', async () => {
       for (const route of routes) {
         await page.goto(route)
@@ -363,6 +408,14 @@ async function main() {
       }
       await page.goto('')
       await page.shot('home-desktop')
+    })
+
+    await check('unknown exercise addresses show "Page not found" ("mixed" only at /grammar/exercises/mixed)', async () => {
+      for (const route of ['grammar/exercises/nope/translate', 'grammar/exercises/prepositions/nope', 'grammar/exercises/prepositions/nope/translate',
+        'grammar/exercises/prepositions/mixed', 'grammar/exercises/nope/mixed', 'grammar/exercises/prepositions/verbs-with-a-de/mixed']) {
+        await page.goto(route)
+        await page.waitFor(`document.querySelector('main h1')?.innerText === 'Page not found'`, `"Page not found" on #/${route}`)
+      }
     })
 
     if (ALL) {
@@ -551,8 +604,7 @@ async function main() {
         }
         localStorage.setItem('language-trainer', JSON.stringify(data))
       })()`)
-      await page.send('Page.reload')
-      await sleep(500)
+      await page.reload()
       await page.goto('review')
       await waitForHeading(page, 'Daily review')
       const summary = await page.text()
@@ -588,8 +640,7 @@ async function main() {
         }
         localStorage.setItem('language-trainer', JSON.stringify(data))
       })()`)
-      await page.send('Page.reload')
-      await sleep(500)
+      await page.reload()
       await page.goto('grammar')
       await page.waitFor(`/Review grammar\\s*18 due/.test(document.body.innerText)`, 'the grammar items due on the Grammar home')
       await page.goto('review')
@@ -599,6 +650,307 @@ async function main() {
       await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the review')
       await page.shot('review-grammar')
       await finishQuiz(page, { wrongFirst: false })
+    })
+
+    // ---------- The exercises: chosen from the content, so the checks follow what is written ----------
+    const exerciseLesson = await page.eval(`Promise.all([fetch('data/fr/exercises.json'), fetch('data/fr/grammar.json')])
+      .then(async ([a, b]) => [a.ok && a.headers.get('content-type')?.includes('json') ? await a.json() : [], await b.json()])
+      .then(([exercises, topics]) => {
+        // A topic whose new translations are all built from tiles (a sentence of one or two words is typed)
+        const tiled = (topic) => topic.lessons.every((lesson) => lesson.translate.every((item) => item.fr.split(/\\s+/).filter((word) => /[\\p{L}\\p{N}]/u.test(word)).length >= 3))
+        for (const topic of exercises.filter(tiled)) for (const lesson of topic.lessons) {
+          const title = topics.find((t) => t.slug === topic.topic)?.lessons.find((l) => l.slug === lesson.lesson)?.title
+          if (title && lesson.translate.length >= 10 && lesson.fix.length >= 10) return { topic: topic.topic, lesson: lesson.lesson, title }
+        }
+        return null
+      })`)
+    const skipped = () => console.log('        (no exercises written yet: skipped)')
+    const exerciseRoute = (kind) => `grammar/exercises/${exerciseLesson.topic}/${exerciseLesson.lesson}/${kind}`
+    const lessonTranslations = () => `fr:ex:${exerciseLesson.topic}:${exerciseLesson.lesson}:t`
+    const savedIds = (prefix) =>
+      page.eval(`Object.keys(JSON.parse(localStorage.getItem('language-trainer')).progress).filter((id) => id.startsWith(${JSON.stringify(prefix)}))`)
+    const hasFrenchVoice = () => page.eval(`speechSynthesis.getVoices().some((voice) => voice.lang.toLowerCase().startsWith('fr'))`)
+    const moreLink = (label) => `[...document.querySelectorAll('main a')].some((a) => a.innerText.startsWith(${JSON.stringify(label)}))`
+
+    await check('exercises: "More practice" on a lesson, then a Translate round of new sentences built from word tiles', async () => {
+      if (!exerciseLesson) return skipped()
+      await page.goto(`grammar/topics/${exerciseLesson.topic}/${exerciseLesson.lesson}`)
+      await page.waitFor(moreLink('Translate'), 'the More practice links')
+      const listen = await page.eval(moreLink('Listen and write'))
+      const voice = await hasFrenchVoice()
+      expect(listen === voice, `"Listen and write" is ${listen ? 'offered' : 'hidden'} with${voice ? '' : 'out'} a French voice`)
+      await page.eval(`[...document.querySelectorAll('main h2')].find((h) => /more practice/i.test(h.innerText)).scrollIntoView()`)
+      await page.shot('exercises-lesson-card')
+      await page.click('Translate', 'main a')
+      await waitForHeading(page, `Translate: ${exerciseLesson.title}`)
+      await page.click('Start', 'main button')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the round')
+      expect(/build the sentence/i.test(await page.text()), 'a new sentence is not built from tiles')
+      // A real tap on a tile puts it in the sentence and hands the focus to the next word; tapped again, it goes back.
+      await clickAt(page, `document.querySelector('[aria-label="Words"] button')`)
+      expect(await page.eval(`document.querySelectorAll('[aria-label="Your sentence"] button').length === 1`), 'the tapped tile is not in the sentence')
+      await page.expectFocus('placing a tile')
+      await page.eval(`document.querySelector('[aria-label="Your sentence"] button').click()`)
+      await sleep(80)
+      expect(await page.eval(`document.querySelectorAll('[aria-label="Your sentence"] button').length === 0`), 'the tile did not go back')
+      await page.expectFocus('taking a tile back')
+      await page.click('Check')
+      expect((await page.text()).includes('Use every word'), 'Check with words left says nothing')
+      await page.tapTiles(await page.eval('window.__quizTiles'))
+      await page.shot('exercise-tiles')
+      expect((await page.focused()).includes('Check'), `after the last tile the focus is on ${await page.focused()}, not Check`)
+      await page.click('Check')
+      await page.waitFor(`!!document.querySelector('main [data-feedback]')`, 'the feedback')
+      expect((await page.text()).includes('Correct'), 'the tiles in order are not correct')
+      await page.expectFocus('checking the tiles')
+      await page.click('Continue')
+      const answered = await finishQuiz(page, { checkFocus: true })
+      expect(answered >= 9, `only ${answered + 1} answers`)
+      expect(/grammar to look at again \(1\)/i.test(await page.text()), 'the missed sentence')
+      await page.shot('exercise-results')
+      const saved = await savedIds(lessonTranslations())
+      expect(saved.length === 10, `${saved.length} sentences scheduled, not 10`)
+    })
+
+    await check('exercises: a "Fix the mistake" round, the box starting with the wrong sentence', async () => {
+      if (!exerciseLesson) return skipped()
+      await page.goto(exerciseRoute('fix'))
+      await waitForHeading(page, `Fix the mistake: ${exerciseLesson.title}`)
+      await page.click('Start', 'main button')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the round')
+      const { box, prompt, focused } = await page.eval(`({
+        box: document.querySelector('form textarea').value,
+        prompt: document.querySelector('main p[tabindex="-1"]').innerText,
+        focused: document.activeElement === document.querySelector('form textarea'),
+      })`)
+      expect(box.length > 0 && box === prompt, `the box holds "${box}", not the sentence "${prompt}"`)
+      expect(focused, 'the box does not have the focus')
+      await page.shot('exercise-fix')
+      // Sent back as it was, it is simply wrong: nothing to decide.
+      await page.click('Check')
+      await page.waitFor(`!!document.querySelector('main [data-feedback]')`, 'the feedback')
+      const text = await page.text()
+      expect(text.includes('the sentence is unchanged') && !text.includes('Mine was right too'), 'an unchanged sentence is not simply wrong')
+      expect(await page.eval(`!!document.querySelector('main [data-diff] mark')`), 'the mistake is not marked')
+      // A screen reader hears the right sentence too, not only the verdict (the sentence shown is outside the live region).
+      await page.waitFor(
+        `[...document.querySelectorAll('main [aria-live]')].some((region) => region.innerText.includes(window.__quizAnswer))`,
+        'the right sentence in the announcement',
+      )
+      await page.click('Continue')
+      await finishQuiz(page, { wrongFirst: false })
+      expect(/grammar to look at again \(1\)/i.test(await page.text()), 'the missed fix')
+      expect((await savedIds(`fr:ex:${exerciseLesson.topic}:${exerciseLesson.lesson}:f`)).length === 10, 'not 10 fixes scheduled')
+    })
+
+    await check('exercises: a typed Translate round, Enter to check, "Mine was right too" and a gender slip forgiven', async () => {
+      if (!exerciseLesson) return skipped()
+      // The sentences answered above, due today: now they are typed.
+      await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        for (const [id, item] of Object.entries(data.progress)) {
+          if (id.startsWith(${JSON.stringify(lessonTranslations())})) Object.assign(item, { status: 'learning', interval: 1, due: '2020-01-01', lastReviewed: '2019-12-31' })
+        }
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+      })()`)
+      await page.reload()
+      await page.goto(exerciseRoute('translate'))
+      await page.waitFor(`/10 due/.test(document.body.innerText)`, 'the due sentences')
+      await page.click('Start', 'main button')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the round')
+      // Determiners whose gender can be swapped (not le or la, which can be pronouns)
+      const swap = { une: 'un', un: 'une', sa: 'son', son: 'sa', ma: 'mon', mon: 'ma', du: 'de la', au: 'à la' }
+      let compared = false
+      let forgiven = false
+      for (let question = 0; question < 10; question++) {
+        expect(await page.eval(`!!document.querySelector('form textarea') && !document.querySelector('[aria-label="Words"]')`), `question ${question + 1} is not typed`)
+        const answer = await page.eval('window.__quizAnswer')
+        const found = forgiven ? null : /(^|\s)(une|un|sa|son|ma|mon|du|au) /i.exec(answer)
+        const typed = found
+          ? `${answer.slice(0, found.index)}${found[1]}${swap[found[2].toLowerCase()]} ${answer.slice(found.index + found[0].length)}`
+          : compared
+            ? answer
+            : answer.replace(/\s*[\p{L}\p{N}'’-]+[^\p{L}\p{N}]*$/u, '') // one word short: not an accepted answer
+        await page.fill(typed)
+        await page.press('Enter')
+        await page.waitFor(`!!document.querySelector('main [data-feedback]')`, 'Enter to check')
+        if (found) {
+          const text = await page.text()
+          expect(text.includes('Right!') && text.includes('The model answer says'), `the gender slip in "${typed}" was not forgiven`)
+          forgiven = true
+          await page.shot('exercise-gender-note')
+        } else if (!compared) {
+          await page.waitFor(`document.body.innerText.includes('Is yours right too?')`, 'the comparison')
+          expect(await page.eval(`document.querySelectorAll('main [data-diff] mark').length > 0`), 'no word is marked in the comparison')
+          await page.shot('exercise-compare')
+          await page.click('Mine was right too')
+          compared = true
+        }
+        await page.expectFocus(`answering question ${question + 1}`)
+        await page.click('Continue')
+      }
+      expect(compared, 'the comparison never showed')
+      await page.waitFor(`document.body.innerText.includes('Right on the first try')`, 'the results')
+      expect(/10\s*\/\s*10/.test(await page.text()), 'the answer marked right by the learner did not count as right')
+      // Each was right on the first try, so each moves on in the schedule: none starts over.
+      const intervals = await page.eval(`Object.entries(JSON.parse(localStorage.getItem('language-trainer')).progress)
+        .filter(([id]) => id.startsWith(${JSON.stringify(lessonTranslations())})).map(([, item]) => item.interval)`)
+      expect(intervals.length === 10 && intervals.every((interval) => interval === 3), `intervals after the round: ${intervals.join(', ')}`)
+      if (!forgiven) console.log('        (no determiner to swap in this round: the gender note was not seen)')
+    })
+
+    await check('exercises: "Listen and write" is hidden without a French voice, and with one it is practice only', async () => {
+      if (!exerciseLesson) return skipped()
+      if (!(await hasFrenchVoice())) {
+        await page.goto(exerciseRoute('listen'))
+        await page.waitFor(`document.body.innerText.includes('no French voice')`, 'the page to say there is no voice')
+      }
+      // A French voice that says nothing, for this check only
+      const { identifier } = await page.send('Page.addScriptToEvaluateOnNewDocument', {
+        source: `(() => {
+          const voice = { name: 'Test voice', lang: 'fr-FR', default: false, localService: true, voiceURI: 'test' }
+          const installed = speechSynthesis.getVoices.bind(speechSynthesis)
+          speechSynthesis.getVoices = () => [...installed(), voice]
+          speechSynthesis.speak = (utterance) => { window.__spoken = [...(window.__spoken ?? []), { text: utterance.text, rate: utterance.rate }] }
+          Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { configurable: true, get() { return null }, set() {} })
+        })()`,
+      })
+      try {
+        await page.reload()
+        const before = await page.eval(`localStorage.getItem('language-trainer')`)
+        await page.goto(`grammar/topics/${exerciseLesson.topic}/${exerciseLesson.lesson}`)
+        await page.waitFor(moreLink('Listen and write'), 'the Listen and write link')
+        await page.click('Listen and write', 'main a')
+        await waitForHeading(page, `Listen and write: ${exerciseLesson.title}`)
+        await page.click('Start', 'main button')
+        await page.waitFor(`document.body.innerText.includes('Question 1 of 10')`, 'the round')
+        await page.waitFor(`window.__spoken?.at(-1)?.text === window.__quizAnswer`, 'the sentence to be said')
+        expect(!(await page.text()).includes(await page.eval('window.__quizAnswer')), 'the sentence to write down is shown')
+        await page.click('Again, slowly')
+        expect(await page.eval(`window.__spoken.at(-1).rate < 0.9`), 'the slow repeat is not slower')
+        await page.shot('exercise-listen')
+        await finishQuiz(page)
+        expect((await page.eval(`localStorage.getItem('language-trainer')`)) === before, 'a dictation changed the saved progress')
+      } finally {
+        await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier })
+        await page.reload()
+      }
+    })
+
+    await check('exercises: the Grammar home, the menu, the Exercises page and a mixed round', async () => {
+      if (!exerciseLesson) return skipped()
+      await page.goto('grammar')
+      expect((await page.text()).includes('Translate, fix and rewrite'), 'the Grammar home has no Exercises entry')
+      await openMenu(page)
+      await page.click('All topics', 'dialog a')
+      await waitForHeading(page, 'Exercises')
+      await page.waitFor(`document.body.innerText.includes('Start a mixed round')`, 'the exercises')
+      expect(/toward c1/i.test(await page.text()), 'no "Toward C1" heading')
+      await page.shot('exercises-page')
+      await page.click('Start a mixed round')
+      await waitForHeading(page, 'Mixed round')
+      await page.click('Start', 'main button')
+      await page.waitFor(`/Question 1 of \\d+/.test(document.body.innerText)`, 'the round')
+      await finishQuiz(page, { wrongFirst: false })
+    })
+
+    await check('daily review asks due exercises, typed, and Home counts them', async () => {
+      if (!exerciseLesson) return skipped()
+      await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        const mine = Object.keys(data.progress).filter((id) => id.startsWith('fr:ex:')).slice(0, 3)
+        for (const [id, item] of Object.entries(data.progress)) if (item.due) item.due = mine.includes(id) ? '2020-01-01' : '2099-01-01'
+        // Not answered today either, or answering them again today would change nothing
+        for (const id of mine) data.progress[id].lastReviewed = '2019-12-31'
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+      })()`)
+      await page.reload()
+      await page.goto('')
+      expect(/Review\s*3 due/.test(await page.text()), 'Home does not count the due exercises')
+      await page.goto('review')
+      await page.waitFor(`document.body.innerText.includes('3 grammar questions are due')`, 'the due exercises in the review')
+      await page.click('Start the review')
+      await page.waitFor(`document.body.innerText.includes('Question 1 of 3')`, 'the review')
+      expect(await page.eval(`!!document.querySelector('form textarea')`), 'an exercise in the review is not typed')
+      await page.shot('review-exercise')
+      await finishQuiz(page, { wrongFirst: false })
+      // Each answered right in the review moves on: none is due any more.
+      const stillDue = await page.eval(`Object.entries(JSON.parse(localStorage.getItem('language-trainer')).progress).filter(([, item]) => item.due === '2020-01-01').length`)
+      expect(stillDue === 0, `${stillDue} exercises answered in the review are still due`)
+    })
+
+    await check('the review goes on without the exercises when their file fails to load', async () => {
+      if (!exerciseLesson) return skipped()
+      // Two exercises and one other grammar item due, nothing else
+      const mine = await page.eval(`(() => {
+        const data = JSON.parse(localStorage.getItem('language-trainer'))
+        const ids = Object.keys(data.progress)
+        const mine = [...ids.filter((id) => id.startsWith('fr:ex:')).slice(0, 2), ids.find((id) => /^fr:(lesson|drill):/.test(id) && data.progress[id].due)]
+        for (const [id, item] of Object.entries(data.progress)) if (item.due) item.due = mine.includes(id) ? '2020-01-01' : '2099-01-01'
+        for (const id of mine) data.progress[id].lastReviewed = '2019-12-31'
+        localStorage.setItem('language-trainer', JSON.stringify(data))
+        return mine
+      })()`)
+      expect(mine.length === 3 && mine.every(Boolean), `not enough items to set up: ${JSON.stringify(mine)}`)
+      // Every request for the exercises fails
+      const block = (message) => {
+        if (message.sessionId === page.sessionId && message.method === 'Fetch.requestPaused') {
+          page.send('Fetch.failRequest', { requestId: message.params.requestId, errorReason: 'Failed' }).catch(() => {})
+        }
+      }
+      page.cdp.listeners.add(block)
+      await page.send('Fetch.enable', { patterns: [{ urlPattern: '*exercises.json*' }] })
+      try {
+        await page.reload()
+        await page.goto('review')
+        await page.waitFor(`[...document.querySelectorAll('button')].some((b) => b.innerText.includes('Start the review'))`, 'the review with the other grammar item')
+        expect(!/could not be loaded/.test(await page.text()), 'the whole grammar is left out when only the exercises fail')
+        await page.click('Start the review')
+        await page.waitFor(`document.body.innerText.includes('Question 1 of 1')`, 'one question: the grammar item that loaded')
+        await finishQuiz(page, { wrongFirst: false })
+        // The exercises that could not load keep their progress, still due
+        const kept = await page.eval(`(() => {
+          const progress = JSON.parse(localStorage.getItem('language-trainer')).progress
+          return ${JSON.stringify(mine.slice(0, 2))}.filter((id) => progress[id]?.due === '2020-01-01').length
+        })()`)
+        expect(kept === 2, `${2 - kept} exercises lost their progress when their file failed to load`)
+      } finally {
+        await page.send('Fetch.disable')
+        page.cdp.listeners.delete(block)
+        // The blocked request is logged as an error on purpose
+        page.errors = page.errors.filter((error) => !/exercises\.json|ERR_FAILED/.test(error))
+      }
+    })
+
+    await check('exercises on a phone (390 and 320px): no sideways scrolling with tiles, the box or a comparison', async () => {
+      if (!exerciseLesson) return skipped()
+      for (const [width, height] of [[390, 844], [320, 640]]) {
+        await page.viewport(width, height, true)
+        const pages = ['grammar/exercises', `grammar/topics/${exerciseLesson.topic}/${exerciseLesson.lesson}`, `grammar/topics/${exerciseLesson.topic}`, exerciseRoute('rewrite')]
+        for (const route of pages) {
+          await page.goto(route)
+          await page.waitFor(`!document.querySelector('[role=status]')`, `#/${route} to load`)
+          await expectNoSideScroll(page, width, `#/${route}`)
+        }
+        // The topic's round: the other lessons' sentences are new, so built from tiles.
+        await page.goto(`grammar/exercises/${exerciseLesson.topic}/translate`)
+        await page.click('Start', 'main button')
+        await page.waitFor(`!!document.querySelector('[aria-label="Words"] button')`, 'a sentence built from tiles')
+        await expectNoSideScroll(page, width, 'word tiles')
+        await page.shot(`phone-${width}-exercise-tiles`)
+        await page.goto(exerciseRoute('fix'))
+        await page.click('Start', 'main button')
+        await page.waitFor(`!!document.querySelector('form textarea')`, 'the box')
+        await page.fill('Une phrase qui n’a rien à voir avec la question, assez longue pour passer à la ligne sur un téléphone.')
+        await expectNoSideScroll(page, width, 'the box')
+        const grew = await page.eval(`document.querySelector('form textarea').offsetHeight > 60`)
+        expect(grew, 'the box did not grow with a long sentence')
+        await page.click('Check')
+        await page.waitFor(`document.body.innerText.includes('Is yours right too?')`, 'the comparison')
+        await expectNoSideScroll(page, width, 'the comparison')
+        await page.shot(`phone-${width}-exercise-compare`)
+      }
+      await page.viewport(1280, 900)
     })
 
     await check('grammar on a phone: no sideways scrolling', async () => {
@@ -655,8 +1007,7 @@ async function main() {
           for (const [id, item] of Object.entries(data.progress)) if (item.due) item.due = id.startsWith(mine) ? '2020-01-01' : '2099-01-01'
           localStorage.setItem('language-trainer', JSON.stringify(data))
         })()`)
-        await page.send('Page.reload')
-        await sleep(500)
+        await page.reload()
         await page.goto('review')
         await page.waitFor(`document.body.innerText.includes('1 grammar question is due')`, 'the question in the review')
         await page.click('Start the review')
@@ -676,8 +1027,7 @@ async function main() {
         Object.assign(data.settings, { conjugationReviewCap: 0, grammarReviewCap: 0 })
         localStorage.setItem('language-trainer', JSON.stringify(data))
       })()`)
-      await page.send('Page.reload')
-      await sleep(500)
+      await page.reload()
       await page.goto('')
       const home = await page.text()
       expect(/Review\s*1 due/.test(home), `Home counts conjugations and grammar questions that the review leaves out: ${home.slice(0, 300)}`)

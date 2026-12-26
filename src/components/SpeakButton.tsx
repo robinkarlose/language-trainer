@@ -7,13 +7,15 @@ type SpeakButtonProps = {
   text: string
   size?: 'sm' | 'lg'
   className?: string
+  /** Its name for screen readers instead of "Listen: <text>", when the text is the answer to find (a dictation) */
+  label?: string
 }
 
 /**
  * A speaker button that says `text` with the language's voice. Hidden when the browser cannot speak.
  * Its name, "Listen: …", is hidden text rather than an aria-label, so the words can carry their language.
  */
-export default function SpeakButton({ text, size = 'sm', className = '' }: SpeakButtonProps) {
+export default function SpeakButton({ text, size = 'sm', className = '', label }: SpeakButtonProps) {
   const language = useLanguage()
   if (!speechSupported()) return null
 
@@ -31,7 +33,11 @@ export default function SpeakButton({ text, size = 'sm', className = '' }: Speak
     >
       <SpeakerIcon className={size === 'lg' ? 'h-7 w-7' : 'h-5 w-5'} />
       <span className="sr-only">
-        Listen: <span lang={language.code}>{text}</span>
+        {label ?? (
+          <>
+            Listen: <span lang={language.code}>{text}</span>
+          </>
+        )}
       </span>
     </button>
   )

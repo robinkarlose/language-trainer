@@ -8,6 +8,9 @@
     accent   right, but the accents differ ("ecole" for "école"): count it correct and show a warning
     almost   one letter off: show the right answer and let the learner pick "I was right" or "Count it wrong"
     gender   the word is right but the article has the wrong gender ("le maison")
+    compare  a whole sentence that is not one of the accepted answers: show it next to the
+             closest one, word by word, and let the learner pick "Mine was right too" or
+             "Count it wrong" (exercises, see grammar/sentenceCheck.ts)
     wrong    anything else
 
   The checking itself is the same for every language. Articles and spelling
@@ -15,13 +18,18 @@
 */
 import type { LanguagePack } from '../languages/types.ts'
 import type { Gender } from './types.ts'
+import type { WordDiff } from './wordDiff.ts'
 
 export type AnswerResult =
-  | { kind: 'correct'; expected: string }
-  | { kind: 'accent'; expected: string }
+  /** `genderSlips`: a sentence that differs only by a determiner's gender still counts; these are the model's words ("la table") */
+  | { kind: 'correct'; expected: string; genderSlips?: string[] }
+  /** `diff`: for a sentence, the words whose accents differ */
+  | { kind: 'accent'; expected: string; diff?: WordDiff; genderSlips?: string[] }
   | { kind: 'almost'; expected: string }
   | { kind: 'gender'; expected: string; typedArticle: string; correctArticle: string }
-  | { kind: 'wrong'; expected: string }
+  | { kind: 'compare'; expected: string; diff: WordDiff }
+  /** `unchanged`: the sentence the learner was given, sent back as it was */
+  | { kind: 'wrong'; expected: string; diff?: WordDiff; unchanged?: boolean }
 
 export type CheckOptions = {
   /**
@@ -32,7 +40,7 @@ export type CheckOptions = {
   gender?: Gender
 }
 
-/** True when the result should count as a right answer (an "almost" is up to the learner). */
+/** True when the result should count as a right answer (an "almost" or a "compare" is up to the learner). */
 export function isCorrect(result: AnswerResult): boolean {
   return result.kind === 'correct' || result.kind === 'accent'
 }
@@ -130,7 +138,7 @@ export function checkAnswer(
 }
 
 /** Best result first. */
-const RESULT_ORDER: AnswerResult['kind'][] = ['correct', 'accent', 'almost', 'gender', 'wrong']
+const RESULT_ORDER: AnswerResult['kind'][] = ['correct', 'accent', 'almost', 'compare', 'gender', 'wrong']
 
 /**
  * Like checkAnswer, when more than one spelling is accepted ("vacance" and "vacances",

@@ -1,10 +1,10 @@
 /*
-  React hooks over the grammar pack and its topics.
+  React hooks over the grammar pack and its written files: topics, drill sets and exercises.
 */
 import { use, useEffect, useState } from 'react'
 import { useLanguage } from '../../state/index.ts'
 import { loadGrammarPack } from './load.ts'
-import type { DrillSet, GrammarPack, GrammarTopic } from './types.ts'
+import type { DrillSet, GrammarPack, GrammarTopic, TopicExercises } from './types.ts'
 
 /**
  * The current language's grammar. Suspends while it loads. Only call it below GrammarSection,
@@ -35,6 +35,7 @@ function loader<T>(load: (pack: GrammarPack) => Promise<T>) {
 
 const topicsOf = loader((pack) => pack.loadTopics())
 const drillsOf = loader((pack) => pack.loadDrills())
+const exercisesOf = loader((pack) => pack.loadExercises())
 
 type Loaded<T> = { value: T | undefined; failed: boolean }
 
@@ -72,37 +73,67 @@ export function useDrills(pack: GrammarPack): { sets: DrillSet[] | undefined; fa
   return { sets: value, failed }
 }
 
-export type GrammarContent = { pack: GrammarPack; topics: GrammarTopic[]; sets: DrillSet[] }
+/** The written exercises (a larger file, loaded only by the pages that use it). */
+export function useExercises(pack: GrammarPack): { exercises: TopicExercises[] | undefined; failed: boolean } {
+  const { value, failed } = useLoaded(pack, exercisesOf)
+  return { exercises: value, failed }
+}
 
-/** Content loaded before, by language: the review screen comes back after a review and shows it at once. */
+export type GrammarContent = {
+  pack: GrammarPack
+  topics: GrammarTopic[]
+  sets: DrillSet[]
+  /** Empty unless they were asked for: only items of loaded exercises are asked or ever dropped as gone */
+  exercises: TopicExercises[]
+}
+
+/**
+ * Content loaded before, by language and whether it has the exercises: the review screen comes
+ * back after a review and shows it at once.
+ */
 const loadedContent = new Map<string, GrammarContent>()
+const contentKey = (code: string, withExercises: boolean) => `${code}:${withExercises ? 'exercises' : 'lessons'}`
+const loadedFor = (code: string, withExercises: boolean) =>
+  loadedContent.get(contentKey(code, true)) ?? (withExercises ? undefined : loadedContent.get(contentKey(code, false)))
+
+type ContentState = { content: GrammarContent | undefined; failed: boolean; key: string }
 
 /**
  * Everything grammar items are made from, for the Daily Review (which is outside the grammar
- * pages). Loaded only when `needed`.
+ * pages). Loaded only when `needed`; the exercises, a larger file, only `withExercises` (when one
+ * of them is due), so a review without them stays fast. If only the exercises fail to load, the
+ * review goes on without them (none is asked or dropped) and they are tried again next time.
  */
-export function useGrammarContent(needed: boolean): { content: GrammarContent | undefined; failed: boolean } {
+export function useGrammarContent(needed: boolean, withExercises = false): { content: GrammarContent | undefined; failed: boolean } {
   const language = useLanguage()
-  const [state, setState] = useState<{ content: GrammarContent | undefined; failed: boolean }>(() => ({
-    content: loadedContent.get(language.code),
-    failed: false,
-  }))
+  const key = contentKey(language.code, withExercises)
+  const [state, setState] = useState<ContentState>(() => ({ content: loadedFor(language.code, withExercises), failed: false, key }))
   useEffect(() => {
     const { loadGrammar } = language
     if (!needed || !loadGrammar) return
     let current = true
     loadGrammarPack({ ...language, loadGrammar })
-      .then(async (pack) => ({ pack, topics: await topicsOf(pack), sets: await drillsOf(pack) }))
+      .then(async (pack) => {
+        const [topics, sets, exercises] = await Promise.all([
+          topicsOf(pack),
+          drillsOf(pack),
+          withExercises ? exercisesOf(pack).catch(() => undefined) : [],
+        ])
+        return { content: { pack, topics, sets, exercises: exercises ?? [] }, complete: exercises !== undefined }
+      })
       .then(
-        (content) => {
-          loadedContent.set(language.code, content)
-          if (current) setState({ content, failed: false })
+        ({ content, complete }) => {
+          // Kept for the next visit only when nothing is missing, so failed exercises are tried again
+          if (complete) loadedContent.set(key, content)
+          if (current) setState({ content, failed: false, key })
         },
-        () => current && setState({ content: undefined, failed: true }),
+        () => current && setState({ content: undefined, failed: true, key }),
       )
     return () => {
       current = false
     }
-  }, [language, needed])
-  return needed ? state : { content: undefined, failed: false }
+  }, [language, needed, withExercises, key])
+  if (!needed) return { content: undefined, failed: false }
+  // Until the load for what is needed now has come, what was loaded before for it (if anything).
+  return state.key === key ? state : { content: loadedFor(language.code, withExercises), failed: false }
 }

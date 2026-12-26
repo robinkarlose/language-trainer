@@ -5,8 +5,8 @@
     /review?section=general-3  only the due words of one section
     /review?tricky=1           the tricky words (forgotten most often), with a "drill these" button
   The Daily Review then asks the due conjugations, then the due grammar items (lesson
-  questions and "tense in context" sentences), each with their own cap. The grammar files are
-  loaded only when something of theirs is due.
+  questions, "tense in context" sentences and exercises), each with their own cap. The grammar
+  files are loaded only when something of theirs is due, the exercises only when one of them is.
   A review is a quiz with one question per item; phrase questions are mixed in so words are
   practised in context. Answers update the schedule: wrong = Again, right = Good. The tricky
   drill is practice: right answers on words that are not due yet change nothing.
@@ -21,7 +21,7 @@ import QuizRunner from '../components/quiz/QuizRunner.tsx'
 import SpeakButton from '../components/SpeakButton.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../components/ui.ts'
 import WordName from '../components/WordName.tsx'
-import { isConjugationId, isGrammarItemId } from '../languages/codes.ts'
+import { isConjugationId, isExerciseItemId, isGrammarItemId } from '../languages/codes.ts'
 import type { LanguagePack } from '../languages/index.ts'
 import { grammarReview, indexGrammarItems, orphanedIds } from '../lib/grammar/items.ts'
 import { loadGrammarPack } from '../lib/grammar/load.ts'
@@ -163,10 +163,13 @@ function useDueGrammar(wanted: boolean) {
   const { grammarReviewCap } = useSettings()
   const due = useAllDueItems('grammar')
   const needed = wanted && grammarReviewCap > 0 && due.length > 0
-  const { content, failed } = useGrammarContent(needed)
-  const index = useMemo(() => content && indexGrammarItems(language.code, content.topics, content.sets), [content, language])
+  const { content, failed } = useGrammarContent(needed, due.some(isExerciseItemId))
+  const index = useMemo(
+    () => content && indexGrammarItems(language.code, content.topics, content.sets, content.exercises),
+    [content, language],
+  )
   const orphans = useMemo(
-    () => (content && index ? orphanedIds(due, index, content.topics, content.sets) : []),
+    () => (content && index ? orphanedIds(due, index, content.topics, content.sets, content.exercises) : []),
     [due, content, index],
   )
   useEffect(() => {
@@ -313,7 +316,13 @@ function ReviewQuiz({ run, onBack, words, grammar }: RunProps & { words: readonl
     const { content } = run
     const questions =
       content &&
-      grammarReview(content.pack, indexGrammarItems(language.code, content.topics, content.sets), run.grammarIds, progress, Math.random)
+      grammarReview(
+        content.pack,
+        indexGrammarItems(language.code, content.topics, content.sets, content.exercises),
+        run.grammarIds,
+        progress,
+        Math.random,
+      )
     const forms = grammar && conjugationReview(grammar.practice, run.conjugationIds, progress, Math.random)
     return {
       // Words first, then conjugations, then grammar.

@@ -6,6 +6,8 @@
   "scripts": {
     "check:drills": "node scripts/fr/grammar-drills.ts check",
     "build:drills": "node scripts/fr/grammar-drills.ts merge",
+    "check:exercises": "node scripts/fr/grammar-exercises.ts check",
+    "build:exercises": "node scripts/fr/grammar-exercises.ts merge",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",

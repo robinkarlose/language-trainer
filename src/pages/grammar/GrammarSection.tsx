@@ -10,6 +10,8 @@ import { useLanguage } from '../../state/index.ts'
 import NotFoundPage from '../NotFoundPage.tsx'
 import DrillPage from './DrillPage.tsx'
 import DrillsPage from './DrillsPage.tsx'
+import ExerciseRoundPage from './ExerciseRoundPage.tsx'
+import ExercisesPage from './ExercisesPage.tsx'
 import GrammarHomePage from './GrammarHomePage.tsx'
 import GroupPage from './GroupPage.tsx'
 import GuidePage from './GuidePage.tsx'
@@ -48,6 +50,10 @@ function GrammarPages() {
         <Route path="topics/:topic/:lesson" element={<LessonPage />} />
         <Route path="drills" element={<DrillsPage />} />
         <Route path="drills/:set" element={<DrillPage />} />
+        <Route path="exercises" element={<ExercisesPage />} />
+        <Route path="exercises/mixed" element={<ExerciseRoundPage mixed />} />
+        <Route path="exercises/:topic/:kind" element={<ExerciseRoundPage />} />
+        <Route path="exercises/:topic/:lesson/:kind" element={<ExerciseRoundPage />} />
         <Route path="practice" element={<PracticePage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

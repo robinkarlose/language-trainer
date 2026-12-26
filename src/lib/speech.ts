@@ -34,8 +34,11 @@ export function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
   return voices.sort((a, b) => voiceScore(b, lang) - voiceScore(a, lang))[0]
 }
 
+/** The rate for a slower repeat (listen and write). */
+export const SLOW_RATE = 0.7
+
 /** Says `text` in the language `lang` (e.g. "fr-FR"), stopping anything still being said. */
-export function speak(text: string, lang: string): void {
+export function speak(text: string, lang: string, rate = 0.95): void {
   if (!speechSupported() || text.trim() === '') return
   const synth = window.speechSynthesis
   synth.cancel()
@@ -43,7 +46,7 @@ export function speak(text: string, lang: string): void {
   utterance.lang = lang
   const voice = bestVoice(lang)
   if (voice) utterance.voice = voice
-  utterance.rate = 0.95
+  utterance.rate = rate
   synth.speak(utterance)
 }
 

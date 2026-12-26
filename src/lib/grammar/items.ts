@@ -1,6 +1,7 @@
 /*
-  The grammar items of the Daily Review: a lesson's questions and the "tense in context"
-  sentences. Their progress is saved by id, so this finds each id's content again.
+  The grammar items of the Daily Review: a lesson's questions, the "tense in context"
+  sentences and the lessons' exercises. Their progress is saved by id, so this finds each id's
+  content again.
 */
 import { drillItemId, lessonItemId, type LanguageCode } from '../../languages/codes.ts'
 import type { AnswerResult } from '../answers.ts'
@@ -8,6 +9,7 @@ import { BLANK } from '../quiz/blank.ts'
 import { shuffle, type Rng } from '../quiz/random.ts'
 import type { Question } from '../quiz/types.ts'
 import type { ItemProgress } from '../srs.ts'
+import { exerciseQuestion, indexExercises, type ExerciseEntry } from './exercises.ts'
 import { plainText, sameAnswer } from './text.ts'
 import type {
   DrillItem,
@@ -18,17 +20,20 @@ import type {
   GrammarTopic,
   LessonQuestion,
   MissedGrammar,
+  TopicExercises,
 } from './types.ts'
 
 export type GrammarItem =
   | { kind: 'lesson'; topic: GrammarTopic; lesson: GrammarLesson; question: LessonQuestion }
   | { kind: 'drill'; set: DrillSet; item: DrillItem }
+  | { kind: 'exercise'; entry: ExerciseEntry }
 
-/** Every grammar item there is, by id. */
+/** Every grammar item there is, by id. Exercises only when they were loaded (they are needed only when one is due). */
 export function indexGrammarItems(
   language: LanguageCode,
   topics: readonly GrammarTopic[],
   sets: readonly DrillSet[],
+  exercises: readonly TopicExercises[] = [],
 ): Map<string, GrammarItem> {
   const index = new Map<string, GrammarItem>()
   for (const topic of topics) {
@@ -41,20 +46,26 @@ export function indexGrammarItems(
   for (const set of sets) {
     for (const item of set.items) index.set(drillItemId(language, set.slug, item.id), { kind: 'drill', set, item })
   }
+  for (const [id, entry] of indexExercises(language, topics, exercises)) index.set(id, { kind: 'exercise', entry })
   return index
 }
 
 /**
- * Saved ids whose question is gone (reworded or removed). Only ids of a topic or set that did
- * load: a file that is missing must not lose any progress.
+ * Saved ids whose question is gone (reworded or removed). Only ids of a topic, set or topic's
+ * exercises that did load: a file that is missing (or not loaded) must not lose any progress.
  */
 export function orphanedIds(
   ids: readonly string[],
   index: ReadonlyMap<string, GrammarItem>,
   topics: readonly GrammarTopic[],
   sets: readonly DrillSet[],
+  exercises: readonly TopicExercises[] = [],
 ): string[] {
-  const loaded = new Set([...topics.map((topic) => `lesson:${topic.slug}`), ...sets.map((set) => `drill:${set.slug}`)])
+  const loaded = new Set([
+    ...topics.map((topic) => `lesson:${topic.slug}`),
+    ...sets.map((set) => `drill:${set.slug}`),
+    ...exercises.map((entry) => `ex:${entry.topic}`),
+  ])
   return ids.filter((id) => {
     const [, kind, container] = id.split(':')
     return !index.has(id) && loaded.has(`${kind}:${container}`)
@@ -98,9 +109,9 @@ export function lessonReviewQuestion(
   }
 }
 
-/** The Daily Review's grammar questions: one per due item, shuffled. */
+/** The Daily Review's grammar questions: one per due item, shuffled. Exercises are always typed. */
 export function grammarReview(
-  pack: Pick<GrammarPack, 'drillQuestion'>,
+  pack: Pick<GrammarPack, 'drillQuestion' | 'sentenceRules'>,
   index: ReadonlyMap<string, GrammarItem>,
   ids: readonly string[],
   progress: Record<string, ItemProgress>,
@@ -110,6 +121,7 @@ export function grammarReview(
     const entry = index.get(id)
     if (!entry) return []
     if (entry.kind === 'lesson') return [lessonReviewQuestion(id, entry, rng)]
+    if (entry.kind === 'exercise') return [exerciseQuestion(id, entry.entry, 'type', pack.sentenceRules, rng)]
     const kind = (progress[id]?.status ?? 'new') === 'new' ? 'choice' : 'type'
     return pack.drillQuestion(entry.set, entry.item, kind, rng) ?? []
   })

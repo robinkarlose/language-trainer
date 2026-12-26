@@ -14,6 +14,8 @@ import type { Rng } from './random.ts'
 export type QuestionPrompt = {
   /** The instruction, e.g. "Pick the meaning". */
   instruction: string
+  /** What to do with the text, shown above it: "Start with « Bien que »." */
+  task?: string
   /** Main text, e.g. the word being learned or the sentence with a blank. Missing for audio-only questions. */
   text?: string
   /** Smaller text under the main one, e.g. the English translation (may hold *italic* marks). */
@@ -37,14 +39,19 @@ export type Question = {
   type: string
   /**
    * The item this question practises (its schedule is updated from the answer): a word id,
-   * or a conjugation id such as "fr:conj:recevoir:passe-compose".
+   * a conjugation id such as "fr:conj:recevoir:passe-compose", or a grammar item id.
    */
   wordId: string
   prompt: QuestionPrompt
-  /** "choice": tap one of `options`. "text": type the answer. */
-  input: 'choice' | 'text'
-  /** The options for "choice" questions (already shuffled), otherwise empty. */
+  /**
+   * "choice": tap one of `options`. "text": type the answer. "sentence": type a whole sentence
+   * (a box that grows). "tiles": put `options` in order; the response is the tiles joined with spaces.
+   */
+  input: 'choice' | 'text' | 'sentence' | 'tiles'
+  /** The options for "choice" questions and the tiles for "tiles" ones (already shuffled), otherwise empty. */
   options: string[]
+  /** What the answer box starts with: the wrong sentence of a "fix the mistake" question */
+  initial?: string
   /** The right answer as it should be shown to the learner. */
   answer: string
   /** What to show after the answer. Without it, the prompt's sentence is shown filled in. */

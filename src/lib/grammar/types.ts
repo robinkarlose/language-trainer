@@ -283,7 +283,7 @@ export type DrillOutline = {
   guide?: string
 }
 
-/** A lesson question or drill sentence as the results screen lists it when it was missed. */
+/** A lesson question, drill sentence or exercise as the results screen lists it when it was missed. */
 export type MissedGrammar = {
   /** The sentence or question, with the answer filled in */
   text: string
@@ -329,4 +329,105 @@ export type GrammarPack = {
   loadDrills(): Promise<DrillSet[]>
   /** 'choice': pick the form; 'type': type it. Undefined when the item has no form. */
   drillQuestion(set: DrillSet, item: DrillItem, kind: 'choice' | 'type', rng: Rng): DrillQuestion | undefined
+  /** Loads the written exercises (public/data/<code>/exercises.json) */
+  loadExercises(): Promise<TopicExercises[]>
+  /** How typed sentences are compared in the exercises */
+  sentenceRules: SentenceRules
 }
+
+/**
+ * Words that differ only in gender, which they take from a noun: determiners (French le / la /
+ * l') and the pronouns that stand for a noun (celui / celle). A typed sentence that differs
+ * from an accepted one only by such swaps counts as right (with a note): the learner picks up
+ * genders by feel and never loses a point for one. Adjective and participle endings are not
+ * swaps: their agreement is what lessons teach.
+ */
+export type GenderSwap = {
+  /** In lower case. A form of several words has them as typed: "de la", "de l'", "la mienne". */
+  forms: readonly string[]
+  /** Words after which these forms are not determiners: French le, la, l' after je, il, ne... are object pronouns */
+  notAfter?: readonly string[]
+  /** A pronoun stands for its noun, so the note names it alone ("celle"); a determiner's note adds its noun ("la table") */
+  pronoun?: boolean
+}
+
+export type SentenceRules = {
+  genderSwaps: readonly GenderSwap[]
+  /**
+   * True when two words that differ only in accents are different grammar, not a slip: French
+   * a / à, ou / où, parle / parlé, fut / fût. Such a sentence is compared, not counted right.
+   * Both words are in lower case. Without it, every accent-only difference is a slip.
+   */
+  accentMatters?: (typed: string, model: string) => boolean
+}
+
+/*
+  Extra practice for a lesson (written after the spec): translate from English, fix a mistake,
+  rewrite a sentence. One JSON file per topic, data/<code>/exercises/<topic>.json, merged into
+  public/data/<code>/exercises.json. The format and the writing rules are in
+  scripts/fr/grammar-exercises.ts. An item's progress is saved under exerciseItemId
+  (src/languages/codes.ts); src/lib/grammar/exercises.ts turns items into questions.
+*/
+
+/** Translate an English sentence. The learner types the whole sentence. */
+export type TranslateItem = {
+  /** "t01": unique in the lesson and never changed (progress is saved under it) */
+  id: string
+  en: string
+  /** A short pointer shown under the English when it alone is ambiguous: "tu", "a woman speaking" */
+  hint?: string
+  /** The model answer */
+  fr: string
+  /** Other translations that are just as right */
+  also?: string[]
+  /** One line on the point practised, shown after the answer */
+  note: RichText
+}
+
+/** A sentence with exactly one grammar mistake. The learner types it corrected. */
+export type FixItem = {
+  /** "f01" */
+  id: string
+  wrong: string
+  right: string
+  /** Other corrections that are just as right */
+  also?: string[]
+  /** One line: what was wrong and why */
+  why: RichText
+}
+
+/** Rewrite a sentence as told: "Start with Il faut que…". */
+export type RewriteItem = {
+  /** "r01" */
+  id: string
+  /** The instruction, in English */
+  task: string
+  /** The sentence to rewrite */
+  from: string
+  /** The model answer */
+  fr: string
+  also?: string[]
+  note: RichText
+}
+
+export type LessonExercises = {
+  /** The lesson's slug, as in the topic */
+  lesson: string
+  translate: TranslateItem[]
+  fix: FixItem[]
+  /** Empty when the lesson has no natural rewrite */
+  rewrite: RewriteItem[]
+}
+
+export type TopicExercises = {
+  /** The topic's slug */
+  topic: string
+  /** In the topic's lesson order */
+  lessons: LessonExercises[]
+}
+
+/** The scheduled kinds of exercise. */
+export type ExerciseKind = 'translate' | 'fix' | 'rewrite'
+
+/** What a round practises: a kind of exercise, or "listen" (dictation of translate sentences, never scheduled). */
+export type ExerciseRoundKind = ExerciseKind | 'listen'

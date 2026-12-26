@@ -99,6 +99,12 @@ export default function GrammarHomePage() {
         </ul>
       </Section>
 
+      <Section title="Exercises">
+        <ul className="grid gap-3">
+          {card('/grammar/exercises', 'Translate, fix and rewrite', 'Whole sentences for every lesson: from English, with one mistake to correct, or to rewrite as asked.')}
+        </ul>
+      </Section>
+
       <Section title="Grammar topics">
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {pack.topicOutline.filter((topic) => !topic.level).map((topic) => card(`/grammar/topics/${topic.slug}`, topic.title))}

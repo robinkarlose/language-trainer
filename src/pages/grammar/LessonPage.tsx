@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router'
 import Examples from '../../components/grammar/Examples.tsx'
 import GrammarTableView from '../../components/grammar/GrammarTableView.tsx'
 import LessonQuiz from '../../components/grammar/LessonQuiz.tsx'
+import MorePractice from '../../components/grammar/MorePractice.tsx'
 import RichText from '../../components/grammar/RichText.tsx'
 import Section from '../../components/grammar/Section.tsx'
 import Loading from '../../components/Loading.tsx'
@@ -90,6 +91,10 @@ export default function LessonPage() {
           itemId={(question) => lessonItemId(language.code, topic.slug, lesson.slug, question.prompt)}
           next={next}
         />
+      </Section>
+
+      <Section title="More practice">
+        <MorePractice pack={pack} topic={topic.slug} lesson={lesson.slug} />
       </Section>
 
       {next && (

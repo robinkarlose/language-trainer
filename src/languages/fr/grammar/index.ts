@@ -2,7 +2,7 @@
   French grammar as one GrammarPack (GRAMMAR SPEC.md), loaded lazily by french.loadGrammar.
   It assembles the content modules and turns the engine's forms into ready-to-show tables.
 */
-import { fetchDrills, fetchTopics } from '../../../lib/grammar/load.ts'
+import { fetchDrills, fetchExercises, fetchTopics } from '../../../lib/grammar/load.ts'
 import type { ConjugationRow, ConjugationTable, GrammarPack } from '../../../lib/grammar/types.ts'
 import { conjugate, isIrregular, isTenseSlug, withPronoun, type Person, type TenseSlug } from './conjugate.ts'
 import { drillQuestion } from './drillQuestions.ts'
@@ -10,6 +10,7 @@ import { DRILL_OUTLINE } from './drills.ts'
 import { GROUPS } from './groups.ts'
 import { GUIDES } from './guides.ts'
 import { practice } from './practice.ts'
+import { SENTENCE_RULES } from './sentenceRules.ts'
 import { COUNT_NOTE, MOODS, TENSES } from './tenses.ts'
 import { TOPIC_OUTLINE } from './topics.ts'
 import { MORE_VERBS, TOP_50, VERBS, findVerb, type VerbData } from './verbs.ts'
@@ -119,5 +120,7 @@ export const frenchGrammar: GrammarPack = {
   drillOutline: DRILL_OUTLINE,
   loadDrills: () => fetchDrills('fr'),
   drillQuestion,
+  loadExercises: () => fetchExercises('fr'),
+  sentenceRules: SENTENCE_RULES,
   practice,
 }

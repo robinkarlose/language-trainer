@@ -6,7 +6,8 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import PageHeader from '../components/PageHeader.tsx'
 import { buttonPrimary, buttonSecondary, surface } from '../components/ui.ts'
 import { todayString } from '../lib/date.ts'
-import { bestVoice, speak, speechSupported } from '../lib/speech.ts'
+import { speak, speechSupported } from '../lib/speech.ts'
+import { useVoiceName } from '../lib/useVoice.ts'
 import { MAX_BACKGROUND_OPACITY, type Settings } from '../lib/storage.ts'
 import { exportProgress, importProgress, resetAll, updateSettings, useLanguage, useSettings, useStats } from '../state/index.ts'
 
@@ -61,7 +62,7 @@ export default function SettingsPage() {
           {language.loadGrammar && (
             <NumberSetting
               label="Most grammar questions in a daily review"
-              description="Lesson questions and tense-in-context sentences, asked last. 0 leaves them out."
+              description="Lesson questions, tense-in-context sentences and exercises, asked last. 0 leaves them out."
               value={settings.grammarReviewCap}
               min={0}
               max={500}
@@ -220,13 +221,7 @@ function NumberSetting({ label, description, value, min, max, onChange }: Number
 }
 
 function VoiceInfo({ speechLang, sample, languageName }: { speechLang: string; sample: string; languageName: string }) {
-  const [voiceName, setVoiceName] = useState(() => bestVoice(speechLang)?.name)
-  useEffect(() => {
-    if (!speechSupported()) return
-    const update = () => setVoiceName(bestVoice(speechLang)?.name)
-    window.speechSynthesis.addEventListener('voiceschanged', update)
-    return () => window.speechSynthesis.removeEventListener('voiceschanged', update)
-  }, [speechLang])
+  const voiceName = useVoiceName(speechLang)
 
   if (!speechSupported()) {
     return <p className="text-sm text-fg-muted">This browser cannot speak, so words have no audio here.</p>
